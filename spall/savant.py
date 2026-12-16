@@ -85,8 +85,7 @@ def ask(name: str, corpus: str, question: str, *, instructions: str,
         "messages": [
             {"role": "system", "content": instructions},
             {"role": "user", "content": [
-                {"type": "text", "text": corpus},
-                {"type": "text", "text": question},
+                {"type": "text", "text": t} for t in (corpus, question) if t
             ]},
         ],
         "reasoning_effort": effort,

@@ -1,0 +1,256 @@
+"""The four parts of Spall: measure, blind test, sweep, builder mode."""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+from . import config, prompts, savant
+from .corpus import Doc, Library, approx_tokens, render
+from .quotes import check, words
+from .retrieve import BM25
+
+SETUPS = ("law_only", "closest10", "all_letters")
+
+
+def _save(rel: str, obj) -> Path:
+    p = config.RESULTS / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(obj, indent=2, ensure_ascii=False))
+    return p
+
+
+def _load(rel: str):
+    p = config.RESULTS / rel
+    return json.loads(p.read_text()) if p.exists() else None
+
+
+# ---------------------------------------------------------------- measure
+
+def measure(lib: Library) -> dict:
+    docs = lib.law + lib.letters + lib.cities
+    corpus = render(docs)
+    res = savant.ask("measure", corpus, prompts.MEASURE, instructions=prompts.INSTRUCTIONS,
+                     effort="low", max_tokens=2000)
+    out = {"documents": {"state_law+handbook": len(lib.law), "hcd_letters": len(lib.letters),
+                         "city_codes": len(lib.cities)},
+           "chars": len(corpus), "approx_tokens": approx_tokens(corpus),
+           "prompt_tokens": res.prompt_tokens, "ttft_s": res.ttft_s, "total_s": res.total_s,
+           "answer": res.text[:500]}
+    _save("measure.json", out)
+    return out
+
+
+# ---------------------------------------------------------------- quote-match filter for test cities
+
+def city_quote_match(lib: Library, city_id: str, jurisdiction: str) -> dict:
+    """How much of the ordinance text HCD quoted still appears in today's code.
+
+    Quoted spans are pulled from the letter (text inside quotation marks, 8+ words).
+    """
+    city = lib.city(city_id)
+    spans, hits = [], 0
+    for letter in lib.letters_for(jurisdiction):
+        for q in re.findall(r"[\"“]([^\"”]{40,600})[\"”]", letter.text):
+            if len(words(q)) < 8:
+                continue
+            ok = check(q, city.index).ok
+            spans.append({"letter": letter.id, "quote": q.strip()[:300], "in_current_code": ok})
+            hits += ok
+    rate = hits / len(spans) if spans else None
+    out = {"city": city_id, "quoted_spans": len(spans), "still_present": hits, "rate": rate, "spans": spans}
+    _save(f"quote_match/{city_id}.json", out)
+    return out
+
+
+# ---------------------------------------------------------------- answer keys
+
+def answer_key(lib: Library, city_id: str, jurisdiction: str, letter_ids: list[str]) -> list[dict]:
+    letters = [lib.get(i) for i in letter_ids]
+    letters = [d for d in letters if d]
+    if not letters:
+        raise SystemExit(f"no letters loaded for {city_id}: {letter_ids}")
+    res = savant.ask(f"answer_key.{city_id}", render(letters), prompts.ANSWER_KEY.format(city=jurisdiction),
+                     instructions=prompts.INSTRUCTIONS, effort="high", max_tokens=32000)
+    key = savant.parse_json(res.text)
+    for k in key:  # verify HCD's own quote so the key is auditable
+        q = k.get("hcd_quote", "")
+        k["hcd_quote_verified"] = any(check(q, d.index).ok for d in letters) if q else False
+    _save(f"answer_keys/{city_id}.json", {"city": city_id, "jurisdiction": jurisdiction,
+                                          "letters": letter_ids, "findings": key,
+                                          "note": "Extracted by Savant from HCD's letter in a separate call; "
+                                                  "checked by hand before scoring."})
+    return key
+
+
+# ---------------------------------------------------------------- blind test
+
+def _setup_docs(lib: Library, setup: str, city: Doc, jurisdiction: str) -> list[Doc]:
+    pool = lib.letters_excluding(jurisdiction)
+    if setup == "law_only":
+        letters = []
+    elif setup == "closest10":
+        bm = BM25([d.text for d in pool])
+        picked = set(bm.top(city.text, 10))
+        letters = [d for i, d in enumerate(pool) if i in picked]
+    elif setup == "all_letters":
+        letters = pool
+    else:
+        raise ValueError(setup)
+    return lib.law + letters + [city]
+
+
+def _verify_prediction(lib: Library, p: dict, city: Doc) -> dict:
+    checks = {}
+    checks["city_quote"] = check(p.get("city_quote", ""), city.index).ok
+    law = lib.get(p.get("law_doc", "") or "")
+    checks["law_quote"] = bool(law) and check(p.get("law_quote", ""), law.index).ok
+    sup_ok = []
+    for s in p.get("support") or []:
+        d = lib.get(s.get("doc", "") or "")
+        sup_ok.append(bool(d) and check(s.get("quote", ""), d.index).ok)
+    checks["support_quotes"] = sup_ok
+    p["quote_checks"] = checks
+    # an item is shown only if its city quote and law quote both verify;
+    # unverified support quotes are removed from the item, not fatal
+    p["support"] = [s for s, ok in zip(p.get("support") or [], sup_ok) if ok]
+    p["verified"] = checks["city_quote"] and checks["law_quote"]
+    return p
+
+
+def blind_run(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict:
+    city = lib.city(city_id)
+    docs = _setup_docs(lib, setup, city, jurisdiction)
+    assert not any(d.kind == "hcd_letter" and d.meta.get("jurisdiction", "").lower() == jurisdiction.lower()
+                   for d in docs), "leak: city's own letter in context"
+    corpus = render(docs)
+    q = prompts.BLIND_TEST.format(city=jurisdiction, city_doc=city.id)
+    res = savant.ask(f"blind.{city_id}.{setup}", corpus, q, instructions=prompts.INSTRUCTIONS)
+    preds = savant.parse_json(res.text)
+    preds = [_verify_prediction(lib, p, city) for p in preds if isinstance(p, dict)]
+    out = {"city": city_id, "setup": setup, "letters_in_context": [d.id for d in docs if d.kind == "hcd_letter"],
+           "prompt_tokens": res.prompt_tokens, "cached_tokens": res.cached_tokens,
+           "completion_tokens": res.completion_tokens, "ttft_s": res.ttft_s, "ttfa_s": res.ttfa_s,
+           "total_s": res.total_s, "cost_usd": res.cost_usd, "predictions": preds}
+    _save(f"blind/{city_id}.{setup}.json", out)
+    return out
+
+
+def _norm_section(s: str) -> str:
+    return re.sub(r"[^0-9a-z.]", "", (s or "").lower()).strip(".")
+
+
+def judge(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict:
+    key = _load(f"answer_keys/{city_id}.json")
+    run = _load(f"blind/{city_id}.{setup}.json")
+    if not key or not run:
+        raise SystemExit(f"missing answer key or run for {city_id}/{setup}")
+    findings = key["findings"]
+    shown = [p for p in run["predictions"] if p.get("verified")]
+    slim_key = [{k: f.get(k) for k in ("n", "city_section", "topic", "summary")} for f in findings]
+    slim_pred = [{"i": i, "city_section": p.get("city_section"), "topic": p.get("topic"), "problem": p.get("problem")}
+                 for i, p in enumerate(shown)]
+    q = prompts.JUDGE.format(city=jurisdiction, key=json.dumps(slim_key, indent=1),
+                             preds=json.dumps(slim_pred, indent=1))
+    # the judge sees only the two lists, not the corpus
+    res = savant.ask(f"judge.{city_id}.{setup}", "", q, instructions=prompts.INSTRUCTIONS,
+                     effort="high", max_tokens=16000, cache=False)
+    raw = savant.parse_json(res.text)
+    pairs, used_k, used_p = [], set(), set()
+    for m in raw.get("matches", []) if isinstance(raw, dict) else []:
+        k, p = m.get("key"), m.get("pred")
+        if k in used_k or p in used_p or p is None or not (0 <= int(p) < len(shown)):
+            continue
+        used_k.add(k)
+        used_p.add(int(p))
+        pairs.append((k, int(p)))
+    # deterministic cross-check: same normalised section number
+    sec_hits = sum(1 for f in findings if f.get("city_section") and any(
+        _norm_section(f["city_section"]) and _norm_section(f["city_section"]) in _norm_section(p.get("city_section", ""))
+        for p in shown))
+    by_topic: dict[str, dict] = {}
+    for f in findings:
+        t = by_topic.setdefault(f.get("topic", "definitions_and_other"), {"key": 0, "caught": 0})
+        t["key"] += 1
+        t["caught"] += f.get("n") in used_k
+    out = {"city": city_id, "setup": setup, "key_findings": len(findings),
+           "caught": len(used_k), "recall": round(len(used_k) / len(findings), 3) if findings else None,
+           "shown_predictions": len(shown), "unmatched_predictions": len(shown) - len(used_p),
+           "dropped_by_quote_check": len(run["predictions"]) - len(shown),
+           "section_number_hits": sec_hits, "by_topic": by_topic, "pairs": pairs,
+           "prompt_tokens": run["prompt_tokens"], "cost_usd": run["cost_usd"], "ttft_s": run["ttft_s"]}
+    _save(f"scores/{city_id}.{setup}.json", out)
+    return out
+
+
+# ---------------------------------------------------------------- sweep
+
+def sweep(lib: Library, batch: int = 5) -> dict:
+    corpus = render(lib.law + lib.letters + lib.cities)  # one prefix, cached across batches
+    cities = lib.cities
+    items, calls = [], []
+    for i in range(0, len(cities), batch):
+        group = cities[i:i + batch]
+        names = ", ".join(f"{d.meta.get('city', d.id)} ({d.id})" for d in group)
+        q = prompts.SWEEP.format(n_cities=len(cities), cities=names)
+        res = savant.ask(f"sweep.batch{i // batch + 1}", corpus, q, instructions=prompts.INSTRUCTIONS)
+        calls.append({k: getattr(res, k) for k in ("name", "prompt_tokens", "cached_tokens",
+                                                   "completion_tokens", "ttft_s", "total_s", "cost_usd")})
+        try:
+            got = savant.parse_json(res.text)
+        except ValueError:
+            got = []
+        items.extend(x for x in got if isinstance(x, dict))
+    kept, dropped = [], []
+    for it in items:
+        city = lib.get(it.get("city_doc", ""))
+        letter = lib.get(it.get("letter_doc", ""))
+        law = lib.get(it.get("law_doc", ""))
+        c = {
+            "city_quote": bool(city) and check(it.get("city_quote", ""), city.index).ok,
+            "letter_quote": bool(letter) and check(it.get("letter_quote", ""), letter.index).ok,
+            "law_quote": bool(law) and check(it.get("law_quote", ""), law.index).ok,
+        }
+        same_place = bool(city and letter) and (
+            city.meta.get("city", "").lower() == letter.meta.get("jurisdiction", "").lower())
+        it["quote_checks"] = c
+        it["same_jurisdiction"] = same_place
+        (kept if all(c.values()) and not same_place else dropped).append(it)
+    patterns: dict[str, set] = {}
+    for it in kept:
+        patterns.setdefault(it.get("pattern", "?"), set()).add(it.get("city_doc"))
+    out = {"cities": [d.id for d in cities], "calls": calls, "kept": kept, "dropped": dropped,
+           "patterns": {k: sorted(v) for k, v in sorted(patterns.items(), key=lambda kv: -len(kv[1]))}}
+    _save("sweep.json", out)
+    return out
+
+
+# ---------------------------------------------------------------- builder mode
+
+def builder(lib: Library, letter_text: str, city: str | None = None, name: str = "builder") -> dict:
+    corpus = render(lib.law + lib.letters)
+    q = prompts.BUILDER.format(letter=letter_text.strip(),
+                               city_line=f"in {city}" if city else "")
+    res = savant.ask(name, corpus, q, instructions=prompts.INSTRUCTIONS)
+    items = savant.parse_json(res.text)
+    from .quotes import SourceIndex
+    letter_idx = SourceIndex(letter_text)
+    for it in items:
+        law = lib.get(it.get("law_doc", "") or "")
+        it["quote_checks"] = {
+            "item_quote": check(it.get("item_quote", ""), letter_idx).ok,
+            "law_quote": bool(law) and check(it.get("law_quote", ""), law.index).ok,
+        }
+        sup = []
+        for s in it.get("support") or []:
+            d = lib.get(s.get("doc", "") or "")
+            if d and check(s.get("quote", ""), d.index).ok:
+                sup.append(s)
+        it["support"] = sup
+        if not it["quote_checks"]["law_quote"]:
+            it["law_quote"] = None  # never show an unverified quote
+    out = {"city": city, "items": items, "prompt_tokens": res.prompt_tokens, "cached_tokens": res.cached_tokens,
+           "completion_tokens": res.completion_tokens, "ttft_s": res.ttft_s, "total_s": res.total_s,
+           "cost_usd": res.cost_usd}
+    _save(f"builder/{name}.json", out)
+    return out

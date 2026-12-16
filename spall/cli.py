@@ -1,0 +1,131 @@
+"""Command line: python -m spall <command>.
+
+  probe                 check network access to sources and one tiny Savant call (cache test)
+  fetch [law|letters|cities|all]
+  measure               one Savant call over the whole library to count tokens
+  quote-match CITY      how much HCD-quoted ordinance text is still in CITY's code today
+  answer-key CITY       extract HCD's findings for CITY from its letter (separate call)
+  blind CITY [SETUP..]  run the blind test for CITY (setups: law_only closest10 all_letters)
+  judge CITY [SETUP..]  score blind-test runs against the answer key
+  sweep                 cross-city sweep
+  builder FILE [CITY]   builder mode on a corrections letter text file
+  report                write results/*.md and docs/index.html from saved results
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+import time
+
+from . import config
+
+
+def _test_cities() -> dict[str, dict]:
+    with open(config.MANIFESTS / "cities.csv", newline="") as f:
+        return {r["id"]: r for r in csv.DictReader(f)}
+
+
+def _city_args(city_id: str) -> tuple[str, list[str]]:
+    row = _test_cities()[city_id]
+    return row["city"], [x for x in (row.get("test_letters") or "").split(";") if x]
+
+
+def probe() -> None:
+    import requests
+
+    from . import savant
+    out: dict = {"when": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "hosts": {}}
+    urls = {
+        "hcd_letter": "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/ordinance-review-letters/west-sacramento-adu-findings-04072026.pdf",
+        "leginfo": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=66314.",
+        "municode_api": "https://api.municode.com/Clients/name?clientName=West%20Sacramento&stateAbbr=CA",
+        "amlegal": "https://codelibrary.amlegal.com/codes/sancarlosca/latest/overview",
+        "codepublishing": "https://www.codepublishing.com/CA/",
+        "ecode360": "https://ecode360.com/",
+        "qcode": "https://qcode.us/codes.html",
+        "subq_models": "https://api.subq.ai/v1/models",
+    }
+    for k, u in urls.items():
+        try:
+            r = requests.get(u, timeout=30, headers={"User-Agent": config.USER_AGENT})
+            out["hosts"][k] = {"status": r.status_code, "bytes": len(r.content),
+                               "type": r.headers.get("content-type", ""), "head": r.text[:300] if "json" in r.headers.get("content-type", "") else ""}
+        except Exception as e:
+            out["hosts"][k] = {"error": f"{type(e).__name__}: {e}"[:300]}
+    # cache test: same ~60k-token prefix twice
+    filler = "\n".join(f"Paragraph {i}: the quick brown fox jumps over the lazy dog number {i}." for i in range(20000))
+    calls = []
+    for n in (1, 2):
+        try:
+            r = savant.ask(f"probe.cache{n}", filler, "Reply with the single word OK, then ```json\n{\"ok\": true}\n```",
+                           instructions="Answer briefly.", effort="low", max_tokens=2000)
+            calls.append({k: getattr(r, k) for k in ("prompt_tokens", "cached_tokens", "completion_tokens",
+                                                     "reasoning_tokens", "ttft_s", "ttfa_s", "total_s", "finish_reason")}
+                         | {"text": r.text[:200]})
+        except Exception as e:
+            calls.append({"error": f"{type(e).__name__}: {str(e)[:500]}"})
+    out["savant_cache_test"] = calls
+    (config.RESULTS).mkdir(exist_ok=True)
+    (config.RESULTS / "probe.json").write_text(json.dumps(out, indent=2))
+    print(json.dumps(out, indent=2))
+
+
+def main(argv: list[str] | None = None) -> None:
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv[0] in ("-h", "--help", "help"):
+        print(__doc__)
+        return
+    cmd, args = argv[0], argv[1:]
+    if cmd == "probe":
+        return probe()
+    if cmd == "fetch":
+        from . import fetch
+        what = args[0] if args else "all"
+        if what in ("law", "all"):
+            fetch.fetch_law()
+        if what in ("letters", "all"):
+            fetch.fetch_letters()
+        if what in ("cities", "all"):
+            fetch.fetch_cities(only=args[1:] or None)
+        return
+
+    from . import tasks
+    from .corpus import Library
+    lib = Library()
+    if cmd == "measure":
+        print(json.dumps(tasks.measure(lib), indent=2))
+    elif cmd == "quote-match":
+        for cid in args:
+            j, _ = _city_args(cid)
+            r = tasks.city_quote_match(lib, cid, j)
+            print(cid, r["still_present"], "/", r["quoted_spans"])
+    elif cmd == "answer-key":
+        for cid in args:
+            j, letters = _city_args(cid)
+            print(cid, len(tasks.answer_key(lib, cid, j, letters)), "findings")
+    elif cmd in ("blind", "judge"):
+        cid, setups = args[0], args[1:] or list(tasks.SETUPS)
+        j, _ = _city_args(cid)
+        for s in setups:
+            r = (tasks.blind_run if cmd == "blind" else tasks.judge)(lib, cid, j, s)
+            print(cid, s, {k: v for k, v in r.items() if k not in ("predictions", "pairs", "letters_in_context", "by_topic")})
+    elif cmd == "sweep":
+        r = tasks.sweep(lib, batch=int(args[0]) if args else 5)
+        print(len(r["kept"]), "kept,", len(r["dropped"]), "dropped;", len(r["patterns"]), "patterns")
+    elif cmd == "builder":
+        from pathlib import Path
+        text = Path(args[0]).read_text()
+        r = tasks.builder(lib, text, city=args[1] if len(args) > 1 else None,
+                          name=Path(args[0]).stem)
+        print(json.dumps({k: v for k, v in r.items() if k != "items"}, indent=2))
+    elif cmd == "report":
+        from . import report
+        report.build()
+    else:
+        print(__doc__)
+        raise SystemExit(f"unknown command {cmd}")
+
+
+if __name__ == "__main__":
+    main()

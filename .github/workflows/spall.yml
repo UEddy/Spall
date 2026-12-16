@@ -37,7 +37,7 @@ jobs:
         run: |
           # Several commands may be chained with commas; they run in order and stop at the first failure.
           # (Dispatch one chained run rather than several runs: the concurrency group keeps only one pending run.)
-          if ! printf '%s' "$CMD" | grep -Eq '^[a-z0-9_ ./,-]+$'; then echo "bad cmd"; exit 1; fi
+          if ! printf '%s' "$CMD" | grep -Eq '^[a-z0-9_ ./,@-]+$'; then echo "bad cmd"; exit 1; fi
           set -o pipefail
           mkdir -p results/logs
           IFS=',' read -ra STEPS <<< "$CMD"

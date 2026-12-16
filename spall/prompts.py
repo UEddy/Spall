@@ -26,7 +26,8 @@ The user message starts with a library of documents, each wrapped in
   kind="handbook"   the HCD ADU Handbook (updated March 2026, with its addendum)
   kind="hcd_letter" letters the California Department of Housing and Community
                     Development (HCD) sent to cities and counties about their ADU rules
-  kind="city_code"  a city's or county's current ADU regulations
+  kind="city_code"  a city's or county's ADU regulations: an adopted ordinance or a
+                    code chapter, as published on the city's or county's own website
 
 Rules for every answer:
 1. Base every statement only on the loaded documents. Read all of them; the point of
@@ -43,10 +44,10 @@ Rules for every answer:
    after it.
 """
 
-BLIND_TEST = """The final city_code document is the current ADU regulations of {city} (id {city_doc}).
+BLIND_TEST = """The final city_code document is the ADU ordinance adopted by {city} (id {city_doc}).
 HCD's own letters to {city} are deliberately NOT loaded.
 
-Review {city}'s ADU regulations the way HCD reviews an ordinance: find every provision
+Review this ordinance the way HCD reviews an ordinance: find every provision
 that does not comply with State ADU Law as HCD reads it. HCD letters to other
 jurisdictions show how HCD interprets the statute; use them.
 
@@ -91,8 +92,8 @@ ANSWER KEY:
 PREDICTIONS:
 {preds}"""
 
-SWEEP = """The city_code documents are the current ADU regulations of {n_cities} California cities
-and counties. Many cities copy each other's ordinances, so a rule HCD has rejected in one
+SWEEP = """The city_code documents are ADU ordinances or code chapters of {n_cities} California cities
+and counties, as published on their own websites. Many cities copy each other's ordinances, so a rule HCD has rejected in one
 place may still be in force elsewhere.
 
 For the cities listed here, and only these: {cities}

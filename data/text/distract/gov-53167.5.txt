@@ -1,0 +1,17 @@
+California Government Code section 53167.5
+
+Except for reasonable network management, a local agency insofar as it is engaged in the provision of broadband Internet access service shall not unreasonably interfere with, or unreasonably disadvantage, either of the following:
+
+(a)
+An end user’s ability to select, access, and use broadband Internet access service or the lawful Internet content, applications, services, or devices of the end user’s choice.
+
+(b)
+An edge provider’s ability to make lawful content, applications, services, or devices available to an end user.
+
+Source:
+
+Section 53167.5
+,
+ 
+https://leginfo.­legislature.­ca.­gov/faces/codes_displaySection.­xhtml?lawCode=GOV&sectionNum=53167.­5.­
+ (updated Jan. 1, 2019; accessed Dec. 10, 2026).

@@ -1,0 +1,2 @@
+  [judge.gardena-ord-1883.all_letters_2m] prompt=2,456 cached=0 out=1,561 ttft=0.51s ttfa=41.05s total=42.02s
+gardena-ord-1883 all_letters_2m {'city': 'gardena-ord-1883', 'setup': 'all_letters_2m', 'key_findings': 9, 'caught': 3, 'recall': 0.333, 'shown_predictions': 12, 'unmatched_predictions': 9, 'dropped_by_quote_check': 7, 'section_number_hits': 4, 'prompt_tokens': 1984258, 'cost_usd': 0.0, 'ttft_s': 49.78}

@@ -1,0 +1,5 @@
+  [sweep.batch1] prompt=671,702 cached=0 out=46,530 ttft=21.75s ttfa=816.33s total=864.16s
+  [sweep.batch2] prompt=671,703 cached=671,232 out=32,390 ttft=7.09s ttfa=504.11s total=576.15s
+  [sweep.batch3] prompt=671,708 cached=671,232 out=23,757 ttft=11.15s ttfa=445.4s total=468.57s
+  [sweep.batch4] prompt=671,672 cached=671,232 out=48,517 ttft=7.75s ttfa=770.38s total=832.43s
+28 kept, 18 dropped; 25 patterns

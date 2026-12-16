@@ -1,0 +1,10 @@
+  [sample-corrections-letter] prompt=419,674 cached=0 out=17,104 ttft=17.42s ttfa=288.5s total=324.11s
+{
+  "city": null,
+  "prompt_tokens": 419674,
+  "cached_tokens": 0,
+  "completion_tokens": 17104,
+  "ttft_s": 17.42,
+  "total_s": 324.11,
+  "cost_usd": 0.0
+}

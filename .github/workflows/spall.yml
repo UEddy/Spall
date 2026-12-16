@@ -35,16 +35,24 @@ jobs:
           SUBQ_API_KEY: ${{ secrets.SUBQ_API_KEY }}
           CMD: ${{ github.event.inputs.cmd }}
         run: |
-          if ! printf '%s' "$CMD" | grep -Eq '^[a-z0-9_ ./-]+$'; then echo "bad cmd"; exit 1; fi
+          # Several commands may be chained with commas; they run in order and stop at the first failure.
+          # (Dispatch one chained run rather than several runs: the concurrency group keeps only one pending run.)
+          if ! printf '%s' "$CMD" | grep -Eq '^[a-z0-9_ ./,-]+$'; then echo "bad cmd"; exit 1; fi
           set -o pipefail
           mkdir -p results/logs
-          python -u -m spall $CMD 2>&1 | tee "results/logs/$(date -u +%Y%m%dT%H%M%S)-$(printf '%s' "$CMD" | tr ' /' '__').log"
+          IFS=',' read -ra STEPS <<< "$CMD"
+          for c in "${STEPS[@]}"; do
+            echo "== spall $c"
+            python -u -m spall $c 2>&1 | tee "results/logs/$(date -u +%Y%m%dT%H%M%S)-$(printf '%s' "$c" | xargs | tr ' /' '__').log"
+          done
       - name: Commit results
         if: always()
+        env:
+          CMD: ${{ github.event.inputs.cmd }}
         run: |
           git config user.name "spall-bot"
           git config user.email "spall-bot@users.noreply.github.com"
           for p in data/text results docs; do [ -e "$p" ] && git add "$p"; done
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
-          git commit -q -m "results: ${{ github.event.inputs.cmd }}"
+          git commit -q -m "results: $CMD"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

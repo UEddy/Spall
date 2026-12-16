@@ -1,6 +1,5 @@
 id,city,kind,locator,selector,role,test_letters
-gardena-ord-1883,Gardena,pdf,https://cityofgardena.org/wp-content/uploads/2025/06/ORD-NO-1883-ADU-and-JADU.pdf,,candidate,gardena-adu-findings-05082026
-calabasas-doc-490,Calabasas,pdf,https://cityofcalabasas.com/home/showpublisheddocument/490/637163219093230000,,candidate,calabasas-adu-findings-05042026;calabasas-adu-ta-12052025
-calabasas-doc-7187,Calabasas,pdf,https://cityofcalabasas.com/home/showpublisheddocument/7187/637261917744930000,,candidate,calabasas-adu-findings-05042026;calabasas-adu-ta-12052025
-san-bruno-doc-3416,San Bruno,pdf,https://www.sanbruno.ca.gov/DocumentCenter/View/3416,,candidate,san-bruno-adu-findings-082826
-berkeley-bmc-23306,Berkeley,html,https://berkeley.municipal.codes/BMC/23.306,,candidate,berkeley-adu-findings-061626
+gardena-ord-1883,Gardena,pdf,https://cityofgardena.org/wp-content/uploads/2025/06/ORD-NO-1883-ADU-and-JADU.pdf,,blind,gardena-adu-findings-05082026
+colusa-ord-568,Colusa,pdf,https://mccmeetingspublic.blob.core.usgovcloudapi.net/colusaca-meet-c3f05de1e4124d74b1632858e9b3e415/ITEM-Attachment-001-e6099bfa569a4b39999f2c9c563d8ec3.pdf,,blind,colusa-adu-findings-072426
+el-monte-ch-17110,El Monte,pdf,https://elmonteca.gov/DocumentCenter/View/5392,,blind,el-monte-adu-findings-062426
+berkeley-2023-adu-packet,Berkeley,pdf,https://www.berkeleyca.gov/sites/default/files/documents/2023-10-03%20Item%2010%20Amendments%20to%20Title%2023%20Relating%20to%20Accessory%20Dwelling%20Units%20%28ADUs%29.pdf,,blind,berkeley-adu-findings-061626

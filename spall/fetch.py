@@ -121,12 +121,57 @@ def fetch_law(force: bool = False) -> list[str]:
                 continue
             text = clean_text(node.get_text("\n"))
             time.sleep(PAUSE)
+        elif row["kind"] == "publiclaw_chapter":
+            # The legislature's own site returns 403 to GitHub runners, so the statute text comes from
+            # california.public.law, a mirror of it. Each section is saved as its own document and
+            # spot-checked against leginfo by hand (see PLAN.md).
+            _fetch_publiclaw_chapter(row, force)
+            continue
         else:
             raise ValueError(row["kind"])
         _write("law", row["id"], text, {"title": row["title"], "url": row["url"]})
         done.append(row["id"])
         print(f"  law {row['id']}: {len(text):,} chars")
     return done
+
+
+def _fetch_publiclaw_chapter(row: dict, force: bool) -> None:
+    from urllib.parse import urljoin
+    base = row["url"]
+    soup = BeautifulSoup(_get(base).text, "html.parser")
+    time.sleep(PAUSE)
+    pages = [base] + sorted({urljoin(base, a["href"]) for a in soup.select("a[href]")
+                             if "chapter_13,_article_" in a["href"]})
+    sections: list[str] = []
+    for page in pages:
+        if page != base:
+            soup = BeautifulSoup(_get(page).text, "html.parser")
+            time.sleep(PAUSE)
+        for a in soup.select("a[href]"):
+            u = urljoin(base, a["href"])
+            if re.search(r"government_code_section_663[1-4]\d(\.\d+)?$", u) and u not in sections:
+                sections.append(u)
+    print(f"  public.law: {len(pages)} pages, {len(sections)} sections")
+    for u in sections:
+        num = u.rsplit("_", 1)[-1]
+        doc_id = f"gov-{num}"
+        if (config.TEXT / "law" / f"{doc_id}.txt").exists() and not force:
+            continue
+        try:
+            soup = BeautifulSoup(_get(u).text, "html.parser")
+        except Exception as e:
+            print(f"  FAIL {doc_id}: {e}")
+            continue
+        time.sleep(PAUSE)
+        node = soup.select_one("#leaf-statute-body") or soup.select_one("main") or soup.body
+        text = clean_text(node.get_text("\n"))
+        if len(text) < 80:
+            print(f"  skip {doc_id}: {len(text)} chars")
+            continue
+        _write("law", doc_id, f"California Government Code section {num}\n\n{text}",
+               {"title": f"California Government Code section {num}", "url": u,
+                "source_note": "california.public.law mirror of leginfo.legislature.ca.gov"})
+        print(f"  law {doc_id}: {len(text):,} chars")
 
 
 # ---------------------------------------------------------------- HCD letters

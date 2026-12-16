@@ -130,7 +130,7 @@ Order follows what matters most for the entry. Mark `[x]` when done, with a one-
 - [x] Fetch law (36 sections), handbook, 99 letters on the runner; texts committed under `data/text/`
 - [x] Pick blind-test cities (2026 letters), fetch the ordinance HCD reviewed, run quote-match filter. Plan doc named West Sacramento, San Carlos, Calabasas, San Bruno, but their texts sit on hosts that block runners. Kept: Gardena Ord. 1883 (9 of 14 quoted spans found), Colusa Ord. 568 (14 of 26). Dropped: El Monte 17.110 file (10 of 36, older version), Berkeley 2023 packet (0 of 8), San Pablo and Roseville (403 or wrong document)
 - [x] Answer keys from each test city's letter (separate small call), committed for inspection; spot-check by hand. Gardena 9 findings, Colusa 17, matching the numbered findings in each letter one for one (the letters' "recent legislation" notes are not findings); every HCD quote verified after two fixes: the Savant stream is now decoded as UTF-8 (curly quotes were mojibake), and hyphenated compounds match when a PDF joined them
-- [ ] Blind test, three setups, leave-one-city-out; judge matching; tables by finding type. Run 1 done: 9/26, 12/26, 13/26. 1M (Gardena 5/9) and 2M (Gardena 1,984,258 tokens, 3/9, 7 misquotes dropped) done. Repeat run (setup@2) and all_letters_xl (Title 4 added, past 2.5M, both cities) queued 16 Dec ~21:30 UTC
+- [ ] Blind test, three setups, leave-one-city-out; judge matching; tables by finding type. Run 1 done: 9/26, 12/26, 13/26. 1M (Gardena 5/9) and 2M (Gardena 1,984,258 tokens, 3/9, 7 misquotes dropped) done. all_letters_xl (Title 4 added, past 2.5M, both cities) running from 22:34 UTC; repeat run (setup@2) finished but its push clashed and the results were lost, re-queued 22:43 UTC
 - [ ] Go / no-go: if (c) does not beat (b), keep going but lead the README with the sweep and say so
 - [x] City manifest: 17 ADU texts from city or county sites (target was ~30; the rest sit on hosts that block runners or had no adopted text online; see `data/manifests/peek.txt`). West Sacramento Ord. 24-1 dropped: no ADU text
 - [x] Sweep: 4 batches over one cached ~672k-token library (671,232 cached on batches 2 to 4, TTFT 7 to 11 s vs 21.8 s uncached); 28 kept, 18 dropped. Hand-checked all 28 (`data/review/sweep_handcheck.json`): 23 hold, 3 weak, 2 wrong. Lead finding: Winters Ord. 2026-03 (adopted 5 May 2026) has the 'less than 750' fee rule HCD rejected in San Bernardino on 22 Apr 2026, plus 3 more rules from that letter; Arcadia, Colton, Alameda County share the 750 threshold
@@ -148,6 +148,9 @@ Order follows what matters most for the entry. Mark `[x]` when done, with a one-
   On 16 Dec main was rewritten once on Eddy's go-ahead to remove earlier Claude authorship.
 * The workflow's concurrency group keeps one running and one pending run; a third dispatch cancels the
   pending one. Chain steps in one dispatch with commas, e.g. `inputs[cmd]=judge gardena-ord-1883, blind colusa-ord-568`.
+* Don't commit `results/SUMMARY.md` or `docs/index.html` from a local checkout while a workflow run is going: on 16 Dec
+  that clash made a finished run's push fail and its results were lost. The commit step now rebases with `-X theirs`,
+  fails loudly if the push doesn't land, and uploads `results/` and `docs/` as a run artifact (kept 30 days).
 
 ## 8. Progress log
 

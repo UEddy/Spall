@@ -1,0 +1,26 @@
+  FAIL city san-pablo-doc-13480 (pdf): HTTPError: 403 Client Error: Forbidden for url: https://www.sanpabloca.gov/DocumentCenter/View/13480
+  city roseville-ecode-lf2061942: 9,147 chars
+  city san-juan-capistrano-ord-1136: 37,705 chars
+  city lawndale-ord-1205-24: 34,099 chars
+  city la-county-adu-ord-2025: 4,678 chars
+  city san-diego-o-21989: 105,901 chars
+  city berkeley-ord-7983: 18,673 chars
+  city ecode-wi4698-lf2685650: 31,689 chars
+  city ecode-wi4698-lf2549530: 20,964 chars
+  city ecode-pl4591-lf2680164: 42,667 chars
+  city ecode-do4924-lf2738367: 34,264 chars
+  FAIL city colton-doc-9920 (pdf): HTTPError: 404 Client Error: Not Found for url: https://www.coltonca.gov/DocumentCenter/View/9920/City-Council-Staff-Report-with-Attachment-1
+  city alameda-county-adu-2026: 45,192 chars
+  city sierra-madre-ord-1494: 48,977 chars
+  city arcadia-adu-code: 28,193 chars
+  city lemon-grove-ardu: 136,465 chars
+  FAIL city monrovia-doc-23484 (pdf): HTTPError: 403 Client Error: Forbidden for url: https://www.monroviaca.gov/Home/ShowDocument?id=23484
+  FAIL city whittier-doc-11846 (pdf): HTTPError: 403 Client Error: Forbidden for url: https://www.cityofwhittier.org/home/showpublisheddocument/11846/638170702021570000
+  city newport-beach-doc-67732: 133,712 chars
+  city santa-barbara-ord-5974: 40,493 chars
+  city morro-bay-doc-21222: 8,850 chars
+  city east-palo-alto-adu-2024: 45,142 chars
+  FAIL city los-angeles-adu-amend (pdf): HTTPError: 403 Client Error: Forbidden for url: https://planning.lacity.gov/odocument/4b382e14-c910-434b-8274-2381c856a55d/Exhibit_A.1_Accessory_Dwelling_Unit_Amendment_Ordinance.pdf
+  FAIL city hermosa-beach-doc-21045 (pdf): HTTPError: 403 Client Error: Forbidden for url: https://www.hermosabeach.gov/home/showpublisheddocument/21045/638732489711700000
+  FAIL city brentwood-doc-5267 (pdf): HTTPError: 403 Client Error: Forbidden for url: https://www.brentwoodca.gov/home/showpublisheddocument/5267/638282106294130000
+  FAIL city belmont-doc-15642 (pdf): HTTPError: 403 Client Error: Forbidden for url: https://www.belmont.gov/home/showpublisheddocument/15642/637387874445970000

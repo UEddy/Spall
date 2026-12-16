@@ -8,26 +8,26 @@ the word-for-word check against the loaded source; items that failed are counted
 Each city's own HCD letters are left out. A Savant judge matches predictions to HCD's findings;
 the answer keys are in `results/answer_keys/`.
 
-| City | Setup | HCD findings | Caught | Recall | Extra predictions | Dropped by quote check | Prompt tokens | First token (s) |
-|---|---|---|---|---|---|---|---|---|
-| colusa-ord-568 | Law and handbook only | 17 | 7 | 41% | 0 | 0 | 55,987 | 1.5 |
-| colusa-ord-568 | Plus the 10 closest letters (BM25) | 17 | 8 | 47% | 5 | 0 | 141,206 | 3.2 |
-| colusa-ord-568 | Plus every letter | 17 | 9 | 53% | 8 | 2 | 418,906 | 9.7 |
-| gardena-ord-1883 | Law and handbook only | 9 | 2 | 22% | 4 | 0 | 57,856 | 1.3 |
-| gardena-ord-1883 | Plus the 10 closest letters (BM25) | 9 | 4 | 44% | 11 | 0 | 151,376 | 1.3 |
-| gardena-ord-1883 | Plus every letter | 9 | 4 | 44% | 7 | 4 | 422,417 | 7.9 |
-| gardena-ord-1883 | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | 9 | 5 | 56% | 6 | 1 | 1,015,450 | 21.0 |
-| gardena-ord-1883 | Every letter plus Gov. Code Titles 5 and 7 as filler (past 2M tokens) | 9 | 3 | 33% | 9 | 7 | 1,984,258 | 49.8 |
+| City | Setup | Run | HCD findings | Caught | Recall | Extra predictions | Dropped by quote check | Prompt tokens | First token (s) |
+|---|---|---|---|---|---|---|---|---|---|
+| colusa-ord-568 | Law and handbook only | 1 | 17 | 7 | 41% | 0 | 0 | 55,987 | 1.5 |
+| colusa-ord-568 | Plus the 10 closest letters (BM25) | 1 | 17 | 8 | 47% | 5 | 0 | 141,206 | 3.2 |
+| colusa-ord-568 | Plus every letter | 1 | 17 | 9 | 53% | 8 | 2 | 418,906 | 9.7 |
+| gardena-ord-1883 | Law and handbook only | 1 | 9 | 2 | 22% | 4 | 0 | 57,856 | 1.3 |
+| gardena-ord-1883 | Plus the 10 closest letters (BM25) | 1 | 9 | 4 | 44% | 11 | 0 | 151,376 | 1.3 |
+| gardena-ord-1883 | Plus every letter | 1 | 9 | 4 | 44% | 7 | 4 | 422,417 | 7.9 |
+| gardena-ord-1883 | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | 1 | 9 | 5 | 56% | 6 | 1 | 1,015,450 | 21.0 |
+| gardena-ord-1883 | Every letter plus Gov. Code Titles 5 and 7 as filler (past 2M tokens) | 1 | 9 | 3 | 33% | 9 | 7 | 1,984,258 | 49.8 |
 
 ### All test cities together
 
-| Setup | Recall | Extra predictions | Dropped by quote check | Largest prompt |
-|---|---|---|---|---|
-| Law and handbook only | 35% (9/26) | 4 | 0 | 57,856 |
-| Plus the 10 closest letters (BM25) | 46% (12/26) | 16 | 0 | 151,376 |
-| Plus every letter | 50% (13/26) | 15 | 6 | 422,417 |
-| Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | 56% (5/9) | 6 | 1 | 1,015,450 |
-| Every letter plus Gov. Code Titles 5 and 7 as filler (past 2M tokens) | 33% (3/9) | 9 | 7 | 1,984,258 |
+| Setup | Cities | Runs | Recall | Extra predictions | Dropped by quote check | Largest prompt |
+|---|---|---|---|---|---|---|
+| Law and handbook only | colusa-ord-568, gardena-ord-1883 | 2 | 35% (9/26) | 4 | 0 | 57,856 |
+| Plus the 10 closest letters (BM25) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 16 | 0 | 151,376 |
+| Plus every letter | colusa-ord-568, gardena-ord-1883 | 2 | 50% (13/26) | 15 | 6 | 422,417 |
+| Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | gardena-ord-1883 | 1 | 56% (5/9) | 6 | 1 | 1,015,450 |
+| Every letter plus Gov. Code Titles 5 and 7 as filler (past 2M tokens) | gardena-ord-1883 | 1 | 33% (3/9) | 9 | 7 | 1,984,258 |
 
 ### Recall by finding type
 
@@ -77,6 +77,16 @@ the answer keys are in `results/answer_keys/`.
 | clerestory-or-frosted-glass-windows | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66314(b)(1) |
 | adu-visibility-near-historic-resource | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66314(b)(1) |
 | impact-fee-750-threshold | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66311.5(c)(1) |
+
+### Hand check
+
+Every kept match was read by hand against the city text, the letter and the statute (`data/review/sweep_handcheck.json`): 23 hold, 3 are related but not the same rule, 2 are wrong.
+
+* colusa-ord-568 SEC 49.07(c) (weak): Colusa caps conversions of the main house at 45 percent; the Burlingame quote is about accessory structures, so the letter only loosely fits.
+* downey-ord-26-1544 Section 9414.08(b)(2) (wrong): Downey already gives the 800 square foot exception HCD asked La Quinta for (800 sq ft or 50 percent, whichever is more).
+* downey-ord-26-1544 Section 9414.08(c)(2)(i) (weak): Downey ties front-setback ADUs to the 800 square foot test in the statute; HCD's Garden Grove reading is broader, so this is a reading difference, not a clear match.
+* east-palo-alto-adu-2024 Section 18.96.050.C.3.a (weak): East Palo Alto allows 17 feet; the Ross quote is about a flat 16 foot cap, and the statute's 16 or 18 foot rule depends on transit distance.
+* gardena-ord-1883 Section 18.13.040.C (wrong): A 31-day minimum is a term longer than 30 days, which the statute allows. HCD's Coronado finding was about a six-month minimum.
 
 ## Builder mode (sample letter)
 

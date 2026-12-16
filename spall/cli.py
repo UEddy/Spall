@@ -5,7 +5,7 @@
   measure               one Savant call over the whole library to count tokens
   quote-match CITY      how much HCD-quoted ordinance text is still in CITY's code today
   answer-key CITY       extract HCD's findings for CITY from its letter (separate call)
-  blind CITY [SETUP..]  run the blind test for CITY (setups: law_only closest10 all_letters; also all_letters_2m)
+  blind CITY [SETUP..]  run the blind test for CITY (setups: law_only closest10 all_letters; also all_letters_1m, all_letters_2m, all_letters_xl)
   rescore CITY [SETUP..] re-score saved judge answers without a new call
   judge CITY [SETUP..]  score blind-test runs against the answer key
   sweep                 cross-city sweep

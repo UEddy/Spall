@@ -4,3 +4,5 @@ https://cityoflosalamitos.org/Archive.aspx?ADID=586
 https://www.menlopark.gov/Government/Departments/Community-Development/Planning/Accessory-dwelling-units
 https://ggcity.org/city-files/ADU-Ordinance-No-2882.pdf
 https://ecode360.com/WE5032/laws/LF1948870.pdf
+
+2026-12-16: dropped west-sacramento-ord-24-1 (ecode360 LF1948870). It is Ordinance 24-1, a Title 17 zoning clean-up with no ADU text; 0 of 22 HCD quotes matched. It was in the first sweep but produced no matches.

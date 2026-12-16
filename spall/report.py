@@ -21,7 +21,8 @@ SETUP_LABEL = {
     "closest10": "Plus the 10 closest letters (BM25)",
     "all_letters": "Plus every letter",
     "all_letters_1m": "Every letter plus Gov. Code Title 7 as filler (about 1M tokens)",
-    "all_letters_2m": "Every letter plus Gov. Code Titles 5 and 7 as filler (past 2M tokens)",
+    "all_letters_2m": "Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens)",
+    "all_letters_xl": "Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2.5M tokens)",
 }
 
 
@@ -121,6 +122,17 @@ def build() -> Path:
             ex = next(it for it in sweep["kept"] if it.get("pattern") == p)
             prow.append([p, str(len(cities)), ", ".join(cities), ex.get("letter_jurisdiction", ""), ex.get("law_cite", "")])
         md += [_md_table(["Rejected rule", "Cities", "City texts", "HCD rejected it in", "Law"], prow), ""]
+        hc = _handcheck()
+        if hc:
+            n = defaultdict(int)
+            for v in hc.values():
+                n[v["verdict"]] += 1
+            md += ["### Hand check", "",
+                   f"Every kept match was read by hand against the city text, the letter and the statute "
+                   f"(`data/review/sweep_handcheck.json`): {n['holds']} hold, {n['weak']} are related but not the same rule, "
+                   f"{n['wrong']} are wrong.", ""]
+            md += [f"* {v['city_doc']} {v['city_section']} ({v['verdict']}): {v.get('note', '')}"
+                   for v in hc.values() if v["verdict"] != "holds"] + [""]
 
     for b in builders:
         n = defaultdict(int)
@@ -140,6 +152,13 @@ def build() -> Path:
     out.write_text("\n".join(md))
     _html(md, sweep)
     return out
+
+
+def _handcheck() -> dict:
+    p = config.ROOT / "data" / "review" / "sweep_handcheck.json"
+    if not p.exists():
+        return {}
+    return {(r["city_doc"], r["city_section"]): r for r in json.loads(p.read_text())["items"]}
 
 
 def _html(md_lines: list[str], sweep: dict | None) -> None:
@@ -174,7 +193,9 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
         body.append("</table>")
     if sweep and sweep.get("kept"):
         body.append("<h2>Every sweep match, with its checked quotes</h2>")
+        hc = _handcheck()
         for it in sweep["kept"]:
+            v = hc.get((it.get("city_doc", "").split(":")[-1], it.get("city_section", "")), {})
             body.append(
                 "<div class=m>"
                 f"<p><b>{html.escape(it.get('city_doc', ''))}</b> {html.escape(it.get('city_section', ''))}"
@@ -183,7 +204,9 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
                 f"<p>HCD to {html.escape(it.get('letter_jurisdiction', ''))} ({html.escape(it.get('letter_doc', ''))}):</p>"
                 f"<blockquote>{html.escape(it.get('letter_quote', ''))}</blockquote>"
                 f"<p>{html.escape(it.get('law_cite', ''))}: <i>{html.escape(it.get('law_quote', ''))}</i></p>"
-                f"<p class=s>{html.escape(it.get('why_same', ''))}</p></div>")
+                f"<p class=s>{html.escape(it.get('why_same', ''))}</p>"
+                + (f"<p class=s><b>Hand check: {html.escape(v['verdict'])}.</b> {html.escape(v.get('note', ''))}</p>" if v else "")
+                + "</div>")
     css = ("body{font:15px/1.5 system-ui,sans-serif;max-width:980px;margin:2em auto;padding:0 1em;color:#222}"
            "table{border-collapse:collapse;margin:1em 0;font-size:13px}td,th{border:1px solid #ccc;padding:4px 8px;text-align:left}"
            "th{background:#f3f3f3}blockquote{margin:.3em 0 .3em 1em;padding-left:.8em;border-left:3px solid #aaa}"

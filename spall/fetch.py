@@ -262,8 +262,9 @@ def fetch_cities(force: bool = False, only: list[str] | None = None) -> list[str
 # Title 7 alone is ~2.65M chars, so Title 5 (Local Agencies) follows it. The first Gardena run showed
 # ~4.5 chars per Savant token for statute text, so ~9.8M chars of filler pushes one call past 2M tokens.
 DISTRACT_ROOTS = ["https://california.public.law/codes/government_code,_title_7",
-                  "https://california.public.law/codes/government_code,_title_5"]
-DISTRACT_TARGET = 9_800_000
+                  "https://california.public.law/codes/government_code,_title_5",
+                  "https://california.public.law/codes/government_code,_title_4"]
+DISTRACT_TARGET = 10_200_000
 
 
 def fetch_distract(target: int = DISTRACT_TARGET) -> int:

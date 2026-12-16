@@ -12,8 +12,9 @@ from .retrieve import BM25
 
 SETUPS = ("law_only", "closest10", "all_letters")
 # Stress setup: every letter plus ~8.6M chars of unrelated real California law, to push past 2M tokens.
-# all_letters_1m used only Title 7 as filler (about 1.0M tokens); all_letters_2m adds Title 5 as well.
-EXTRA_SETUPS = ("all_letters_1m", "all_letters_2m")
+# all_letters_1m uses Gov. Code Title 7 as filler (about 1.0M tokens), all_letters_2m adds Title 5
+# (about 2.0M), and all_letters_xl adds Title 4 as well (past 2.5M).
+EXTRA_SETUPS = ("all_letters_1m", "all_letters_2m", "all_letters_xl")
 
 
 def _save(rel: str, obj) -> Path:
@@ -98,10 +99,11 @@ def _setup_docs(lib: Library, setup: str, city: Doc, jurisdiction: str) -> list[
         letters = [d for i, d in enumerate(pool) if i in picked]
     elif setup == "all_letters":
         letters = pool
-    elif setup in ("all_letters_1m", "all_letters_2m"):
+    elif setup in EXTRA_SETUPS:
         if not lib.filler:
             raise SystemExit("no filler law loaded: run `python -m spall fetch distract` first")
-        filler = lib.filler if setup == "all_letters_2m" else [d for d in lib.filler if _sec_num(d.id) >= 65000]
+        floor = {"all_letters_1m": 65000, "all_letters_2m": 50000, "all_letters_xl": 0}[setup]
+        filler = [d for d in lib.filler if _sec_num(d.id) >= floor]
         return lib.law + filler + pool + [city]
     else:
         raise ValueError(setup)

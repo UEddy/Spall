@@ -1,0 +1,182 @@
+{
+ "reviewed": "2026-12-16",
+ "method": "Read each kept match against the city text, the HCD letter and the statute. holds = the city text has the rule HCD rejected; weak = related but not the same rule; wrong = the city text does not have the problem.",
+ "items": [
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080 (E)(7)(B)",
+   "pattern": "owner-occupancy-for-all-jadus",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080 (G)(1)(A)",
+   "pattern": "impact-fee-exemption-below-750-only",
+   "verdict": "holds",
+   "note": "Holds. San Bernardino's letter (finding 14) is the closer match: HCD rejected the same 'less than 750' wording there."
+  },
+  {
+   "city_doc": "alameda-county-adu-2026",
+   "city_section": "17.55.140",
+   "pattern": "impact-fee-exemption-below-750-only",
+   "verdict": "holds",
+   "note": "Holds. San Bernardino's letter (finding 14) is the closer match: HCD rejected the same 'less than 750' wording there."
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "18.48.150(g)(1)",
+   "pattern": "impact-fee-exemption-below-750-only",
+   "verdict": "holds",
+   "note": "Holds. San Bernardino's letter (finding 14) is the closer match: HCD rejected the same 'less than 750' wording there."
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "18.48.150(e)(8)",
+   "pattern": "deed-restriction-on-adu",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "18.48.150(e)(2)(E)",
+   "pattern": "height-measured-to-peak-from-grade",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.090(h)",
+   "pattern": "stairway-uniform-4-foot-setback",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "berkeley-ord-7983",
+   "city_section": "23.306.030(A)(4)",
+   "pattern": "attached-adu-common-wall-only",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "berkeley-ord-7983",
+   "city_section": "23.306.030(A)(2)",
+   "pattern": "interior-adu-limited-to-nonhabitable-space",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "18.48.150(f)(6)(A)",
+   "pattern": "one-parking-space-per-adu",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.07(c)",
+   "pattern": "conversion-adu-size-cap",
+   "verdict": "weak",
+   "note": "Colusa caps conversions of the main house at 45 percent; the Burlingame quote is about accessory structures, so the letter only loosely fits."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.19(b)",
+   "pattern": "jadu-expansion-beyond-existing-walls",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.20(b)",
+   "pattern": "owner-occupancy-for-jadu-without-shared-sanitation",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "downey-ord-26-1544",
+   "city_section": "Section 9414.08(b)(2)",
+   "pattern": "attached-adu-50-percent-cap",
+   "verdict": "wrong",
+   "note": "Downey already gives the 800 square foot exception HCD asked La Quinta for (800 sq ft or 50 percent, whichever is more)."
+  },
+  {
+   "city_doc": "downey-ord-26-1544",
+   "city_section": "Section 9414.08(c)(2)(i)",
+   "pattern": "front-setback-feasibility-condition",
+   "verdict": "weak",
+   "note": "Downey ties front-setback ADUs to the 800 square foot test in the statute; HCD's Garden Grove reading is broader, so this is a reading difference, not a clear match."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "Section 18.96.030.E.4",
+   "pattern": "detached-multifamily-adu-capped-at-two",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "Section 18.96.050.C.3.a",
+   "pattern": "detached-adu-height-cap",
+   "verdict": "weak",
+   "note": "East Palo Alto allows 17 feet; the Ross quote is about a flat 16 foot cap, and the statute's 16 or 18 foot rule depends on transit distance."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "Section 18.96.030.F.3",
+   "pattern": "owner-occupancy-for-jadu-without-shared-sanitation",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "Section 18.13.040.C",
+   "pattern": "rental-term-minimum-31-days",
+   "verdict": "wrong",
+   "note": "A 31-day minimum is a term longer than 30 days, which the statute allows. HCD's Coronado finding was about a six-month minimum."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "Section 18.13.070.C",
+   "pattern": "entrance-location-restriction",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "Section 18.13.050.F.3",
+   "pattern": "building-separation-minimum",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "Section 18.13.070.H.3",
+   "pattern": "jadu-deed-restriction-extra-terms",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040 D.1",
+   "pattern": "one-adu-limit",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.060 G.5",
+   "pattern": "interior-dimensions-and-ceiling-height",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.060 G.6",
+   "pattern": "window-direct-line-of-sight",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.060 G.7",
+   "pattern": "clerestory-or-frosted-glass-windows",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.060 H",
+   "pattern": "adu-visibility-near-historic-resource",
+   "verdict": "holds"
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.070 A.1",
+   "pattern": "impact-fee-750-threshold",
+   "verdict": "holds"
+  }
+ ]
+}

@@ -1,18 +1,6 @@
-# URLs to test from a GitHub runner with `python -m spall peek`. Each was returned by a web search.
-https://california.public.law/codes/government_code,_title_7,_division_1,_chapter_13
-https://california.public.law/codes/government_code_section_66314
-https://law.justia.com/codes/california/code-gov/title-7/division-1/chapter-13/article-2
-https://law.counselstack.com/statute/ca/GOV/66310.
-https://westcovina.org/home/showpublisheddocument/23694/638651241050700000
-https://westcovina.org/home/showpublisheddocument/22582/638288431653130000
-https://www.westcovina.gov/DocumentCenter/View/434
-https://elmonteca.gov/DocumentCenter/View/5392
-https://mccmeetingspublic.blob.core.usgovcloudapi.net/colusaca-meet-63f2d711acd94630855e1f752af277aa/ITEM-Attachment-001-80b55d5bf7a148528d7b3bf8c6f8d89f.pdf
-https://mccmeetingspublic.blob.core.usgovcloudapi.net/colusaca-meet-c3f05de1e4124d74b1632858e9b3e415/ITEM-Attachment-001-e6099bfa569a4b39999f2c9c563d8ec3.pdf
-https://www.lawndalecity.org//Userfiles/DBFiles/server_16676053/202403/20144693/adopted_ordinance.pdf
-https://ecode360.com/LA4957/laws/LF2002067.pdf
-https://ecode360.com/SA5003/laws/LF2689233.pdf
-https://www.berkeleyca.gov/sites/default/files/documents/2023-10-03%20Item%2010%20Amendments%20to%20Title%2023%20Relating%20to%20Accessory%20Dwelling%20Units%20%28ADUs%29.pdf
-https://www.cityofsancarlos.org/government/departments/community-development/planning/accessory-dwelling-units-adu
-https://www.sanbruno.ca.gov/247/Accessory-Dwelling-Units-ADUs-and-Junior
-https://ggcity.org/records_request/requests/8025/correspondences/33692/download/8025-ORD_2919.pdf
+# Candidate sweep texts, 16 Dec 2026 (second round)
+https://planning.lacounty.gov/wp-content/uploads/2025/08/ADU-OrdinanceAmendment-Certified-Ordinance.pdf
+https://cityoflosalamitos.org/Archive.aspx?ADID=586
+https://www.menlopark.gov/Government/Departments/Community-Development/Planning/Accessory-dwelling-units
+https://ggcity.org/city-files/ADU-Ordinance-No-2882.pdf
+https://ecode360.com/WE5032/laws/LF1948870.pdf

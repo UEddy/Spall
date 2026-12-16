@@ -1,0 +1,38 @@
+{
+  "city": "san-juan-capistrano-ord-1136",
+  "quoted_spans": 6,
+  "still_present": 2,
+  "rate": 0.3333333333333333,
+  "spans": [
+    {
+      "letter": "HCD:san-juan-capistrano-adu-findings-081126",
+      "quote": "ADUs created under this section on or after January 1, 2020, are not subject to\nan owner-occupancy requirement.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:san-juan-capistrano-adu-findings-081126",
+      "quote": "No additional standards, other than those provided in Section 66314,\nshall be used or imposed, including an owner-occupant requirement…",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:san-juan-capistrano-adu-findings-081126",
+      "quote": "The deed restriction may be removed if the owner eliminates the JADU, as\nevidenced by, for example, removal of the kitchen facilities…",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:san-juan-capistrano-adu-findings-081126",
+      "quote": "The deed\nrestriction is enforceable by the Director of Development Services or his or her\ndesignee for the benefit of the City. Failure of the property owner to comply with\nthe deed restriction may result in legal action against the property owner, and\nthe City is authorized to obtain any remedy ava",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:san-juan-capistrano-adu-findings-081126",
+      "quote": "(1) A prohibition on the sale of the junior\naccessory dwelling unit separate from the sale of the single-family residence,\nincluding a statement that the deed restriction may be enforced against future\npurchasers. [and] (2) A restriction on the size and attributes of the junior\naccessory dwelling un",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:san-juan-capistrano-adu-findings-081126",
+      "quote": "If the front\nyard setback is the only location on the lot where an ADU may be lawfully\nconstructed, then the ADU may encroach into the required front yard setback as\nnecessary to enable the construction of an 800 square foot unit.",
+      "in_current_code": false
+    }
+  ]
+}

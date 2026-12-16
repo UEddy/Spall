@@ -252,3 +252,72 @@ def fetch_cities(force: bool = False, only: list[str] | None = None) -> list[str
         done.append(row["id"])
         print(f"  city {row['id']}: {len(text):,} chars")
     return done
+
+
+# ---------------------------------------------------------------- long-context filler (2M+ tokens)
+# For the "past 2M tokens" test we pad the window with real, mostly unrelated California law:
+# Government Code Title 7 (Planning and Land Use), from the same public.law mirror, in code order,
+# until the text reaches TARGET chars. Chapter 13 (the ADU law itself) is skipped: it is already loaded.
+
+DISTRACT_ROOT = "https://california.public.law/codes/government_code,_title_7"
+DISTRACT_TARGET = 8_600_000  # about 2.15M Savant tokens at ~4 chars per token
+
+
+def fetch_distract(target: int = DISTRACT_TARGET) -> int:
+    from concurrent.futures import ThreadPoolExecutor
+    from urllib.parse import urljoin
+    out_dir = config.TEXT / "distract"
+    seen_pages, queue, sections = set(), [DISTRACT_ROOT], []
+    while queue:
+        page = queue.pop(0)
+        if page in seen_pages:
+            continue
+        seen_pages.add(page)
+        try:
+            soup = BeautifulSoup(_get(page).text, "html.parser")
+        except Exception as e:
+            print(f"  FAIL toc {page}: {e}")
+            continue
+        time.sleep(PAUSE)
+        kids = []
+        for a in soup.select("a[href]"):
+            u = urljoin(page, a["href"]).split("#")[0]
+            if u.startswith(DISTRACT_ROOT + ",") and u not in seen_pages:
+                kids.append(u)
+            m = re.search(r"government_code_section_(\d+(?:\.\d+)?)$", u)
+            if m and u not in sections:
+                n = float(m.group(1))
+                if not (66310 <= n < 66343):
+                    sections.append(u)
+        queue = kids + queue  # depth first keeps code order
+    print(f"  public.law Title 7: {len(seen_pages)} toc pages, {len(sections)} sections")
+
+    have = sum(len(p.read_text()) for p in out_dir.glob("*.txt")) if out_dir.exists() else 0
+    todo = [u for u in sections if not (out_dir / f"gov-{u.rsplit('_', 1)[-1]}.txt").exists()]
+
+    def one(u: str) -> int:
+        num = u.rsplit("_", 1)[-1]
+        try:
+            soup = BeautifulSoup(_get(u).text, "html.parser")
+        except Exception as e:
+            print(f"  FAIL gov-{num}: {e}")
+            return 0
+        time.sleep(PAUSE)
+        node = soup.select_one("#leaf-statute-body") or soup.select_one("main") or soup.body
+        text = clean_text(node.get_text("\n"))
+        if len(text) < 40:
+            return 0
+        body = f"California Government Code section {num}\n\n{text}"
+        _write("distract", f"gov-{num}", body,
+               {"title": f"California Government Code section {num}", "url": u,
+                "source_note": "california.public.law mirror of leginfo.legislature.ca.gov; filler for the 2M-token test"})
+        return len(body)
+
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        for i in range(0, len(todo), 30):
+            if have >= target:
+                break
+            have += sum(ex.map(one, todo[i:i + 30]))
+            print(f"  filler: {have:,} chars after {min(i + 30, len(todo))} sections")
+    print(f"  filler total {have:,} chars")
+    return have

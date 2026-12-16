@@ -12,12 +12,15 @@ from collections import defaultdict
 from pathlib import Path
 
 from . import config
-from .tasks import SETUPS
+from .tasks import EXTRA_SETUPS, SETUPS as _CORE
+
+SETUPS = _CORE + EXTRA_SETUPS
 
 SETUP_LABEL = {
     "law_only": "Law and handbook only",
     "closest10": "Plus the 10 closest letters (BM25)",
     "all_letters": "Plus every letter",
+    "all_letters_2m": "Every letter plus unrelated state law (past 2M tokens)",
 }
 
 

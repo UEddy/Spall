@@ -11,6 +11,8 @@ from .quotes import check, words
 from .retrieve import BM25
 
 SETUPS = ("law_only", "closest10", "all_letters")
+# Stress setup: every letter plus ~8.6M chars of unrelated real California law, to push past 2M tokens.
+EXTRA_SETUPS = ("all_letters_2m",)
 
 
 def _save(rel: str, obj) -> Path:
@@ -95,6 +97,10 @@ def _setup_docs(lib: Library, setup: str, city: Doc, jurisdiction: str) -> list[
         letters = [d for i, d in enumerate(pool) if i in picked]
     elif setup == "all_letters":
         letters = pool
+    elif setup == "all_letters_2m":
+        if not lib.filler:
+            raise SystemExit("no filler law loaded: run `python -m spall fetch distract` first")
+        return lib.law + lib.filler + pool + [city]
     else:
         raise ValueError(setup)
     return lib.law + letters + [city]

@@ -70,7 +70,12 @@ class Library:
         for sid, text, meta in _load_dir("cities"):
             self.cities.append(Doc(f"CITY:{sid}", "city_code", f"{meta.get('city', sid)} ADU regulations (current online code)", text, meta))
         self.cities.sort(key=lambda d: d.id)
-        self.by_id = {d.id: d for d in self.law + self.letters + self.cities}
+        # Filler law for the 2M-token test only (Gov. Code Title 7 outside the ADU chapter).
+        self.filler: list[Doc] = []
+        for sid, text, meta in _load_dir("distract"):
+            self.filler.append(Doc(f"LAW:{sid}", "state_law", meta.get("title", sid), text, meta))
+        self.filler.sort(key=lambda d: _sec_key(d.id))
+        self.by_id = {d.id: d for d in self.filler + self.law + self.letters + self.cities}
 
     # ------------------------------------------------------------------
     def letters_excluding(self, jurisdiction: str) -> list[Doc]:
@@ -93,6 +98,12 @@ class Library:
             if k.split(":", 1)[-1] == tail:
                 return d
         return None
+
+
+def _sec_key(doc_id: str) -> tuple:
+    import re as _re
+    m = _re.search(r"(\d+)(?:\.(\d+))?$", doc_id)
+    return (int(m.group(1)), int(m.group(2) or 0)) if m else (0, 0)
 
 
 def norm_place(s: str) -> str:

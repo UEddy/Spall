@@ -1,10 +1,7 @@
 id,city,kind,locator,selector,role,test_letters
 gardena-ord-1883,Gardena,pdf,https://cityofgardena.org/wp-content/uploads/2025/06/ORD-NO-1883-ADU-and-JADU.pdf,,blind,gardena-adu-findings-05082026
 colusa-ord-568,Colusa,pdf,https://mccmeetingspublic.blob.core.usgovcloudapi.net/colusaca-meet-c3f05de1e4124d74b1632858e9b3e415/ITEM-Attachment-001-e6099bfa569a4b39999f2c9c563d8ec3.pdf,,blind,colusa-adu-findings-072426
-el-monte-ch-17110,El Monte,pdf,https://elmonteca.gov/DocumentCenter/View/5392,,sweep,el-monte-adu-findings-062426
-berkeley-2023-adu-packet,Berkeley,pdf,https://www.berkeleyca.gov/sites/default/files/documents/2023-10-03%20Item%2010%20Amendments%20to%20Title%2023%20Relating%20to%20Accessory%20Dwelling%20Units%20%28ADUs%29.pdf,,sweep,berkeley-adu-findings-061626
 san-juan-capistrano-ord-1136,San Juan Capistrano,pdf,https://ecode360.com/SA5003/laws/LF2689233.pdf,,sweep,
-lawndale-ord-1205-24,Lawndale,pdf,https://ecode360.com/LA4957/laws/LF2002067.pdf,,sweep,
 san-diego-o-21989,San Diego,pdf,https://docs.sandiego.gov/council_reso_ordinance/rao2025/O-21989.pdf,,sweep,
 berkeley-ord-7983,Berkeley,pdf,https://berkeleyca.gov/sites/default/files/documents/2025-09-09%20Item%2005%20Ordinance%207983.pdf,,sweep,
 winters-ord-2026-03,Winters,pdf,https://ecode360.com/WI4698/laws/LF2685650.pdf,,sweep,
@@ -18,4 +15,3 @@ east-palo-alto-adu-2024,East Palo Alto,pdf,https://www.cityofepa.org/sites/defau
 canyon-lake-adu-ord-2026,Canyon Lake,pdf,https://public.destinyhosted.com/canyodocs/2026/CC/20260610_211/109_ADU_Ordinance_Clean.pdf,,sweep,
 la-habra-ord-cc2025-05,La Habra,pdf,https://www.lahabraca.gov/DocumentCenter/View/15672/ORDINANCE-CC2025-05,,sweep,
 colton-ord-o-01-25,Colton,pdf,https://coltonca.gov/DocumentCenter/View/8467/Ordinance-No-O-01-25_2-04-2025,,sweep,
-evogov-staff-report-1477,?,pdf,https://evogov.s3.us-west-2.amazonaws.com/meetings/17/staff_reports/1477.pdf,,sweep,

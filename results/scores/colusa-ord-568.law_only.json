@@ -2,10 +2,10 @@
   "city": "colusa-ord-568",
   "setup": "law_only",
   "key_findings": 17,
-  "caught": 0,
-  "recall": 0.0,
+  "caught": 7,
+  "recall": 0.412,
   "shown_predictions": 7,
-  "unmatched_predictions": 7,
+  "unmatched_predictions": 0,
   "dropped_by_quote_check": 0,
   "section_number_hits": 7,
   "by_topic": {
@@ -23,27 +23,27 @@
     },
     "conversions_and_nonconforming": {
       "key": 1,
-      "caught": 0
+      "caught": 1
     },
     "setbacks": {
       "key": 3,
-      "caught": 0
+      "caught": 1
     },
     "unit_size_and_count": {
       "key": 3,
-      "caught": 0
+      "caught": 1
     },
     "fire_safety_and_building_code": {
       "key": 1,
-      "caught": 0
+      "caught": 1
     },
     "design_and_objective_standards": {
       "key": 1,
-      "caught": 0
+      "caught": 1
     },
     "parking": {
       "key": 1,
-      "caught": 0
+      "caught": 1
     },
     "jadu": {
       "key": 1,
@@ -51,10 +51,39 @@
     },
     "owner_occupancy_and_deed_restrictions": {
       "key": 1,
-      "caught": 0
+      "caught": 1
     }
   },
-  "pairs": [],
+  "pairs": [
+    [
+      5,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      16,
+      6
+    ]
+  ],
   "prompt_tokens": 55987,
   "cost_usd": 0.0,
   "ttft_s": 1.47

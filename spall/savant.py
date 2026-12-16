@@ -165,7 +165,9 @@ def parse_json(text: str):
     candidates = blocks[::-1] + [text]
     for c in candidates:
         c = c.strip()
-        for opener, closer in (("[", "]"), ("{", "}")):
+        # Try the bracket type that opens first, so {"matches": [...]} is read as the object, not the inner list.
+        pairs = sorted((("[", "]"), ("{", "}")), key=lambda oc: (c.find(oc[0]) < 0, c.find(oc[0])))
+        for opener, closer in pairs:
             i, j = c.find(opener), c.rfind(closer)
             if i >= 0 and j > i:
                 try:

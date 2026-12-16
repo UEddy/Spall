@@ -259,15 +259,27 @@ def fetch_cities(force: bool = False, only: list[str] | None = None) -> list[str
 # Government Code Title 7 (Planning and Land Use), from the same public.law mirror, in code order,
 # until the text reaches TARGET chars. Chapter 13 (the ADU law itself) is skipped: it is already loaded.
 
-DISTRACT_ROOT = "https://california.public.law/codes/government_code,_title_7"
-DISTRACT_TARGET = 8_600_000  # about 2.15M Savant tokens at ~4 chars per token
+# Title 7 alone is ~2.65M chars, so Title 5 (Local Agencies) follows it. The first Gardena run showed
+# ~4.5 chars per Savant token for statute text, so ~9.8M chars of filler pushes one call past 2M tokens.
+DISTRACT_ROOTS = ["https://california.public.law/codes/government_code,_title_7",
+                  "https://california.public.law/codes/government_code,_title_5"]
+DISTRACT_TARGET = 9_800_000
 
 
 def fetch_distract(target: int = DISTRACT_TARGET) -> int:
     from concurrent.futures import ThreadPoolExecutor
     from urllib.parse import urljoin
     out_dir = config.TEXT / "distract"
-    seen_pages, queue, sections = set(), [DISTRACT_ROOT], []
+    seen_pages, sections = set(), []
+    for root in DISTRACT_ROOTS:
+        _crawl_toc(root, seen_pages, sections)
+    print(f"  public.law filler: {len(seen_pages)} toc pages, {len(sections)} sections")
+    return _fetch_filler(sections, out_dir, target)
+
+
+def _crawl_toc(root: str, seen_pages: set, sections: list) -> None:
+    from urllib.parse import urljoin
+    queue = [root]
     while queue:
         page = queue.pop(0)
         if page in seen_pages:
@@ -282,7 +294,7 @@ def fetch_distract(target: int = DISTRACT_TARGET) -> int:
         kids = []
         for a in soup.select("a[href]"):
             u = urljoin(page, a["href"]).split("#")[0]
-            if u.startswith(DISTRACT_ROOT + ",") and u not in seen_pages:
+            if u.startswith(root + ",") and u not in seen_pages:
                 kids.append(u)
             m = re.search(r"government_code_section_(\d+(?:\.\d+)?)$", u)
             if m and u not in sections:
@@ -290,8 +302,10 @@ def fetch_distract(target: int = DISTRACT_TARGET) -> int:
                 if not (66310 <= n < 66343):
                     sections.append(u)
         queue = kids + queue  # depth first keeps code order
-    print(f"  public.law Title 7: {len(seen_pages)} toc pages, {len(sections)} sections")
 
+
+def _fetch_filler(sections: list, out_dir, target: int) -> int:
+    from concurrent.futures import ThreadPoolExecutor
     have = sum(len(p.read_text()) for p in out_dir.glob("*.txt")) if out_dir.exists() else 0
     todo = [u for u in sections if not (out_dir / f"gov-{u.rsplit('_', 1)[-1]}.txt").exists()]
 

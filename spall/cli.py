@@ -6,6 +6,7 @@
   quote-match CITY      how much HCD-quoted ordinance text is still in CITY's code today
   answer-key CITY       extract HCD's findings for CITY from its letter (separate call)
   blind CITY [SETUP..]  run the blind test for CITY (setups: law_only closest10 all_letters; also all_letters_2m)
+  rescore CITY [SETUP..] re-score saved judge answers without a new call
   judge CITY [SETUP..]  score blind-test runs against the answer key
   sweep                 cross-city sweep
   builder FILE [CITY]   builder mode on a corrections letter text file
@@ -139,6 +140,14 @@ def main(argv: list[str] | None = None) -> None:
         j, _ = _city_args(cid)
         for s in setups:
             r = (tasks.blind_run if cmd == "blind" else tasks.judge)(lib, cid, j, s)
+            print(cid, s, {k: v for k, v in r.items() if k not in ("predictions", "pairs", "letters_in_context", "by_topic")})
+    elif cmd == "rescore":  # re-score saved judge answers; no API call
+        cid, setups = args[0], args[1:] or list(tasks.SETUPS + tasks.EXTRA_SETUPS)
+        j, _ = _city_args(cid)
+        for s in setups:
+            if not (config.RESULTS / "blind" / f"{cid}.{s}.json").exists():
+                continue
+            r = tasks.judge(lib, cid, j, s, rescore=True)
             print(cid, s, {k: v for k, v in r.items() if k not in ("predictions", "pairs", "letters_in_context", "by_topic")})
     elif cmd == "sweep":
         r = tasks.sweep(lib, batch=int(args[0]) if args else 5)

@@ -20,7 +20,8 @@ SETUP_LABEL = {
     "law_only": "Law and handbook only",
     "closest10": "Plus the 10 closest letters (BM25)",
     "all_letters": "Plus every letter",
-    "all_letters_2m": "Every letter plus unrelated state law (past 2M tokens)",
+    "all_letters_1m": "Every letter plus Gov. Code Title 7 as filler (about 1M tokens)",
+    "all_letters_2m": "Every letter plus Gov. Code Titles 5 and 7 as filler (past 2M tokens)",
 }
 
 

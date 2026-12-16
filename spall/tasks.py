@@ -12,7 +12,8 @@ from .retrieve import BM25
 
 SETUPS = ("law_only", "closest10", "all_letters")
 # Stress setup: every letter plus ~8.6M chars of unrelated real California law, to push past 2M tokens.
-EXTRA_SETUPS = ("all_letters_2m",)
+# all_letters_1m used only Title 7 as filler (about 1.0M tokens); all_letters_2m adds Title 5 as well.
+EXTRA_SETUPS = ("all_letters_1m", "all_letters_2m")
 
 
 def _save(rel: str, obj) -> Path:
@@ -97,13 +98,19 @@ def _setup_docs(lib: Library, setup: str, city: Doc, jurisdiction: str) -> list[
         letters = [d for i, d in enumerate(pool) if i in picked]
     elif setup == "all_letters":
         letters = pool
-    elif setup == "all_letters_2m":
+    elif setup in ("all_letters_1m", "all_letters_2m"):
         if not lib.filler:
             raise SystemExit("no filler law loaded: run `python -m spall fetch distract` first")
-        return lib.law + lib.filler + pool + [city]
+        filler = lib.filler if setup == "all_letters_2m" else [d for d in lib.filler if _sec_num(d.id) >= 65000]
+        return lib.law + filler + pool + [city]
     else:
         raise ValueError(setup)
     return lib.law + letters + [city]
+
+
+def _sec_num(doc_id: str) -> float:
+    m = re.search(r"(\d+(?:\.\d+)?)$", doc_id)
+    return float(m.group(1)) if m else 0.0
 
 
 def _verify_prediction(lib: Library, p: dict, city: Doc) -> dict:
@@ -143,10 +150,12 @@ def blind_run(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict
 
 
 def _norm_section(s: str) -> str:
-    return re.sub(r"[^0-9a-z.]", "", (s or "").lower()).strip(".")
+    # "Section 18.13.070 H.4." and "18.13.070(H)(4)" both become "1813070h4"
+    s = re.sub(r"\b(sections?|secs?)\b|§", " ", (s or "").lower())
+    return re.sub(r"[^0-9a-z]", "", s)
 
 
-def judge(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict:
+def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bool = False) -> dict:
     key = _load(f"answer_keys/{city_id}.json")
     run = _load(f"blind/{city_id}.{setup}.json")
     if not key or not run:
@@ -159,9 +168,15 @@ def judge(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict:
     q = prompts.JUDGE.format(city=jurisdiction, key=json.dumps(slim_key, indent=1),
                              preds=json.dumps(slim_pred, indent=1))
     # the judge sees only the two lists, not the corpus
-    res = savant.ask(f"judge.{city_id}.{setup}", "", q, instructions=prompts.INSTRUCTIONS,
-                     effort="high", max_tokens=16000, cache=False)
-    raw = savant.parse_json(res.text)
+    if rescore:
+        calls = sorted(config.RESULTS.glob(f"calls/*-judge.{city_id}.{setup}.json"))
+        if not calls:
+            raise SystemExit(f"no saved judge call for {city_id}/{setup}")
+        text = json.loads(calls[-1].read_text())["result"]["text"]
+    else:
+        text = savant.ask(f"judge.{city_id}.{setup}", "", q, instructions=prompts.INSTRUCTIONS,
+                          effort="high", max_tokens=16000, cache=False).text
+    raw = savant.parse_json(text)
     pairs, used_k, used_p = [], set(), set()
     for m in raw.get("matches", []) if isinstance(raw, dict) else []:
         k, p = m.get("key"), m.get("pred")

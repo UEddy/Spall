@@ -2,12 +2,12 @@
   "city": "gardena-ord-1883",
   "setup": "closest10",
   "key_findings": 9,
-  "caught": 0,
-  "recall": 0.0,
+  "caught": 4,
+  "recall": 0.444,
   "shown_predictions": 15,
-  "unmatched_predictions": 15,
+  "unmatched_predictions": 11,
   "dropped_by_quote_check": 0,
-  "section_number_hits": 0,
+  "section_number_hits": 5,
   "by_topic": {
     "definitions_and_other": {
       "key": 1,
@@ -27,7 +27,7 @@
     },
     "setbacks": {
       "key": 2,
-      "caught": 0
+      "caught": 2
     },
     "design_and_objective_standards": {
       "key": 1,
@@ -35,14 +35,31 @@
     },
     "jadu": {
       "key": 1,
-      "caught": 0
+      "caught": 1
     },
     "owner_occupancy_and_deed_restrictions": {
       "key": 1,
-      "caught": 0
+      "caught": 1
     }
   },
-  "pairs": [],
+  "pairs": [
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      9,
+      14
+    ]
+  ],
   "prompt_tokens": 151376,
   "cost_usd": 0.0,
   "ttft_s": 1.32

@@ -62,3 +62,10 @@ def test_hyphenated_compounds_survive_pdf_joins():
     src = "update all fee provisions to reflect interior-livablespace thresholds applicable to ADUs"
     assert check("update all fee provisions to reflect interior-livable-space thresholds", src).ok
     assert not check("update all fee provisions to reflect exterior-livable-space thresholds", src).ok
+
+
+def test_parse_json_prefers_outer_object_and_sections_normalise():
+    from spall import savant, tasks
+    assert savant.parse_json('```json\n{"matches":[{"key":1,"pred":0}]}\n```') == {"matches": [{"key": 1, "pred": 0}]}
+    assert savant.parse_json('[1, 2]') == [1, 2]
+    assert tasks._norm_section("Section 18.13.070 H.4.") == tasks._norm_section("18.13.070(H)(4)")

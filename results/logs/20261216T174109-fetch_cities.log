@@ -1,0 +1,5 @@
+  city gardena-ord-1883: 29,197 chars
+  FAIL city calabasas-doc-490 (pdf): HTTPError: 403 Client Error: Forbidden for url: https://www.cityofcalabasas.com/home/showpublisheddocument/490/637163219093230000
+  FAIL city calabasas-doc-7187 (pdf): HTTPError: 403 Client Error: Forbidden for url: https://www.cityofcalabasas.com/home/showpublisheddocument/7187/637261917744930000
+  city san-bruno-doc-3416: 79,891 chars
+  FAIL city berkeley-bmc-23306 (html): HTTPError: 403 Client Error: Forbidden for url: https://berkeley.municipal.codes/BMC/23.306

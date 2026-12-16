@@ -1,0 +1,2 @@
+  [blind.gardena-ord-1883.all_letters_xl] prompt=2,165,767 cached=0 out=32,918 ttft=68.48s ttfa=484.92s total=541.54s
+gardena-ord-1883 all_letters_xl {'city': 'gardena-ord-1883', 'setup': 'all_letters_xl', 'run': 1, 'prompt_tokens': 2165767, 'cached_tokens': 0, 'completion_tokens': 32918, 'ttft_s': 68.48, 'ttfa_s': 484.92, 'total_s': 541.54, 'cost_usd': 0.0}

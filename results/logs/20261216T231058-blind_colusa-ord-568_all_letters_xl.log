@@ -1,0 +1,17 @@
+  [blind.colusa-ord-568.all_letters_xl] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"The model is receiving too many requests. Please retry shortly.","type":"rate_limit_error","code":"model_rejected_request"}}
+  [blind.colusa-ord-568.all_letters_xl] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"The model is receiving too many requests. Please retry shortly.","type":"rate_limit_error","code":"model_rejected_request"}}
+  [blind.colusa-ord-568.all_letters_xl] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"The model is receiving too many requests. Please retry shortly.","type":"rate_limit_error","code":"model_rejected_request"}}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/Spall/Spall/spall/__main__.py", line 3, in <module>
+    main()
+  File "/home/runner/work/Spall/Spall/spall/cli.py", line 142, in main
+    r = (tasks.blind_run if cmd == "blind" else tasks.judge)(lib, cid, j, s)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Spall/Spall/spall/tasks.py", line 151, in blind_run
+    res = savant.ask(f"blind.{city_id}.{stem}", corpus, q, instructions=prompts.INSTRUCTIONS)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Spall/Spall/spall/savant.py", line 110, in ask
+    raise RuntimeError(f"{name}: all {retries} attempts failed: {last_err}")
+RuntimeError: blind.colusa-ord-568.all_letters_xl: all 3 attempts failed: HTTP 429: {"error":{"message":"The model is receiving too many requests. Please retry shortly.","type":"rate_limit_error","code":"model_rejected_request"}}

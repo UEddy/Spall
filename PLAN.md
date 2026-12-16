@@ -2,7 +2,7 @@
 
 This file is the single source of truth for building Spall. Any session that picks up
 the work should read it first, keep to its scope, and tick items off here as they finish.
-Last updated: 2026-12-16 (UTC).
+Last updated: 2026-12-16 ~19:35 UTC.
 
 ## 1. What Spall is
 
@@ -63,7 +63,7 @@ context in one request in a way a short-context model with retrieval couldn't ma
 | README says exactly how Savant is used (rule requirement) | README section "How Spall uses Savant" | to do |
 | Reproducible eval | `python -m spall` commands + GitHub Actions workflow + committed texts and call logs | in progress |
 | Cost and speed shown | every call logs prompt / cached / output tokens, time to first token | code written |
-| Accuracy past ~2M tokens watched | report tokens per setup next to recall; flag if recall drops at the largest setup | to do |
+| Accuracy past ~2M tokens watched | the real library is ~0.43M tokens per blind call, so a fourth setup `all_letters_2m` adds ~8.6M chars of real but unrelated law (Gov. Code Title 7 outside the ADU chapter, from public.law, `fetch distract`) to push one Gardena call past 2M tokens; compare its recall with `all_letters` | code written, run queued |
 | Usefulness | builder mode + sweep table a builder can act on | code in progress |
 | Originality | cross-city sweep; no other entry found comparing one body of law across many cities (checked 16 Dec, see research notes) | depends on sweep finding real repeats |
 | Honest credit | README credits CrossBeam as the inspiration | to do |
@@ -125,23 +125,32 @@ Order follows what matters most for the entry. Mark `[x]` when done, with a one-
 - [x] Letters manifest: 98 HCD letter URLs (55 findings, 32 TA, 5 NOV, 1 NOPV, 1 compliance, 4 untyped)
 - [x] Law manifest: Gov. Code 66310-66342 + handbook
 - [x] Core code: fetch, extract, corpus, BM25, Savant client with cache key + usage + TTFT, quote checker
-- [x] Offline tests (`pytest`, 9 pass, no key needed)
+- [x] Offline tests (`pytest`, 10 pass, no key needed)
 - [x] Probe: key works from Actions. 378,050-token prompt: first call TTFT 13.05 s, repeat call 377,984 tokens cached, TTFT 2.92 s (`prompt_cache_key` + `x-session-id`)
 - [x] Fetch law (36 sections), handbook, 99 letters on the runner; texts committed under `data/text/`
-- [ ] Pick blind-test cities (2026 letters), fetch the ordinance HCD reviewed, run quote-match filter. Plan doc named West Sacramento, San Carlos, Calabasas, San Bruno, but their texts sit on hosts that block runners. Kept so far: Gardena Ord. 1883 (9 of 14 quoted spans found), Colusa Ord. 568 (14 of 26). Dropped: El Monte 17.110 file (10 of 36, older version), Berkeley 2023 packet (0 of 8). Checking San Pablo, Roseville
-- [ ] Answer keys from each test city's letter (separate small call), committed for inspection; spot-check by hand
+- [x] Pick blind-test cities (2026 letters), fetch the ordinance HCD reviewed, run quote-match filter. Plan doc named West Sacramento, San Carlos, Calabasas, San Bruno, but their texts sit on hosts that block runners. Kept: Gardena Ord. 1883 (9 of 14 quoted spans found), Colusa Ord. 568 (14 of 26). Dropped: El Monte 17.110 file (10 of 36, older version), Berkeley 2023 packet (0 of 8), San Pablo and Roseville (403 or wrong document)
+- [x] Answer keys from each test city's letter (separate small call), committed for inspection; spot-check by hand. Gardena 9 findings, Colusa 17, matching the numbered findings in each letter one for one (the letters' "recent legislation" notes are not findings); every HCD quote verified after two fixes: the Savant stream is now decoded as UTF-8 (curly quotes were mojibake), and hyphenated compounds match when a PDF joined them
 - [ ] Blind test, three setups, leave-one-city-out; judge matching; tables by finding type
 - [ ] Go / no-go: if (c) does not beat (b), keep going but lead the README with the sweep and say so
 - [ ] City manifest for ~30 cities (mix of cities HCD wrote to and not), fetch chapters
 - [ ] Sweep in batches of cities over one cached corpus; quote-check; hand-check 10 matches, report how many held
 - [ ] Builder mode on one sample corrections letter (clearly labelled sample)
-- [ ] Report: results/*.md tables + docs/index.html
+- [x] Report code: `python -m spall report` writes results/SUMMARY.md and docs/index.html from saved JSON (dry-run tested); rerun after every new result
 - [ ] README: what, how Savant is used and why one window, blind-test numbers, sweep table, cost and TTFT, limits, not legal advice, CrossBeam credit
 - [ ] DEMO.md: script of 2 minutes or less, opening on one clause rejected in one city and still in force in others
 - [ ] SUBMISSION.md: X post draft (repo link, video, @subquadratic, #BuiltWithSavant, #contest) and entry-form notes
 - [ ] Hand over to Eddy: make public, record, post, submit
 
+## 7b. Repo conventions (decided by Eddy, 16 Dec)
+
+* Commits carry no Claude attribution: no Co-Authored-By trailer, no "Generated with" line. Commit as
+  `UEddy <108327203+UEddy@users.noreply.github.com>`; the workflow commits as `spall-bot <spall-bot@spall.invalid>`.
+  On 16 Dec main was rewritten once on Eddy's go-ahead to remove earlier Claude authorship.
+* The workflow's concurrency group keeps one running and one pending run; a third dispatch cancels the
+  pending one. Chain steps in one dispatch with commas, e.g. `inputs[cmd]=judge gardena-ord-1883, blind colusa-ord-568`.
+
 ## 8. Progress log
 
 * 2026-12-16 17:3x UTC: repo cloned (empty). Contest rules and SubQ docs read. Letter and law manifests written. Core modules drafted.
 * 2026-12-16 ~19:00 UTC: probe passed; letters, handbook and statute fetched; leginfo, code publishers and some city sites block runners (403); blind-test cities chosen from ordinance PDFs on city-run sites; quote checker now handles HCD's bracketed edits like "[a]pplications".
+* 2026-12-16 ~19:35 UTC: answer keys done and checked; Gardena blind runs done (law only 6 shown predictions, closest10 15, every letter 11 of 15 after the quote check dropped 4 that misquoted Gov. Code 66323 by inserting "accessory dwelling"); judge, Colusa, the 2M setup and a second peek list are running in one chained workflow run. README, DEMO.md and SUBMISSION.md drafted with placeholders for numbers.

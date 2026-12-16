@@ -1,0 +1,6 @@
+  [blind.gardena-ord-1883.law_only] prompt=57,856 cached=0 out=22,344 ttft=1.28s ttfa=613.85s total=652.71s
+gardena-ord-1883 law_only {'city': 'gardena-ord-1883', 'setup': 'law_only', 'prompt_tokens': 57856, 'cached_tokens': 0, 'completion_tokens': 22344, 'ttft_s': 1.28, 'ttfa_s': 613.85, 'total_s': 652.71, 'cost_usd': 0.0}
+  [blind.gardena-ord-1883.closest10] prompt=151,376 cached=50,944 out=41,944 ttft=1.32s ttfa=1048.21s total=1137.21s
+gardena-ord-1883 closest10 {'city': 'gardena-ord-1883', 'setup': 'closest10', 'prompt_tokens': 151376, 'cached_tokens': 50944, 'completion_tokens': 41944, 'ttft_s': 1.32, 'ttfa_s': 1048.21, 'total_s': 1137.21, 'cost_usd': 0.0}
+  [blind.gardena-ord-1883.all_letters] prompt=422,417 cached=0 out=30,742 ttft=7.89s ttfa=305.91s total=343.91s
+gardena-ord-1883 all_letters {'city': 'gardena-ord-1883', 'setup': 'all_letters', 'prompt_tokens': 422417, 'cached_tokens': 0, 'completion_tokens': 30742, 'ttft_s': 7.89, 'ttfa_s': 305.91, 'total_s': 343.91, 'cost_usd': 0.0}

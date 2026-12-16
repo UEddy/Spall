@@ -1,0 +1,6 @@
+  [judge.gardena-ord-1883.law_only] prompt=1,891 cached=0 out=1,495 ttft=0.39s ttfa=48.53s total=49.31s
+gardena-ord-1883 law_only {'city': 'gardena-ord-1883', 'setup': 'law_only', 'key_findings': 9, 'caught': 0, 'recall': 0.0, 'shown_predictions': 6, 'unmatched_predictions': 6, 'dropped_by_quote_check': 0, 'section_number_hits': 0, 'prompt_tokens': 57856, 'cost_usd': 0.0, 'ttft_s': 1.28}
+  [judge.gardena-ord-1883.closest10] prompt=2,723 cached=0 out=5,110 ttft=0.66s ttfa=167.75s total=169.16s
+gardena-ord-1883 closest10 {'city': 'gardena-ord-1883', 'setup': 'closest10', 'key_findings': 9, 'caught': 0, 'recall': 0.0, 'shown_predictions': 15, 'unmatched_predictions': 15, 'dropped_by_quote_check': 0, 'section_number_hits': 0, 'prompt_tokens': 151376, 'cost_usd': 0.0, 'ttft_s': 1.32}
+  [judge.gardena-ord-1883.all_letters] prompt=2,375 cached=1,408 out=6,061 ttft=0.38s ttfa=232.36s total=234.05s
+gardena-ord-1883 all_letters {'city': 'gardena-ord-1883', 'setup': 'all_letters', 'key_findings': 9, 'caught': 0, 'recall': 0.0, 'shown_predictions': 11, 'unmatched_predictions': 11, 'dropped_by_quote_check': 4, 'section_number_hits': 0, 'prompt_tokens': 422417, 'cost_usd': 0.0, 'ttft_s': 7.89}

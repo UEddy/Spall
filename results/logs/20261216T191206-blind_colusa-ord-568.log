@@ -1,0 +1,6 @@
+  [blind.colusa-ord-568.law_only] prompt=55,987 cached=0 out=14,595 ttft=1.47s ttfa=188.38s total=203.38s
+colusa-ord-568 law_only {'city': 'colusa-ord-568', 'setup': 'law_only', 'prompt_tokens': 55987, 'cached_tokens': 0, 'completion_tokens': 14595, 'ttft_s': 1.47, 'ttfa_s': 188.38, 'total_s': 203.38, 'cost_usd': 0.0}
+  [blind.colusa-ord-568.closest10] prompt=141,206 cached=0 out=23,149 ttft=3.16s ttfa=311.25s total=348.49s
+colusa-ord-568 closest10 {'city': 'colusa-ord-568', 'setup': 'closest10', 'prompt_tokens': 141206, 'cached_tokens': 0, 'completion_tokens': 23149, 'ttft_s': 3.16, 'ttfa_s': 311.25, 'total_s': 348.49, 'cost_usd': 0.0}
+  [blind.colusa-ord-568.all_letters] prompt=418,906 cached=0 out=38,168 ttft=9.72s ttfa=413.5s total=466.0s
+colusa-ord-568 all_letters {'city': 'colusa-ord-568', 'setup': 'all_letters', 'prompt_tokens': 418906, 'cached_tokens': 0, 'completion_tokens': 38168, 'ttft_s': 9.72, 'ttfa_s': 413.5, 'total_s': 466.0, 'cost_usd': 0.0}

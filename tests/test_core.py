@@ -1,0 +1,47 @@
+import json
+from pathlib import Path
+
+from spall import quotes, savant
+from spall.retrieve import BM25
+
+SRC = """(7) No setback shall be required for an existing living area or accessory
+structure, and a setback of no more than four feet from the side and rear lot
+lines shall be required for an accessory dwelling unit that is not con-
+verted from an existing structure."""
+
+
+def test_verbatim_quote_passes_despite_pdf_noise():
+    q = "a setback of no more than four feet from the side and rear lot lines shall be required"
+    assert quotes.check(q, SRC).ok
+
+
+def test_hyphenated_line_break_is_joined():
+    assert quotes.check("accessory dwelling unit that is not converted from an existing structure", SRC).ok
+
+
+def test_changed_word_fails():
+    assert not quotes.check("a setback of no more than five feet from the side and rear lot lines", SRC).ok
+
+
+def test_ellipsis_fragments_must_appear_in_order():
+    assert quotes.check("No setback shall be required ... four feet from the side and rear", SRC).ok
+    assert not quotes.check("four feet from the side and rear ... No setback shall be required", SRC).ok
+
+
+def test_too_short_is_rejected():
+    assert not quotes.check("four feet", SRC).ok
+
+
+def test_curly_quotes_and_section_sign():
+    src = "Gov. Code, § 66314, subd. (d)(7) says “no passageway”"
+    assert quotes.check('Gov. Code, section 66314, subd. (d)(7) says "no passageway"', src).ok
+
+
+def test_parse_json_takes_last_fenced_block():
+    text = "thinking {\"a\": 1}\n```json\n[{\"x\": 2}]\n```"
+    assert savant.parse_json(text) == [{"x": 2}]
+
+
+def test_bm25_ranks_relevant_doc_first():
+    docs = ["owner occupancy requirement for ADU rejected", "parking in setback areas", "fees for utility connection"]
+    assert BM25(docs).top("the ordinance requires owner occupancy", 1) == [0]

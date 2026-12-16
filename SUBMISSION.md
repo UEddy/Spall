@@ -1,0 +1,41 @@
+# Submission notes (for Eddy)
+
+These are drafts. Nothing here has been posted or submitted. Posting on X and sending the
+entry form are Eddy's steps.
+
+Deadline: Friday 18 Dec 2026, 11:59 PM PT, which is Saturday 19 Dec, 8:59 AM in Lagos.
+The rules ask for the X post first, then the form.
+
+## Before posting
+
+1. Make `UEddy/Spall` public (Settings > General > Danger Zone > Change visibility). It has to
+   stay public until the winners are announced.
+2. Record the demo from `DEMO.md` (2 minutes or less).
+3. Check `results/SUMMARY.md` shows the latest numbers.
+
+## X post draft
+
+```
+Spall reads California's entire ADU rulebook in one Savant call: state law, HCD's handbook, 99 HCD letters, 17 city ordinances. It flags city rules HCD rejected elsewhere and checks each quote word for word.
+
+https://github.com/UEddy/Spall
+
+@subquadratic #BuiltWithSavant #contest
+```
+
+Attach the demo video. The text is under X's 280-character limit (links count as 23).
+
+## Entry form
+
+| Field | What to put |
+|---|---|
+| First and last name, email, country | yours |
+| Project name | Spall |
+| Short description (500 characters max) | see below |
+| Public repo link | https://github.com/UEddy/Spall |
+| X post link | the link to the post above |
+| Eligibility checkbox | yours to tick |
+
+Short description ({{DESC_LEN}} characters):
+
+> {{DESCRIPTION}}

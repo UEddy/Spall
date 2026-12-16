@@ -31,6 +31,32 @@ def _city_args(city_id: str) -> tuple[str, list[str]]:
     return row["city"], [x for x in (row.get("test_letters") or "").split(";") if x]
 
 
+def peek() -> None:
+    """Fetch each URL in data/manifests/peek.txt once and print status, size and the opening text.
+    Used to check which official hosts a GitHub runner can reach before adding them to a manifest."""
+    import requests
+    from .fetch import html_to_text, pdf_to_text
+    lines = [l.strip() for l in (config.MANIFESTS / "peek.txt").read_text().splitlines()
+             if l.strip() and not l.startswith("#")]
+    for u in lines:
+        try:
+            r = requests.get(u, timeout=40, headers={"User-Agent": config.USER_AGENT})
+            ctype = r.headers.get("content-type", "")
+            text = ""
+            if r.ok and "pdf" in ctype:
+                tmp = config.RAW / "peek.pdf"
+                tmp.parent.mkdir(parents=True, exist_ok=True)
+                tmp.write_bytes(r.content)
+                text = pdf_to_text(tmp)
+            elif r.ok:
+                text = html_to_text(r.text)
+            print(f"PEEK {r.status_code} {len(r.content):>9,}B {len(text):>8,}ch {u}")
+            print("     " + " ".join(text[:400].split()))
+        except Exception as e:
+            print(f"PEEK ERR {u} {type(e).__name__}: {str(e)[:200]}")
+        time.sleep(1.5)
+
+
 def probe() -> None:
     import requests
 
@@ -79,6 +105,8 @@ def main(argv: list[str] | None = None) -> None:
     cmd, args = argv[0], argv[1:]
     if cmd == "probe":
         return probe()
+    if cmd == "peek":
+        return peek()
     if cmd == "fetch":
         from . import fetch
         what = args[0] if args else "all"

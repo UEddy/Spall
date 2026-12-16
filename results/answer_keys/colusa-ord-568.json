@@ -1,0 +1,146 @@
+{
+  "city": "colusa-ord-568",
+  "jurisdiction": "Colusa",
+  "letters": [
+    "colusa-adu-findings-072426"
+  ],
+  "findings": [
+    {
+      "n": 1,
+      "city_section": "",
+      "topic": "definitions_and_other",
+      "summary": "The ordinance cites Government Code sections that SB 477 deleted, so HCD says it must refer to the current sections, 66310 through 66342.",
+      "hcd_quote": "The Ordinance contains several references to code sections that were deleted by SB 477 (Chapter 7, Statutes of 2024), effective March 25, 2024.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 2,
+      "city_section": "49.01(a)",
+      "topic": "zones_and_lot_eligibility",
+      "summary": "The ordinance allows ADUs only on lots that allow single-family or multifamily residential use, which HCD says may be read to exclude mixed-use zones where state law requires ministerial approval.",
+      "hcd_quote": "Because the Ordinance refers only to lots that allow single-family or multifamily residential use, the language may be read more narrowly than State ADU Law and may omit mixed-use zones that allow residential development but are not expressly identified.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 3,
+      "city_section": "49.01(b), 49.14(b)",
+      "topic": "review_process_and_timelines",
+      "summary": "The ordinance requires ADUs and JADUs to be consistent with the General Plan text and diagrams, which HCD says adds a separate consistency review that state law does not allow.",
+      "hcd_quote": "Therefore, the City must amend the Ordinance to delete that quoted language or clarify that no separate consistency review with General Plan text and diagrams applies beyond what State ADU Law expressly permits.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 4,
+      "city_section": "49.03(a), 49.04(a), 49.04(b)",
+      "topic": "review_process_and_timelines",
+      "summary": "The ordinance ties the 60-day decision to a complete application and omits the 15-business-day completeness notice, the list of incomplete items, and appeal rights that state law requires.",
+      "hcd_quote": "The City must amend the application section of the Ordinance to incorporate the current requirements under Government Code section 66317.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 5,
+      "city_section": "49.03(c)",
+      "topic": "conversions_and_nonconforming",
+      "summary": "The ordinance bars denial of unpermitted ADUs built before 2018 under a health-and-safety standard, while HCD says state law covers units built before 2020, includes JADUs, and allows denial only on findings under Health and Safety Code section 17920.3.",
+      "hcd_quote": "Because the Ordinance uses the incorrect date, omits JADUs, and applies a different denial standard, the Ordinance is more restrictive than State ADU Law.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 6,
+      "city_section": "49.06(b) a., 49.06(b) b.",
+      "topic": "setbacks",
+      "summary": "The ordinance requires front setbacks and eight-foot side-corner setbacks in multifamily districts that HCD says can prevent an 800-square-foot ADU with four-foot side and rear setbacks from being built.",
+      "hcd_quote": "The Ordinance is not aligned with current standards. The City must amend the Ordinance to align the front setback requirements with Government Code sections 66321 and 66323.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 7,
+      "city_section": "49.06(c)",
+      "topic": "setbacks",
+      "summary": "The ordinance limits the no-setback rule to 'legally constructed' structures and requires five-foot side and rear setbacks above a garage, which HCD says is stricter than state law.",
+      "hcd_quote": "Therefore, the City must amend the Ordinance to delete the noncompliant qualifiers and to conform the setback requirement to Government Code sections 66314 and 66323, as applicable.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 8,
+      "city_section": "49.06(d)",
+      "topic": "setbacks",
+      "summary": "The ordinance requires new ADUs to keep setbacks from the future width of abutting streets, which HCD says is a street-width standard state law does not permit to block an 800-square-foot ADU.",
+      "hcd_quote": "State ADU Law does not permit front setback or similar street-width standards that prevent an ADU with at least 800 square feet of interior livable space and four-foot side and rear yard setbacks from being constructed.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 9,
+      "city_section": "49.07(c)",
+      "topic": "unit_size_and_count",
+      "summary": "The ordinance caps conversion ADUs at 45% of existing habitable space or 1,200 square feet, while HCD says state law does not allow floor area caps on units converted within a single-family dwelling or accessory structure.",
+      "hcd_quote": "Because the Ordinance imposes floor area limits on conversion ADUs created within existing or proposed single-family dwelling space or an existing accessory structure, the City must amend the Ordinance to remove these caps for units approved under Government Code section 66323, subdivision (a)(1).",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 10,
+      "city_section": "49.07(b)",
+      "topic": "fire_safety_and_building_code",
+      "summary": "The ordinance can require sprinklers in an existing building when an ADU or JADU increases floor area by more than 50%, which HCD says improperly triggers sprinkler requirements in the primary dwelling.",
+      "hcd_quote": "Because the Ordinance could require sprinklers in an existing building based on floor area increases associated with the construction of an ADU or JADU, the City must amend the Ordinance to clarify that ADU and JADU construction shall not trigger a requirement to install fire sprinklers in an existing primary or multifamily dwelling.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 11,
+      "city_section": "49.10(c)",
+      "topic": "design_and_objective_standards",
+      "summary": "The ordinance asks second-story balconies, windows and doors to be 'designed to lessen privacy impacts' with a non-exhaustive list of techniques, which HCD says is subjective rather than objective.",
+      "hcd_quote": "The City must amend the Ordinance to remove this subjective language or replace it with objective and measurable requirements.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 12,
+      "city_section": "49.11",
+      "topic": "unit_size_and_count",
+      "summary": "The ordinance simply limits ADUs to the number allowed by state law, and HCD says the city should spell out the combinations of converted ADUs, detached new ADUs and JADUs that section 66323 permits.",
+      "hcd_quote": "This permits a homeowner, who meets specified requirements, to create one converted ADU; one detached, new construction ADU; and one JADU on a lot with a single-family dwelling.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 13,
+      "city_section": "49.12(a)",
+      "topic": "parking",
+      "summary": "The ordinance requires one parking space with only four exemptions, and HCD says it omits the transit, historic district, on-street permit and car-share exemptions and applies parking rules to section 66323 units.",
+      "hcd_quote": "Because the Ordinance omits mandatory parking exemptions and would require parking for some units approved under Government Code section 66323, the City must amend the Ordinance to include all statutory parking exemptions and to clarify that parking requirements do not apply to units approved under section 66323.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 14,
+      "city_section": "49.14(a)",
+      "topic": "jadu",
+      "summary": "The ordinance allows JADUs only on lots with one single-family detached dwelling, which HCD says excludes townhomes and half-plexes that are attached but on separate lots.",
+      "hcd_quote": "However, this does not allow a JADU in situations where there is a townhome or a half-plex, which may be attached but are on separate individual lots.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 15,
+      "city_section": "49.16, 49.17",
+      "topic": "review_process_and_timelines",
+      "summary": "The ordinance sets a 60-day decision on a complete JADU application but lacks the 15-business-day completeness notice, incomplete-item list, deemed-complete rule and appeal rights HCD says are now required.",
+      "hcd_quote": "Because the Ordinance omits these current procedural requirements, the City must amend the Ordinance to incorporate the requirements of Government Code section 66335.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 16,
+      "city_section": "49.20(b)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "summary": "The ordinance requires owner-occupancy for every JADU, while HCD says state law allows that requirement only when the JADU shares sanitation facilities with the existing structure.",
+      "hcd_quote": "Government Code section 66333, subdivision (b) provides that owner-occupancy is required only if the JADU has shared sanitation facilities with the existing structure.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 17,
+      "city_section": "",
+      "topic": "unit_size_and_count",
+      "summary": "The ordinance measures its standards in square feet, and HCD says state law now requires those standards to be based on interior livable space.",
+      "hcd_quote": "The City must update the outdated sections of the Ordinance to instead impose such standards on ADUs and JADUs based on interior livable space.",
+      "hcd_quote_verified": true
+    }
+  ],
+  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."
+}

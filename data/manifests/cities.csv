@@ -1,5 +1,31 @@
 id,city,kind,locator,selector,role,test_letters
 gardena-ord-1883,Gardena,pdf,https://cityofgardena.org/wp-content/uploads/2025/06/ORD-NO-1883-ADU-and-JADU.pdf,,blind,gardena-adu-findings-05082026
 colusa-ord-568,Colusa,pdf,https://mccmeetingspublic.blob.core.usgovcloudapi.net/colusaca-meet-c3f05de1e4124d74b1632858e9b3e415/ITEM-Attachment-001-e6099bfa569a4b39999f2c9c563d8ec3.pdf,,blind,colusa-adu-findings-072426
-el-monte-ch-17110,El Monte,pdf,https://elmonteca.gov/DocumentCenter/View/5392,,blind,el-monte-adu-findings-062426
-berkeley-2023-adu-packet,Berkeley,pdf,https://www.berkeleyca.gov/sites/default/files/documents/2023-10-03%20Item%2010%20Amendments%20to%20Title%2023%20Relating%20to%20Accessory%20Dwelling%20Units%20%28ADUs%29.pdf,,blind,berkeley-adu-findings-061626
+el-monte-ch-17110,El Monte,pdf,https://elmonteca.gov/DocumentCenter/View/5392,,sweep,el-monte-adu-findings-062426
+berkeley-2023-adu-packet,Berkeley,pdf,https://www.berkeleyca.gov/sites/default/files/documents/2023-10-03%20Item%2010%20Amendments%20to%20Title%2023%20Relating%20to%20Accessory%20Dwelling%20Units%20%28ADUs%29.pdf,,sweep,berkeley-adu-findings-061626
+san-pablo-doc-13480,San Pablo,pdf,https://www.sanpabloca.gov/DocumentCenter/View/13480,,check,san-pablo-adu-findings-052026
+roseville-ecode-lf2061942,Roseville,pdf,https://ecode360.com/RO4998/laws/LF2061942.pdf,,check,roseville-adu-findings-010626
+san-juan-capistrano-ord-1136,San Juan Capistrano,pdf,https://ecode360.com/SA5003/laws/LF2689233.pdf,,sweep,
+lawndale-ord-1205-24,Lawndale,pdf,https://ecode360.com/LA4957/laws/LF2002067.pdf,,sweep,
+la-county-adu-ord-2025,Los Angeles County,pdf,https://planning.lacounty.gov/wp-content/uploads/2025/08/ADU-OrdinanceAmendment-Certified-Ordinance.pdf,,sweep,
+san-diego-o-21989,San Diego,pdf,https://docs.sandiego.gov/council_reso_ordinance/rao2025/O-21989.pdf,,sweep,
+berkeley-ord-7983,Berkeley,pdf,https://berkeleyca.gov/sites/default/files/documents/2025-09-09%20Item%2005%20Ordinance%207983.pdf,,sweep,
+ecode-wi4698-lf2685650,?,pdf,https://ecode360.com/WI4698/laws/LF2685650.pdf,,sweep,
+ecode-wi4698-lf2549530,?,pdf,https://ecode360.com/WI4698/laws/LF2549530.pdf,,sweep,
+ecode-pl4591-lf2680164,?,pdf,https://ecode360.com/PL4591/laws/LF2680164.pdf,,sweep,
+ecode-do4924-lf2738367,?,pdf,https://ecode360.com/DO4924/laws/LF2738367.pdf,,sweep,
+colton-doc-9920,Colton,pdf,https://www.coltonca.gov/DocumentCenter/View/9920/City-Council-Staff-Report-with-Attachment-1,,sweep,
+alameda-county-adu-2026,Alameda County,pdf,https://www.acgov.org/board/bos_calendar/documents/CDAMeetings_01_08_26/4%20ADU%20bdltrord.pdf,,sweep,
+sierra-madre-ord-1494,Sierra Madre,pdf,https://www.sierramadreca.gov/media/5n4fhqsk/exhibit-1-ord-1494.pdf,,sweep,
+arcadia-adu-code,Arcadia,pdf,https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Planning%20and%20Zoning%20Services/Development%20Code/Zoning%20Regulations/Accessory%20Dwelling%20Unit%20ADU.pdf,,sweep,
+lemon-grove-ardu,Lemon Grove,pdf,https://www.lemongrove.ca.gov/media/4bvguv3d/accesory-rental-dwelling-u.pdf,,sweep,
+monrovia-doc-23484,Monrovia,pdf,https://www.monroviaca.gov/Home/ShowDocument?id=23484,,sweep,
+whittier-doc-11846,Whittier,pdf,https://cityofwhittier.org/home/showpublisheddocument/11846/638170702021570000,,sweep,
+newport-beach-doc-67732,Newport Beach,pdf,https://www.newportbeachca.gov/home/showpublisheddocument?id=67732,,sweep,
+santa-barbara-ord-5974,Santa Barbara,pdf,https://santabarbaraca.gov/sites/default/files/documents/Services/Accessory%20Dwelling%20Units/%E2%80%A2%20Ordinance%20No.%205974%20Title%2030%20%28Inland%29%20for%20ADUs%20and%20Junior%20ADUs.pdf,,sweep,
+morro-bay-doc-21222,Morro Bay,pdf,https://www.morrobayca.gov/DocumentCenter/View/21222,,sweep,
+east-palo-alto-adu-2024,East Palo Alto,pdf,https://www.cityofepa.org/sites/default/files/fileattachments/planning/page/12701/city_of_epa_adu_ordinance_approved_feb_6_2024.pdf,,sweep,
+los-angeles-adu-amend,Los Angeles,pdf,https://planning.lacity.gov/odocument/4b382e14-c910-434b-8274-2381c856a55d/Exhibit_A.1_Accessory_Dwelling_Unit_Amendment_Ordinance.pdf,,sweep,
+hermosa-beach-doc-21045,Hermosa Beach,pdf,https://www.hermosabeach.gov/home/showpublisheddocument/21045/638732489711700000,,sweep,
+brentwood-doc-5267,Brentwood,pdf,https://brentwoodca.gov/home/showpublisheddocument/5267/638282106294130000,,sweep,
+belmont-doc-15642,Belmont,pdf,https://www.belmont.gov/home/showpublisheddocument/15642/637387874445970000,,sweep,

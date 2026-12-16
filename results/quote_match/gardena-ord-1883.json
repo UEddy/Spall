@@ -1,0 +1,78 @@
+{
+  "city": "gardena-ord-1883",
+  "quoted_spans": 14,
+  "still_present": 9,
+  "rate": 0.6428571428571429,
+  "spans": [
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "[a]pplications for junior and accessory dwelling units shall be ministerially\napproved or denied within sixty days of receipt of a complete application…",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "A permitting\nagency shall determine whether an application to create or serve an accessory\ndwelling unit is complete and provide written notice of this determination to the\napplicant not later than 15 business days after the permitting agency received the\napplication.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "The permitting agency shall either approve or\ndeny the application to create or serve an accessory dwelling unit within 60 days\nfrom the date the permitting agency receives a completed application…",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "No impact fees or\nconnection or capacity charges shall be imposed on a homeowner applying for a\npermit for a previously unpermitted junior or accessory dwelling unit built before\nJanuary 1, 2020, except when the utility infrastructure is required to comply with\nHealth and Safety Code Section 17920.3",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "The\nfloor area of an attached or detached accessory dwelling unit shall not exceed\neight hundred fifty square feet for a studio or one bedroom or one thousand\nsquare feet for a unit that contains more than one bedroom.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "shall not be\nmore than eight hundred square feet.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "No setback shall be required for an existing living area, or a\nlegally existing accessory structure, including a garage, that is converted to an\naccessory dwelling unit or a new accessory dwelling unit constructed in the same\nlocation and built to the same dimensions as the existing structure.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "No setback shall\nbe required for an existing living area or accessory structure or a structure\nconstructed in the same location and to the same dimensions as an existing\nstructure that is converted to an accessory dwelling unit or to a portion of an\naccessory dwelling unit, and a setback of no more ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "An attached or\ndetached accessory dwelling unit shall be located behind the front yard setback,\nunless the accessory dwelling unit is being constructed in the exact location and\nto the same dimensions as a previously existing approved accessory structure,\nincluding an attached or detached garage. Th",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "Notwithstanding any other provision of this chapter, the city shall ministerially\napprove an application for any of the following accessory dwelling units within a\nresidential or mixed-use zone,",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "[a]\nlocal agency shall not impose any objective development or design standard that\nis not authorized by this section upon any accessory dwelling unit that meets the\n7 Gov. Code, § 66323, subd. (b)\n\n\fGreg Tsujiuchi, Director Community Development\nPage 5\nrequirements of any of paragraphs (1) to (4), ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "The\njunior accessory dwelling unit shall be required to have a separate entrance from\nthe primary dwelling which shall be located on a different side of the home than\nthe front door of the primary dwelling.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "a JADU include a separate entrance\nfrom the main entrance to the proposed or existing single-family residence, and,\nif the JADU does not include a separate bathroom, the permitted JADU shall\ninclude a separate entrance from the main entrance to the structure, with an\ninterior entry to the main livin",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:gardena-adu-findings-05082026",
+      "quote": "…that the owner resides in either the single-family\ndwelling or the junior accessory dwelling unit,",
+      "in_current_code": true
+    }
+  ]
+}

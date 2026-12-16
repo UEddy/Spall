@@ -25,6 +25,7 @@ _TRANS = str.maketrans({
 def words(text: str) -> list[str]:
     text = unicodedata.normalize("NFKC", text).translate(_TRANS)
     text = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", text)  # line-break hyphenation
+    text = re.sub(r"\)(?=\w)", ") ", text)  # "(1)Impose" -> "(1) Impose" (list markers glued to words)
     text = text.lower()
     return re.findall(r"[a-z0-9]+(?:[.'][a-z0-9]+)*", text)
 
@@ -54,7 +55,12 @@ MIN_WORDS = 4
 
 def check(quote: str, source: SourceIndex | str) -> QuoteCheck:
     idx = source if isinstance(source, SourceIndex) else SourceIndex(source)
-    frags = [f for f in re.split(r"\.\.\.|…|\[\s*\.\.\.\s*\]", quote or "") if f.strip()]
+    q = quote or ""
+    # Editorial changes that legal writers mark: "[a]pplications" or "(w)here" change a letter's case,
+    # and a bracketed insertion like "[that]" is not in the source, so it splits the quote like an ellipsis.
+    q = re.sub(r"\[(\w)\](?=\w)", r"\1", q)
+    q = re.sub(r"(?<![\w)])\(([a-z])\)(?=[a-z])", r"\1", q)
+    frags = [f for f in re.split(r"\.\.\.|…|\[[^\]]*\]", q) if f.strip()]
     frag_words = [words(f) for f in frags]
     frag_words = [fw for fw in frag_words if fw]
     total = sum(len(f) for f in frag_words)

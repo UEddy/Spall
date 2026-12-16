@@ -45,3 +45,13 @@ def test_parse_json_takes_last_fenced_block():
 def test_bm25_ranks_relevant_doc_first():
     docs = ["owner occupancy requirement for ADU rejected", "parking in setback areas", "fees for utility connection"]
     assert BM25(docs).top("the ordinance requires owner occupancy", 1) == [0]
+
+
+def test_editorial_brackets_and_glued_markers():
+    check = quotes.check
+    src = "(1)Impose objective standards on accessory dwelling units. Applications for junior units shall be approved where the unit is located."
+    assert check("[a]pplications for junior units shall be approved", src).ok
+    assert check("Impose objective standards on accessory dwelling units", src).ok
+    assert check("approved (w)here the unit is located", src).ok
+    assert check("shall be approved [that] where the unit is located", src).ok
+    assert not check("[a]pplications for senior units shall be approved", src).ok

@@ -69,7 +69,7 @@ def _mock(name: str, question: str) -> CallResult:
 
 def ask(name: str, corpus: str, question: str, *, instructions: str,
         effort: str = "high", max_tokens: int = 64000, cache: bool = True,
-        retries: int = 3) -> CallResult:
+        retries: int = 6) -> CallResult:
     cache_key = "spall-" + hashlib.sha256(corpus.encode()).hexdigest()[:40]
     summary = {"name": name, "model": config.MODEL, "effort": effort,
                "corpus_chars": len(corpus), "corpus_sha": cache_key,
@@ -106,7 +106,10 @@ def ask(name: str, corpus: str, question: str, *, instructions: str,
         except (requests.RequestException, RuntimeError) as e:
             last_err = e
             print(f"  [{name}] attempt {attempt + 1} failed: {type(e).__name__}: {str(e)[:300]}")
-            time.sleep(10 * (attempt + 1))
+            if attempt + 1 < retries:
+                # A 429 means the model is busy; wait longer each time (30 s, 60 s, 120 s, 240 s, 300 s).
+                busy = "HTTP 429" in str(e)
+                time.sleep(min(300, 30 * 2 ** attempt) if busy else 10 * (attempt + 1))
     raise RuntimeError(f"{name}: all {retries} attempts failed: {last_err}")
 
 

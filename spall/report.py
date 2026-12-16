@@ -22,7 +22,7 @@ SETUP_LABEL = {
     "all_letters": "Plus every letter",
     "all_letters_1m": "Every letter plus Gov. Code Title 7 as filler (about 1M tokens)",
     "all_letters_2m": "Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens)",
-    "all_letters_xl": "Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2.5M tokens)",
+    "all_letters_xl": "Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens)",
 }
 
 

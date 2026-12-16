@@ -13,7 +13,7 @@ from .retrieve import BM25
 SETUPS = ("law_only", "closest10", "all_letters")
 # Stress setup: every letter plus ~8.6M chars of unrelated real California law, to push past 2M tokens.
 # all_letters_1m uses Gov. Code Title 7 as filler (about 1.0M tokens), all_letters_2m adds Title 5
-# (about 2.0M), and all_letters_xl adds Title 4 as well (past 2.5M).
+# (about 2.0M), and all_letters_xl adds Title 4 as well (about 2.17M for Gardena).
 EXTRA_SETUPS = ("all_letters_1m", "all_letters_2m", "all_letters_xl")
 
 

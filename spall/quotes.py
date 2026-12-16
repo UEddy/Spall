@@ -25,6 +25,7 @@ _TRANS = str.maketrans({
 def words(text: str) -> list[str]:
     text = unicodedata.normalize("NFKC", text).translate(_TRANS)
     text = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", text)  # line-break hyphenation
+    text = re.sub(r"(\w)-(?=\w)", r"\1", text)  # "interior-livable-space" == "interior-livablespace" (PDF joins)
     text = re.sub(r"\)(?=\w)", ") ", text)  # "(1)Impose" -> "(1) Impose" (list markers glued to words)
     text = text.lower()
     return re.findall(r"[a-z0-9]+(?:[.'][a-z0-9]+)*", text)

@@ -118,7 +118,10 @@ def _stream(name, body, headers, summary, cache_key, chars) -> CallResult:
                        stream=True, timeout=(30, 1800)) as r:
         if r.status_code != 200:
             raise RuntimeError(f"HTTP {r.status_code}: {r.text[:500]}")
-        for raw in r.iter_lines(decode_unicode=True):
+        # The stream is text/event-stream with no charset, so requests would decode it as
+        # Latin-1 and turn curly quotes into mojibake. Decode each line as UTF-8 ourselves.
+        for raw_b in r.iter_lines():
+            raw = raw_b.decode("utf-8", errors="replace") if raw_b else ""
             if not raw or not raw.startswith("data:"):
                 continue
             data = raw[5:].strip()

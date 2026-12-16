@@ -27,23 +27,23 @@
       "topic": "fees_and_utility_connections",
       "summary": "The fee provision cites a nonexistent statute and does not reflect current State ADU Law, which HCD says exempts ADUs of 750 square feet or less and JADUs of 500 square feet or less of interior livable space from impact fees.",
       "hcd_quote": "The City must amend the Ordinance to replace the erroneous reference and update all fee provisions to reflect interior-livable-space thresholds applicable to ADUs and JADUs.",
-      "hcd_quote_verified": false
+      "hcd_quote_verified": true
     },
     {
       "n": 4,
       "city_section": "Sections 18.13.050 E.1. and 18.13.060 A.2.",
       "topic": "unit_size_and_count",
       "summary": "The ordinance measures ADU size by floor area and caps detached units at 800 square feet, while HCD says State ADU Law uses interior livable space and allows 850 square feet (1,000 for more than one bedroom), or 800 square feet for detached new construction on a single-family lot.",
-      "hcd_quote": "The Ordinanceâs use of âfloor areaâ must be removed and the Ordinance amended to include interior livable space.",
-      "hcd_quote_verified": false
+      "hcd_quote": "The Ordinance’s use of “floor area” must be removed and the Ordinance amended to include interior livable space.",
+      "hcd_quote_verified": true
     },
     {
       "n": 5,
       "city_section": "Section 18.13.050 F.1.",
       "topic": "setbacks",
       "summary": "The ordinance grants no-setback treatment only to legally existing accessory structures, which HCD says is narrower than State ADU Law, which also covers existing accessory structures and same-location/same-dimensions replacements.",
-      "hcd_quote": "The Ordinanceâs limitation to âlegally existing accessory structuresâ is more restrictive than State ADU Law and is therefore unlawful.",
-      "hcd_quote_verified": false
+      "hcd_quote": "The Ordinance’s limitation to “legally existing accessory structures” is more restrictive than State ADU Law and is therefore unlawful.",
+      "hcd_quote_verified": true
     },
     {
       "n": 6,
@@ -74,8 +74,8 @@
       "city_section": "Section 18.13.070 H.4.",
       "topic": "owner_occupancy_and_deed_restrictions",
       "summary": "The ordinance requires a deed restriction that the owner live in either the single-family dwelling or the JADU, but HCD says owner-occupancy may be required only when the JADU shares sanitation facilities with the existing structure.",
-      "hcd_quote": "The Ordinanceâs owner-occupancy requirement is inconsistent with State law. The City must amend the Ordinance to specifically limit owner-occupancy to JADUs with shared sanitation facilities.",
-      "hcd_quote_verified": false
+      "hcd_quote": "The Ordinance’s owner-occupancy requirement is inconsistent with State law. The City must amend the Ordinance to specifically limit owner-occupancy to JADUs with shared sanitation facilities.",
+      "hcd_quote_verified": true
     }
   ],
   "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."

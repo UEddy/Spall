@@ -55,3 +55,10 @@ def test_editorial_brackets_and_glued_markers():
     assert check("approved (w)here the unit is located", src).ok
     assert check("shall be approved [that] where the unit is located", src).ok
     assert not check("[a]pplications for senior units shall be approved", src).ok
+
+
+def test_hyphenated_compounds_survive_pdf_joins():
+    check = quotes.check
+    src = "update all fee provisions to reflect interior-livablespace thresholds applicable to ADUs"
+    assert check("update all fee provisions to reflect interior-livable-space thresholds", src).ok
+    assert not check("update all fee provisions to reflect exterior-livable-space thresholds", src).ok

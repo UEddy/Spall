@@ -56,7 +56,7 @@ def calls_summary() -> dict:
 def blind_tables(scores: list[dict]) -> tuple[list[list[str]], list[list[str]], dict]:
     rows, totals = [], {s: defaultdict(float) for s in SETUPS}
     by_topic: dict[str, dict[str, list[int]]] = defaultdict(lambda: {s: [0, 0] for s in SETUPS})
-    for sc in sorted(scores, key=lambda d: (d["city"], SETUPS.index(d["setup"]))):
+    for sc in sorted(scores, key=lambda d: (d["city"], SETUPS.index(d["setup"]), d.get("run", 1))):
         s = sc["setup"]
         t = totals[s]
         t["key"] += sc["key_findings"]
@@ -64,15 +64,18 @@ def blind_tables(scores: list[dict]) -> tuple[list[list[str]], list[list[str]], 
         t["unmatched"] += sc["unmatched_predictions"]
         t["dropped"] += sc["dropped_by_quote_check"]
         t["tokens"] = max(t["tokens"], sc.get("prompt_tokens") or 0)
+        t.setdefault("cities", set()).add(sc["city"])
+        t["runs"] += 1
         t["cost"] += sc.get("cost_usd") or 0
-        rows.append([sc["city"], SETUP_LABEL[s], str(sc["key_findings"]), str(sc["caught"]),
+        rows.append([sc["city"], SETUP_LABEL[s], str(sc.get("run", 1)), str(sc["key_findings"]), str(sc["caught"]),
                      _pct(sc["caught"], sc["key_findings"]), str(sc["unmatched_predictions"]),
                      str(sc["dropped_by_quote_check"]), f"{sc.get('prompt_tokens') or 0:,}",
                      f"{sc.get('ttft_s') or 0:.1f}"])
         for topic, v in sc.get("by_topic", {}).items():
             by_topic[topic][s][0] += v["caught"]
             by_topic[topic][s][1] += v["key"]
-    topic_rows = [[t] + [f"{v[s][0]}/{v[s][1]}" for s in SETUPS]
+    present = [s for s in SETUPS if totals[s]["key"]]
+    topic_rows = [[t] + [f"{v[s][0]}/{v[s][1]}" for s in present]
                   for t, v in sorted(by_topic.items(), key=lambda kv: -kv[1][SETUPS[0]][1])]
     return rows, topic_rows, totals
 
@@ -97,15 +100,16 @@ def build() -> Path:
         md += ["## Blind test", "",
                "Each city's own HCD letters are left out. A Savant judge matches predictions to HCD's findings;",
                "the answer keys are in `results/answer_keys/`.", "",
-               _md_table(["City", "Setup", "HCD findings", "Caught", "Recall", "Extra predictions",
+               _md_table(["City", "Setup", "Run", "HCD findings", "Caught", "Recall", "Extra predictions",
                           "Dropped by quote check", "Prompt tokens", "First token (s)"], rows), "",
                "### All test cities together", "",
-               _md_table(["Setup", "Recall", "Extra predictions", "Dropped by quote check", "Largest prompt"],
-                         [[SETUP_LABEL[s], _pct(int(t["caught"]), int(t["key"])) + f" ({int(t['caught'])}/{int(t['key'])})",
+               _md_table(["Setup", "Cities", "Runs", "Recall", "Extra predictions", "Dropped by quote check", "Largest prompt"],
+                         [[SETUP_LABEL[s], ", ".join(sorted(t["cities"])), str(int(t["runs"])),
+                           _pct(int(t["caught"]), int(t["key"])) + f" ({int(t['caught'])}/{int(t['key'])})",
                            str(int(t["unmatched"])), str(int(t["dropped"])), f"{int(t['tokens']):,}"]
                           for s, t in totals.items() if t["key"]]), "",
                "### Recall by finding type", "",
-               _md_table(["Finding type"] + [SETUP_LABEL[s] for s in SETUPS], topic_rows), ""]
+               _md_table(["Finding type"] + [SETUP_LABEL[s] for s in SETUPS if totals[s]["key"]], topic_rows), ""]
 
     if sweep:
         pats = sweep.get("patterns", {})

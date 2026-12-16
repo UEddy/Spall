@@ -144,9 +144,11 @@ def main(argv: list[str] | None = None) -> None:
     elif cmd == "rescore":  # re-score saved judge answers; no API call
         cid, setups = args[0], args[1:] or list(tasks.SETUPS + tasks.EXTRA_SETUPS)
         j, _ = _city_args(cid)
-        for s in setups:
-            if not (config.RESULTS / "blind" / f"{cid}.{s}.json").exists():
-                continue
+        stems = sorted(p.name[len(cid) + 1:-5] for p in (config.RESULTS / "blind").glob(f"{cid}.*.json"))
+        if args[1:]:
+            stems = [t for t in stems if t.split(".r")[0] in setups]
+        for t in stems:
+            s = t.replace(".r", "@")
             r = tasks.judge(lib, cid, j, s, rescore=True)
             print(cid, s, {k: v for k, v in r.items() if k not in ("predictions", "pairs", "letters_in_context", "by_topic")})
     elif cmd == "sweep":

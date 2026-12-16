@@ -108,6 +108,13 @@ def _setup_docs(lib: Library, setup: str, city: Doc, jurisdiction: str) -> list[
     return lib.law + letters + [city]
 
 
+def _split_setup(setup: str) -> tuple[str, int, str]:
+    """'law_only@2' -> ('law_only', 2, 'law_only.r2'): repeat runs of one setup get their own files."""
+    base, _, rep = setup.partition("@")
+    n = int(rep or 1)
+    return base, n, base if n == 1 else f"{base}.r{n}"
+
+
 def _sec_num(doc_id: str) -> float:
     m = re.search(r"(\d+(?:\.\d+)?)$", doc_id)
     return float(m.group(1)) if m else 0.0
@@ -132,20 +139,21 @@ def _verify_prediction(lib: Library, p: dict, city: Doc) -> dict:
 
 
 def blind_run(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict:
+    setup, run_n, stem = _split_setup(setup)
     city = lib.city(city_id)
     docs = _setup_docs(lib, setup, city, jurisdiction)
     assert not any(d.kind == "hcd_letter" and d.meta.get("jurisdiction", "").lower() == jurisdiction.lower()
                    for d in docs), "leak: city's own letter in context"
     corpus = render(docs)
     q = prompts.BLIND_TEST.format(city=jurisdiction, city_doc=city.id)
-    res = savant.ask(f"blind.{city_id}.{setup}", corpus, q, instructions=prompts.INSTRUCTIONS)
+    res = savant.ask(f"blind.{city_id}.{stem}", corpus, q, instructions=prompts.INSTRUCTIONS)
     preds = savant.parse_json(res.text)
     preds = [_verify_prediction(lib, p, city) for p in preds if isinstance(p, dict)]
-    out = {"city": city_id, "setup": setup, "letters_in_context": [d.id for d in docs if d.kind == "hcd_letter"],
+    out = {"city": city_id, "setup": setup, "run": run_n, "letters_in_context": [d.id for d in docs if d.kind == "hcd_letter"],
            "prompt_tokens": res.prompt_tokens, "cached_tokens": res.cached_tokens,
            "completion_tokens": res.completion_tokens, "ttft_s": res.ttft_s, "ttfa_s": res.ttfa_s,
            "total_s": res.total_s, "cost_usd": res.cost_usd, "predictions": preds}
-    _save(f"blind/{city_id}.{setup}.json", out)
+    _save(f"blind/{city_id}.{stem}.json", out)
     return out
 
 
@@ -156,8 +164,9 @@ def _norm_section(s: str) -> str:
 
 
 def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bool = False) -> dict:
+    setup, run_n, stem = _split_setup(setup)
     key = _load(f"answer_keys/{city_id}.json")
-    run = _load(f"blind/{city_id}.{setup}.json")
+    run = _load(f"blind/{city_id}.{stem}.json")
     if not key or not run:
         raise SystemExit(f"missing answer key or run for {city_id}/{setup}")
     findings = key["findings"]
@@ -169,12 +178,12 @@ def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bo
                              preds=json.dumps(slim_pred, indent=1))
     # the judge sees only the two lists, not the corpus
     if rescore:
-        calls = sorted(config.RESULTS.glob(f"calls/*-judge.{city_id}.{setup}.json"))
+        calls = sorted(config.RESULTS.glob(f"calls/*-judge.{city_id}.{stem}.json"))
         if not calls:
             raise SystemExit(f"no saved judge call for {city_id}/{setup}")
         text = json.loads(calls[-1].read_text())["result"]["text"]
     else:
-        text = savant.ask(f"judge.{city_id}.{setup}", "", q, instructions=prompts.INSTRUCTIONS,
+        text = savant.ask(f"judge.{city_id}.{stem}", "", q, instructions=prompts.INSTRUCTIONS,
                           effort="high", max_tokens=16000, cache=False).text
     raw = savant.parse_json(text)
     pairs, used_k, used_p = [], set(), set()
@@ -194,13 +203,13 @@ def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bo
         t = by_topic.setdefault(f.get("topic", "definitions_and_other"), {"key": 0, "caught": 0})
         t["key"] += 1
         t["caught"] += f.get("n") in used_k
-    out = {"city": city_id, "setup": setup, "key_findings": len(findings),
+    out = {"city": city_id, "setup": setup, "run": run_n, "key_findings": len(findings),
            "caught": len(used_k), "recall": round(len(used_k) / len(findings), 3) if findings else None,
            "shown_predictions": len(shown), "unmatched_predictions": len(shown) - len(used_p),
            "dropped_by_quote_check": len(run["predictions"]) - len(shown),
            "section_number_hits": sec_hits, "by_topic": by_topic, "pairs": pairs,
            "prompt_tokens": run["prompt_tokens"], "cost_usd": run["cost_usd"], "ttft_s": run["ttft_s"]}
-    _save(f"scores/{city_id}.{setup}.json", out)
+    _save(f"scores/{city_id}.{stem}.json", out)
     return out
 
 

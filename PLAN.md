@@ -84,10 +84,10 @@ fill in and submit the entry form. No session contacts any city or HCD about fin
 
 | Kind | Where from | Manifest | Checked? |
 |---|---|---|---|
-| Gov. Code 66310-66342 | leginfo.legislature.ca.gov, one page per section | `data/manifests/law.csv` | range from the plan doc; section texts not yet fetched |
-| HCD ADU Handbook (March 2026, addendum inside) | https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/adu-handbook-update.pdf (linked from https://www.hcd.ca.gov/building-standards/adu/handbook) | `law.csv` | link read from HCD's handbook page 16 Dec; PDF not yet fetched |
-| HCD letters | HCD folder `.../ordinance-review-letters/` | `data/manifests/letters.csv` (98 letters) | URLs found by web search 16 Dec; dates and types read from the file names, not yet from the letters. HCD lists letters only in a Power BI dashboard (https://www.hcd.ca.gov/hau/enforcement-letters), so the list may be incomplete: README must say "every letter we found", with the count |
-| City ADU chapters | each city's official online code | `data/manifests/cities.csv` | to do |
+| Gov. Code ch. 13 (66310-66342, 36 sections incl. 66311.5, 66311.7, 66313.5, 66333.5, 66335.5, 66339.5) | california.public.law, a mirror of leginfo; leginfo itself returns 403 to GitHub runners | `data/manifests/law.csv` (kind `publiclaw_chapter`) | fetched 16 Dec; mirror says sections updated 1 Jan 2026 or earlier, accessed 10 Dec 2026. Two passages (66314(f), 66317(a)(1)) compared word for word with leginfo's Article 2 page in a browser on 16 Dec: identical |
+| HCD ADU Handbook (March 2026, addendum inside) | https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/adu-handbook-update.pdf (linked from https://www.hcd.ca.gov/building-standards/adu/handbook) | `law.csv` | fetched 16 Dec, 147,383 chars. It summarises the statute and sends readers to leginfo for full text, so it does not replace the statute |
+| HCD letters | HCD folder `.../ordinance-review-letters/` | `data/manifests/letters.csv` (99 letters; all fetched 16 Dec, about 1.51M chars, about 378k tokens by Savant's own count) | URLs found by web search 16 Dec; dates and types read from the file names, not yet from the letters. HCD lists letters only in a Power BI dashboard (https://www.hcd.ca.gov/hau/enforcement-letters), so the list may be incomplete: README must say "every letter we found", with the count |
+| City ADU texts | city-run websites only (ordinance PDFs, city document centres, council meeting files). Code publishers (municode, amlegal, codepublishing, ecode360 code pages, municipal.codes) and some city CMSs return 403 to GitHub runners; ecode360's `/laws/*.pdf` ordinance files do load | `data/manifests/cities.csv` (`role`: blind, check, sweep) | blind-test cities are kept only if HCD's quoted ordinance text is found in the file (`python -m spall quote-match <id>`). An adopted ordinance shows what was adopted; later amendments are not checked, so findings say "as adopted in" |
 
 Plan doc sources (from "ByRight: refined pitch and build plan", now Spall):
 * CrossBeam winners post: https://claude.com/blog/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon
@@ -110,8 +110,12 @@ Unchecked claims carried from the plan doc, to verify before they go in the READ
   (already added by Eddy on 16 Dec). Never commit, print or paste the key anywhere.
 * The cloud sandbox that started this build cannot reach hcd.ca.gov, leginfo, city code sites or
   api.subq.ai (proxy refuses them), so fetching and paid runs go through the workflow
-  `.github/workflows/spall.yml` (manual `workflow_dispatch` with a `step` input). It commits texts and
-  results back to the repo.
+  `.github/workflows/spall.yml` (manual `workflow_dispatch` with a `cmd` input, e.g. `fetch cities`, `blind gardena-ord-1883`). It commits texts and
+  results back to the repo. Run it with
+  `gh api -X POST repos/UEddy/Spall/actions/workflows/spall.yml/dispatches -f ref=main -f 'inputs[cmd]=fetch cities'`
+  and always `git pull --rebase` before pushing, because the workflow pushes too.
+* `python -m spall peek` fetches every URL in `data/manifests/peek.txt` and prints status and opening text: use it to test a new host from a runner.
+* Decided 16 Dec: do not change the User-Agent or use other tricks to get past a site's 403. Use sources that allow the runner, or have Eddy run `python -m spall fetch cities` from his own machine.
 
 ## 7. Ordered checklist
 
@@ -120,11 +124,11 @@ Order follows what matters most for the entry. Mark `[x]` when done, with a one-
 - [x] Repo reachable, plan written (this file)
 - [x] Letters manifest: 98 HCD letter URLs (55 findings, 32 TA, 5 NOV, 1 NOPV, 1 compliance, 4 untyped)
 - [x] Law manifest: Gov. Code 66310-66342 + handbook
-- [ ] Core code: fetch, extract, corpus, BM25, Savant client with cache key + usage + TTFT, quote checker
-- [ ] Offline tests with fixtures (no key needed)
-- [ ] Workflow: probe network + key with one tiny Savant call; record usage fields and cache behaviour
-- [ ] Fetch law, handbook, letters on the runner; commit texts; count tokens (one Savant call)
-- [ ] Pick blind-test cities (2026 letters), fetch their chapters, run quote-match filter (keep cities where HCD's quoted ordinance text still appears)
+- [x] Core code: fetch, extract, corpus, BM25, Savant client with cache key + usage + TTFT, quote checker
+- [x] Offline tests (`pytest`, 9 pass, no key needed)
+- [x] Probe: key works from Actions. 378,050-token prompt: first call TTFT 13.05 s, repeat call 377,984 tokens cached, TTFT 2.92 s (`prompt_cache_key` + `x-session-id`)
+- [x] Fetch law (36 sections), handbook, 99 letters on the runner; texts committed under `data/text/`
+- [ ] Pick blind-test cities (2026 letters), fetch the ordinance HCD reviewed, run quote-match filter. Plan doc named West Sacramento, San Carlos, Calabasas, San Bruno, but their texts sit on hosts that block runners. Kept so far: Gardena Ord. 1883 (9 of 14 quoted spans found), Colusa Ord. 568 (14 of 26). Dropped: El Monte 17.110 file (10 of 36, older version), Berkeley 2023 packet (0 of 8). Checking San Pablo, Roseville
 - [ ] Answer keys from each test city's letter (separate small call), committed for inspection; spot-check by hand
 - [ ] Blind test, three setups, leave-one-city-out; judge matching; tables by finding type
 - [ ] Go / no-go: if (c) does not beat (b), keep going but lead the README with the sweep and say so
@@ -140,3 +144,4 @@ Order follows what matters most for the entry. Mark `[x]` when done, with a one-
 ## 8. Progress log
 
 * 2026-12-16 17:3x UTC: repo cloned (empty). Contest rules and SubQ docs read. Letter and law manifests written. Core modules drafted.
+* 2026-12-16 ~19:00 UTC: probe passed; letters, handbook and statute fetched; leginfo, code publishers and some city sites block runners (403); blind-test cities chosen from ordinance PDFs on city-run sites; quote checker now handles HCD's bracketed edits like "[a]pplications".

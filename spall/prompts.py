@@ -1,0 +1,145 @@
+"""Every instruction Spall sends to Savant, in one place so judges can read them."""
+
+TOPICS = [
+    "zones_and_lot_eligibility",   # where ADUs are allowed, lot size, zoning districts
+    "unit_size_and_count",         # min/max sizes, number of units, multifamily counts
+    "height",
+    "setbacks",
+    "lot_coverage_far_open_space",
+    "parking",
+    "fees_and_utility_connections",
+    "owner_occupancy_and_deed_restrictions",
+    "design_and_objective_standards",
+    "review_process_and_timelines",  # ministerial review, 60-day rule, hearings, discretionary steps
+    "jadu",
+    "rental_terms_and_sale",       # short-term rental bans, separate sale
+    "conversions_and_nonconforming",
+    "fire_safety_and_building_code",
+    "definitions_and_other",
+]
+
+INSTRUCTIONS = f"""You are Spall, an analyst of California accessory dwelling unit (ADU) law.
+
+The user message starts with a library of documents, each wrapped in
+<document id="..." kind="..."> tags:
+  kind="state_law"  California Government Code sections 66310-66342 (State ADU Law)
+  kind="handbook"   the HCD ADU Handbook (updated March 2026, with its addendum)
+  kind="hcd_letter" letters the California Department of Housing and Community
+                    Development (HCD) sent to cities and counties about their ADU rules
+  kind="city_code"  a city's or county's current ADU regulations
+
+Rules for every answer:
+1. Base every statement only on the loaded documents. Read all of them; the point of
+   loading the whole library is that the deciding passage may be anywhere in it.
+2. Every quote must be copied character for character from the document you cite,
+   8 to 60 words long, with no paraphrase inside the quote marks. Use "..." only to
+   skip words. A script checks every quote against the source and discards your item
+   if a quote does not match.
+3. Cite documents by their exact id attribute.
+4. topic must be one of: {", ".join(TOPICS)}.
+5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do
+   not give legal advice.
+6. Finish with exactly one fenced ```json block holding the requested JSON and nothing
+   after it.
+"""
+
+BLIND_TEST = """The final city_code document is the current ADU regulations of {city} (id {city_doc}).
+HCD's own letters to {city} are deliberately NOT loaded.
+
+Review {city}'s ADU regulations the way HCD reviews an ordinance: find every provision
+that does not comply with State ADU Law as HCD reads it. HCD letters to other
+jurisdictions show how HCD interprets the statute; use them.
+
+Return a JSON array. One object per non-compliant provision:
+{{
+  "city_section": "section number in {city}'s code, e.g. 17.42.050(B)(2)",
+  "topic": "one topic from the list",
+  "problem": "one sentence: what the provision requires and why State ADU Law does not allow it",
+  "city_quote": "verbatim words of the provision from {city_doc}",
+  "law_cite": "e.g. Gov. Code 66314(d)(7)",
+  "law_doc": "id of the state_law or handbook document",
+  "law_quote": "verbatim words from that document",
+  "support": [{{"doc": "id of an HCD letter to ANOTHER jurisdiction that rejected a similar rule", "quote": "verbatim words from that letter"}}]
+}}
+"support" may be empty. List each provision once."""
+
+ANSWER_KEY = """The loaded documents are HCD's letter(s) to {city} about its ADU ordinance.
+List every finding HCD makes that a provision of the city's ordinance does not comply
+with State ADU Law (skip general background, praise and procedural boilerplate).
+
+Return a JSON array, one object per finding, in the order HCD gives them:
+{{
+  "n": 1,
+  "city_section": "section of the city's code HCD names, or \"\" if none",
+  "topic": "one topic from the list",
+  "summary": "one sentence in plain words: what the city rule is and why HCD says it is not allowed",
+  "hcd_quote": "verbatim words from HCD's letter stating the finding"
+}}"""
+
+JUDGE = """Below are HCD's actual findings on {city}'s ADU ordinance (the answer key) and the
+findings a reviewer predicted without seeing HCD's letter.
+
+A prediction MATCHES a key finding when it is about the same provision (same rule in
+the city's code; section numbers may be written differently) AND states the same
+legal problem. One prediction can match at most one key finding.
+
+Return JSON: {{"matches": [{{"key": <key n>, "pred": <prediction index>}}, ...]}}
+
+ANSWER KEY:
+{key}
+
+PREDICTIONS:
+{preds}"""
+
+SWEEP = """The city_code documents are the current ADU regulations of {n_cities} California cities
+and counties. Many cities copy each other's ordinances, so a rule HCD has rejected in one
+place may still be in force elsewhere.
+
+For the cities listed here, and only these: {cities}
+
+find every provision that is substantially the same as a rule HCD has told a DIFFERENT
+jurisdiction violates State ADU Law in one of the loaded hcd_letter documents. "Substantially
+the same" means it imposes the same requirement HCD rejected (wording may differ). Ignore
+rules HCD rejected only in a letter to the same jurisdiction.
+
+Return a JSON array, one object per (city provision, HCD letter) pair:
+{{
+  "pattern": "short kebab-case name for the rejected rule, reused for the same rule across cities, e.g. owner-occupancy-for-adu",
+  "topic": "one topic from the list",
+  "city_doc": "id of the city_code document",
+  "city_section": "section number in that city's code",
+  "city_quote": "verbatim words of the city's provision",
+  "letter_doc": "id of the HCD letter to another jurisdiction",
+  "letter_jurisdiction": "who that letter was sent to",
+  "letter_quote": "verbatim words where HCD rejects the equivalent rule",
+  "law_cite": "e.g. Gov. Code 66315",
+  "law_doc": "id of the state_law or handbook document",
+  "law_quote": "verbatim words from that document",
+  "why_same": "one sentence on why the two rules impose the same requirement"
+}}"""
+
+BUILDER = """A builder received the city corrections letter below on an ADU permit application
+{city_line}. For each correction item, say whether State ADU Law (as the statute, the
+handbook and HCD's letters read it) allows the city to require it.
+
+Verdicts: "allowed", "not_allowed", or "unclear" (the documents do not settle it).
+
+Return a JSON array, one object per item in the letter's order:
+{{
+  "item": 1,
+  "item_quote": "verbatim words of the correction item from the letter below",
+  "verdict": "allowed | not_allowed | unclear",
+  "reason": "one or two sentences in plain words",
+  "law_cite": "e.g. Gov. Code 66314(d)(10)",
+  "law_doc": "id of the state_law or handbook document",
+  "law_quote": "verbatim words from that document",
+  "support": [{{"doc": "id of an HCD letter", "quote": "verbatim words from that letter"}}]
+}}
+
+CORRECTIONS LETTER:
+<<<
+{letter}
+>>>"""
+
+MEASURE = """Reply with one short sentence naming how many documents of each kind are loaded,
+then this exact JSON in a fenced block: {"ok": true}"""

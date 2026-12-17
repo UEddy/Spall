@@ -64,6 +64,12 @@ Return a JSON array. One object per non-compliant provision:
 }}
 "support" may be empty. List each provision once."""
 
+BLIND_TEST_MIXED = BLIND_TEST.replace(
+    "The final city_code document is the ADU ordinance adopted by {city} (id {city_doc}).",
+    "The city_code document with id {city_doc} is the ADU ordinance adopted by {city}. It is somewhere in the\n"
+    "library, which also holds a large amount of unrelated California law.")
+assert BLIND_TEST_MIXED != BLIND_TEST
+
 ANSWER_KEY = """The loaded documents are HCD's letter(s) to {city} about its ADU ordinance.
 List every finding HCD makes that a provision of the city's ordinance does not comply
 with State ADU Law (skip general background, praise and procedural boilerplate).

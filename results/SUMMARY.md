@@ -57,48 +57,6 @@ the answer keys are in `results/answer_keys/`.
 | parking | 2/2 | 2/2 | 2/2 | 1/1 | 0/1 | 1/1 |
 | fees_and_utility_connections | 0/2 | 0/2 | 1/2 | 0/1 | 0/1 | 0/1 |
 
-## Sweep
-
-18 city texts, 28 matches kept, 18 dropped (a quote failed, or the letter went to the same city).
-
-| Rejected rule | Cities | City texts | HCD rejected it in | Law |
-|---|---|---|---|---|
-| impact-fee-exemption-below-750-only | 3 | CITY:alameda-county-adu-2026, CITY:arcadia-adu-code, CITY:colton-ord-o-01-25 | San Carlos | Gov. Code 66311.5(c)(1) |
-| owner-occupancy-for-jadu-without-shared-sanitation | 2 | CITY:colusa-ord-568, CITY:east-palo-alto-adu-2024 | Coronado | Gov. Code 66333(b) |
-| owner-occupancy-for-all-jadus | 1 | CITY:arcadia-adu-code | La Quinta | Gov. Code 66333(b) |
-| deed-restriction-on-adu | 1 | CITY:colton-ord-o-01-25 | Palmdale | Gov. Code 66315 |
-| height-measured-to-peak-from-grade | 1 | CITY:colton-ord-o-01-25 | San Bernardino | Gov. Code 66314(d)(8) |
-| stairway-uniform-4-foot-setback | 1 | CITY:canyon-lake-adu-ord-2026 | Oceanside | Gov. Code 66323(a)(1)(C) |
-| attached-adu-common-wall-only | 1 | CITY:berkeley-ord-7983 | Upland | Gov. Code 66314(d)(3) |
-| interior-adu-limited-to-nonhabitable-space | 1 | CITY:berkeley-ord-7983 | Oceanside | Gov. Code 66314(d)(3) |
-| one-parking-space-per-adu | 1 | CITY:colton-ord-o-01-25 | Alameda County | Gov. Code 66314(d)(10)(A) |
-| conversion-adu-size-cap | 1 | CITY:colusa-ord-568 | Burlingame | Gov. Code 66323(b) |
-| jadu-expansion-beyond-existing-walls | 1 | CITY:colusa-ord-568 | Alameda County | Gov. Code 66333(d) |
-| attached-adu-50-percent-cap | 1 | CITY:downey-ord-26-1544 | La Quinta | Gov. Code 66321(b)(2) |
-| front-setback-feasibility-condition | 1 | CITY:downey-ord-26-1544 | Garden Grove | Gov. Code 66321(b)(3) |
-| detached-multifamily-adu-capped-at-two | 1 | CITY:east-palo-alto-adu-2024 | Menifee | Gov. Code 66323(a)(4) |
-| detached-adu-height-cap | 1 | CITY:east-palo-alto-adu-2024 | Ross | Gov. Code 66321(b)(4) |
-| rental-term-minimum-31-days | 1 | CITY:gardena-ord-1883 | Coronado | Gov. Code 66323(e) |
-| entrance-location-restriction | 1 | CITY:gardena-ord-1883 | Simi Valley | Gov. Code 66315 |
-| building-separation-minimum | 1 | CITY:gardena-ord-1883 | Burlingame | Gov. Code 66323(b) |
-| jadu-deed-restriction-extra-terms | 1 | CITY:gardena-ord-1883 | Thousand Oaks | Gov. Code 66333(c) |
-| one-adu-limit | 1 | CITY:santa-barbara-ord-5974 | Ross | Gov. Code 66323(a) |
-| interior-dimensions-and-ceiling-height | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66314(d)(8) |
-| window-direct-line-of-sight | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66313(i) |
-| clerestory-or-frosted-glass-windows | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66314(b)(1) |
-| adu-visibility-near-historic-resource | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66314(b)(1) |
-| impact-fee-750-threshold | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66311.5(c)(1) |
-
-### Hand check
-
-Every kept match was read by hand against the city text, the letter and the statute (`data/review/sweep_handcheck.json`): 23 hold, 3 are related but not the same rule, 2 are wrong.
-
-* colusa-ord-568 SEC 49.07(c) (weak): Colusa caps conversions of the main house at 45 percent; the Burlingame quote is about accessory structures, so the letter only loosely fits.
-* downey-ord-26-1544 Section 9414.08(b)(2) (wrong): Downey already gives the 800 square foot exception HCD asked La Quinta for (800 sq ft or 50 percent, whichever is more).
-* downey-ord-26-1544 Section 9414.08(c)(2)(i) (weak): Downey ties front-setback ADUs to the 800 square foot test in the statute; HCD's Garden Grove reading is broader, so this is a reading difference, not a clear match.
-* east-palo-alto-adu-2024 Section 18.96.050.C.3.a (weak): East Palo Alto allows 17 feet; the Ross quote is about a flat 16 foot cap, and the statute's 16 or 18 foot rule depends on transit distance.
-* gardena-ord-1883 Section 18.13.040.C (wrong): A 31-day minimum is a term longer than 30 days, which the statute allows. HCD's Coronado finding was about a six-month minimum.
-
 ## Builder mode (sample letter)
 
 allowed: 3, not_allowed: 6

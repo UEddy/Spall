@@ -23,6 +23,7 @@ SETUP_LABEL = {
     "all_letters_1m": "Every letter plus Gov. Code Title 7 as filler (about 1M tokens)",
     "all_letters_2m": "Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens)",
     "all_letters_xl": "Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens)",
+    "all_letters_2m_mixed": "Same as about 2M, with the ADU documents shuffled in among the filler",
 }
 
 
@@ -164,6 +165,8 @@ def _handcheck() -> dict:
 def _html(md_lines: list[str], sweep: dict | None) -> None:
     body = []
     in_table = False
+    # some entries hold a whole table joined with newlines; split them so each row is its own line
+    md_lines = [ln for entry in md_lines for ln in entry.split("\n")]
     for line in md_lines:
         if line.startswith("|"):
             cells = [c.strip() for c in line.strip("|").split("|")]

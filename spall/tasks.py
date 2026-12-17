@@ -14,7 +14,10 @@ SETUPS = ("law_only", "closest10", "all_letters")
 # Stress setup: every letter plus ~8.6M chars of unrelated real California law, to push past 2M tokens.
 # all_letters_1m uses Gov. Code Title 7 as filler (about 1.0M tokens), all_letters_2m adds Title 5
 # (about 2.0M), and all_letters_xl adds Title 4 as well (about 2.17M for Gardena).
-EXTRA_SETUPS = ("all_letters_1m", "all_letters_2m", "all_letters_xl")
+EXTRA_SETUPS = ("all_letters_1m", "all_letters_2m", "all_letters_xl", "all_letters_2m_mixed")
+# all_letters_2m_mixed is the harder version of all_letters_2m: the same documents, but law, handbook,
+# letters and the city's own text are shuffled in among the filler (fixed seed), so nothing relevant
+# sits next to the question.
 
 
 def _save(rel: str, obj) -> Path:
@@ -102,8 +105,16 @@ def _setup_docs(lib: Library, setup: str, city: Doc, jurisdiction: str) -> list[
     elif setup in EXTRA_SETUPS:
         if not lib.filler:
             raise SystemExit("no filler law loaded: run `python -m spall fetch distract` first")
-        floor = {"all_letters_1m": 65000, "all_letters_2m": 50000, "all_letters_xl": 0}[setup]
+        floor = {"all_letters_1m": 65000, "all_letters_2m": 50000, "all_letters_xl": 0,
+                 "all_letters_2m_mixed": 50000}[setup]
         filler = [d for d in lib.filler if _sec_num(d.id) >= floor]
+        if setup == "all_letters_2m_mixed":
+            import random
+            rng = random.Random(f"spall-mixed-{city.id}")
+            docs = list(filler)
+            for d in lib.law + pool + [city]:
+                docs.insert(rng.randrange(len(docs) + 1), d)
+            return docs
         return lib.law + filler + pool + [city]
     else:
         raise ValueError(setup)
@@ -147,7 +158,8 @@ def blind_run(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict
     assert not any(d.kind == "hcd_letter" and d.meta.get("jurisdiction", "").lower() == jurisdiction.lower()
                    for d in docs), "leak: city's own letter in context"
     corpus = render(docs)
-    q = prompts.BLIND_TEST.format(city=jurisdiction, city_doc=city.id)
+    q = (prompts.BLIND_TEST_MIXED if setup.endswith("_mixed") else prompts.BLIND_TEST).format(
+        city=jurisdiction, city_doc=city.id)
     res = savant.ask(f"blind.{city_id}.{stem}", corpus, q, instructions=prompts.INSTRUCTIONS)
     preds = savant.parse_json(res.text)
     preds = [_verify_prediction(lib, p, city) for p in preds if isinstance(p, dict)]
@@ -165,7 +177,32 @@ def _norm_section(s: str) -> str:
     return re.sub(r"[^0-9a-z]", "", s)
 
 
-def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bool = False) -> dict:
+def found_anywhere(lib: Library, quote: str) -> str | None:
+    """Id of a loaded document that contains this quote word for word, if any."""
+    for d in lib.law + lib.letters + lib.cities + lib.filler:
+        if quote and check(quote, d.index).ok:
+            return d.id
+    return None
+
+
+def classify_drop(lib: Library, p: dict) -> str:
+    """Why a prediction failed the quote check.
+
+    city_quote: the quote of the city's own rule is not in the city's text (the serious case);
+    law_quote_elsewhere: the law quote is real text, but from a different document than the one cited
+    (usually HCD's paraphrase of the statute, cited as the statute);
+    law_quote_nowhere: the law quote is not in any loaded document.
+    """
+    c = p.get("quote_checks", {})
+    if not c.get("city_quote"):
+        return "city_quote"
+    if not c.get("law_quote"):
+        return "law_quote_elsewhere" if found_anywhere(lib, p.get("law_quote", "")) else "law_quote_nowhere"
+    return "other"
+
+
+def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bool = False,
+          lenient: bool = False) -> dict:
     setup, run_n, stem = _split_setup(setup)
     key = _load(f"answer_keys/{city_id}.json")
     run = _load(f"blind/{city_id}.{stem}.json")
@@ -173,6 +210,9 @@ def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bo
         raise SystemExit(f"missing answer key or run for {city_id}/{setup}")
     findings = key["findings"]
     shown = [p for p in run["predictions"] if p.get("verified")]
+    if lenient:  # also count predictions whose only fault is citing real law text to the wrong document
+        shown += [p for p in run["predictions"] if not p.get("verified")
+                  and classify_drop(lib, p) == "law_quote_elsewhere"]
     slim_key = [{k: f.get(k) for k in ("n", "city_section", "topic", "summary")} for f in findings]
     slim_pred = [{"i": i, "city_section": p.get("city_section"), "topic": p.get("topic"), "problem": p.get("problem")}
                  for i, p in enumerate(shown)]
@@ -180,12 +220,12 @@ def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bo
                              preds=json.dumps(slim_pred, indent=1))
     # the judge sees only the two lists, not the corpus
     if rescore:
-        calls = sorted(config.RESULTS.glob(f"calls/*-judge.{city_id}.{stem}.json"))
+        calls = sorted(config.RESULTS.glob(f"calls/*-judge{'_lenient' if lenient else ''}.{city_id}.{stem}.json"))
         if not calls:
             raise SystemExit(f"no saved judge call for {city_id}/{setup}")
         text = json.loads(calls[-1].read_text())["result"]["text"]
     else:
-        text = savant.ask(f"judge.{city_id}.{stem}", "", q, instructions=prompts.INSTRUCTIONS,
+        text = savant.ask(f"judge{'_lenient' if lenient else ''}.{city_id}.{stem}", "", q, instructions=prompts.INSTRUCTIONS,
                           effort="high", max_tokens=16000, cache=False).text
     raw = savant.parse_json(text)
     pairs, used_k, used_p = [], set(), set()
@@ -211,28 +251,69 @@ def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bo
            "dropped_by_quote_check": len(run["predictions"]) - len(shown),
            "section_number_hits": sec_hits, "by_topic": by_topic, "pairs": pairs,
            "prompt_tokens": run["prompt_tokens"], "cost_usd": run["cost_usd"], "ttft_s": run["ttft_s"]}
-    _save(f"scores/{city_id}.{stem}.json", out)
+    out["drop_reasons"] = {}
+    for p in run["predictions"]:
+        if not p.get("verified"):
+            r = classify_drop(lib, p)
+            out["drop_reasons"][r] = out["drop_reasons"].get(r, 0) + 1
+    _save(f"{'scores_lenient' if lenient else 'scores'}/{city_id}.{stem}.json", out)
     return out
 
 
 # ---------------------------------------------------------------- sweep
 
-def sweep(lib: Library, batch: int = 5) -> dict:
-    corpus = render(lib.law + lib.letters + lib.cities)  # one prefix, cached across batches
-    cities = lib.cities
-    items, calls = [], []
+def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, only: list[str] | None = None) -> dict:
+    """Cross-city sweep.
+
+    mode="full": every call carries the whole library (law, handbook, all 99 letters, every
+    city text) as one cached prefix, and asks about `batch` cities at a time.
+    mode="retrieval": the short-context baseline. Each city gets its own prompt with law,
+    handbook, the 20 letters a section-level BM25 search ranks closest to that city's text,
+    and that city's text only. Same question, same checks.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    from .retrieve import closest_by_section
+    cities = [c for c in lib.cities if not only or c.id.split(":", 1)[1] in only]
+    full_corpus = render(lib.law + lib.letters + lib.cities)  # one prefix, cached across calls
+    jobs = []
     for i in range(0, len(cities), batch):
         group = cities[i:i + batch]
         names = ", ".join(f"{d.meta.get('city', d.id)} ({d.id})" for d in group)
-        q = prompts.SWEEP.format(n_cities=len(cities), cities=names)
-        res = savant.ask(f"sweep.batch{i // batch + 1}", corpus, q, instructions=prompts.INSTRUCTIONS)
-        calls.append({k: getattr(res, k) for k in ("name", "prompt_tokens", "cached_tokens",
-                                                   "completion_tokens", "ttft_s", "total_s", "cost_usd")})
+        if mode == "full":
+            corpus, n, picked = full_corpus, len(lib.cities), None
+            tag = f"sweep.batch{i // batch + 1}" if batch > 1 else f"sweep.{group[0].id.split(':', 1)[1]}"
+        elif mode == "retrieval":
+            assert batch == 1, "retrieval sweep runs one city per call"
+            c = group[0]
+            pool = lib.letters_excluding(c.meta.get("city", ""))
+            picked = [pool[j] for j in closest_by_section([d.text for d in pool], c.text, 20)]
+            corpus, n = render(lib.law + picked + [c]), 1
+            tag = f"sweep_retrieval.{c.id.split(':', 1)[1]}"
+        else:
+            raise ValueError(mode)
+        jobs.append((tag, corpus, prompts.SWEEP.format(n_cities=n, cities=names), picked))
+
+    def run(job):
+        tag, corpus, q, picked = job
+        res = savant.ask(tag, corpus, q, instructions=prompts.INSTRUCTIONS)
         try:
             got = savant.parse_json(res.text)
         except ValueError:
             got = []
-        items.extend(x for x in got if isinstance(x, dict))
+        call = {k: getattr(res, k) for k in ("name", "prompt_tokens", "cached_tokens",
+                                             "completion_tokens", "ttft_s", "total_s", "cost_usd")}
+        if picked is not None:
+            call["letters_in_context"] = [d.id for d in picked]
+        return call, [x for x in got if isinstance(x, dict)]
+
+    results = []
+    if jobs and workers > 1 and mode == "full":
+        results.append(run(jobs[0]))  # warm the shared cache before running the rest in parallel
+        jobs = jobs[1:]
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        results += list(ex.map(run, jobs))
+    calls = [r[0] for r in results]
+    items = [x for r in results for x in r[1]]
     kept, dropped = [], []
     for it in items:
         city = lib.get(it.get("city_doc", ""))
@@ -245,15 +326,18 @@ def sweep(lib: Library, batch: int = 5) -> dict:
         }
         same_place = bool(city and letter) and (
             city.meta.get("city", "").lower() == letter.meta.get("jurisdiction", "").lower())
+        if city:
+            it["city_doc"] = city.id  # normalise the id so runs can be compared
         it["quote_checks"] = c
         it["same_jurisdiction"] = same_place
         (kept if all(c.values()) and not same_place else dropped).append(it)
     patterns: dict[str, set] = {}
     for it in kept:
         patterns.setdefault(it.get("pattern", "?"), set()).add(it.get("city_doc"))
-    out = {"cities": [d.id for d in cities], "calls": calls, "kept": kept, "dropped": dropped,
+    out = {"mode": mode, "batch": batch, "cities": [d.id for d in cities], "calls": calls, "kept": kept,
+           "dropped": dropped,
            "patterns": {k: sorted(v) for k, v in sorted(patterns.items(), key=lambda kv: -len(kv[1]))}}
-    _save("sweep.json", out)
+    _save("sweep.json" if mode == "full" else f"sweep_{mode}.json", out)
     return out
 
 

@@ -8,7 +8,10 @@
   blind CITY [SETUP..]  run the blind test for CITY (setups: law_only closest10 all_letters; also all_letters_1m, all_letters_2m, all_letters_xl)
   rescore CITY [SETUP..] re-score saved judge answers without a new call
   judge CITY [SETUP..]  score blind-test runs against the answer key
-  sweep                 cross-city sweep
+  judge-lenient CITY [SETUP..]  same, also counting predictions whose only fault is citing real law
+                        text to the wrong document (saved under results/scores_lenient/)
+  sweep [full|retrieval] [BATCH] [WORKERS]
+                        cross-city sweep; "retrieval" is the short-context baseline (one city per call)
   builder FILE [CITY]   builder mode on a corrections letter text file
   report                write results/*.md and docs/index.html from saved results
 """
@@ -135,11 +138,14 @@ def main(argv: list[str] | None = None) -> None:
         for cid in args:
             j, letters = _city_args(cid)
             print(cid, len(tasks.answer_key(lib, cid, j, letters)), "findings")
-    elif cmd in ("blind", "judge"):
+    elif cmd in ("blind", "judge", "judge-lenient"):
         cid, setups = args[0], args[1:] or list(tasks.SETUPS)
         j, _ = _city_args(cid)
         for s in setups:
-            r = (tasks.blind_run if cmd == "blind" else tasks.judge)(lib, cid, j, s)
+            if cmd == "judge-lenient":
+                r = tasks.judge(lib, cid, j, s, lenient=True)
+            else:
+                r = (tasks.blind_run if cmd == "blind" else tasks.judge)(lib, cid, j, s)
             print(cid, s, {k: v for k, v in r.items() if k not in ("predictions", "pairs", "letters_in_context", "by_topic")})
     elif cmd == "rescore":  # re-score saved judge answers; no API call
         cid, setups = args[0], args[1:] or list(tasks.SETUPS + tasks.EXTRA_SETUPS)
@@ -152,7 +158,12 @@ def main(argv: list[str] | None = None) -> None:
             r = tasks.judge(lib, cid, j, s, rescore=True)
             print(cid, s, {k: v for k, v in r.items() if k not in ("predictions", "pairs", "letters_in_context", "by_topic")})
     elif cmd == "sweep":
-        r = tasks.sweep(lib, batch=int(args[0]) if args else 5)
+        if args and args[0].isdigit():  # old form: sweep BATCH
+            args = ["full"] + args
+        mode = args[0] if args else "full"
+        batch = int(args[1]) if len(args) > 1 else (5 if mode == "full" else 1)
+        workers = int(args[2]) if len(args) > 2 else 1
+        r = tasks.sweep(lib, batch=batch, mode=mode, workers=workers)
         print(len(r["kept"]), "kept,", len(r["dropped"]), "dropped;", len(r["patterns"]), "patterns")
     elif cmd == "builder":
         from pathlib import Path

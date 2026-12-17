@@ -47,3 +47,21 @@ class BM25:
     def top(self, query: str, k: int) -> list[int]:
         s = self.scores(query)
         return sorted(range(len(s)), key=lambda i: -s[i])[:k]
+
+
+def closest_by_section(pool_texts: list[str], query_text: str, k: int = 20,
+                       chunk_words: int = 250, per_chunk: int = 5) -> list[int]:
+    """A stronger retrieval baseline than whole-document BM25.
+
+    The city's text is cut into ~250-word chunks (roughly one provision each). Each chunk
+    retrieves its own top letters, and letters are ranked by reciprocal rank summed over
+    chunks, so a letter that is the best match for one unusual provision still makes the cut.
+    """
+    bm = BM25(pool_texts)
+    w = query_text.split()
+    chunks = [" ".join(w[i:i + chunk_words]) for i in range(0, len(w), chunk_words)] or [query_text]
+    score: dict[int, float] = {}
+    for ch in chunks:
+        for rank, i in enumerate(bm.top(ch, per_chunk)):
+            score[i] = score.get(i, 0.0) + 1.0 / (rank + 1)
+    return sorted(score, key=lambda i: -score[i])[:k]

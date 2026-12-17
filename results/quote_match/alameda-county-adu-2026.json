@@ -1,0 +1,278 @@
+{
+  "city": "alameda-county-adu-2026",
+  "quoted_spans": 54,
+  "still_present": 17,
+  "rate": 0.3148148148148148,
+  "spans": [
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "an\naccessory, second, or secondary unit that is attached or detached which\nprovides complete independent living facilities for one or more persons.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "an attached or a detached\nresidential dwelling unit that provides complete independent living facilities for\none or more persons and is located on a lot with a proposed or existing primary\nresidence.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "the modification to the occupancy of a legally existing\nspace within the existing volume of a building or covered structure without\nexpansion, except up to 150 sq. ft. of expansion as allowed for ingress and\negress",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "within the proposed space of a single-family dwelling or existing space of a\nsingle-family dwelling or accessory structure.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Junior\nAccessory Dwelling Units may share bathroom facilities with the Primary\nDwelling Unit.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "If a permitted\njunior accessory dwelling unit does not include a separate bathroom, the\npermitted junior accessory dwelling unit shall include a separate entrance from\nthe main entrance to the structure, with an interior entry to the main living area.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Policy for Secondary Units in Rural Residential and\nAgricultural Areas,",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "one or more detached Primary\nDwelling Units on one lot.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "lot zoned for single-family\nresidences with a single-family residence built, or proposed to be built, on the\nlot.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "If only\none accessory dwelling unit is proposed. then the Accessory Dwelling Unit that\nis not subject to floor area regulations of Chapter 17.55 shall be subject to\nmaximum floor area of one thousand two hundred (1,200) square feet.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "All\nAccessory Dwelling Units greater than 800 square feet in floor area shall be\nlocated on the same building envelope as the Primary Dwelling Unit.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Any Accessory Dwelling Unit that is not subject to floor area\nregulations of Chapter 17.55 and that is proposed to have a floor area or\nconfiguration not conforming to paragraph 2 or paragraph 3 above shall not be\nallowed as an Accessory Dwelling Unit and shall instead be reviewed under\nthe",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": ". adopted by the County Board of Supervisors on July 2, 1998. and\nrevised on October 1, 2001 as amended",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "No\nrequired parking space shall occupy any required front yard or any required\nstreet side yard of a comer lot, or any required setback from a driveway or any\npart of a required loading space. All required parking spaces shall be provided\non the same building site as the use of building for which th",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Offstreet parking shall be permitted in\nsetback areas in locations determined by the local agency or through tandem\nparking, unless specific findings are made that parking in setback areas or\ntandem parking is not feasible based upon specific site or regional topographical\nor fire and life safety co",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Site development review shall not be required for garage\nconversions when the purpose of the conversion is to create a new Accessory\nDwelling Unit within the space of an existing attached or detached garage, and\nthe new unit meets the requirements contained in Section 17.55, concerning\nAccessory Dwe",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Junior\nAccessory Dwelling Units: Will be permitted to be established as a permanent\nhousing option on any property in a Single-Family Residence (R-1) Zoning\nDistrict or the Planned Development (PD) Zoning District based on the R-1\nZoning District that either contains or is constructed concurrently w",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Limit the\nnumber of junior accessory dwelling units to one per residential lot zoned for\nsingle-family residences with a single-family residence built, or proposed to be\nbuilt, on the lot.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Accessory\nDwelling Units and Junior Accessory Dwelling Units shall be permitted in all\nzoning districts that permit Single-family, Multifamily, or Mixed-use dwellings.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Approvals for\nADUs measuring up to 1,200 square feet in floor area are subject to the Policy\nfor Secondary Units in Rural Residential and Agricultural Areas.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Accessory\nDwelling Units may be attached to the Single-family dwelling, detached from\nthe Single-family dwelling, or may involve the conversion of floor area of an\nexisting legal structure",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "The accessory dwelling unit is either attached to, or located within, the\n10 Gov. Code, § 66333, subd. (a).\n\n11 We prefer this compliance option as it is less prone to error and more resilient to future changes to\n\nthe zoning code.\n12 Gov. Code, § 66333, subd. (a).\n\n\fAlbert Lopez, Planning Director\n",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Access to the public right-of-way may be provided through the rear yard of the\nPrimary residence or a dedicated pathway.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "No passageway shall be\nrequired in conjunction with the construction of an accessory dwelling unit.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Minimum is the same as for Primary\nDwelling Unit for Accessory Dwelling Units which measure over 800 square feet\nin floor area.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "A local agency shall not impose any objective development or\ndesign standard that is not authorized by this section upon any accessory\ndwelling unit that meets the requirements of any of paragraphs (1) to (4),\ninclusive, of subdivision (a).",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Distance Separation: Six-foot separation\nminimum from any other building for Accessory Dwelling Units measuring over\n800 square feet in floor area.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "A local agency shall not impose any\nobjective development or design standard that is not authorized by this section\nupon any accessory dwelling unit that meets the requirements of any of\nparagraphs (1) to (4), inclusive, of subdivision (a).",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "a pathway that is unobstructed\n\nclear to the sky and extends from a street to one entrance of the accessory dwelling unit.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Accessory Dwelling Units measuring over 800 square feet in floor area are\nsubject to the",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "The size of\nthe unit shall be measured from the side of the exterior wall of the dwelling unit\nto the opposing exterior wall face enclosing the unit, or to the centerline of the\nfurthest opposing interior wall that separates the Accessory Dwelling Unit or\nJunior Accessory Dwelling Unit and Primary D",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "The\nfloor area within the inside perimeter of the exterior walls",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "If\nthe detached Accessory Dwelling Unit is to contain 0 or 1 bedrooms, then\nlimited to 850 square feet maximum.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "If\nthe detached Accessory Dwelling Unit is to contain 2 or more bedrooms, then\nlimited to 1,200 square feet maximum:",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "If\nthe property contains a Junior Accessory Dwelling Unit, then a detached\nAccessory Dwelling Unit shall not exceed 800 square feet in floor area.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Maximum 50% floor\narea of the Single-family dwelling or 1,200 square feet, whichever is less. (A\nminimum of 800 square feet is allowed by right regardless of size of the Singlefamily dwelling.)",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "If there is an existing primary\ndwelling, the total floor area of an attached accessory dwelling unit shall not\nexceed 50 percent of the existing primary dwelling",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "One\n(1) on-site parking space is required for each Accessory Dwelling Unit",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Parking requirements for accessory\ndwelling units shall not exceed one parking space per accessory dwelling unit or\nper bedroom, whichever is less.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "A junior accessory dwelling unit ordinance adopted\npursuant to Section 66333 shall not require additional parking as a condition to\ngrant a permit.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "When a permit application for\nan accessory dwelling unit is submitted with a permit application to create a new\nsingle-family dwelling or a new multifamily dwelling on the same lot, provided\nthat the accessory dwelling unit or the parcel satisfies any other criteria listed in\nthis subdivision.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "When the project involves converting\nenclosed parking of the Primary Dwelling Unit",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Where the accessory dwelling unit is part of the proposed or\nexisting primary residence or an accessory structure.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "A Junior\nAccessory Dwelling Unit located within a Single-family dwelling may include an\nexpansion of not more than 150 square feet beyond the same physical\ndimensions as the existing structure. This expansion shall be limited to\naccommodate ingress and egress (for example, a covered front porch).",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "The units shall not be sold, transferred or owned separately\nfrom the Primary Dwelling Unit on the property, except when owned by certain\nnonprofit corporations pursuant to California Government Code Section 66341.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "A prohibition on the sale of the junior accessory\ndwelling unit separate from the sale of the single-family residence.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "For\nAccessory Dwelling Units only: the owner of the property shall not be required to\nreside on the property in either the Primary Dwelling Unit or Accessory Dwelling\nUnit.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "that the qualified buyer occupy the accessory dwelling unit or\nprimary dwelling as the buyer’s principal residence.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "The local agency shall not deny an application for a permit to\ncreate an accessory dwelling unit due to the correction of nonconforming zoning\nconditions, building code violations, or unpermitted structures that do not\npresent a threat to public health and safety and are not affected by the\nconstruc",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Pursuant to\n66310 et seq., Applications for Accessory Dwelling Units and Junior Accessory\nDwelling Units shall be subject to all applicable state laws, including the\nCalifornia Building Code, and the regulations below.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Junior Accessory Dwelling Unit Relative to Fire or Live Protection Ordinance",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "If any part of this\nchapter is found to be invalid or inconsistent with Government Code Sections\n66310, et seq., such provision shall be null and void and the remaining sections\nwill still be applied to the maximum extent feasible.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "If a local agency has an existing accessory dwelling unit ordinance that fails to\nmeet the requirements of this article, that ordinance shall be null and void and\nthat agency shall thereafter apply the standards established in this article for the\napproval of accessory dwelling units, unless and unt",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:alameda-cou-adu-findings-043025",
+      "quote": "Where the request for reasonable accommodation involves conversion of a\ngarage to living space, variance from the requirements of this chapter for an\nAccessory Dwelling Unit, or use of a recreational vehicle in a required setback,\nthe request shall include a specific time limit and shall be made con",
+      "in_current_code": false
+    }
+  ]
+}

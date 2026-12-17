@@ -1,8 +1,20 @@
-# Candidate sweep texts, 16 Dec 2026 (second round)
-https://planning.lacounty.gov/wp-content/uploads/2025/08/ADU-OrdinanceAmendment-Certified-Ordinance.pdf
-https://cityoflosalamitos.org/Archive.aspx?ADID=586
-https://www.menlopark.gov/Government/Departments/Community-Development/Planning/Accessory-dwelling-units
-https://ggcity.org/city-files/ADU-Ordinance-No-2882.pdf
-https://ecode360.com/WE5032/laws/LF1948870.pdf
-
-2026-12-16: dropped west-sacramento-ord-24-1 (ecode360 LF1948870). It is Ordinance 24-1, a Title 17 zoning clean-up with no ADU text; 0 of 22 HCD quotes matched. It was in the first sweep but produced no matches.
+# Candidate blind-test texts, 17 Dec 2026: ordinances HCD reviewed in 2025-26 (or the current code chapter)
+https://ecode360.com/42534910
+https://ecode360.com/print/GA4928?guid=42534910
+https://ecode360.com/44430370
+https://ecode360.com/44259487
+https://ecode360.com/47035075
+https://www.codepublishing.com/CA/Covina/html/Covina17/Covina1769.html
+https://codelibrary.amlegal.com/codes/thousandoaks/latest/thousandoaks_ca/0-0-0-13301
+https://codelibrary.amlegal.com/codes/menifee/latest/menifee_ca/0-0-0-29876
+https://codelibrary.amlegal.com/codes/sanbernardinoca/latest/sanbernardino_ca/0-0-0-16301
+https://www.laquintaca.gov/home/showpublisheddocument/51376/638995840782730000
+https://www.simivalley.org/home/showpublisheddocument/31498/639058879053530000
+https://www.simivalley.org/home/showpublisheddocument/27627/638386763122030000
+https://cityofmartinez.org/home/showpublisheddocument/4071/638485393270830000
+https://file.lacounty.gov/SDSInter/bos/supdocs/205125.pdf
+https://www.sandiegocounty.gov/content/dam/sdc/pds/PC/251205-supporting-documents/Item%201%20ADU%20Ordinance%20Amendment.pdf
+https://gocodebook.com/library/us/ca/martinez-zoning/title-22/chapter-22.43-accessory-dwelling-units-and-junior-accessory-dwelling-units
+https://oceanside3.prod-as.govaccess.org/home/showpublisheddocument/4060/638538912694100000
+https://www.sanbruno.ca.gov/DocumentCenter/View/3416
+https://larkspur.municipal.codes/Code/18.23

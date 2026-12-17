@@ -247,8 +247,8 @@ def build() -> Path:
                              ["Estimated cost, all calls", f"${fc['cost']:.2f} for {fc['n']}", f"${rc['cost']:.2f} for {rc['n']}"],
                              ["Median time per call", f"{fc['secs'] / 60:.0f} min", f"{rc['secs'] / 60:.0f} min"]] if fc and rc else [])), "",
                "The whole-library prompt is two to three times larger but costs less in total, because after the first",
-               "call it is read from the cache at a tenth of the input price. Each retrieval prompt is different,",
-               "so none of it is cached.", ""]
+               "call it is read from the cache at a tenth of the input price. Retrieval prompts share only the law and",
+               "handbook at the front, so little of each is cached.", ""]
 
     if sweep and retr:
         lib = _lib()

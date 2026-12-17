@@ -1,6 +1,6 @@
 # Spall
 
-**Spall reads California's whole ADU rulebook in one request: the state law, HCD's handbook,
+**Spall reads California's ADU rulebook in one request: the state law, HCD's handbook,
 every HCD review letter we could find, and the ADU ordinances of 16 cities and
 counties. Then it shows where a city's rules repeat something HCD has already rejected
 somewhere else, with every quote checked word for word against its source.**
@@ -209,16 +209,17 @@ city has a related rule, but something in its text makes HCD's reasoning a poor 
 
 What this shows:
 
-* **About as precise.** Roughly two in three sampled matches hold up in either mode, and about
-  one in ten is wrong. The difference between the modes is within what a 40-match sample can show.
+* **Close on precision, retrieval slightly ahead.** 26 of 40 sampled whole-library matches hold up
+  against 30 of 40 for retrieval, with 3 and 4 wrong. A 40-match sample can't separate the two.
 * **Different reach.** The two modes agree on only 22 of their matches. 43 of the whole
   library's 81 city-letter matches cite a letter that retrieval's search did not put in front
   of that city, and the sampled ones of those hold up about as often (11 of 18) as the rest
   (15 of 22). Retrieval can still reach the same finding through a different letter, and on
   the 750 cutoff it often did; but it can never cite a letter its search didn't pick.
 * **Cheaper per run.** The whole-library prompt is larger but costs less in total, because after
-  the first call it is read from the cache at a tenth of the input price. Each retrieval prompt is
-  different, so none of it is cached.
+  the first call it is read from the cache at a tenth of the input price. Retrieval prompts share
+  only the law and handbook at the front, so 4% to 12% of their tokens came from the cache, against
+  94% for the whole library.
 * **Each run is a sample.** Nine city texts contain HCD's rejected "less than 750 square feet" fee
   cutoff. Three whole-library runs flagged 7, 4 and 5 of them (all 9 together); two retrieval runs
   flagged 7 and 6 (all 9 together). A second run of either sweep finds only a third to a half of

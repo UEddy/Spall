@@ -257,8 +257,8 @@ section-level BM25 search ranks closest to it. Matches are counted once per city
 | Median time per call | 7 min | 6 min |
 
 The whole-library prompt is two to three times larger but costs less in total, because after the first
-call it is read from the cache at a tenth of the input price. Each retrieval prompt is different,
-so none of it is cached.
+call it is read from the cache at a tenth of the input price. Retrieval prompts share only the law and
+handbook at the front, so little of each is cached.
 
 ### One known rule, checked in every city text
 

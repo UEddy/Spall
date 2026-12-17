@@ -125,7 +125,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 <main>
 <div class="hero">
   <h1>Find city rules the state has already rejected somewhere else.</h1>
-  <p class="lede">Spall reads California's whole ADU rulebook in one request: the state law, HCD's handbook, 99 HCD review letters and the ADU rules of 16 cities and counties. Then it shows where a city repeats a rule HCD has already told another city to remove, with every quote checked word for word.</p>
+  <p class="lede">Spall reads California's ADU rulebook in one request: the state law, HCD's handbook, 99 HCD review letters and the ADU rules of 16 cities and counties. Then it shows where a city repeats a rule HCD has already told another city to remove, with every quote checked word for word.</p>
   <div class="actions"><a class="go" href="results">See every match</a><a class="quiet" href="https://github.com/UEddy/Spall">Read the code</a></div>
 </div>
 
@@ -185,7 +185,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
       <tr><td>Prompt per call</td><td>558k tokens</td><td>up to 222k tokens</td></tr>
       <tr><td>Estimated cost of the 16 calls</td><td>$0.32</td><td>$0.48</td></tr>
     </table>
-    <p>The two are about as precise. They differ in reach: about half of the whole library's matches rest on a letter retrieval's search didn't pick for that city, and those hold up about as often as the rest. Reading everything was also cheaper, because the big prompt is cached and the retrieval prompts are all different.</p>
+    <p>Retrieval was slightly more precise, within what 40 samples can tell. They differ in reach: about half of the whole library's matches rest on a letter retrieval's search didn't pick for that city, and those hold up about as often as the rest. Reading everything was also cheaper per run, because the big prompt is cached and the retrieval prompts mostly aren't.</p>
   </div>
   <div class="aside">
     <p>The checks were done by Claude reviewers against the full city text, the letter and the statute, not by a lawyer. Weak matches, the rest of each sample, are a related rule that something else in the city's text softens. Every verdict and its reason is on the results page.</p>

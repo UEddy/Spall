@@ -1,0 +1,112 @@
+{
+  "rule": "front-setback-or-coverage-blocks-800",
+  "setup": "closest20",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:ross-adu-findings-053124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:rancho-cordova-adu-findings-102324",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:los-angeles-adu-findings-111924",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:colusa-adu-findings-072426"
+  ],
+  "found": {
+    "HCD:santa-clarita-adu-03242023": {
+      "quote": "The City may impose development standards such as the rear yard coverage; however, Government Code section 65852.2, subdivision (c)(2)(C), states that the City must still accommodate for an ADU of up to at least 800 square feet with four-foot rear and side yard setbacks.",
+      "quote_ok": false
+    },
+    "HCD:glendale-adu-findings-120723": {
+      "quote": "Regardless of front setback requirements, the City must allow for an 800 square foot attached or detached ADU with four-foot side and rear yard setbacks.",
+      "quote_ok": false
+    },
+    "HCD:santa-cruz-adu-findings-020624": {
+      "quote": "The City appears to be limiting the size of ADUs based on lot coverage requirements and floor area ratio. However, local agencies may not establish any maximum size for an ADU based upon limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size",
+      "quote_ok": true
+    },
+    "HCD:santa-monica-adu-findings-022624": {
+      "quote": "Therefore, requiring ADU placement at the rear of a parcel is inconsistent with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:ross-adu-findings-053124": {
+      "quote": "Restricting an attached ADU to 50 percent of the total area of the primary and neglecting to include the restrictions on zoning clearances, additional review, and front setback requirements to allow for an 800 square foot minimum attached or detached ADU, violates Government Code section 66321, subdivisions (b)(2) and (b)(3).",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "Therefore, notwithstanding the required development standards above, the City must allow for an attached or detached 800 square foot ADU with four side and rear setbacks.",
+      "quote_ok": true
+    },
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "list the specific development standards that will be waived if necessary to accommodate an ADU of at least 800 square feet which is set back at least four feet from side and rear property lines",
+      "quote_ok": false
+    },
+    "HCD:san-diego-county-adu-findings-092424": {
+      "quote": "Therefore, conditioning the approval of such a unit in the front setback upon the submission of “substantial evidence” is inconsistent with section 66321, subdivision (b)(3).",
+      "quote_ok": true
+    },
+    "HCD:rancho-cordova-adu-findings-102324": {
+      "quote": "Additionally, local design standards such as front setbacks may not preclude any unit created subject to Government Code section 66323. The City must note the exceptions.",
+      "quote_ok": true
+    },
+    "HCD:half-moon-bay-adu-findings-11062024": {
+      "quote": "Front setbacks may not be applied in situations where it would prevent an ADU of 800 square feet or less to be created on the lot. Therefore, the City must amend this section to include an exception for front setbacks on ADUs 800 square feet or less.",
+      "quote_ok": true
+    },
+    "HCD:los-angeles-adu-findings-111924": {
+      "quote": "Therefore, the City should amend the Ordinance to ensure a separate zoning review, or front setbacks do not prevent the permitting of an 800 square foot ADU meeting all other applicable standards.",
+      "quote_ok": true
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "The City must amend the Ordinance to clarify that this provision shall only apply to ADUs developed pursuant to Government Code section 66314 and shall not be enforced if it precludes the development of an ADU of at least 800 square feet with side and rear yard setbacks of four feet.",
+      "quote_ok": true
+    },
+    "HCD:garden-grove-adu-findings-03302026": {
+      "quote": "Therefore, when in compliance with local development standards, an ADU developed pursuant to Government Code section 66314 may be built in the front setback.",
+      "quote_ok": true
+    },
+    "HCD:calabasas-adu-findings-05042026": {
+      "quote": "Therefore, the City must remove the unlawful reference to zoning for front yard setbacks and amend the Ordinance to reflect State ADU Law regarding the same.",
+      "quote_ok": true
+    },
+    "HCD:san-carlos-adu-findings-050626": {
+      "quote": "Therefore, the City must remove the front setback requirements for ADUs up to 800 square feet, whether classified as a Statewide Exemption ADU or not.",
+      "quote_ok": true
+    },
+    "HCD:san-pablo-adu-findings-052026": {
+      "quote": "Therefore, the City must amend its Ordinance to remove any set back greater than four-foot side and rear yard, and where applicable, less than four feet, consistent with all ADU and JADU combinations authorized by Government Code section 66323 and note the exceptions for Front Setbacks.",
+      "quote_ok": true
+    },
+    "HCD:napa-county-adu-findings-060126": {
+      "quote": "Therefore, the County’s omission of front setbacks and size relative to the primary, the specified height cap of 16 feet, and the omission of “interior livable space” as the metric of measurement render the Ordinance unlawful and inconsistent with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:la-quinta-adu-findings-062426": {
+      "quote": "The City must amend the Ordinance to provide for an 800 square foot exception to the 50 percent size restriction and include all statutory exemptions.",
+      "quote_ok": true
+    },
+    "HCD:colusa-adu-findings-072426": {
+      "quote": "The City must amend the Ordinance to align the front setback requirements with Government Code sections 66321 and 66323.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 153407,
+    "cached_tokens": 55680,
+    "completion_tokens": 10758,
+    "total_s": 175.74,
+    "cost_usd": 0.0157
+  }
+}

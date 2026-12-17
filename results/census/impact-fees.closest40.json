@@ -1,0 +1,84 @@
+{
+  "rule": "impact-fees",
+  "setup": "closest40",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:los-angeles-adu-findings-111924",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:coachella-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:hayward-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:merced-county-adu-ta-100825",
+    "HCD:norwalk-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:vallejo-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:half-moon-bay-adu-ta-02272026",
+    "HCD:oceanside-adu-ta-02272026",
+    "HCD:san-clemente-adu-ta-02272026",
+    "HCD:south-pasadena-adu-ta-02272026",
+    "HCD:tustin-adu-ta-02272026",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:anaheim-adu-ta-05082026",
+    "HCD:la-mesa-adu-ta-05112026",
+    "HCD:lakewood-adu-ta-05112026",
+    "HCD:monterey-adu-ta-05112026",
+    "HCD:mountain-view-adu-ta-05112026",
+    "HCD:san-diego-county-adu-findings-070726",
+    "HCD:los-altos-hills-adu-findings-071426"
+  ],
+  "found": {
+    "HCD:santa-clarita-adu-03242023": {
+      "quote": "For clarity, the Ordinance must be revised to include the exemption of ADUs less than 750 square feet from impact fees.",
+      "quote_ok": true
+    },
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "Therefore, the City must amend the ordinance to 1) clarify that ADUs of less than 750 square feet are exempt from impact fees and 2) to distinguish between impact fees and capacity charges.",
+      "quote_ok": true
+    },
+    "HCD:los-angeles-adu-findings-111924": {
+      "quote": "Therefore, the City must amend its Ordinance to clarify which ADUs can be subject to fees, and under which conditions they will be charged.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "The City must amend the Ordinance to indicate 750 square feet or less or 500 square feet of interior livable space or less for the exemption from impact fees.",
+      "quote_ok": true
+    },
+    "HCD:san-bernardino-adu-findings-042226": {
+      "quote": "The City must amend the Ordinance to exempt ADUs with 750 square feet of interior livable space, or less, from impact fees, as well as JADUs with 500 square feet of interior livable space or less.",
+      "quote_ok": true
+    },
+    "HCD:calabasas-adu-findings-05042026": {
+      "quote": "Therefore, the City must amend the Ordinance to 1) measure impact fees based on interior livable space; and 2) exempt ADUs with 750 square feet of interior livable space or less from impact fees.",
+      "quote_ok": true
+    },
+    "HCD:san-carlos-adu-findings-050626": {
+      "quote": "The City must amend the Ordinance to exempt ADUs with 750 square feet of interior livable space or less from impact fees, as well as JADUs with 500 square feet of interior livable space or less.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 196515,
+    "cached_tokens": 0,
+    "completion_tokens": 3139,
+    "total_s": 29.34,
+    "cost_usd": 0.0212
+  }
+}

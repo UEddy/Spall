@@ -1,0 +1,128 @@
+{
+  "rule": "review-process",
+  "setup": "closest40",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:anaheim-adu-sb9-findings-032425",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:west-covina-adu-nopv-01122026",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:half-moon-bay-adu-ta-02272026",
+    "HCD:oceanside-adu-ta-02272026",
+    "HCD:san-clemente-adu-ta-02272026",
+    "HCD:south-pasadena-adu-ta-02272026",
+    "HCD:tustin-adu-ta-02272026",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:gardena-adu-findings-05082026",
+    "HCD:la-mesa-adu-ta-05112026",
+    "HCD:lakewood-adu-ta-05112026",
+    "HCD:monterey-adu-ta-05112026",
+    "HCD:mountain-view-adu-ta-05112026",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:colusa-adu-findings-072426",
+    "HCD:sacramento-adu-findings-081826",
+    "HCD:anaheim-adu-ta-09012026"
+  ],
+  "found": {
+    "HCD:santa-cruz-adu-findings-020624": {
+      "quote": "The slope permit process and the alternative site configurations present a discretionary approval process and subjective standards for compliance in violation of these subdivisions.",
+      "quote_ok": true
+    },
+    "HCD:burlingame-adu-findings-041124": {
+      "quote": "However, the Ordinance does not clarify that discretionary approval processes may not be applied until the denial steps outlined in Government Code section 66317, subdivision (b) are followed.",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "However, current Government Code section 66317, subdivision (a) states a “permitting agency shall either approve or deny the application to create or serve an accessory dwelling unit or a junior accessory dwelling unit within 60 days….” Therefore, the City must amend the Ordinance to be consistent with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:half-moon-bay-adu-findings-11062024": {
+      "quote": "Pursuant to this subdivision, an ADU or JADU may be submitted concurrently with a primary dwelling unit and the review timeline shall be 60 days from the time a completed application is received. Therefore, the City must amend this section to allow for concurrent review.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-121024": {
+      "quote": "Fails to approve or deny ADU and JADU applications ministerially within required timelines of receiving a completed application.",
+      "quote_ok": true
+    },
+    "HCD:anaheim-adu-sb9-findings-032425": {
+      "quote": "Therefore, the discretion of the Planning and Building Director may not apply to the location of an ADU.",
+      "quote_ok": true
+    },
+    "HCD:ukiah-adu-findings-04242025": {
+      "quote": "The City must amend the Ordinance to provide an approval process that includes only ministerial provisions for the approval of ADUs.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-081325": {
+      "quote": "However, the Ordinance itself must designate areas where ADUs are permitted, as opposed to deferring such determinations to a case-by-case review process.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "Because the City’s Ordinance is out of compliance with State ADU Law, no discretionary review is authorized; rather, the City is required to ministerially approve applications that conform to the standards that the City lawfully imposes, consistent with State ADU Law.",
+      "quote_ok": false
+    },
+    "HCD:west-covina-adu-findings-022426": {
+      "quote": "Therefore, the City must amend the Ordinance to remove the public notice and hearing requirements, consistent with the ministerial nondiscretionary process required by State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "Therefore, the City must amend the Ordinance to clarify that an ADU application shall be approved or denied within the timeframes listed in State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:garden-grove-adu-findings-03302026": {
+      "quote": "The City must amend the Ordinance to remove the discretionary, subjective language and only include objective standards as defined by Government Code section 66313, subdivision (i) to ensure a ministerial process as required by State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:west-sacramento-adu-findings-04072026": {
+      "quote": "The City must amend the Ordinance to establish a process to approve or deny an ADU application that includes only ministerial provisions for the approval of ADUs.",
+      "quote_ok": true
+    },
+    "HCD:san-bernardino-adu-findings-042226": {
+      "quote": "Because the City’s Ordinance is out of compliance with State ADU Law, no discretionary review is authorized; rather, the City is required to ministerially approve applications that conform to the standards that the City lawfully imposes, consistent with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:el-monte-adu-findings-062426": {
+      "quote": "The City must amend the Ordinance to include the proper completeness and approval timelines as well the process for appeals.",
+      "quote_ok": true
+    },
+    "HCD:la-quinta-adu-findings-062426": {
+      "quote": "The City must amend the Ordinance to include due process timelines for applicants.",
+      "quote_ok": true
+    },
+    "HCD:colusa-adu-findings-072426": {
+      "quote": "The City must amend the application section of the Ordinance to incorporate the current requirements under Government Code section 66317.",
+      "quote_ok": true
+    },
+    "HCD:sacramento-adu-findings-081826": {
+      "quote": "The City must amend the Resolution to 1) clarify the applicability of the Historic ADU Standards for detached, attached, and conversion ADUs and 2) create a ministerial review process for all ADUs, regardless of whether they are attached to or located within a historic resource.",
+      "quote_ok": false
+    }
+  },
+  "call": {
+    "prompt_tokens": 232614,
+    "cached_tokens": 50944,
+    "completion_tokens": 23631,
+    "total_s": 438.85,
+    "cost_usd": 0.0305
+  }
+}

@@ -1,0 +1,119 @@
+  [census-minimum-lot-size-all_letters] prompt=419,285 cached=59,008 out=1,478 ttft=23.57s ttfa=42.68s total=48.35s
+  [census-minimum-unit-size-all_letters] prompt=419,287 cached=55,680 out=9,810 ttft=12.3s ttfa=207.63s total=209.65s
+  [census-maximum-unit-size-all_letters] prompt=419,305 cached=67,072 out=24,694 ttft=23.77s ttfa=450.11s total=473.74s
+  [census-height-all_letters] prompt=419,283 cached=419,072 out=24,915 ttft=2.76s ttfa=410.89s total=438.22s
+  [census-side-rear-setbacks-all_letters] prompt=419,280 cached=419,072 out=23,095 ttft=3.25s ttfa=419.93s total=430.61s
+  [census-impact-fees-all_letters] prompt=419,291 cached=419,072 out=6,056 ttft=2.8s ttfa=94.59s total=104.81s
+  [census-owner-occupancy-all_letters] prompt=419,300 cached=50,944 out=49,455 ttft=24.83s ttfa=863.57s total=904.54s
+owner-occupancy all_letters: 21 letters, 419300 tokens
+minimum-lot-size all_letters: 0 letters, 419285 tokens
+minimum-unit-size all_letters: 2 letters, 419287 tokens
+maximum-unit-size all_letters: 24 letters, 419305 tokens
+height all_letters: 20 letters, 419283 tokens
+side-rear-setbacks all_letters: 10 letters, 419280 tokens
+  [census-fire-sprinklers-all_letters] prompt=419,284 cached=419,072 out=5,805 ttft=5.13s ttfa=123.25s total=123.26s
+  [census-front-setback-or-coverage-blocks-800-all_letters] prompt=419,305 cached=419,072 out=34,685 ttft=3.01s ttfa=550.07s total=578.48s
+front-setback-or-coverage-blocks-800 all_letters: 29 letters, 419305 tokens
+  [census-parking-all_letters] prompt=419,297 cached=419,072 out=37,107 ttft=4.29s ttfa=624.2s total=658.47s
+parking all_letters: 33 letters, 419297 tokens
+impact-fees all_letters: 6 letters, 419291 tokens
+  [census-owner-occupancy-closest20] prompt=138,993 cached=50,944 out=6,280 ttft=10.54s ttfa=117.39s total=119.51s
+  [census-minimum-lot-size-closest20] prompt=170,572 cached=0 out=10,628 ttft=4.22s ttfa=138.51s total=140.25s
+  [census-multifamily-counts-all_letters] prompt=419,290 cached=419,072 out=30,114 ttft=7.15s ttfa=540.52s total=549.41s
+multifamily-counts all_letters: 9 letters, 419290 tokens
+fire-sprinklers all_letters: 0 letters, 419284 tokens
+  [census-minimum-unit-size-closest20] prompt=161,949 cached=161,920 out=6,858 ttft=5.27s ttfa=128.76s total=130.08s
+  [census-height-closest20] prompt=175,154 cached=50,944 out=8,124 ttft=7.86s ttfa=117.88s total=132.22s
+  [census-side-rear-setbacks-closest20] prompt=164,743 cached=0 out=10,908 ttft=5.29s ttfa=135.29s total=142.95s
+  [census-maximum-unit-size-closest20] prompt=160,461 cached=50,944 out=17,173 ttft=5.6s ttfa=267.32s total=279.84s
+  [census-impact-fees-closest20] prompt=114,811 cached=114,688 out=2,519 ttft=0.79s ttfa=25.95s total=27.18s
+  [census-front-setback-or-coverage-blocks-800-closest20] prompt=153,407 cached=55,680 out=10,758 ttft=3.4s ttfa=158.3s total=175.74s
+  [census-review-process-all_letters] prompt=419,295 cached=419,072 out=34,349 ttft=5.83s ttfa=608.55s total=626.71s
+review-process all_letters: 15 letters, 419295 tokens
+owner-occupancy closest20: 5 letters, 138993 tokens
+minimum-lot-size closest20: 1 letters, 170572 tokens
+minimum-unit-size closest20: 1 letters, 161949 tokens
+maximum-unit-size closest20: 13 letters, 160461 tokens
+height closest20: 15 letters, 175154 tokens
+side-rear-setbacks closest20: 5 letters, 164743 tokens
+front-setback-or-coverage-blocks-800 closest20: 16 letters, 153407 tokens
+  [census-fire-sprinklers-closest20] prompt=133,471 cached=384 out=6,471 ttft=2.59s ttfa=69.47s total=75.09s
+  [census-multifamily-counts-closest20] prompt=149,259 cached=0 out=16,794 ttft=3.13s ttfa=158.34s total=164.59s
+  [census-review-process-closest20] prompt=159,332 cached=0 out=9,771 ttft=4.48s ttfa=124.79s total=133.42s
+  [census-minimum-lot-size-closest40] prompt=231,445 cached=61,824 out=1,366 ttft=12.21s ttfa=36.86s total=38.48s
+  [census-owner-occupancy-closest40] prompt=195,297 cached=60,800 out=9,871 ttft=6.66s ttfa=163.02s total=168.75s
+  [census-minimum-unit-size-closest40] prompt=230,192 cached=0 out=8,373 ttft=5.17s ttfa=99.08s total=101.35s
+  [census-maximum-unit-size-closest40] prompt=238,554 cached=384 out=22,288 ttft=4.26s ttfa=179.67s total=186.95s
+  [census-height-closest40] prompt=254,462 cached=50,944 out=28,028 ttft=10.17s ttfa=421.06s total=442.01s
+  [census-side-rear-setbacks-closest40] prompt=259,499 cached=55,680 out=23,093 ttft=6.55s ttfa=436.07s total=447.89s
+  [census-impact-fees-closest40] prompt=196,515 cached=0 out=3,139 ttft=6.33s ttfa=26.6s total=29.34s
+  [census-parking-closest40] prompt=231,082 cached=55,680 out=6,623 ttft=11.96s ttfa=96.78s total=117.34s
+  [census-front-setback-or-coverage-blocks-800-closest40] prompt=262,273 cached=55,680 out=28,497 ttft=10.35s ttfa=435.06s total=465.01s
+  [census-fire-sprinklers-closest40] prompt=229,299 cached=0 out=4,888 ttft=4.3s ttfa=56.26s total=56.31s
+  [census-review-process-closest40] prompt=232,614 cached=50,944 out=23,631 ttft=9.41s ttfa=422.93s total=438.85s
+  [census-owner-occupancy-all_letters-r2] prompt=419,300 cached=419,200 out=28,124 ttft=4.69s ttfa=436.75s total=461.27s
+  [census-multifamily-counts-closest40] prompt=230,038 cached=55,680 out=29,554 ttft=8.47s ttfa=535.09s total=559.7s
+  [census-parking-closest20] prompt=135,930 cached=0 out=7,205 ttft=1416.23s ttfa=1501.01s total=1506.53s
+parking closest20: 10 letters, 135930 tokens
+impact-fees closest20: 2 letters, 114811 tokens
+multifamily-counts closest20: 14 letters, 149259 tokens
+fire-sprinklers closest20: 8 letters, 133471 tokens
+review-process closest20: 13 letters, 159332 tokens
+owner-occupancy closest40: 8 letters, 195297 tokens
+minimum-lot-size closest40: 1 letters, 231445 tokens
+minimum-unit-size closest40: 2 letters, 230192 tokens
+maximum-unit-size closest40: 18 letters, 238554 tokens
+height closest40: 21 letters, 254462 tokens
+side-rear-setbacks closest40: 11 letters, 259499 tokens
+front-setback-or-coverage-blocks-800 closest40: 26 letters, 262273 tokens
+parking closest40: 16 letters, 231082 tokens
+impact-fees closest40: 7 letters, 196515 tokens
+multifamily-counts closest40: 22 letters, 230038 tokens
+fire-sprinklers closest40: 0 letters, 229299 tokens
+review-process closest40: 16 letters, 232614 tokens
+owner-occupancy all_letters@2: 16 letters, 419300 tokens
+  [census-minimum-lot-size-all_letters-r2] prompt=419,285 cached=55,680 out=11,710 ttft=15.4s ttfa=219.29s total=221.78s
+minimum-lot-size all_letters@2: 2 letters, 419285 tokens
+  [census-minimum-unit-size-all_letters-r2] prompt=419,287 cached=419,072 out=12,590 ttft=7.54s ttfa=230.05s total=234.58s
+minimum-unit-size all_letters@2: 2 letters, 419287 tokens
+  [census-maximum-unit-size-all_letters-r2] prompt=419,305 cached=419,072 out=16,413 ttft=5.2s ttfa=256.4s total=273.96s
+maximum-unit-size all_letters@2: 22 letters, 419305 tokens
+  [census-impact-fees-all_letters-r2] prompt=419,291 cached=419,200 out=8,052 ttft=9.18s ttfa=137.98s total=147.91s
+  [census-height-all_letters-r2] prompt=419,283 cached=419,072 out=23,702 ttft=4.91s ttfa=390.22s total=411.12s
+height all_letters@2: 21 letters, 419283 tokens
+  [census-side-rear-setbacks-all_letters-r2] prompt=419,280 cached=419,072 out=18,689 ttft=6.64s ttfa=336.84s total=349.23s
+side-rear-setbacks all_letters@2: 8 letters, 419280 tokens
+front-setback-or-coverage-blocks-800 all_letters@2: already done
+  [census-fire-sprinklers-all_letters-r2] prompt=419,284 cached=419,200 out=8,850 ttft=6.23s ttfa=176.76s total=178.11s
+  [census-multifamily-counts-all_letters-r2] prompt=419,290 cached=419,200 out=22,894 ttft=5.68s ttfa=349.87s total=366.09s
+  [census-review-process-all_letters-r2] prompt=419,295 cached=419,072 out=17,780 ttft=4.11s ttfa=308.46s total=316.26s
+  [census-parking-all_letters-r2] prompt=419,297 cached=419,200 out=39,152 ttft=8.4s ttfa=653.98s total=673.8s
+parking all_letters@2: 36 letters, 419297 tokens
+impact-fees all_letters@2: 8 letters, 419291 tokens
+multifamily-counts all_letters@2: 25 letters, 419290 tokens
+fire-sprinklers all_letters@2: 0 letters, 419284 tokens
+review-process all_letters@2: 11 letters, 419295 tokens
+owner-occupancy closest20@2: already done
+minimum-lot-size closest20@2: already done
+minimum-unit-size closest20@2: already done
+maximum-unit-size closest20@2: already done
+height closest20@2: already done
+side-rear-setbacks closest20@2: already done
+front-setback-or-coverage-blocks-800 closest20@2: already done
+parking closest20@2: already done
+impact-fees closest20@2: already done
+multifamily-counts closest20@2: already done
+fire-sprinklers closest20@2: already done
+review-process closest20@2: already done
+owner-occupancy closest40@2: already done
+minimum-lot-size closest40@2: already done
+minimum-unit-size closest40@2: already done
+maximum-unit-size closest40@2: already done
+height closest40@2: already done
+side-rear-setbacks closest40@2: already done
+front-setback-or-coverage-blocks-800 closest40@2: already done
+parking closest40@2: already done
+impact-fees closest40@2: already done
+multifamily-counts closest40@2: already done
+fire-sprinklers closest40@2: already done
+review-process closest40@2: already done

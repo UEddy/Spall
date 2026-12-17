@@ -1,0 +1,68 @@
+{
+  "rule": "minimum-unit-size",
+  "setup": "closest40",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:piedmont-adu-041023",
+    "HCD:oakland-adu-07052023",
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:napa-county-adu-findings-02182025",
+    "HCD:cupertino-adu-findings-04242025",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:coachella-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:merced-county-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:vallejo-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "found": {
+    "HCD:glendale-adu-findings-120723": {
+      "quote": "Therefore, application of size minimums to ADUs is inconsistent with State ADU Law. The City must amend the Ordinance or clarify that the minimum size allowance allowed for “dwelling units” in 30.11.050 do not apply to ADU and JADUs.",
+      "quote_ok": true
+    },
+    "HCD:santa-monica-adu-findings-022624": {
+      "quote": "However, Government Code section 65852.2, subdivision (j)(1), allows an efficiency unit, and (j)(3) refers to the definition of efficiency unit in Section 17958.1 of the Health and Safety Code. This definition provides for a minimum of 150 square feet. Therefore, the City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": false
+    },
+    "HCD:garden-grove-adu-findings-03302026": {
+      "quote": "Government Code section 66323 does not include minimum ADU sizes based on the number of bedrooms. This section of the Ordinance is applying unlawful, additional standards upon ADUs developed pursuant to Government Code section 66323, subdivision (a).",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 230192,
+    "cached_tokens": 0,
+    "completion_tokens": 8373,
+    "total_s": 101.35,
+    "cost_usd": 0.0272
+  }
+}

@@ -1,0 +1,7 @@
+  [census-check-review-process-HCD:santa-clarita-adu-03242023] prompt=5,407 cached=5,248 out=601 ttft=0.2s ttfa=5.05s total=5.56s
+  [census-check-maximum-unit-size-HCD:san-diego-county-adu-findings-092424] prompt=4,501 cached=0 out=586 ttft=0.59s ttfa=9.19s total=9.26s
+check maximum-unit-size HCD:san-diego-county-adu-findings-092424 no 
+  [census-check-owner-occupancy-HCD:alameda-cou-adu-findings-043025] prompt=9,568 cached=384 out=948 ttft=0.33s ttfa=12.09s total=12.61s
+check owner-occupancy HCD:alameda-cou-adu-findings-043025 no 
+check review-process HCD:santa-clarita-adu-03242023 yes quote ok
+41 pairs checked

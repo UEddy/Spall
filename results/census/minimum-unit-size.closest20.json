@@ -1,0 +1,48 @@
+{
+  "rule": "minimum-unit-size",
+  "setup": "closest20",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:needles-adu-findings-072224",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:napa-county-adu-findings-02182025",
+    "HCD:cupertino-adu-findings-04242025",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "found": {
+    "HCD:glendale-adu-findings-120723": {
+      "quote": "However, ‘any dwelling unit’ would necessarily include ADUs, and the size minimums listed herein would apply to such units. Therefore, application of size minimums to ADUs is inconsistent with State ADU Law.",
+      "quote_ok": false
+    },
+    "HCD:santa-monica-adu-findings-022624": {
+      "quote": "This definition provides for a minimum of 150 square feet. Therefore, the City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": false
+    },
+    "HCD:garden-grove-adu-findings-03302026": {
+      "quote": "Government Code section 66323 does not include minimum ADU sizes based on the number of bedrooms. This section of the Ordinance is applying unlawful, additional standards upon ADUs developed pursuant to Government Code section 66323, subdivision (a).",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 161949,
+    "cached_tokens": 161920,
+    "completion_tokens": 6858,
+    "total_s": 130.08,
+    "cost_usd": 0.0051
+  }
+}

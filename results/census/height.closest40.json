@@ -1,0 +1,140 @@
+{
+  "rule": "height",
+  "setup": "closest40",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:oakland-adu-07052023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:ross-adu-findings-053124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:san-marino-adu-findings-8262024",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:rancho-cordova-adu-findings-102324",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:los-angeles-adu-findings-111924",
+    "HCD:anaheim-adu-sb9-findings-032425",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:glendale-adu-follow-up-nov-081525",
+    "HCD:los-angeles-county-adu-findings-120125",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:santa-clarita-adu-sb9-findings-121025",
+    "HCD:sacramento-adu-findings-012026",
+    "HCD:palmdale-adu-findings-021126",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:thousand-oaks-adu-findings-060126",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:san-diego-county-adu-findings-070726",
+    "HCD:los-altos-hills-adu-findings-071426",
+    "HCD:sacramento-adu-findings-081826",
+    "HCD:san-bruno-adu-findings-082826",
+    "HCD:lawndale-adu-findings-091526"
+  ],
+  "found": {
+    "HCD:santa-clarita-adu-03242023": {
+      "quote": "The Ordinance requires an “Adjustment Permit” for any ADU in excess of 16 feet in height. ... lot-wide height minimum allowances are 18 feet and attached ADUs in most cases may be up to 25 feet. The City must amend the Ordinance accordingly.",
+      "quote_ok": true
+    },
+    "HCD:oakland-adu-07052023": {
+      "quote": "The Ordinance refers throughout to a height maximum of sixteen feet for ADUs. However, Government Code section 65852.2, subdivision (c)(2)(D), sets ADU height maximums at 16, 18, and 25 feet, depending on the applicable provisions. The City must review current state statute and amend the Ordinance accordingly.",
+      "quote_ok": true
+    },
+    "HCD:santa-monica-adu-findings-022624": {
+      "quote": "The Ordinance states “...a height of no more than 16 feet.” However, Government Code section 65852.2, subdivision (c)(2)(D), specifies a height of 16, 18, 20 or 25 subject to the provisions therein. The City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:burlingame-adu-findings-041124": {
+      "quote": "The Ordinance also requires that detached ADUs have a maximum height of 16 feet. ... For example, detached ADUs on a lot with an existing or proposed multifamily, multistory dwelling must be allowed 18 feet in height. Therefore, the City must amend the Ordinance to note these and other less restrictive height requirements in accordance with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:ross-adu-findings-053124": {
+      "quote": "The Ordinance states, “An attached ADU or detached ADU shall not exceed 16 feet in height.” ... These provisions are not detailed or allowed in the Ordinance and limiting the height to 16 feet for all ADUs would not follow State ADU Law. Therefore, the Town must amend this section to allow for these provisions.",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "The Ordinance states, “A detached Accessory Dwelling Unit shall not exceed 16 feet in height.” However, Government Code section 66321, subdivision (b)(4)(B), permits a height of 18 feet ... Therefore, the City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:san-marino-adu-findings-8262024": {
+      "quote": "The Ordinance restricts attached and detached ADUs from exceeding “one story or sixteen feet in height”. ... local agencies may not impose any height limitation that does not allow for the minimum standards enumerated by Government Code section 66321, subdivision (b)(4). Therefore, the City must amend its ordinance to reflect the respective statutory height limitations",
+      "quote_ok": true
+    },
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "A detached ADU shall be limited to a maximum height of 16 feet. ... Two of the three detached ADU height examples allow heights greater than 16 feet ... Therefore, the City must amend the Ordinance to acknowledge all the detached ADU height limits in Government Code section 66321, subdivision (b)(4)",
+      "quote_ok": true
+    },
+    "HCD:rancho-cordova-adu-findings-102324": {
+      "quote": "The Ordinance states, “The maximum height of an [ADU] shall be 16 feet for new structures….” However, as noted above, Government Code section 66321, subdivision (b)(4) sets height maximums at 16, 18, 20 or 25 feet, depending on the respective statutory circumstances. The City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:half-moon-bay-adu-findings-11062024": {
+      "quote": "Restricting ADUs created under Government Code section 66323, to 16 feet violates State ADU Law. Therefore, the City must amend this section to allow for all instances set forth in Government Code 66321, subdivision (b)(4).",
+      "quote_ok": true
+    },
+    "HCD:los-angeles-adu-findings-111924": {
+      "quote": "However, Government Code section 66321, subdivision (4)(b) allows for a height of 18 feet ... Therefore, the City must amend the Ordinance to make note of the correct height requirements for detached ADUs.",
+      "quote_ok": true
+    },
+    "HCD:ukiah-adu-findings-04242025": {
+      "quote": "However, Government Code, section 66321, subdivision (b)(4) states that height limitations must be prescribed no lower than 16, 18, 20 or 25 feet under certain specified conditions. The City must amend the Ordinance to reflect the various height limits provided in State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-081325": {
+      "quote": "The Ordinance states: “All detached ADUs, and all ADUs attached to accessory structures shall be subject to a height limitation of sixteen (16) feet and shall be limited to one story.” ... The City must amend the Ordinance to align with the height allowances in State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:los-angeles-county-adu-findings-120125": {
+      "quote": "the Ordinance omits reference to the conditions required by subdivision (b)(4)(D), which requires a maximum height allowance of “25 feet or the height limitation in the local zoning ordinance that applies to the primary dwelling, whichever is lower, for an accessory dwelling unit that is attached to a primary dwelling. ... The County must amend the Ordinance to include this allowance.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "One new accessory dwelling unit not larger than 800 square feet or more than 16 feet high ... The City must amend the Ordinance to: 1) allow the greater ADU height allowance described in State ADU Law for units within ½ mile of a major transit stop or high-quality transit corridor",
+      "quote_ok": true
+    },
+    "HCD:santa-clarita-adu-sb9-findings-121025": {
+      "quote": "The Ordinance exempts local development standards from precluding a unit “up to eight hundred (800) square feet that is up to sixteen (16) feet in height.” ... The City must amend the Ordinance to provide for the height allowances provided in Government Code section 66321, subdivision (b)(4).",
+      "quote_ok": true
+    },
+    "HCD:west-covina-adu-findings-022426": {
+      "quote": "may be constructed up to 18 feet in height. In no case shall the City require ADUs to match the roof pitch of the main house” ... Therefore, the City must amend the Ordinance to remove the 18-foot height limitation for detached ADUs near qualifying transit and specify an additional 2-foot roof pitch",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "The Ordinance applies height limits from the underlying zone to ADUs taller than 16 feet, which has the potential to be more restrictive than the height allowances in State ADU Law. The City must amend the Ordinance to state that an ADU is entitled to the greatest applicable height described in subdivision (b)(4) of Government Code section 66321.",
+      "quote_ok": true
+    },
+    "HCD:sacramento-adu-findings-081826": {
+      "quote": "Section 2.1 has the potential to violate the height allowances in some situations. ... The City must amend the Resolution to ministerially waive the regulation in cases where it would result in an ADU receiving less than the applicable statutory height allowance.",
+      "quote_ok": true
+    },
+    "HCD:san-bruno-adu-findings-082826": {
+      "quote": "Government Code section 66321, subdivision (b) allows a detached ADU on a lot with an existing or proposed multifamily dwelling to have a height greater than 16 feet ... Therefore, the City must amend the Ordinance ... and update the height limitation applied to detached ADUs on multifamily lots to be compliant with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:lawndale-adu-findings-091526": {
+      "quote": "The Ordinance states, “The maximum height of an accessory dwelling unit shall be eighteen feet in height or twenty-five feet if the ADU meets the requirements set forth under Section 17.48.056(D)(2)(c).” ... Therefore, the City must amend the Ordinance to describe for the public when an ADU may have a maximum height of 20 feet, as allowed by State ADU Law.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 254462,
+    "cached_tokens": 50944,
+    "completion_tokens": 28028,
+    "total_s": 442.01,
+    "cost_usd": 0.0349
+  }
+}

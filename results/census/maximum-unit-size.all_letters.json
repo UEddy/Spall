@@ -1,0 +1,215 @@
+{
+  "rule": "maximum-unit-size",
+  "setup": "all_letters",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:piedmont-adu-041023",
+    "HCD:oakland-adu-07052023",
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:port-hueneme-adu-ta-012424",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:ross-adu-findings-053124",
+    "HCD:glendale-adu-nov-061924",
+    "HCD:port-hueneme-adu-nov-070924",
+    "HCD:needles-adu-findings-072224",
+    "HCD:san-marino-adu-findings-8262024",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:rancho-cordova-adu-findings-102324",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:los-angeles-adu-findings-111924",
+    "HCD:fountain-valley-adu-findings-120624",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:contra-costa-county-adu-findings-122424",
+    "HCD:napa-county-adu-findings-02182025",
+    "HCD:anaheim-adu-sb9-findings-032425",
+    "HCD:irvine-adu-ta-032725",
+    "HCD:cupertino-adu-findings-04242025",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:menifee-adu-findings-063025",
+    "HCD:upland-adu-findings-070825",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:glendale-adu-follow-up-nov-081525",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:coachella-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:hayward-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:merced-county-adu-ta-100825",
+    "HCD:norwalk-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:vallejo-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:los-angeles-county-adu-findings-120125",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:oakland-adu-findings-121025",
+    "HCD:santa-clarita-adu-sb9-findings-121025",
+    "HCD:hermosa-beach-adu-findings-122925",
+    "HCD:roseville-adu-findings-010626",
+    "HCD:west-covina-adu-nopv-01122026",
+    "HCD:sacramento-adu-findings-012026",
+    "HCD:palmdale-adu-findings-021126",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:half-moon-bay-adu-ta-02272026",
+    "HCD:oceanside-adu-ta-02272026",
+    "HCD:san-clemente-adu-ta-02272026",
+    "HCD:south-pasadena-adu-ta-02272026",
+    "HCD:tustin-adu-ta-02272026",
+    "HCD:los-angeles-adu-ta-3242026",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:anaheim-adu-ta-05082026",
+    "HCD:gardena-adu-findings-05082026",
+    "HCD:hermosa-beach-sub-compliant-050826",
+    "HCD:la-mesa-adu-ta-05112026",
+    "HCD:lakewood-adu-ta-05112026",
+    "HCD:monterey-adu-ta-05112026",
+    "HCD:mountain-view-adu-ta-05112026",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:thousand-oaks-adu-findings-060126",
+    "HCD:covina-adu-findings-060226",
+    "HCD:fremont-adu-ta-06122026",
+    "HCD:berkeley-adu-findings-061626",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:larkspur-adu-findings-070726",
+    "HCD:san-diego-county-adu-findings-070726",
+    "HCD:los-altos-hills-adu-findings-071426",
+    "HCD:martinez-adu-findings-071426",
+    "HCD:colusa-adu-findings-072426",
+    "HCD:san-juan-capistrano-adu-findings-081126",
+    "HCD:sacramento-adu-findings-081826",
+    "HCD:san-bruno-adu-findings-082826",
+    "HCD:anaheim-adu-ta-09012026",
+    "HCD:lawndale-adu-findings-091526"
+  ],
+  "found": {
+    "HCD:oakland-adu-07052023": {
+      "quote": "Therefore, the City must amend the tables to note that no size maximums apply to any converted unit or any detached unit with a multifamily primary dwelling.",
+      "quote_ok": true
+    },
+    "HCD:modesto-adu-11272023": {
+      "quote": "Therefore, the City should amend its ordinance to clarify the correct size maximums for attached ADUs.",
+      "quote_ok": true
+    },
+    "HCD:glendale-adu-findings-120723": {
+      "quote": "Therefore, the City must allow for at least an 800 square foot ADU, even if the resulting floor area ratio would be greater than 50%.",
+      "quote_ok": true
+    },
+    "HCD:santa-cruz-adu-findings-020624": {
+      "quote": "However, local agencies may not establish any maximum size for an ADU based upon limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size for either attached or detached dwellings that does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks",
+      "quote_ok": true
+    },
+    "HCD:burlingame-adu-findings-041124": {
+      "quote": "Therefore, the City should amend the Ordinance to note correct size requirements for converted ADUs.",
+      "quote_ok": true
+    },
+    "HCD:ross-adu-findings-053124": {
+      "quote": "The Town must amend the Ordinance to allow for these maximum floor areas specified in State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "Therefore, the City must amend the Ordinance to note the allowance.",
+      "quote_ok": true
+    },
+    "HCD:san-diego-county-adu-findings-092424": {
+      "quote": "However, Government Code section 66323, subdivision (a) requires ministerial approval of a unit that conforms to that subdivision without reference to local design standards. Therefore, the County must amend this section to clarify and correct.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-121024": {
+      "quote": "However, no floor area limit is contained within or may be applied to an ADU approved pursuant to Government Code section 66323, subdivision (a)(4).",
+      "quote_ok": false
+    },
+    "HCD:cupertino-adu-findings-04242025": {
+      "quote": "Therefore, the maximum sizes stated in this section may not apply to any unit created subject to Government Code section 66323, subdivision (a)(4).",
+      "quote_ok": true
+    },
+    "HCD:ukiah-adu-findings-04242025": {
+      "quote": "Detached ADUs on multifamily lots do not have a floor area restriction under Government Code, section 66323, subdivision (a)(4). The City must remove this restriction from the Ordinance.",
+      "quote_ok": true
+    },
+    "HCD:alameda-cou-adu-findings-043025": {
+      "quote": "The County must amend the Ordinance to allow floor areas of 850 square feet or 1,000 square feet if the ADU contains more than one bedroom.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-081325": {
+      "quote": "However, no floor area limits apply to multifamily conversion ADUs under Government Code section 66323, subdivision (a)(3)",
+      "quote_ok": true
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "In State ADU Law, detached ADUs on multifamily lots that comply with Government Code section 66323, subdivision (a)(4) do not have maximum sizes.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "The City must amend the Ordinance to note that maximum floor areas do not apply to the three types of 66323 units noted above.",
+      "quote_ok": true
+    },
+    "HCD:roseville-adu-findings-010626": {
+      "quote": "However, units created pursuant to Government Code section 66323 subdivision (a)(1), (a)(3) and (a)(4) preclude such square footage caps. The City must amend the Ordinance to include the exceptions.",
+      "quote_ok": true
+    },
+    "HCD:palmdale-adu-findings-021126": {
+      "quote": "The City must amend the Municipal Code to remove the restriction to 800 square feet for a detached unit with a multifamily primary dwelling.",
+      "quote_ok": true
+    },
+    "HCD:west-covina-adu-findings-022426": {
+      "quote": "These ADUs do not have a minimum or maximum square footage, but they must have side and rear side setbacks of no more than four feet and comply with the height requirements of Government Code section 66321, subdivision (b)(4).",
+      "quote_ok": true
+    },
+    "HCD:san-carlos-adu-findings-050626": {
+      "quote": "Therefore, ADUs created through the conversion of structures are not subject to maximum floor area size limitations of any kind and the City must amend the Ordinance to note the exception.",
+      "quote_ok": true
+    },
+    "HCD:san-pablo-adu-findings-052026": {
+      "quote": "The City must provide for these maximum sizes.",
+      "quote_ok": true
+    },
+    "HCD:napa-county-adu-findings-060126": {
+      "quote": "The County must amend the Ordinance to remove the unlawful standards and to reflect State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "The City must amend the Ordinance to remove the arbitrary 50 percent rule, or qualify that the percentage does not limit an ADU’s floor area to less than 850 square feet or less than 1,000 square feet of interior livable space, depending on the number of bedrooms in the ADU.",
+      "quote_ok": true
+    },
+    "HCD:la-quinta-adu-findings-062426": {
+      "quote": "The City must amend the Ordinance to provide for an 800 square foot exception to the 50 percent size restriction and include all statutory exemptions.",
+      "quote_ok": true
+    },
+    "HCD:martinez-adu-findings-071426": {
+      "quote": "The City must update the Ordinance to specify that this provision does not apply to 66323 units.",
+      "quote_ok": true
+    },
+    "HCD:colusa-adu-findings-072426": {
+      "quote": "Because the Ordinance imposes floor area limits on conversion ADUs created within existing or proposed single-family dwelling space or an existing accessory structure, the City must amend the Ordinance to remove these caps for units approved under Government Code section 66323, subdivision (a)(1).",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 419305,
+    "cached_tokens": 67072,
+    "completion_tokens": 24694,
+    "total_s": 473.74,
+    "cost_usd": 0.0482
+  }
+}

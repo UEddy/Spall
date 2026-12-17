@@ -1,0 +1,32 @@
+{
+ "all_letters": {
+  "truth": 608,
+  "found": 353,
+  "correct": 340,
+  "truth_loaded": 608,
+  "runs": 24,
+  "recall": 0.559,
+  "precision": 0.963,
+  "ceiling": 1.0
+ },
+ "closest20": {
+  "truth": 608,
+  "found": 209,
+  "correct": 202,
+  "truth_loaded": 260,
+  "runs": 24,
+  "recall": 0.332,
+  "precision": 0.967,
+  "ceiling": 0.428
+ },
+ "closest40": {
+  "truth": 608,
+  "found": 312,
+  "correct": 306,
+  "truth_loaded": 428,
+  "runs": 24,
+  "recall": 0.503,
+  "precision": 0.981,
+  "ceiling": 0.704
+ }
+}

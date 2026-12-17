@@ -1,0 +1,7 @@
+  [census-map-HCD:santa-clarita-adu-03242023] prompt=5,810 cached=5,248 out=8,780 ttft=0.26s ttfa=64.44s total=67.44s
+map HCD:santa-clarita-adu-03242023: ['front-setback-or-coverage-blocks-800', 'height', 'impact-fees', 'multifamily-counts', 'owner-occupancy', 'parking', 'side-rear-setbacks']
+  [census-map-HCD:ross-adu-findings-053124] prompt=7,165 cached=6,528 out=5,723 ttft=2.31s ttfa=73.53s total=75.61s
+  [census-map-HCD:santa-cruz-adu-findings-020624] prompt=5,659 cached=5,120 out=9,104 ttft=0.31s ttfa=107.8s total=111.88s
+map HCD:santa-cruz-adu-findings-020624: ['front-setback-or-coverage-blocks-800', 'multifamily-counts', 'owner-occupancy', 'review-process']
+map HCD:ross-adu-findings-053124: ['front-setback-or-coverage-blocks-800', 'height', 'maximum-unit-size', 'owner-occupancy', 'parking', 'review-process']
+99 letters mapped of 99

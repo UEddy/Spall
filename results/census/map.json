@@ -2016,6 +2016,109 @@
       ],
       "prompt_tokens": 4016,
       "total_s": 177.4
+    },
+    "HCD:santa-clarita-adu-03242023": {
+      "items": [
+        {
+          "rule": "owner-occupancy",
+          "quote": "in the single-family residence in which the JADU will be permitted shall not be required if the owner is another government agency, land trust, or housing organization. The ordinance must be revised to align with Government Code section 65852.22, subdivision (a)(2).",
+          "quote_ok": true
+        },
+        {
+          "rule": "height",
+          "quote": "As such, lot-wide height minimum allowances are 18 feet and attached ADUs in most cases may be up to 25 feet. The City must amend the Ordinance accordingly.",
+          "quote_ok": true
+        },
+        {
+          "rule": "side-rear-setbacks",
+          "quote": "Therefore, the City must remove this section or clarify that the provision applies to front setbacks only.",
+          "quote_ok": true
+        },
+        {
+          "rule": "front-setback-or-coverage-blocks-800",
+          "quote": "However, per Government Code section 65852.2, subdivision (c)(2)(C), the City must allow for an ADU of up to at least 800 square feet, and with four-foot rear and side yard setbacks to be built in the minimum required distance area if this is the only allowable space.",
+          "quote_ok": true
+        },
+        {
+          "rule": "parking",
+          "quote": "shall not require that off street parking spaces be replaced when a garage, carport, or covered parking structure is demolished in conjunction with the construction of an ADU or converted to an ADU",
+          "quote_ok": true
+        },
+        {
+          "rule": "impact-fees",
+          "quote": "For clarity, the Ordinance must be revised to include the exemption of ADUs less than 750 square feet from impact fees.",
+          "quote_ok": true
+        },
+        {
+          "rule": "multifamily-counts",
+          "quote": "Therefore, the City must amend the Ordinance to allow for a combination of ADUs for multifamily dwellings.",
+          "quote_ok": true
+        }
+      ],
+      "prompt_tokens": 5810,
+      "total_s": 67.44
+    },
+    "HCD:santa-cruz-adu-findings-020624": {
+      "items": [
+        {
+          "rule": "owner-occupancy",
+          "quote": "However, effective January 1, 2024, Government Code section 65852.2, subdivision (a)(8), prohibits the City from imposing an owner-\noccupant requirement. Therefore, the City must amend the Ordinance to comply with State ADU Law.",
+          "quote_ok": true
+        },
+        {
+          "rule": "front-setback-or-coverage-blocks-800",
+          "quote": "However, local agencies may not establish any maximum size for an ADU based upon limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size for either attached or detached dwellings that does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks",
+          "quote_ok": true
+        },
+        {
+          "rule": "multifamily-counts",
+          "quote": "Therefore, the City must amend the Ordinance to allow for ADUs with proposed multifamily dwellings and expand on the requirements of new construction ADUs in compliance with State ADU Law.",
+          "quote_ok": true
+        },
+        {
+          "rule": "review-process",
+          "quote": "As this section references no other ordinance sections regulating variances or special permits, ADUs may not be subject to discretionary review under any circumstances.",
+          "quote_ok": true
+        }
+      ],
+      "prompt_tokens": 5659,
+      "total_s": 111.88
+    },
+    "HCD:ross-adu-findings-053124": {
+      "items": [
+        {
+          "rule": "owner-occupancy",
+          "quote": "Pursuant to this subdivision, a single-family dwelling with a JADU must require owner occupancy in either the primary unit or the JADU, with exceptions. Therefore, the Town must amend this section to add these restrictions and exceptions.",
+          "quote_ok": true
+        },
+        {
+          "rule": "maximum-unit-size",
+          "quote": "The Town must amend the Ordinance to allow for these maximum floor areas specified in State ADU Law.",
+          "quote_ok": true
+        },
+        {
+          "rule": "height",
+          "quote": "These provisions are not detailed or allowed in the Ordinance and limiting the height to 16 feet for all ADUs would not follow State ADU Law.",
+          "quote_ok": true
+        },
+        {
+          "rule": "front-setback-or-coverage-blocks-800",
+          "quote": "Restricting an attached ADU to 50 percent of the total area of the primary and neglecting to include the restrictions on zoning clearances, additional review, and front setback requirements to allow for an 800 square foot minimum attached or detached ADU, violates Government Code section 66321, subdivisions (b)(2) and (b)(3).",
+          "quote_ok": true
+        },
+        {
+          "rule": "parking",
+          "quote": "Excluding this final exception would not follow State ADU Law. Therefore, the Town must amend this section to include the parking exception in Government Code section 66322, subdivision (a)(6).",
+          "quote_ok": true
+        },
+        {
+          "rule": "review-process",
+          "quote": "Neglecting to include a 60-day timeline for ADU applications, and only stating the reasons for denial without the description of how the application can be remedied would not be in compliance with State ADU Law.",
+          "quote_ok": true
+        }
+      ],
+      "prompt_tokens": 7165,
+      "total_s": 75.61
     }
   }
 }

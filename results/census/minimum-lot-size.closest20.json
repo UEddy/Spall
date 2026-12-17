@@ -1,0 +1,44 @@
+{
+  "rule": "minimum-lot-size",
+  "setup": "closest20",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:oakland-adu-07052023",
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:ross-adu-findings-053124",
+    "HCD:san-marino-adu-findings-8262024",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:anaheim-adu-ta-05082026",
+    "HCD:colusa-adu-findings-072426",
+    "HCD:sacramento-adu-findings-081826"
+  ],
+  "found": {
+    "HCD:modesto-adu-11272023": {
+      "quote": "While Government Code section 65852.2, subdivision (a)(1)(B)(i), allows jurisdictions to impose objective standards on ADUs, “[t]hese standards shall not include requirements on minimum lot size.” Therefore, the City must either remove this language or amend the Ordinance to clarify that these minimum size requirements do not apply to ADUs.",
+      "quote_ok": false
+    },
+    "HCD:kings-county-adu-findings-091624": {
+      "quote": "site area, frontage width, and depth of sites; coverage; yard requirements; distances between structures; signs; and general provisions and exceptions.” However, Government Code section 66321, subdivision (b)(3) states a local agency shall not establish by ordinance",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 170572,
+    "cached_tokens": 0,
+    "completion_tokens": 10628,
+    "total_s": 140.25,
+    "cost_usd": 0.0224
+  }
+}

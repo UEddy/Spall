@@ -1,0 +1,100 @@
+{
+  "rule": "height",
+  "setup": "closest20",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:ross-adu-findings-053124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:rancho-cordova-adu-findings-102324",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:los-angeles-adu-findings-111924",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:glendale-adu-follow-up-nov-081525",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:santa-clarita-adu-sb9-findings-121025",
+    "HCD:palmdale-adu-findings-021126",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:sacramento-adu-findings-081826",
+    "HCD:lawndale-adu-findings-091526"
+  ],
+  "found": {
+    "HCD:burlingame-adu-findings-041124": {
+      "quote": "Therefore, the City must amend the Ordinance to note these and other less restrictive height requirements in accordance with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:ross-adu-findings-053124": {
+      "quote": "These provisions are not detailed or allowed in the Ordinance and limiting the height to 16 feet for all ADUs would not follow State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "However, Government Code section 66321, subdivision (b)(4) requires heights of 16, 18 or 20 feet, as discussed in Finding 17 above.",
+      "quote_ok": true
+    },
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "Therefore, the City must amend the Ordinance to acknowledge all the detached ADU height limits in Government Code section 66321, subdivision (b)(4) and to allow an attached ADU to be attached to the primary dwelling, not just a garage.",
+      "quote_ok": true
+    },
+    "HCD:rancho-cordova-adu-findings-102324": {
+      "quote": "Pursuant to Government Code section 66321(b)(4) height limitations must be prescribed no lower than 16, 18, 20 or 25 feet in the respective statutorily required circumstances.",
+      "quote_ok": true
+    },
+    "HCD:half-moon-bay-adu-findings-11062024": {
+      "quote": "Restricting ADUs created under Government Code section 66323, to 16 feet violates State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:los-angeles-adu-findings-111924": {
+      "quote": "Therefore, the City must amend the Ordinance to make note of the correct height requirements for detached ADUs.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-081325": {
+      "quote": "The City must amend the Ordinance to align with the height allowances in State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "Therefore, the City must amend the Ordinance to avoid inconsistent provisions within its sections and tables and must comply with Government Code section 66321 (b)(4)(D).",
+      "quote_ok": false
+    },
+    "HCD:santa-clarita-adu-sb9-findings-121025": {
+      "quote": "The City must amend the Ordinance to provide for the height allowances provided in Government Code section 66321, subdivision (b)(4).",
+      "quote_ok": true
+    },
+    "HCD:west-sacramento-adu-findings-04072026": {
+      "quote": "Therefore, the City must amend the Ordinance to align the City’s ADU height restrictions with the height restrictions included in State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:san-bernardino-adu-findings-042226": {
+      "quote": "The Ordinance qualifies the requirement for a multifamily, multistory dwelling with “story above grade,” whereas State ADU Law does not, making the Ordinance more restrictive and noncompliant.",
+      "quote_ok": true
+    },
+    "HCD:san-carlos-adu-findings-050626": {
+      "quote": "Therefore, the City must amend the Ordinance to avoid inconsistent provisions within its sections and tables and must comply with Government Code section 66321 (b)(4)(D).",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "The City must amend the Ordinance to state that an ADU is entitled to the greatest applicable height described in subdivision (b)(4) of Government Code section 66321.",
+      "quote_ok": true
+    },
+    "HCD:sacramento-adu-findings-081826": {
+      "quote": "The City must amend the Resolution to ministerially waive the regulation in cases where it would result in an ADU receiving less than the applicable statutory height allowance.",
+      "quote_ok": true
+    },
+    "HCD:lawndale-adu-findings-091526": {
+      "quote": "Therefore, the City must amend the Ordinance to describe for the public when an ADU may have a maximum height of 20 feet, as allowed by State ADU Law.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 175154,
+    "cached_tokens": 50944,
+    "completion_tokens": 8124,
+    "total_s": 132.22,
+    "cost_usd": 0.017
+  }
+}

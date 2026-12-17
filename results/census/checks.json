@@ -188,5 +188,20 @@
     "answer": "yes",
     "quote": "However, side lot line setbacks, established in statute, apply to the street sides of a corner lot. ... Therefore, the City must remove this section or clarify that the provision applies to front setbacks only.",
     "quote_ok": true
+  },
+  "maximum-unit-size|HCD:san-diego-county-adu-findings-092424": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "owner-occupancy|HCD:alameda-cou-adu-findings-043025": {
+    "answer": "no",
+    "quote": "While this is correct for standard ADUs, there is an exception for ADUs sold to a qualified buyer at an affordable housing cost pursuant to Government Code section 66341.",
+    "quote_ok": false
+  },
+  "review-process|HCD:santa-clarita-adu-03242023": {
+    "answer": "yes",
+    "quote": "The Ordinance requires an “Adjustment Permit” for any ADU in excess of 16 feet in height. This permit is not described in this Ordinance; it appears to be a non-ministerial process.",
+    "quote_ok": true
   }
 }

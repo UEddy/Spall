@@ -100,11 +100,51 @@ statute it rests on is in a third document. Retrieval has to guess which few doc
 before reading any of them. Savant reads all of them at once, so it can line up a clause in
 city A with a finding HCD wrote to city B and the code section both depend on.
 
-Three tests below measure this against retrieval on the same documents. On the blind test, one
-call over the whole library came out even with a tuned search and ahead of a plain one. On the
-census, which asks which letters reject a kind of rule, it found more than a top-k search, which
-never loaded 30% of the right letters; reading each letter in its own call did better still. The
-sweep comparison checks matches by hand.
+Three planned tests below measure this against retrieval on the same documents. On the census,
+which asks which letters reject a kind of rule, one call over the whole library found more than a
+top-k search, which never loaded 30% of the right letters; reading each letter in its own call did
+better still. On the blind test, it came out even with a tuned search and ahead of a plain one.
+The sweep comparison checks matches by hand.
+
+## Census: which letters reject each kind of rule
+
+For 12 kinds of local rule (owner occupancy, parking, height, unit size and so on), we asked:
+**which of the 99 HCD letters tell a city that its rule of this kind breaks State ADU Law?** Every
+answer must quote the letter, and quotes are checked by script. The setups, the two runs per rule
+and the measures were added to [`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) before the first census
+call.
+
+Truth comes from one small call per letter that reads only that letter (about 4,700 tokens each),
+with every disagreement settled by a fresh single-letter call. Each counted letter has a quote
+that passed the word check. That gives 304 letter-rule pairs; over two runs, 608.
+
+| Setup | Calls per run | Recall | Precision | True letters in the prompt at all |
+|---|---|---|---|---|
+| Every letter, one call per rule (about 420k tokens) | 12 | **56%** (340/608) | 96% | 100% |
+| 40 closest letters by BM25 passage | 12 | 50% (306/608) | 98% | 70% |
+| 20 closest letters by BM25 passage | 12 | 33% (202/608) | 97% | 43% |
+| Each letter read alone, all 12 rules at once (the truth's first pass) | 99 | 97% (294/304) | 100% by construction | 100% |
+
+**What this shows.**
+
+* **A search can't find what it didn't load.** The 40-letter search left 30% of the right letters
+  out of the prompt, so its recall could never pass 70%. Of the 180 true letters it never loaded,
+  the every-letter call found 91 in the same run.
+* **The gap is largest where HCD's findings are spread thin.** On parking, every letter found 69 of
+  80 against 29 for the 40 closest; on owner occupancy, 35 of 62 against 18. Search did better on
+  multifamily counts (42 against 32) and side and rear setbacks (23 against 18).
+* **Reading each letter alone does better still on this question.** 99 small calls ($0.27 in all)
+  found 294 of the 304 pairs. That figure flatters it, because the same calls helped set the truth,
+  but a census like this doesn't need one large window: it needs every letter read, in one call or
+  many. What it shows is the cost of a top-k search, not the need for a 4M window.
+* **Not settled, and one rule went the other way.** Run for run, every letter found 121 true letters
+  the 40 closest missed and missed 87 they found (sign test p = 0.02). That test was not in the plan,
+  and letters within one rule aren't independent, so we call it a lead. On fire sprinklers, the
+  every-letter call read the rule narrowly and answered "none" both times, scoring 0 of 28.
+
+Calls the API refused with HTTP 429 (too many in progress) before answering were sent again until
+they ran; the plan's one retry didn't foresee that. Per-rule tables are in
+[`results/SUMMARY.md`](results/SUMMARY.md).
 
 ## Blind test
 
@@ -166,47 +206,7 @@ Not in the plan, so exploratory: with round 1's two cities added, every letter l
 results by type of finding are in [`results/SUMMARY.md`](results/SUMMARY.md).
 
 The blind test asks about one ordinance, which is the kind of question a good search can serve.
-The census below asks about all 99 letters at once.
-
-## Census: which letters reject each kind of rule
-
-For 12 kinds of local rule (owner occupancy, parking, height, unit size and so on), we asked:
-**which of the 99 HCD letters tell a city that its rule of this kind breaks State ADU Law?** Every
-answer must quote the letter, and quotes are checked by script. The setups, the two runs per rule
-and the measures were added to [`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) before the first census
-call.
-
-Truth comes from one small call per letter that reads only that letter (about 4,700 tokens each),
-with every disagreement settled by a fresh single-letter call. Each counted letter has a quote
-that passed the word check. That gives 304 letter-rule pairs; over two runs, 608.
-
-| Setup | Calls per run | Recall | Precision | True letters in the prompt at all |
-|---|---|---|---|---|
-| Every letter, one call per rule (about 420k tokens) | 12 | **56%** (340/608) | 96% | 100% |
-| 40 closest letters by BM25 passage | 12 | 50% (306/608) | 98% | 70% |
-| 20 closest letters by BM25 passage | 12 | 33% (202/608) | 97% | 43% |
-| Each letter read alone, all 12 rules at once (the truth's first pass) | 99 | 97% (294/304) | 100% by construction | 100% |
-
-**What this shows.**
-
-* **A search can't find what it didn't load.** The 40-letter search left 30% of the right letters
-  out of the prompt, so its recall could never pass 70%. Of the 180 true letters it never loaded,
-  the every-letter call found 91 in the same run.
-* **The gap is largest where HCD's findings are spread thin.** On parking, every letter found 69 of
-  80 against 29 for the 40 closest; on owner occupancy, 35 of 62 against 18. Search did better on
-  multifamily counts (42 against 32) and side and rear setbacks (23 against 18).
-* **Reading each letter alone does better still on this question.** 99 small calls ($0.27 in all)
-  found 294 of the 304 pairs. That figure flatters it, because the same calls helped set the truth,
-  but a census like this doesn't need one large window: it needs every letter read, in one call or
-  many. What it shows is the cost of a top-k search, not the need for a 4M window.
-* **Not settled, and one rule went the other way.** Run for run, every letter found 121 true letters
-  the 40 closest missed and missed 87 they found (sign test p = 0.02). That test was not in the plan,
-  and letters within one rule aren't independent, so we call it a lead. On fire sprinklers, the
-  every-letter call read the rule narrowly and answered "none" both times, scoring 0 of 28.
-
-Calls the API refused with HTTP 429 (too many in progress) before answering were sent again until
-they ran; the plan's one retry didn't foresee that. Per-rule tables are in
-[`results/SUMMARY.md`](results/SUMMARY.md).
+The census above asks about all 99 letters at once.
 
 ## Past 2M tokens
 

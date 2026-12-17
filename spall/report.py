@@ -644,6 +644,7 @@ def build() -> Path:
     out = config.RESULTS / "SUMMARY.md"
     out.write_text("\n".join(md))
     _html(md, sweep)
+    _cities_html()
     return out
 
 
@@ -775,3 +776,111 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
             "<p class=s>Spall reports what the documents show. It is not legal advice.</p></body></html>")
     config.DOCS.mkdir(parents=True, exist_ok=True)
     (config.DOCS / "results.html").write_text(page)  # docs/index.html is the hand-made landing page
+
+
+def _cities_html() -> None:
+    """docs/cities.html: for each city text, the provisions the whole-library sweep flagged, most-repeated first."""
+    runs = [r for r in (_load(f) for f in ("sweep.json", "sweep.r2.json", "sweep.r3.json")) if r]
+    runs = [r[0] for r in runs if r[0].get("kept")]
+    if not runs:
+        return
+    lib = _lib()
+    letters = {d.id.split(":")[-1]: d for d in lib.letters}
+    hc = _handcheck()
+    by_city: dict = defaultdict(dict)
+    for i, r in enumerate(runs):
+        for it in r["kept"]:
+            pv = provision(it)
+            e = by_city[pv[0]].setdefault(pv[1], {"runs": set(), "items": {}})
+            e["runs"].add(i)
+            lk = str(it.get("letter_doc", "")).split(":")[-1]
+            e["items"].setdefault(lk, it)
+    esc = html.escape
+    nav, secs = [], []
+    held = [v for v in hc.values() if "full" in v.get("sampled_from", [])]
+    n_ok = sum(1 for v in held if v["verdict"] == "holds")
+    for c in sorted(lib.cities, key=lambda d: d.meta.get("city", d.id)):
+        cid = c.id.split(":")[-1]
+        provs = by_city.get(cid, {})
+        name = c.meta.get("city", cid)
+        nav.append(f'<option value="{esc(cid)}">{esc(name)} ({len(provs)})</option>')
+        rows = []
+        for pk, e in sorted(provs.items(), key=lambda kv: (-len(kv[1]["runs"]), kv[0])):
+            first = next(iter(e["items"].values()))
+            lets = []
+            for lk, it in e["items"].items():
+                d = letters.get(lk)
+                url = (d.meta.get("url") if d else "") or ""
+                v = hc.get(_hkey(it), {})
+                when = d.meta.get("date", "") if d else ""
+                lets.append(
+                    "<div class=l>"
+                    f'<p class=src>HCD to <b>{esc(it.get("letter_jurisdiction", ""))}</b>{", " + esc(when) if when else ""}'
+                    + (f' &middot; <a href="{esc(url)}">letter</a>' if url.startswith("https://") else "") + "</p>"
+                    f'<blockquote>{esc(it.get("letter_quote", ""))}</blockquote>'
+                    f'<p class=law>{esc(it.get("law_cite", ""))}: <i>{esc(it.get("law_quote") or "")}</i></p>'
+                    + (f'<p class=chk><b>Sample check: {esc(v["verdict"])}.</b> {esc(v.get("note", ""))}</p>' if v else "")
+                    + "</div>")
+            n = len(e["runs"])
+            rows.append(
+                f'<article><p class=sec><b>{esc(first.get("city_section", ""))}</b>'
+                f'<span class="runs r{n}">flagged in {n} of {len(runs)} runs</span></p>'
+                f'<blockquote class=city>{esc(first.get("city_quote", ""))}</blockquote>'
+                + "".join(lets) + "</article>")
+        src = c.meta.get("source", "")
+        secs.append(
+            f'<section id="{esc(cid)}"><h2>{esc(name)}</h2>'
+            f'<p class=meta>{len(provs)} provisions flagged'
+            + (f' &middot; <a href="{esc(src)}">source text</a>' if src.startswith("https://") else "")
+            + (f' &middot; fetched {esc(c.meta.get("fetched", ""))}' if c.meta.get("fetched") else "") + "</p>"
+            + ("".join(rows) or "<p>Nothing flagged.</p>") + "</section>")
+    css = (":root{--ink:#1F2B44;--muted:#5B6577;--rule:#D8DDE5;--red:#C9372C;--law:#3A5BA0;--mark:#FBE7A1;"
+           "--sans:'Public Sans',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif}"
+           "*{box-sizing:border-box}body{margin:0;color:var(--ink);font:400 17px/1.55 var(--sans);font-variant-numeric:tabular-nums}"
+           "a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:3px;text-decoration-thickness:2px}"
+           "a:hover{text-decoration-color:var(--ink)}:focus-visible{outline:3px solid var(--law);outline-offset:3px}"
+           ".page{max-width:880px;margin:0 auto;padding:0 28px 80px}"
+           ".top{display:flex;align-items:baseline;justify-content:space-between;padding:28px 0}"
+           ".word{font-weight:800;font-size:22px;letter-spacing:-.02em;text-decoration:none}"
+           ".top nav a{margin-left:24px;font-size:15px;color:var(--muted);text-decoration:none}"
+           "h1{font-weight:800;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em;margin:24px 0 16px}"
+           ".lede{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 24px}"
+           "label{font-weight:600;font-size:15px;display:block;margin:0 0 6px}"
+           "select{font:500 17px var(--sans);color:var(--ink);padding:10px 12px;border:2px solid var(--ink);border-radius:6px;"
+           "background:#fff;min-width:min(100%,360px)}"
+           ".pick{position:sticky;top:0;background:#fff;padding:14px 0;border-bottom:2px solid var(--ink);z-index:2}"
+           "section{padding:48px 0 0}section[hidden]{display:none}"
+           "h2{font-weight:800;font-size:30px;letter-spacing:-.02em;margin:0 0 4px}.meta{color:var(--muted);font-size:15px}"
+           "article{border-top:1px solid var(--rule);padding:22px 0 6px}"
+           ".sec{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin:0 0 8px;font-size:15px}"
+           ".runs{font-size:13px;color:var(--muted);white-space:nowrap}.runs.r3{color:var(--ink);font-weight:600}"
+           "blockquote{margin:0 0 10px;font-family:var(--serif);font-size:17px;line-height:1.5}"
+           "blockquote.city{font-size:20px;background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/4px 100%;padding-left:16px}"
+           ".l{margin:12px 0 0 16px;padding-left:14px;border-left:3px solid var(--red)}"
+           ".src{font-size:14px;color:var(--muted);margin:0 0 4px}.src b{color:var(--ink);font-weight:600}"
+           ".law{font-size:14px;color:var(--muted);border-left:3px solid var(--law);padding-left:10px;margin:0 0 8px}"
+           ".law i{font-family:var(--serif);font-style:normal;color:var(--ink)}"
+           ".chk{font-size:14px;background:#F4F6F9;padding:8px 10px;border-radius:4px}"
+           ".foot{color:var(--muted);font-size:14px;margin-top:56px}"
+           "@media(max-width:600px){.l{margin-left:0}.sec{flex-direction:column;gap:2px}}")
+    fonts = ('<link rel=preconnect href="https://fonts.googleapis.com"><link rel=preconnect href="https://fonts.gstatic.com" crossorigin>'
+             '<link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;800'
+             '&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">')
+    js = ("<script>const s=document.getElementById('city'),all=[...document.querySelectorAll('section')];"
+          "function show(id){all.forEach(x=>x.hidden=id&&x.id!==id);if(id)history.replaceState(null,'','#'+id)}"
+          "s.addEventListener('change',()=>show(s.value));"
+          "const h=location.hash.slice(1);if(h&&document.getElementById(h)){s.value=h;show(h)}</script>")
+    page = ("<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\">"
+            "<title>Spall: check a city</title>" + fonts + f"<style>{css}</style></head><body><div class=page>"
+            '<header class=top><a class=word href="./">Spall</a><nav><a href="./#census">Census</a><a href="results">All results</a></nav></header>'
+            "<h1>Check a city</h1>"
+            f"<p class=lede>For each of the 16 city texts, the rules Spall's whole-library sweep matched to something HCD rejected "
+            f"in a letter to another city, with HCD's words and the statute. Rules flagged in more of the {len(runs)} runs come first. "
+            f"Treat each one as a lead to read, not a finding: in a random sample from the first run, {n_ok} of {len(held)} held up "
+            "when checked against the full texts. Every quote here passed a word-for-word check against its source.</p>"
+            '<div class=pick><label for=city>City or county</label><select id=city><option value="">All 16</option>'
+            + "".join(nav) + "</select></div>" + "".join(secs) +
+            "<p class=foot>Built from <code>results/sweep*.json</code> by <code>python -m spall report</code>. "
+            "The texts are as fetched; a city may have changed its rules since. Spall reports what the documents show. "
+            "It is not legal advice.</p></div>" + js + "</body></html>")
+    (config.DOCS / "cities.html").write_text(page)

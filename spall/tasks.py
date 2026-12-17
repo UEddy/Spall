@@ -234,8 +234,11 @@ def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bo
                           effort="high", max_tokens=16000, cache=False).text
     raw = savant.parse_json(text)
     pairs, used_k, used_p = [], set(), set()
+    valid_k = {f.get("n") for f in findings}
     for m in raw.get("matches", []) if isinstance(raw, dict) else []:
         k, p = m.get("key"), m.get("pred")
+        if k not in valid_k:  # a key number the answer key does not have
+            continue
         if k in used_k or p in used_p or p is None or not (0 <= int(p) < len(shown)):
             continue
         used_k.add(k)

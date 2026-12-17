@@ -51,5 +51,6 @@
       "hcd_quote_verified": true
     }
   ],
-  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."
+  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring.",
+  "hand_check": "No edits. Letter item 1 is a general note and is left out. All 5 provisions are in the fetched text, which is the redline ordinance HCD reviewed; some words run together where struck text was removed."
 }

@@ -1,0 +1,50 @@
+{
+  "city": "la-quinta-ch-9-60",
+  "jurisdiction": "La Quinta",
+  "letters": [
+    "la-quinta-adu-findings-062426"
+  ],
+  "findings": [
+    {
+      "n": 1,
+      "city_section": "",
+      "topic": "definitions_and_other",
+      "summary": "The ordinance cites Government Code sections that SB 477 deleted, so HCD says the city must update the references to the current ADU law sections.",
+      "hcd_quote": "The City must amend the Ordinance to refer to the correct Government Code sections.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 2,
+      "city_section": "Section 9.06.090 C.4.",
+      "topic": "unit_size_and_count",
+      "summary": "The city limits attached ADUs to 50 percent of the primary dwelling or 850 square feet (1,000 for more than one bedroom), but HCD says state law requires an 800-square-foot exemption and bars maximums below 850/1,000 square feet.",
+      "hcd_quote": "The City’s Ordinance distorts the statutory requirements of Government Code section 66321. State ADU Law requires an exemption for units 800 square feet or smaller to size restrictions based on a percentage of the primary, among other constraints.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 3,
+      "city_section": "Section 9.06.090 C.13.",
+      "topic": "unit_size_and_count",
+      "summary": "The city allows only one ADU and one JADU per lot, but HCD says it must allow the maximum state-mandated unit combinations under section 66323 and at least one unit under section 66314.",
+      "hcd_quote": "Specifically, Government Code section 66323, subdivision (a) requires “any of the following units, or any combination of the following units…” before describing the four categories. In summary, the City must amend its Ordinance to allow the maximum number of state-mandated unit combinations authorized under section 66323 and at least one unit under section 66314.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 4,
+      "city_section": "Section 9.06.090 D.9.",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "summary": "The city requires owner-occupancy for a JADU, but HCD says that requirement is allowed only when the JADU shares sanitation facilities with the primary dwelling.",
+      "hcd_quote": "If the junior accessory dwelling unit has shared sanitation facilities with the existing structure, ... The City must amend the Ordinance",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 5,
+      "city_section": "Section 9.06.090 E.",
+      "topic": "review_process_and_timelines",
+      "summary": "The city sets a 60-day approval or denial deadline after a complete application, but HCD says state law also requires written notice of completeness within 15 business days after the application is received.",
+      "hcd_quote": "However, Government Code section 66317, subdivision (a)(2) requires local government ministerial consideration, including its determination of “whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.”",
+      "hcd_quote_verified": true
+    }
+  ],
+  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."
+}

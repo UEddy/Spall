@@ -1,0 +1,210 @@
+{
+  "city": "oceanside-art-30",
+  "jurisdiction": "Oceanside",
+  "letters": [
+    "oceanside-adu-findings-061726"
+  ],
+  "findings": [
+    {
+      "n": 1,
+      "city_section": "Section 3006 A.2.",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "summary": "The city requires owner occupancy of the primary dwelling or JADU unless the owner is a governmental agency, land trust, or housing organization or the JADU has separate sanitation facilities, and HCD says state law also bars owner-occupancy when a JADU has separate sanitation facilities.",
+      "hcd_quote": "The Ordinance fails to appropriately reflect State ADU Law. The City must amend the Ordinance to state “or if the JADU has separate sanitation facilities.”",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 2,
+      "city_section": "Section 3006 A.6.",
+      "topic": "definitions_and_other",
+      "summary": "The city uses interior livable space to measure ADU and JADU square footage without defining it, and HCD says the city must define it consistently with state law and apply that definition to floor-area limits and fees.",
+      "hcd_quote": "The Ordinance refers to interior livable space without defining it.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 3,
+      "city_section": "Section 3006 B.2.f.",
+      "topic": "unit_size_and_count",
+      "summary": "The city lists Government Code section 66323 unit types and combinations without making clear they are ministerially approved and does not allow a section 66314 ADU to be combined up to the maximum, and HCD says state law requires both.",
+      "hcd_quote": "The Ordinance lacks clarity regarding the nondiscretionary ministerial approval of the specified unit types and combinations authorized pursuant to Government Code section 66323.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 4,
+      "city_section": "Section 3006 B.2.f.",
+      "topic": "height",
+      "summary": "The city cites the height allowances in Government Code section 66321 without paragraph (4), and HCD says the ordinance must correct the citation to paragraph (4) of subdivision (b).",
+      "hcd_quote": "The Ordinance is missing clarity, along with the correct statutory citation, which includes paragraph (4).",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 5,
+      "city_section": "Section 3006 B.3.",
+      "topic": "jadu",
+      "summary": "The city allows a JADU in an attached garage or accessory structure, and HCD says a JADU must be contained entirely within a single-family residence and cannot be in a detached accessory structure.",
+      "hcd_quote": "Since the JADU must be within a single-family residence, by definition, it may not be located in a (detached) accessory structure.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 6,
+      "city_section": "Section 3006 B.4.",
+      "topic": "jadu",
+      "summary": "The city says a JADU may be established in combination with construction of one ADU, and HCD says a JADU may be combined with the maximum number of ADUs authorized under state law.",
+      "hcd_quote": "The City must amend the Ordinance to note that a JADU may be combined with the maximum number of ADUs authorized under State ADU Law.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 7,
+      "city_section": "Section 3006 B.5.d.",
+      "topic": "conversions_and_nonconforming",
+      "summary": "The city bars converting existing livable space in multifamily dwelling units to ADUs, and HCD says Government Code section 66314 allows an ADU within the livable space of a multifamily primary dwelling, so the city may limit the number but cannot preclude it.",
+      "hcd_quote": "Under Government Code section 66314, it is possible for an applicant to permit an ADU within the livable space of a multifamily primary dwelling.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 8,
+      "city_section": "Section 3006 B.5.e.",
+      "topic": "height",
+      "summary": "The city applies underlying zoning height and setback limits to detached ADUs built above existing detached accessory structures, and HCD says state law requires minimum height allowances of 16, 18, or 20 feet as applicable.",
+      "hcd_quote": "The Ordinance applies the height limits from underlying zones rather than the required minimum height allowances in State ADU Law.",
+      "hcd_quote_verified": false
+    },
+    {
+      "n": 9,
+      "city_section": "Section 3006 C.2.",
+      "topic": "fire_safety_and_building_code",
+      "summary": "The city requires ADUs and JADUs to comply with all Building Code requirements, and HCD says the ordinance omits the state rule that ADU construction is not a Group R occupancy change unless supported by a written finding and should refer to the California Building Standards Code.",
+      "hcd_quote": "The Ordinance fails to note the occupancy exception.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 10,
+      "city_section": "Section 3006 C.5.",
+      "topic": "fire_safety_and_building_code",
+      "summary": "The city says ADUs need fire sprinklers only if the primary dwelling does, and HCD says the ordinance omits the state rule that ADU construction cannot trigger a sprinkler requirement in the existing primary dwelling.",
+      "hcd_quote": "The Ordinance is missing the second sentence about the construction of an ADU not triggering a fire sprinkler requirement in the primary dwelling.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 11,
+      "city_section": "Section 3006 C.7.",
+      "topic": "design_and_objective_standards",
+      "summary": "The city says no passageway to the primary dwelling is required, and HCD says the statutory passageway definition instead describes a path from the street to an ADU entrance.",
+      "hcd_quote": "The Ordinance is not aligned with State ADU Law here because it describes a passageway as extending to the primary dwelling, whereas the statutory definition of a passageway states that it extends to an ADU.",
+      "hcd_quote_verified": false
+    },
+    {
+      "n": 12,
+      "city_section": "Section 3006 D.1.a.",
+      "topic": "unit_size_and_count",
+      "summary": "The city caps an attached ADU at 50 percent of the primary dwelling living area, and HCD says state law prohibits maximum floor-area limits below 850 square feet, or 1,000 square feet for an ADU with more than one bedroom.",
+      "hcd_quote": "The City must amend the Ordinance to remove the arbitrary 50 percent rule, or qualify that the percentage does not limit an ADU’s floor area to less than 850 square feet or less than 1,000 square feet of interior livable space, depending on the number of bedrooms in the ADU.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 13,
+      "city_section": "Section 3006 D.1.d.",
+      "topic": "unit_size_and_count",
+      "summary": "The city’s Statewide Exemption ADU provision is ambiguous about whether it applies to section 66323 units, and HCD says section 66323 units are not subject to maximum floor areas except for the single-family detached ADU, so the provision should be limited to section 66314 ADUs.",
+      "hcd_quote": "The City must amend the Ordinance to limit this provision to ADUs authorized by Government Code section 66314.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 14,
+      "city_section": "Section 3006 D.2.b.",
+      "topic": "jadu",
+      "summary": "The city requires an independent exterior entrance for JADUs but allows shared access, and HCD says state law requires an interior doorway between the JADU and single-family dwelling when the JADU lacks its own bathroom.",
+      "hcd_quote": "The Ordinance fails to specify that an interior doorway between the JADU and the single-family dwelling is required when the JADU does not have its own bathroom.",
+      "hcd_quote_verified": false
+    },
+    {
+      "n": 15,
+      "city_section": "Section 3006 D.3.a.",
+      "topic": "setbacks",
+      "summary": "The city applies four-foot side and rear setbacks only to ADUs up to certain sizes and 16 feet high and otherwise uses underlying zoning setbacks, and HCD says state law limits setbacks regardless of height and does not impose maximum floor areas on detached multifamily ADUs under section 66323(a)(4).",
+      "hcd_quote": "State ADU Law limits local setback requirements regardless of whether the ADU height exceeds 16 feet",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 16,
+      "city_section": "Section 3006 D.3.b.",
+      "topic": "setbacks",
+      "summary": "The city allows cornices and eaves to project only one foot into required yards while its municipal code allows two feet for other projects, and HCD says ADU rules cannot be more burdensome in that way.",
+      "hcd_quote": "Accordingly, the City must amend the Ordinance to allow cornices and eaves on ADUs to project in the same manner as they are allowed to project for other projects.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 17,
+      "city_section": "Section 3006 D.3.c.",
+      "topic": "setbacks",
+      "summary": "The city requires ADUs over 800 square feet to meet the underlying front-yard setback, and HCD says detached multifamily ADUs under section 66323(a)(4) are not subject to a maximum floor area or front setback requirement.",
+      "hcd_quote": "ADUs detached from a multifamily dwelling pursuant to subdivision (a)(4) of Government Code section 66323 are not subject to a maximum floor area or front setback requirements.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 18,
+      "city_section": "Section 3006 D.3.e.",
+      "topic": "setbacks",
+      "summary": "The city exempts existing garages or accessory structures converted to ADUs and new structures in the same location from setbacks but not existing living area, and HCD says state law also exempts an existing living area converted to an ADU.",
+      "hcd_quote": "State ADU Law exempts an existing living area converted to an ADU from setback requirements.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 19,
+      "city_section": "Section 3006 D.3.f.",
+      "topic": "setbacks",
+      "summary": "The city requires an ADU built above an existing garage or dwelling and exceeding 16 feet to meet underlying side and rear setbacks, and HCD says state law allows some ADUs to exceed 16 feet and applies setback exemptions to them.",
+      "hcd_quote": "The City must amend the Ordinance to remove this unlawful requirement, or modify it so that it only applies to ADUs which exceed the applicable height allowance in accordance with State ADU Law.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 20,
+      "city_section": "Section 3006 D.3.h.",
+      "topic": "fire_safety_and_building_code",
+      "summary": "The city requires a uniform four-foot side and rear setback for staircases serving ADUs subject to Fire Department approval, and HCD says that is not acceptable for all ADUs and conversion ADUs should instead comply with California Building Standards Code fire and safety requirements.",
+      "hcd_quote": "Applying a uniform stairway setback of four feet is not acceptable for all ADUs.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 21,
+      "city_section": "Section 3006 D.4.a.",
+      "topic": "height",
+      "summary": "The city applies underlying zoning height and lot coverage to ADUs over certain sizes or over 16 feet unless they are section 66323 ADUs, and HCD says state law has four height allowances and an ADU is entitled to the greatest applicable one.",
+      "hcd_quote": "The City must amend the Ordinance to state that an ADU is entitled to the greatest applicable height described in subdivision (b)(4) of Government Code section 66321.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 22,
+      "city_section": "Section 3006 D.5.a.",
+      "topic": "parking",
+      "summary": "The city requires one additional off-street parking space per unit with exceptions, and HCD says state law allows one space per ADU or per bedroom, whichever is less, and no parking for zero-bedroom efficiency units.",
+      "hcd_quote": "The City must amend the Ordinance to note this exception from parking requirements.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 23,
+      "city_section": "Section 3006 D.5.f.",
+      "topic": "parking",
+      "summary": "The city says no replacement parking is required when a garage, carport, or covered parking structure is demolished or converted for an ADU, and HCD says the ordinance omits uncovered parking spaces.",
+      "hcd_quote": "The City must amend the Ordinance to reflect that when an uncovered parking space is replaced with an ADU, no replacement parking is required.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 25,
+      "city_section": "Section 3006 E.5.",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "summary": "The city requires a recorded covenant approved by the City Attorney declaring compliance with every condition, and HCD says that is a prohibited additional standard for ADUs except that JADU covenants must be limited to the contents in Government Code section 66333(c).",
+      "hcd_quote": "The City must amend the Ordinance to 1) remove the covenant requirement for all ADUs which are not sold separately, and 2) limit the contents of the JADU covenant to those described in subdivision (c) of Government Code section 66333.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 26,
+      "city_section": "",
+      "topic": "review_process_and_timelines",
+      "summary": "The ordinance omits the requirement that a demolition permit for a detached garage replaced with an ADU be reviewed with the ADU application and issued at the same time, and HCD says state law requires that standard.",
+      "hcd_quote": "The Ordinance is missing the required standard. The City must amend the Ordinance to include it.",
+      "hcd_quote_verified": true
+    }
+  ],
+  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."
+}

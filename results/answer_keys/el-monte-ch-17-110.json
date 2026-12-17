@@ -1,0 +1,154 @@
+{
+  "city": "el-monte-ch-17-110",
+  "jurisdiction": "El Monte",
+  "letters": [
+    "el-monte-adu-findings-062426"
+  ],
+  "findings": [
+    {
+      "n": 1,
+      "city_section": "",
+      "topic": "definitions_and_other",
+      "summary": "The ordinance cites Government Code sections that SB 477 deleted, so HCD says El Monte must update the references to the current sections.",
+      "hcd_quote": "The Ordinance contains several references to code sections that were deleted by Senate Bill (SB) 477, effective March 25, 2024.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 3,
+      "city_section": "Section 17.110.030. B.1. & B.2.",
+      "topic": "review_process_and_timelines",
+      "summary": "The ordinance says the city will act on an ADU application within 60 days but does not require a completeness decision and an approve-or-deny decision with appeal timelines, so HCD says it must be amended.",
+      "hcd_quote": "However, a local agency must determine whether an application is complete and approve or deny the application, not merely “act” on an application.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 4,
+      "city_section": "Section 17.110.030 B.2.",
+      "topic": "review_process_and_timelines",
+      "summary": "The ordinance lets the city delay an ADU application filed with a new single-family dwelling, but HCD says the city must also allow concurrent multifamily applications and must approve or deny the ADU within 60 days after approving the primary dwelling.",
+      "hcd_quote": "However, the City must also allow ADU applications submitted concurrently with proposed multifamily dwellings.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 5,
+      "city_section": "Section 17.110.030 B.3.",
+      "topic": "design_and_objective_standards",
+      "summary": "The ordinance requires a staff-level zoning clearance for ADUs, but HCD says the city must still approve qualifying 800-square-foot ADUs with four-foot side and rear setbacks and must not impose local standards on section 66323 units.",
+      "hcd_quote": "The City should ensure ADUs of up to 800 interior habitable space with side and rear setbacks of at least four feet and in compliance with all other local development standards are approved notwithstanding a required zoning clearance",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 6,
+      "city_section": "Section 17.110.030 C.3.",
+      "topic": "zones_and_lot_eligibility",
+      "summary": "The ordinance bans ADUs on properties with urban dwellings, but HCD says ADU law and SB 9 can apply together and the city must allow the correct number of ADUs.",
+      "hcd_quote": "Therefore, the City must amend the Ordinance to allow the correct number of ADUs with “Urban Dwellings.”",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 7,
+      "city_section": "Section 17.11.030 F.2.",
+      "topic": "height",
+      "summary": "The ordinance limits attached ADUs to 25 feet and one-and-a-half stories in R-1C, but HCD says local agencies must allow two stories.",
+      "hcd_quote": "indicating that local agencies must permit ADUs with two stories, not one and a half stories.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 8,
+      "city_section": "Section 17.110.030 H.",
+      "topic": "parking",
+      "summary": "The ordinance lists some parking exceptions but omits the exception for ADUs in architecturally and historically significant historic districts, so HCD says it must be added.",
+      "hcd_quote": "However, the City must also not impose parking standards “(w)here the accessory dwelling unit is located within an architecturally and historically significant historic district.”",
+      "hcd_quote_verified": false
+    },
+    {
+      "n": 9,
+      "city_section": "Section 17.110.030 L.2.",
+      "topic": "rental_terms_and_sale",
+      "summary": "The ordinance bars selling or conveying an attached ADU or JADU separately from the primary residence, but HCD says separate conveyance must be allowed in the narrow circumstances of Government Code section 66341.",
+      "hcd_quote": "However, the City must allow for the separate conveyance of ADUs under Government Code section 66341.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 10,
+      "city_section": "Section 17.110.030 M.1.",
+      "topic": "jadu",
+      "summary": "The ordinance requires JADU entrances on the side or rear and bans exterior staircases, but HCD says the city cannot impose those design standards on JADUs.",
+      "hcd_quote": "Therefore, the City must amend its Ordinance to remove these restrictions from JADUs.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 11,
+      "city_section": "Section 17.110.030 M.1.",
+      "topic": "design_and_objective_standards",
+      "summary": "The ordinance requires attached ADU entrances on the side or rear and bans exterior staircases, but HCD says Government Code section 66315 does not allow those additional standards.",
+      "hcd_quote": "The City must remove the requirement for the entrance to be located in a specific location and the disallowance of exterior staircases.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 12,
+      "city_section": "Section 17.100.030 M.3.",
+      "topic": "design_and_objective_standards",
+      "summary": "The ordinance bars detached ADU entrances that face or are visible from the public right-of-way, but HCD says visibility is subjective and ADU standards must be objective.",
+      "hcd_quote": "However, “visible from the public right of way” is a subjective concept, the use of which is inconsistent with Government Code section 66314, subdivision (b)(1), which requires “objective standards” to be applied to ADUs.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 13,
+      "city_section": "Section 17.110.030 M.5. & 6.",
+      "topic": "design_and_objective_standards",
+      "summary": "The ordinance applies design guidelines and landscape and water-efficiency rules to ADUs and JADUs, but HCD says those rules cannot be applied to JADUs and the city must ensure only objective standards apply to section 66314 units.",
+      "hcd_quote": "The City must amend this section to remove the references to JADUs and ensure that only objective design and landscape standards found in other portions of the municipal code are applied to section 66314 units.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 14,
+      "city_section": "Section 17.110.030 P.",
+      "topic": "fire_safety_and_building_code",
+      "summary": "The ordinance exempts ADUs from fire sprinklers only when the existing single-family dwelling is exempt, but HCD says it must also state that building an ADU does not trigger sprinklers in the primary dwelling.",
+      "hcd_quote": "The Ordinance is missing a required standard that “[t]he construction of an accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing primary dwelling.”",
+      "hcd_quote_verified": false
+    },
+    {
+      "n": 15,
+      "city_section": "Section 17.110.030 Q.",
+      "topic": "conversions_and_nonconforming",
+      "summary": "The ordinance only addresses correction of nonconforming zoning conditions, but HCD says the city must also not deny an ADU for building code violations or unpermitted structures that do not threaten health and safety and are not affected by the ADU construction.",
+      "hcd_quote": "The City’s ordinance restricts units whose protection is specifically provided for by statute by not allowing for the full scope of site condition exemptions.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 16,
+      "city_section": "Section 17.110.030 R.",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "summary": "The ordinance requires owner occupancy for a JADU, but HCD says owner occupancy cannot be required when the JADU has separate sanitation facilities.",
+      "hcd_quote": "The City’s existing Ordinance does not provide for this separate sanitation exception to owner-occupancy.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 17,
+      "city_section": "Section 17.110.030 U.",
+      "topic": "review_process_and_timelines",
+      "summary": "The ordinance’s ministerial approval provision is subject to subsection T, but HCD says subsection T must be added to the list of provisions that do not apply to subsection U applications.",
+      "hcd_quote": "The City should amend the Ordinance to add subsection T to the list of subsections that an ADU or JADU application under Subsection U is not subject to.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 18,
+      "city_section": "Section 17.110.030 U.a.1.",
+      "topic": "unit_size_and_count",
+      "summary": "The ordinance allows only one JADU and one attached or detached ADU per lot, but HCD says the city must allow the full combination of section 66323 units and at least one section 66314 unit.",
+      "hcd_quote": "the City must amend its Ordinance to allow the full allotment of 66323 units and at least one 66314 unit.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 19,
+      "city_section": "Section 17.110.030 U.1.a.ii.",
+      "topic": "jadu",
+      "summary": "The ordinance requires a JADU to be entirely within the primary dwelling, but HCD says enclosed uses such as attached garages count as part of the residence and must be referenced.",
+      "hcd_quote": "Therefore, the City must amend the Ordinance to include a reference to enclosed uses.",
+      "hcd_quote_verified": true
+    }
+  ],
+  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."
+}

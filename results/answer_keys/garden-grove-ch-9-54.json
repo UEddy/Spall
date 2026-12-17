@@ -1,0 +1,98 @@
+{
+  "city": "garden-grove-ch-9-54",
+  "jurisdiction": "Garden Grove",
+  "letters": [
+    "garden-grove-adu-findings-03302026"
+  ],
+  "findings": [
+    {
+      "n": 1,
+      "city_section": "9.54.010.C.5.",
+      "topic": "conversions_and_nonconforming",
+      "summary": "The city defines a converted ADU only as one built in existing permitted interior space, so HCD says it leaves out converted ADUs in a proposed single-family dwelling, which state law requires be allowed.",
+      "hcd_quote": "The Ordinance fails to provide for the creation of converted ADUs within a proposed single-family dwelling as required by State ADU Law. The City must amend the Ordinance to add this provision.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 2,
+      "city_section": "9.54.010.D.",
+      "topic": "fire_safety_and_building_code",
+      "summary": "The ordinance does not state that building an ADU is not a Group R occupancy change under the building code unless the building official makes a written, evidence-based finding of a specific adverse impact on health and safety.",
+      "hcd_quote": "The Ordinance fails to address and specify, as required by State ADU Law that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 3,
+      "city_section": "9.54.040.B.1.",
+      "topic": "unit_size_and_count",
+      "summary": "The city sets minimum ADU sizes by bedroom count (150 to 700 square feet), which HCD says adds standards that state law does not allow for ADUs meeting Government Code section 66323(a).",
+      "hcd_quote": "This section of the Ordinance is applying unlawful, additional standards upon ADUs developed pursuant to Government Code section 66323, subdivision (a). The City must amend the Ordinance to remove these restrictions from ADUs developed pursuant to Government Code section 66323, subdivision (a).",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 4,
+      "city_section": "9.54.040.C.1.",
+      "topic": "setbacks",
+      "summary": "The city lets an ADU into the front setback only if an 800-square-foot ADU could not otherwise be built, which HCD says improperly pushes ADUs to alternative sites instead of allowing an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "hcd_quote": "Requiring an alternative site for an ADU due to front setback requirements restricts the ability of homeowners to create ADUs in zones in which they are authorized by local ordinance.",
+      "hcd_quote_verified": false
+    },
+    {
+      "n": 5,
+      "city_section": "9.54.040.C.4.",
+      "topic": "setbacks",
+      "summary": "The city requires a 20-foot setback for a new ADU garage opening onto a street or alley (and 20 feet from the alley centerline plus five feet from the property line), which HCD says obstructs ADU and ADU garage creation; HCD also flags the one-space parking rule in 9.54.040.G for missing the statutory exemptions.",
+      "hcd_quote": "Accordingly, the City must amend the Ordinance to ensure that setback requirements for an ADU garage do not obstruct the creation of ADUs and ADU garages consistent with legislative intent and State ADU Law.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 6,
+      "city_section": "9.54.040.D.1 and 2.",
+      "topic": "setbacks",
+      "summary": "The city requires six feet of separation between an ADU and the primary dwelling or other structures, which HCD says exceeds fire and safety needs and may not be applied to ADUs built under Government Code section 66323(a).",
+      "hcd_quote": "No separation beyond what is required for fire and safety shall be required for detached and attached ADUs developed pursuant to Government Code section 66323, subdivision (a). The City must amend the Ordinance to clarify that this provision shall only apply to ADUs developed pursuant to Government Code section 66314.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 7,
+      "city_section": "9.54.040.F.2.",
+      "topic": "design_and_objective_standards",
+      "summary": "The city lets the Director of the Planning Commission create design plans and criteria for ADUs to ensure consistency and compatibility of design, which HCD says is a subjective, discretionary review that state law prohibits in a ministerial process.",
+      "hcd_quote": "Design plans and criteria developed for ‘consistency and compatibility of design’ are precisely the non-objective ‘discretionary processes, provisions, or requirements that are explicitly prohibited by State ADU Law.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 8,
+      "city_section": "9.54.040.L.",
+      "topic": "design_and_objective_standards",
+      "summary": "The city requires roof and ground-mounted mechanical equipment and metering devices to be completely screened from view on or off the property, which HCD says is not an objective standard and is not authorized by Government Code section 66323.",
+      "hcd_quote": "Furthermore, the requirement that mechanical equipment and metering devices be completely “screened from view from either on or off the property,” does not meet the definition of an objective standard as described by Government Code section 66313, subdivision (i).",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 9,
+      "city_section": "9.54.040.L.",
+      "topic": "conversions_and_nonconforming",
+      "summary": "The city requires a three-foot unobstructed path between mechanical equipment or metering devices and the property line, which HCD says would block some conversion ADUs that state law says need no setback.",
+      "hcd_quote": "The requirement for an unobstructed three-foot path between the equipment and the property line violates State ADU Law as it would preclude the development of some conversion ADUs.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 10,
+      "city_section": "9.54.050.F.",
+      "topic": "parking",
+      "summary": "The city says no additional off-street parking is required for a JADU beyond what the primary dwelling needed when built, which HCD says still ties a JADU permit to existing parking, contrary to the bar on additional parking for JADUs.",
+      "hcd_quote": "Parking required at the time the existing primary dwelling was constructed shall not be considered in granting a permit to create a JADU. The City must amend the Ordinance to remove all parking requirements for JADUs.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 11,
+      "city_section": "9.54.080.A.",
+      "topic": "fees_and_utility_connections",
+      "summary": "The city leaves new or separate utility connections to the utility provider or the Public Works Director's judgment, while HCD says ADUs created under Government Code section 66323(a)(1) cannot be required to install a new or separate utility connection.",
+      "hcd_quote": "The City must amend the Ordinance to clarify that ADUs created pursuant to Government Code section 66323, subdivision (a)(1) shall not be required to install a new or separate utility connection directly between the ADU and the utility, as specified in State ADU Law.",
+      "hcd_quote_verified": true
+    }
+  ],
+  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."
+}

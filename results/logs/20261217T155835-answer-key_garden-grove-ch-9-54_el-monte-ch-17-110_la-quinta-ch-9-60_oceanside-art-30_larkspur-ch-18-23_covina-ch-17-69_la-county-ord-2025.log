@@ -1,0 +1,14 @@
+  [answer_key.garden-grove-ch-9-54] prompt=4,092 cached=0 out=4,801 ttft=0.28s ttfa=46.47s total=64.58s
+garden-grove-ch-9-54 11 findings
+  [answer_key.el-monte-ch-17-110] prompt=5,119 cached=0 out=7,979 ttft=2.46s ttfa=75.9s total=98.89s
+el-monte-ch-17-110 18 findings
+  [answer_key.la-quinta-ch-9-60] prompt=2,821 cached=0 out=7,045 ttft=0.7s ttfa=65.61s total=69.93s
+la-quinta-ch-9-60 5 findings
+  [answer_key.oceanside-art-30] prompt=7,486 cached=0 out=13,345 ttft=1.11s ttfa=123.29s total=150.54s
+oceanside-art-30 25 findings
+  [answer_key.larkspur-ch-18-23] prompt=2,783 cached=0 out=6,081 ttft=1.26s ttfa=39.37s total=50.22s
+larkspur-ch-18-23 7 findings
+  [answer_key.covina-ch-17-69] prompt=3,050 cached=0 out=4,631 ttft=0.58s ttfa=49.01s total=57.79s
+covina-ch-17-69 7 findings
+  [answer_key.la-county-ord-2025] prompt=2,398 cached=0 out=9,428 ttft=0.38s ttfa=120.77s total=131.94s
+la-county-ord-2025 5 findings

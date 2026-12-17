@@ -1,0 +1,66 @@
+{
+  "city": "covina-ch-17-69",
+  "jurisdiction": "Covina",
+  "letters": [
+    "covina-adu-findings-060226"
+  ],
+  "findings": [
+    {
+      "n": 1,
+      "city_section": "Section 17.69.030 C.",
+      "topic": "zones_and_lot_eligibility",
+      "summary": "The ordinance requires an existing primary unit before an ADU or JADU application, while HCD says state law allows those units on lots with either an existing or a proposed primary unit.",
+      "hcd_quote": "ADUs and JADUs are permitted on a lot with an existing or proposed primary unit.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 2,
+      "city_section": "Section 17.69.040 A.1. and A.2.",
+      "topic": "unit_size_and_count",
+      "summary": "The ordinance lets an ADU be combined with a JADU but does not provide for all combinations of ADU types that Government Code section 66323 requires.",
+      "hcd_quote": "Because State ADU Law requires any combination of the relevant unit types, the City must affirmatively provide for all possible combinations of ADUs.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 3,
+      "city_section": "Section 17.69.050 A.",
+      "topic": "unit_size_and_count",
+      "summary": "The ordinance caps lots at one ADU and one JADU, and HCD says that cap must be limited to units under section 17.69.050 so it does not block the full set of units allowed under section 17.69.040.",
+      "hcd_quote": "The City must amend the Ordinance to clarify that the numerical limit in Section 17.69.050 A. only restricts units created under that section, and does not prevent units created pursuant to Section 17.69.040.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 4,
+      "city_section": "Section 17.69.050 G.",
+      "topic": "zones_and_lot_eligibility",
+      "summary": "The ordinance bars an ADU on a parcel with an existing guest house, and HCD says the city must still allow at least one ADU under section 66314.",
+      "hcd_quote": "Therefore, the City must allow at least one ADU under section 66314 regardless of the existence of a guest house. Therefore, the City must remove the provision disallowing ADUs on lots with existing guest houses.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 5,
+      "city_section": "Section 17.69.050 I.4.",
+      "topic": "setbacks",
+      "summary": "The ordinance applies underlying development standards, including larger setbacks, to two-story ADUs, and HCD says state law allows no more than four-foot side and rear setbacks, including stepbacks.",
+      "hcd_quote": "State ADU Law does not provide alternative setback requirements for ADUs built to two stories. Setbacks above the first floor, often referred to as “stepbacks,” must not exceed the maximum allowable side and rear setbacks of four feet in State ADU Law.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 6,
+      "city_section": "Section 17.69.050 P.1.",
+      "topic": "design_and_objective_standards",
+      "summary": "The ordinance requires an ADU's colors, exterior finishes, and roof pitch to be the same or similar to the primary dwelling, and HCD says the similar-to language is subjective rather than an objective standard.",
+      "hcd_quote": "The City must eliminate all subjective language and ensure that only objective standards are applied to ADUs developed pursuant to Government Code section 66314.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 7,
+      "city_section": "Section 17.69.060 B.2.",
+      "topic": "jadu",
+      "summary": "The ordinance requires a JADU to be within the walls of the proposed or existing single-family residence, and HCD says attached garages count as part of that residence.",
+      "hcd_quote": "Therefore, the City must amend the Ordinance to include attached garages as part of the proposed or existing single-family residence.",
+      "hcd_quote_verified": true
+    }
+  ],
+  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."
+}

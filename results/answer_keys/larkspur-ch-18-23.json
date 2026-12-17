@@ -1,0 +1,66 @@
+{
+  "city": "larkspur-ch-18-23",
+  "jurisdiction": "Larkspur",
+  "letters": [
+    "larkspur-adu-findings-070726"
+  ],
+  "findings": [
+    {
+      "n": 1,
+      "city_section": "Section 18.23.030",
+      "topic": "jadu",
+      "summary": "The city allows a JADU only on a single-family lot with one existing or proposed single-family dwelling, which HCD says would bar JADUs on lots that have a nonconforming second dwelling or a second primary dwelling allowed under SB 9, contrary to Government Code section 66324(c)'s rule that nonconforming conditions cannot be required to be corrected for ministerial approval.",
+      "hcd_quote": "Limiting JADUs to lots with only one single-family primary dwelling would prohibit JADUs on lots with a nonconforming secondary dwelling or a second primary dwelling pursuant to Senate Bill (SB) 9",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 2,
+      "city_section": "Section 18.23.040 C.",
+      "topic": "review_process_and_timelines",
+      "summary": "The city ordinance only says the city will approve or deny ministerially within sixty days of a complete application, and HCD says it omits the precise timelines and substantive determination requirements that Government Code section 66317(a)(2)(A) through (F) obligate the city to meet.",
+      "hcd_quote": "However, the Ordinance fails to provide the precise timelines that the City is obligated to meet in its determination of a permit application for an ADU set forth in Government Code section 66317, subdivisions (a)(2)(A) through (a)(2)(F).",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 3,
+      "city_section": "Section 18.23.060 A.",
+      "topic": "unit_size_and_count",
+      "summary": "The city caps development at two ADUs plus one JADU, refuses a new attached ADU where a detached or converted ADU already exists (and vice versa), and limits multifamily ADUs to section 66323 review, which HCD says is not allowed because the section 66317 and section 66323 allowances are not mutually exclusive and must be combined into a cumulative maximum on any lot with any primary dwelling.",
+      "hcd_quote": "Therefore, the City must amend its Ordinance to allow, on any lot with any primary dwelling, the full allotment of section 66323 units with at least one unit of any format authorized by section 66314.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 4,
+      "city_section": "Section 18.23.060 J.1.",
+      "topic": "design_and_objective_standards",
+      "summary": "The city requires exterior construction to use the \"same or similar\" materials, finishes or \"family of colors\" as the primary dwelling, and HCD says those terms are subjective and so cannot satisfy the requirement that local ADU standards be objective under Government Code sections 66314(b)(1) and 66313(i).",
+      "hcd_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 5,
+      "city_section": "Section 18.23.060 N.",
+      "topic": "rental_terms_and_sale",
+      "summary": "The city ordinance says JADU rentals shall exceed thirty days \"when permitted by State law,\" and HCD says Government Code section 66333(g) instead requires local JADU ordinances to require that a JADU rental be for a term longer than 30 days, so the wording must be changed to track the statute.",
+      "hcd_quote": "The City must amend the Ordinance to precisely reflect this requirement.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 6,
+      "city_section": "Section 18.23.060 V.",
+      "topic": "design_and_objective_standards",
+      "summary": "The city adds requirements for sites containing or eligible for the Larkspur Historic Resources Inventory, and HCD says State ADU Law only allows additional standards to prevent adverse impacts on property listed in the California Register of Historical Resources and does not recognize local registers.",
+      "hcd_quote": "Therefore, the City must amend this section to refer to the California Register of Historical Resources.",
+      "hcd_quote_verified": true
+    },
+    {
+      "n": 7,
+      "city_section": "Section 18.23.070 A.",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "summary": "The city requires the owner to live in the remaining portion of the primary residence or in the new JADU, and HCD says Government Code section 66333(b) only requires owner-occupancy where the JADU shares sanitation facilities with the existing structure.",
+      "hcd_quote": "The City must amend the Ordinance to accurately reflect State JADU Law.",
+      "hcd_quote_verified": true
+    }
+  ],
+  "note": "Extracted by Savant from HCD's letter in a separate call; checked by hand before scoring."
+}

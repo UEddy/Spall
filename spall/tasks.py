@@ -379,3 +379,173 @@ def builder(lib: Library, letter_text: str, city: str | None = None, name: str =
            "cost_usd": res.cost_usd}
     _save(f"builder/{name}.json", out)
     return out
+
+
+# ---------------------------------------------------------------- census
+
+def _census_rules_text() -> str:
+    return "\n".join(f"- {k}: {v}" for k, v in prompts.CENSUS_RULES.items())
+
+
+def census_map(lib: Library, workers: int = 10) -> dict:
+    """Ground truth for the census: one small call per HCD letter, each reading only that letter."""
+    from concurrent.futures import ThreadPoolExecutor
+    done = _load("census/map.json") or {"letters": {}}
+    todo = [d for d in lib.letters if d.id not in done["letters"]]
+    q = prompts.CENSUS_MAP.format(rules=_census_rules_text())
+
+    def one(d: Doc):
+        try:
+            res = savant.ask(f"census-map-{d.id}", render([d]), q, instructions=prompts.INSTRUCTIONS,
+                             max_tokens=16000)
+            got = savant.parse_json(res.text)
+        except Exception as e:  # keep going; a rerun retries only the missing letters
+            print(f"FAILED {d.id}: {e}")
+            return d.id, None
+        items = []
+        for it in got if isinstance(got, list) else []:
+            if isinstance(it, dict) and it.get("rule") in prompts.CENSUS_RULES:
+                it["quote_ok"] = check(it.get("quote", ""), d.index).ok
+                items.append(it)
+        return d.id, {"items": items, "prompt_tokens": res.prompt_tokens, "total_s": res.total_s}
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        for lid, r in ex.map(one, todo):
+            if r is not None:
+                done["letters"][lid] = r
+                print(f"map {lid}: {sorted({i['rule'] for i in r['items'] if i['quote_ok']})}")
+    _save("census/map.json", done)
+    return done
+
+
+def _closest_letters_for(lib: Library, query: str, k: int) -> list[Doc]:
+    """Short-context baseline: BM25 over ~250-word passages of every letter; a letter's score is
+    its best passage. The k best letters are loaded whole."""
+    chunks, owner = [], []
+    for i, d in enumerate(lib.letters):
+        w = d.text.split()
+        for j in range(0, max(1, len(w)), 200):
+            chunks.append(" ".join(w[j:j + 250]))
+            owner.append(i)
+    sc = BM25(chunks).scores(query)
+    best: dict[int, float] = {}
+    for s, i in zip(sc, owner):
+        best[i] = max(best.get(i, 0.0), s)
+    picked = sorted(best, key=lambda i: -best[i])[:k]
+    return [lib.letters[i] for i in sorted(picked)]
+
+
+def census_run(lib: Library, rule: str, setup: str) -> dict:
+    """setup: all_letters | closest20 | closest40, with an optional @N run number."""
+    base, _, run = setup.partition("@")
+    desc = prompts.CENSUS_RULES[rule]
+    if base == "all_letters":
+        letters = lib.letters
+    elif base.startswith("closest"):
+        letters = _closest_letters_for(lib, f"{rule.replace('-', ' ')} {desc}", int(base[len("closest"):]))
+    else:
+        raise ValueError(setup)
+    corpus = render(lib.law + letters)
+    tag = f"census-{rule}-{base}" + (f"-r{run}" if run else "")
+    res = savant.ask(tag, corpus, prompts.CENSUS_ASK.format(rule=rule, desc=desc),
+                     instructions=prompts.INSTRUCTIONS)
+    try:
+        got = savant.parse_json(res.text)
+    except ValueError:
+        got = []
+    found = {}
+    for it in got if isinstance(got, list) else []:
+        d = lib.get((it or {}).get("letter_doc", "") or "") if isinstance(it, dict) else None
+        if d is None or d.kind != "hcd_letter":
+            continue
+        ok = check(it.get("quote", ""), d.index).ok
+        if ok or d.id not in found:
+            found[d.id] = {"quote": it.get("quote", ""), "quote_ok": ok}
+    out = {"rule": rule, "setup": base, "run": int(run or 1),
+           "letters_in_context": [d.id for d in letters], "found": found,
+           "call": {k: getattr(res, k) for k in ("prompt_tokens", "cached_tokens", "completion_tokens", "total_s", "cost_usd")}}
+    _save(f"census/{rule}.{base}" + (f".r{run}" if run and run != "1" else "") + ".json", out)
+    return out
+
+
+def _census_files() -> list[dict]:
+    d = config.RESULTS / "census"
+    return [json.loads(p.read_text()) for p in sorted(d.glob("*.json"))
+            if p.name not in ("map.json", "checks.json", "summary.json")]
+
+
+def census_check(lib: Library, workers: int = 10) -> dict:
+    """Settle every (rule, letter) pair where the per-letter map and a census run disagree, with a
+    fresh call that reads only that letter and asks only about that rule. Neither side sees the other."""
+    from concurrent.futures import ThreadPoolExecutor
+    m = _load("census/map.json")["letters"]
+    checks = _load("census/checks.json") or {}
+    gt = {(i["rule"], lid) for lid, r in m.items() for i in r["items"] if i.get("quote_ok")}
+    weak = {(i["rule"], lid) for lid, r in m.items() for i in r["items"] if not i.get("quote_ok")}
+    claimed = {(f["rule"], lid) for f in _census_files() for lid, v in f["found"].items() if v["quote_ok"]}
+    rules_seen = {f["rule"] for f in _census_files()}
+    pairs = sorted(((claimed - gt) | (weak - gt)) & {p for p in claimed | weak if p[0] in rules_seen})
+    todo = [p for p in pairs if f"{p[0]}|{p[1]}" not in checks]
+
+    def one(p):
+        rule, lid = p
+        d = lib.get(lid)
+        try:
+            res = savant.ask(f"census-check-{rule}-{lid}", render([d]),
+                             prompts.CENSUS_CHECK.format(rule=rule, desc=prompts.CENSUS_RULES[rule]),
+                             instructions=prompts.INSTRUCTIONS, max_tokens=8000)
+            got = savant.parse_json(res.text)
+        except Exception as e:
+            print(f"FAILED {rule} {lid}: {e}")
+            return p, None
+        yes = str(got.get("answer", "")).lower().startswith("y") if isinstance(got, dict) else False
+        ok = yes and check(got.get("quote", ""), d.index).ok
+        return p, {"answer": "yes" if yes else "no", "quote": got.get("quote", "") if isinstance(got, dict) else "",
+                   "quote_ok": ok}
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        for (rule, lid), r in ex.map(one, todo):
+            if r is not None:
+                checks[f"{rule}|{lid}"] = r
+                print("check", rule, lid, r["answer"], "quote ok" if r["quote_ok"] else "")
+    _save("census/checks.json", checks)
+    return checks
+
+
+def census_score() -> dict:
+    """Truth per rule = letters the per-letter map found (quote verified) plus disputed letters the
+    separate check confirmed with a verified quote. Each run is scored on recall and precision."""
+    m = _load("census/map.json")["letters"]
+    checks = _load("census/checks.json") or {}
+    truth: dict[str, set] = {r: set() for r in prompts.CENSUS_RULES}
+    for lid, r in m.items():
+        for i in r["items"]:
+            if i.get("quote_ok"):
+                truth[i["rule"]].add(lid)
+    for k, v in checks.items():
+        rule, lid = k.split("|", 1)
+        if v["answer"] == "yes" and v["quote_ok"]:
+            truth[rule].add(lid)
+    rows = []
+    for f in _census_files():
+        t = truth[f["rule"]]
+        got = {lid for lid, v in f["found"].items() if v["quote_ok"]}
+        loaded = set(f["letters_in_context"])
+        rows.append({"rule": f["rule"], "setup": f["setup"], "run": f["run"], "truth": len(t),
+                     "truth_loaded": len(t & loaded), "found": len(got), "correct": len(got & t),
+                     "unverified_quotes": sum(1 for v in f["found"].values() if not v["quote_ok"]),
+                     "missed": sorted(t - got), "wrong": sorted(got - t),
+                     "prompt_tokens": f["call"].get("prompt_tokens"), "total_s": f["call"].get("total_s")})
+    agg: dict[str, dict] = {}
+    for r in rows:
+        a = agg.setdefault(r["setup"], {"truth": 0, "found": 0, "correct": 0, "truth_loaded": 0, "runs": 0})
+        for k in ("truth", "found", "correct", "truth_loaded"):
+            a[k] += r[k]
+        a["runs"] += 1
+    for a in agg.values():
+        a["recall"] = round(a["correct"] / a["truth"], 3) if a["truth"] else None
+        a["precision"] = round(a["correct"] / a["found"], 3) if a["found"] else None
+        a["ceiling"] = round(a["truth_loaded"] / a["truth"], 3) if a["truth"] else None
+    out = {"truth": {k: sorted(v) for k, v in truth.items()}, "by_setup": agg, "runs": rows}
+    _save("census/summary.json", out)
+    return out

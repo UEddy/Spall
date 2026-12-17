@@ -9,12 +9,16 @@ on:
         description: "spall command, e.g. 'probe', 'fetch letters', 'blind west-sacramento all_letters'"
         required: true
         default: probe
+      lane:
+        description: "runs in the same lane wait for each other; use a second lane for work that writes other files"
+        required: false
+        default: main
 
 permissions:
   contents: write
 
 concurrency:
-  group: spall-run
+  group: spall-run-${{ github.event.inputs.lane || 'main' }}
   cancel-in-progress: false
 
 jobs:

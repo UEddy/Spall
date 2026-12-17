@@ -8,6 +8,11 @@
   blind CITY [SETUP..]  run the blind test for CITY (setups: law_only closest10 all_letters; also all_letters_1m, all_letters_2m, all_letters_xl)
   blind-grid N C1/C2 S1/S2   blind runs for every city x setup, N calls at a time (setup@2 = second run)
   judge-grid N C1/C2 S1/S2   score those runs the same way
+  census-map [N]        census ground truth: one call per HCD letter, N at a time
+  census-grid N R1/R2 S1/S2  census runs (rules from prompts.CENSUS_RULES or "all"; setups
+                        all_letters closest20 closest40, @2 for a repeat run)
+  census-check [N]      settle disagreements between the map and the runs, one letter per call
+  census-score          score the census runs (no API call)
   rescore CITY [SETUP..] re-score saved judge answers without a new call
   judge CITY [SETUP..]  score blind-test runs against the answer key
   judge-lenient CITY [SETUP..]  same, also counting predictions whose only fault is citing real law
@@ -173,6 +178,37 @@ def main(argv: list[str] | None = None) -> None:
         with ThreadPoolExecutor(workers) as ex:
             for line in ex.map(one, [(c, s) for c in cities for s in setups]):
                 print(line, flush=True)
+    elif cmd == "census-map":
+        r = tasks.census_map(lib, workers=int(args[0]) if args else 10)
+        print(len(r["letters"]), "letters mapped of", len(lib.letters))
+    elif cmd == "census-grid":
+        from concurrent.futures import ThreadPoolExecutor
+        from . import prompts
+        workers = int(args[0])
+        rules = list(prompts.CENSUS_RULES) if args[1] == "all" else args[1].split("/")
+        setups = args[2].split("/")
+
+        def one(job):
+            rule, s = job
+            base, _, run = s.partition("@")
+            stem = f"{rule}.{base}" + (f".r{run}" if run and run != "1" else "")
+            if (config.RESULTS / "census" / f"{stem}.json").exists():
+                return f"{rule} {s}: already done"
+            try:
+                r = tasks.census_run(lib, rule, s)
+            except BaseException as e:
+                return f"{rule} {s}: FAILED {type(e).__name__}: {e}"
+            return f"{rule} {s}: {sum(v['quote_ok'] for v in r['found'].values())} letters, {r['call']['prompt_tokens']} tokens"
+
+        with ThreadPoolExecutor(workers) as ex:
+            for line in ex.map(one, [(r, s) for s in setups for r in rules]):
+                print(line, flush=True)
+    elif cmd == "census-check":
+        r = tasks.census_check(lib, workers=int(args[0]) if args else 10)
+        print(len(r), "pairs checked")
+    elif cmd == "census-score":
+        r = tasks.census_score()
+        print(json.dumps(r["by_setup"], indent=1))
     elif cmd == "rescore":  # re-score saved judge answers; no API call
         cid, setups = args[0], args[1:] or list(tasks.SETUPS + tasks.EXTRA_SETUPS)
         j, _ = _city_args(cid)

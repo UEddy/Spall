@@ -150,3 +150,55 @@ CORRECTIONS LETTER:
 
 MEASURE = """Reply with one short sentence naming how many documents of each kind are loaded,
 then this exact JSON in a fenced block: {"ok": true}"""
+
+# ---------------------------------------------------------------- census
+# A whole-library aggregation question: for one kind of rule, which letters reject it?
+# Retrieval has to guess which letters to load; the full library can just read them all.
+CENSUS_RULES = {
+    "owner-occupancy": "requiring the property owner to live on the property (in the primary home or the ADU) as a condition of an ADU, outside what State ADU Law allows",
+    "minimum-lot-size": "requiring a minimum lot size (or lot width or depth) before an ADU may be built",
+    "minimum-unit-size": "setting a minimum ADU size larger than State ADU Law allows (it may not exceed the efficiency-unit size)",
+    "maximum-unit-size": "capping ADU size below what State ADU Law guarantees (850 or 1,000 square feet for detached units, or a percent-of-primary cap that would allow less than 800 square feet)",
+    "height": "limiting ADU height below the 16, 18 or 25 feet State ADU Law guarantees",
+    "side-rear-setbacks": "requiring side or rear setbacks larger than four feet for an ADU",
+    "front-setback-or-coverage-blocks-800": "applying front setbacks, lot coverage, floor area ratio or open space rules so that they could block an 800 square foot ADU with four-foot side and rear setbacks",
+    "parking": "requiring parking for an ADU where State ADU Law forbids it, or requiring replacement parking when a garage or carport is converted or demolished for an ADU",
+    "impact-fees": "charging impact fees on ADUs under 750 square feet, or fees on larger ADUs that are not proportional to the primary home",
+    "multifamily-counts": "limiting the number of ADUs on multifamily lots (converted or detached) below what State ADU Law allows",
+    "fire-sprinklers": "requiring fire sprinklers in an ADU when they are not required for the primary residence",
+    "review-process": "requiring discretionary review, a hearing, notice, or approval later than 60 days for an ADU application State ADU Law says must be approved ministerially",
+}
+
+CENSUS_MAP = """The loaded document is one HCD letter. Below is a list of kinds of local ADU rule.
+For each kind, say whether this letter tells the city or county that a rule of that kind in
+its ordinance does not comply with State ADU Law. Count it only when HCD finds the local rule
+out of compliance (asks for it to be removed or changed); do not count a mere description of
+the law or a rule HCD accepts.
+
+{rules}
+
+Return a JSON array with one object per kind that this letter finds out of compliance
+(an empty array if none):
+{{"rule": "the kind's name exactly as listed", "quote": "verbatim words from the letter where HCD finds the rule out of compliance"}}"""
+
+CENSUS_ASK = """Find every hcd_letter document in this library in which HCD tells the city or county
+that its ordinance has the following kind of rule and that the rule does not comply with
+State ADU Law:
+
+{rule}: {desc}
+
+Count a letter only when HCD finds the local rule out of compliance (asks for it to be removed
+or changed); do not count a letter that only describes the law or accepts the city's rule.
+Read every letter: the answer is a complete list, not examples.
+
+Return a JSON array, one object per letter:
+{{"letter_doc": "id of the hcd_letter", "quote": "verbatim words from that letter where HCD finds the rule out of compliance"}}"""
+
+CENSUS_CHECK = """The loaded document is one HCD letter. Does HCD, in this letter, tell the city or
+county that its ordinance has the following kind of rule and that the rule does not comply with
+State ADU Law (asking for it to be removed or changed)?
+
+{rule}: {desc}
+
+A description of the law, or a city rule HCD accepts, does not count.
+Return JSON: {{"answer": "yes" or "no", "quote": "verbatim words from the letter that decide it, or \"\""}}"""

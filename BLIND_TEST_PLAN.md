@@ -88,3 +88,26 @@ the difference is within noise.
 
 No runs are added after the results are seen, and no city is dropped after it is scored. A call that
 fails is retried once; a run that still fails is reported as missing.
+
+## Second test: a census of rejected rules
+
+Written before any census call was made. This test is separate from the blind test above and does
+not change it.
+
+The blind test asks about one ordinance, so a good search can find most of what matters. Some
+questions need every letter at once. For each of 12 kinds of local rule (listed in
+`spall/prompts.py`, `CENSUS_RULES`), the question is: which of the 99 HCD letters tell a city that
+its rule of this kind breaks State ADU Law? Every answer must quote the letter, and quotes are
+checked by script.
+
+- **Truth.** One small call per letter reads only that letter and lists which of the 12 kinds it
+  rejects (`census-map`). Where a census run and that map disagree, a fresh call reads only that one
+  letter and answers yes or no for that one rule (`census-check`). Truth is the map's verified
+  answers plus the disputed pairs the check confirms with a verified quote.
+- **Setups.** Every letter in one call, against the 20 or the 40 letters whose best passage BM25
+  ranks closest to the rule's description. Law and handbook are loaded in every setup. One call per
+  rule per setup, two runs each (runs 1 and 2).
+- **Measures.** Recall and precision per setup, pooled over the 12 rules and both runs. For the
+  search setups we also report the ceiling: the share of true letters the search loaded at all.
+- **Fixed in advance.** The 12 rules, the setups and the two runs are set here. No rule is dropped
+  after scoring. A failed call is retried once.

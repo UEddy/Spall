@@ -72,19 +72,79 @@ Test cities are those whose reviewed ordinance we could fetch from the city's ow
 confirm by matching the ordinance text HCD quoted: Gardena (Ord. 1883, HCD letter 8 May 2026)
 and Colusa (Ord. 568, HCD letter 24 July 2026).
 
-{{BLIND_TABLE}}
+Both cities together. Every core setup was run twice, so each row covers 52 findings
+(26 per run). The per-run rows are in [`results/SUMMARY.md`](results/SUMMARY.md).
 
-{{BLIND_TOPIC_TABLE}}
+| Setup | Cities | Runs | Recall | Extra predictions | Dropped by quote check | Largest prompt |
+|---|---|---|---|---|---|---|
+| Law and handbook only | colusa-ord-568, gardena-ord-1883 | 4 | 33% (17/52) | 11 | 0 | 57,856 |
+| Plus the 10 closest letters (BM25) | colusa-ord-568, gardena-ord-1883 | 4 | 48% (25/52) | 35 | 0 | 151,376 |
+| Plus every letter | colusa-ord-568, gardena-ord-1883 | 4 | 54% (28/52) | 31 | 12 | 422,417 |
+| Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 50% (13/26) | 14 | 2 | 1,015,450 |
+| Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 21 | 10 | 1,984,258 |
+| Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 16 | 8 | 2,165,767 |
 
-{{BLIND_READING}}
+By type of finding (caught / HCD findings, summed over runs):
+
+| Finding type | Law and handbook only | Plus the 10 closest letters (BM25) | Plus every letter | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) |
+|---|---|---|---|---|---|---|
+| setbacks | 3/10 | 8/10 | 7/10 | 4/5 | 4/5 | 3/5 |
+| review_process_and_timelines | 0/8 | 1/8 | 3/8 | 0/4 | 1/4 | 1/4 |
+| unit_size_and_count | 2/8 | 2/8 | 2/8 | 1/4 | 0/4 | 1/4 |
+| definitions_and_other | 0/4 | 0/4 | 2/4 | 0/2 | 1/2 | 1/2 |
+| design_and_objective_standards | 2/4 | 2/4 | 2/4 | 1/2 | 1/2 | 1/2 |
+| jadu | 0/4 | 2/4 | 1/4 | 2/2 | 1/2 | 1/2 |
+| owner_occupancy_and_deed_restrictions | 4/4 | 4/4 | 4/4 | 2/2 | 2/2 | 2/2 |
+| zones_and_lot_eligibility | 0/2 | 0/2 | 0/2 | 0/1 | 0/1 | 0/1 |
+| conversions_and_nonconforming | 2/2 | 2/2 | 2/2 | 1/1 | 1/1 | 1/1 |
+| fire_safety_and_building_code | 2/2 | 2/2 | 2/2 | 1/1 | 1/1 | 0/1 |
+| parking | 2/2 | 2/2 | 2/2 | 1/1 | 0/1 | 1/1 |
+| fees_and_utility_connections | 0/2 | 0/2 | 1/2 | 0/1 | 0/1 | 0/1 |
+
+**What this shows.** More of HCD's letters means more of HCD's findings found: 33% with the
+law and handbook alone, 48% with the 10 closest letters, 54% with every letter. Every-letter
+beat law-only in all four city runs (Gardena 2 and 1 to 4 and 5 caught, Colusa 7 and 7 to 9
+and 10). The gain is largest on setbacks and on review process and timelines, the kind of
+finding HCD explains in other cities' letters rather than spelling out in the statute.
+Every-letter beat the 10 closest letters by 3 findings out of 52, which is within the noise
+of two cities. More context also means more quotes to get wrong: 12 predictions with every
+letter were dropped by the quote check, none in the smaller setups.
 
 ## Past 2M tokens
 
-{{TWO_M}}
+To test long-context accuracy, we kept every letter and added unrelated Government Code
+sections (Titles 7, 5 and 4: planning, local agencies, cities) as filler, then asked the same
+question. Both cities, one run each:
+
+| Prompt | Recall | Dropped by quote check | Time to first token | Total time |
+|---|---|---|---|---|
+| ~420k tokens (every letter, 4 runs) | 54% (28/52) | 12 | 8 to 66 s | 4 to 8 min |
+| ~1.0M tokens | 50% (13/26) | 2 | 21 s | 4.5 to 7 min |
+| ~1.98M tokens | 46% (12/26) | 10 | 49 to 50 s | 7 to 9 min |
+| 2,162,256 and 2,165,767 tokens | 46% (12/26) | 8 | 51 to 68 s | 7 to 9 min |
+
+Recall held up to and past 2M tokens: the drop from 54% to 46% is 2 findings per run. What
+changed is quoting: past about 2M tokens, 3 to 7 predictions per run quoted something that
+isn't in the source, against 1 per run at 1M. The quote check caught all of them, so none reached the page.
 
 ## Cost and speed
 
-{{COST}}
+Totals over all 43 Savant calls in this repo: 15,981,947 prompt tokens (2,167,936 of them
+served from cache) and 839,784 output tokens. SubQ publishes no per-token price we could find,
+so cost is given in tokens; set `SPALL_PRICE_*` in `.env` and `report` will turn them into dollars.
+
+| Call | Prompt tokens | Time to first token | Total time |
+|---|---|---|---|
+| Sweep, batch 1 (library not cached yet) | 671,702 | 21.8 s | 14.4 min |
+| Sweep, batches 2 to 4 (671,232 tokens cached) | 671,672 to 671,708 | 7.1 to 11.2 s | 7.8 to 13.9 min |
+| Builder mode, sample letter | 419,674 | 17.4 s | 5.4 min |
+| Blind test, every letter | 418,906 to 422,417 | 7.9 to 65.5 s | 4.7 to 7.8 min |
+| Blind test, past 2M | 2,162,256 to 2,165,767 | 51.0 to 68.5 s | 7.2 to 9.0 min |
+
+Caching cut time to first token on the sweep from 21.8 s to 7 to 11 s. Time to first token is
+the first streamed event; Savant reasons before it answers, so the answer text itself starts
+4 to 14 minutes in on the biggest calls (logged as `ttfa_s`). One every-letter call took 65.5 s
+to its first token while the API was busy; the same prompt took 7.9 s on another run.
 
 ## Reproduce it
 

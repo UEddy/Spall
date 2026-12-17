@@ -23,7 +23,8 @@ match are dropped. We also read every kept match by hand: 23 of 28 hold up.""
 **1:10 to 1:35. Does the extra context help?**
 On screen: the blind-test table.
 Say: "We hid each test city's own HCD letter and asked Savant to find what HCD found.
-{{BLIND_LINE}}"
+With the law alone it found 33 percent of HCD's findings. With every letter in the window,
+54 percent. With more than two million tokens loaded, it still found 46 percent."
 
 **1:35 to 1:55. Builder mode.**
 On screen: `python -m spall builder data/samples/sample-corrections-letter.txt` and its output.

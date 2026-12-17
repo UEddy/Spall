@@ -1,0 +1,108 @@
+{
+  "rule": "parking",
+  "setup": "closest40",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:menifee-adu-findings-063025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:coachella-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:hayward-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:merced-county-adu-ta-100825",
+    "HCD:norwalk-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:vallejo-adu-ta-100825",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:santa-clarita-adu-sb9-findings-121025",
+    "HCD:roseville-adu-findings-010626",
+    "HCD:half-moon-bay-adu-ta-02272026",
+    "HCD:oceanside-adu-ta-02272026",
+    "HCD:south-pasadena-adu-ta-02272026",
+    "HCD:tustin-adu-ta-02272026",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:san-diego-county-adu-findings-070726",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "found": {
+    "HCD:santa-clarita-adu-03242023": {
+      "quote": "However, the Ordinance should clarify and define amenities, and shall not require that off street parking spaces be replaced when a garage, carport, or covered parking structure is demolished in conjunction with the construction of an ADU or converted to an ADU",
+      "quote_ok": true
+    },
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "The Ordinance exempts garage conversion ADUs from replacement parking requirements but does not exempt ADUs converted from covered parking structures, like carports. Therefore, the City must amend the Ordinance to exempt all ADUs converted from covered parking from replacement parking requirements.",
+      "quote_ok": true
+    },
+    "HCD:kings-county-adu-findings-091624": {
+      "quote": "The Ordinance requires JADU replacement parking even though no additional parking requirement is allowed in connection with a JADU application. Therefore, the County must amend the Ordinance to delete this provision.",
+      "quote_ok": true
+    },
+    "HCD:half-moon-bay-adu-findings-11062024": {
+      "quote": "Requiring additional offstreet parking for ADUs outside of the requirements of this subdivision violates State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-121024": {
+      "quote": "the City imposes requirements such as location requirements and standards including but not limited to overlay zones, additional parking requirements, conformance with underlying zoning conditions",
+      "quote_ok": true
+    },
+    "HCD:alameda-cou-adu-findings-043025": {
+      "quote": "Thus, some ADUs contain zero bedrooms, and therefore are not subject to parking requirements. The County must amend the Ordinance to note that ADUs which are also efficiency units are not subject to parking requirements.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-081325": {
+      "quote": "This includes a prohibition on replacement parking if the JADU is formed by a garage conversion. The City must amend the Ordinance to delete the requirement quoted.",
+      "quote_ok": true
+    },
+    "HCD:santa-clarita-adu-sb9-findings-121025": {
+      "quote": "Therefore, the City must remove this parking requirement.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "While the standard may be justified under Government Code section 66329, for the reasons noted in Finding 17, the City should note those specific provisions of the Coastal Act and consider less restrictive means to achieve Coastal Act compliance commensurate with State ADU Law compliance.",
+      "quote_ok": true
+    },
+    "HCD:garden-grove-adu-findings-03302026": {
+      "quote": "Parking required at the time the existing primary dwelling was constructed shall not be considered in granting a permit to create a JADU. The City must amend the Ordinance to remove all parking requirements for JADUs.",
+      "quote_ok": true
+    },
+    "HCD:san-carlos-adu-findings-050626": {
+      "quote": "The Ordinance requires JADU replacement parking even though no additional parking requirement is allowed in connection with a JADU application. Therefore, the City must amend the Ordinance to remove this provision.",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "For ADU efficiency units, which have zero bedrooms, no off-street parking may be required.",
+      "quote_ok": true
+    },
+    "HCD:san-diego-county-adu-findings-070726": {
+      "quote": "The impact of unlawfully requiring replacement parking is to create an additional parking space, which is inconsistent with State JADU Law. Accordingly, the County must remove this section.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 231082,
+    "cached_tokens": 55680,
+    "completion_tokens": 32161,
+    "total_s": 653.32,
+    "cost_usd": 0.0342
+  }
+}

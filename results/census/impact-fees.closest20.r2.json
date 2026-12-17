@@ -1,0 +1,44 @@
+{
+  "rule": "impact-fees",
+  "setup": "closest20",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:coachella-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:hayward-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:merced-county-adu-ta-100825",
+    "HCD:norwalk-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:vallejo-adu-ta-100825",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:san-bernardino-adu-findings-042226"
+  ],
+  "found": {
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "Therefore, the City must amend the ordinance to 1) clarify that ADUs of less than 750 square feet are exempt from impact fees and 2) to distinguish between impact fees and capacity charges.",
+      "quote_ok": true
+    },
+    "HCD:san-bernardino-adu-findings-042226": {
+      "quote": "The City must amend the Ordinance to exempt ADUs with 750 square feet of interior livable space, or less, from impact fees, as well as JADUs with 500 square feet of interior livable space or less.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 114811,
+    "cached_tokens": 0,
+    "completion_tokens": 1737,
+    "total_s": 17.13,
+    "cost_usd": 0.0123
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "census-impact-fees-closest20-r2",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 470315,
+    "corpus_sha": "spall-807ae91a8c59d06971e62fd60c7d0f231c36901c",
+    "question": "Find every hcd_letter document in this library in which HCD tells the city or county\nthat its ordinance has the following kind of rule and that the rule does not comply with\nState ADU Law:\n\nimpact-fees: charging impact fees on ADUs under 750 square feet, or fees on larger ADUs that are not proportional to the primary home\n\nCount a letter only when HCD finds the local rule out of compliance (asks for it to be removed\nor changed); do not count a letter that only describes the law or accepts the city's rule.\nRead every letter: the answer is a complete list, not examples.\n\nReturn a JSON array, one object per letter:\n{\"letter_doc\": \"id of the hcd_letter\", \"quote\": \"verbatim words from that letter where HCD finds the rule out of compliance\"}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "census-impact-fees-closest20-r2",
+    "text": "```json\n[\n  {\n    \"letter_doc\": \"HCD:fort-bragg-adu-findings-090524\",\n    \"quote\": \"Therefore, the City must amend the ordinance to 1) clarify that ADUs of less than 750 square feet are exempt from impact fees and 2) to distinguish between impact fees and capacity charges.\"\n  },\n  {\n    \"letter_doc\": \"HCD:san-bernardino-adu-findings-042226\",\n    \"quote\": \"The City must amend the Ordinance to exempt ADUs with 750 square feet of interior livable space, or less, from impact fees, as well as JADUs with 500 square feet of interior livable space or less.\"\n  }\n]\n```",
+    "reasoning_chars": 8902,
+    "prompt_tokens": 114811,
+    "cached_tokens": 0,
+    "completion_tokens": 1737,
+    "reasoning_tokens": 1576,
+    "ttft_s": 2.31,
+    "ttfa_s": 16.49,
+    "total_s": 17.13,
+    "cost_usd": 0.0123,
+    "cache_key": "spall-807ae91a8c59d06971e62fd60c7d0f231c36901c",
+    "approx_prompt_tokens": 117765,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

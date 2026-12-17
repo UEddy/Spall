@@ -1,0 +1,120 @@
+{
+  "rule": "review-process",
+  "setup": "closest40",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:anaheim-adu-sb9-findings-032425",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:west-covina-adu-nopv-01122026",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:half-moon-bay-adu-ta-02272026",
+    "HCD:oceanside-adu-ta-02272026",
+    "HCD:san-clemente-adu-ta-02272026",
+    "HCD:south-pasadena-adu-ta-02272026",
+    "HCD:tustin-adu-ta-02272026",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:gardena-adu-findings-05082026",
+    "HCD:la-mesa-adu-ta-05112026",
+    "HCD:lakewood-adu-ta-05112026",
+    "HCD:monterey-adu-ta-05112026",
+    "HCD:mountain-view-adu-ta-05112026",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:colusa-adu-findings-072426",
+    "HCD:sacramento-adu-findings-081826",
+    "HCD:anaheim-adu-ta-09012026"
+  ],
+  "found": {
+    "HCD:santa-cruz-adu-findings-020624": {
+      "quote": "As this section references no other ordinance sections regulating variances or special permits, ADUs may not be subject to discretionary review under any circumstances. Therefore, the City must amend its Ordinance to remove the potential for discretionary review of ADU permits.",
+      "quote_ok": true
+    },
+    "HCD:burlingame-adu-findings-041124": {
+      "quote": "The City fails to state that ADU denials must occur on a 60-day time frame like ADU approvals, and the City fails to acknowledge that ADU applications are deemed approved after 60 days if the City has not approved or denied the application within that timeframe.",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "Therefore, the City must amend the Ordinance to be consistent with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "a discretionary process may not be used to review ADUs that are fully compliant with State ADU Law. The City must amend the Ordinance to provide an approval process that includes only ministerial provisions for the approval of ADUs.",
+      "quote_ok": false
+    },
+    "HCD:san-diego-county-adu-findings-092424": {
+      "quote": "The County must remove or amend this section to comply with state law.",
+      "quote_ok": true
+    },
+    "HCD:half-moon-bay-adu-findings-11062024": {
+      "quote": "Acting on an application does not reflect State ADU Law. The City is required to issue an approval, or a denial with a full set of comments on how to remedy the application within 60 days of receiving a completed application.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-121024": {
+      "quote": "Reviews ADU and JADU applications using discretionary consideration it is precluded from using.",
+      "quote_ok": true
+    },
+    "HCD:anaheim-adu-sb9-findings-032425": {
+      "quote": "the discretion of the Planning and Building Director may not apply to the location of an ADU. The City must amend the Ordinance accordingly.",
+      "quote_ok": true
+    },
+    "HCD:west-covina-adu-findings-022426": {
+      "quote": "The Ordinance fails to reference the correct statutory timelines, contents and accurate decision-making body that is bound by those timelines. State ADU Law requires an ADU application to be deemed complete or incomplete within 15 days and be deemed approved or denied within 60 days by the permitting agency, the City of West Covina.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "Namely, State ADU Law allows either the approval or denial of an ADU application to be delayed until the primary dwelling is approved or denied.",
+      "quote_ok": true
+    },
+    "HCD:san-bernardino-adu-findings-042226": {
+      "quote": "no discretionary review is authorized; rather, the City is required to ministerially approve applications that conform to the standards that the City lawfully imposes, consistent with State ADU Law. Therefore, the City must review all ADU applications ministerially.",
+      "quote_ok": true
+    },
+    "HCD:el-monte-adu-findings-062426": {
+      "quote": "The City must amend the Ordinance to include the proper completeness and approval timelines as well the process for appeals.",
+      "quote_ok": true
+    },
+    "HCD:la-quinta-adu-findings-062426": {
+      "quote": "The City must amend the Ordinance to include due process timelines for applicants.",
+      "quote_ok": true
+    },
+    "HCD:colusa-adu-findings-072426": {
+      "quote": "The City must amend the application section of the Ordinance to incorporate the current requirements under Government Code section 66317.",
+      "quote_ok": true
+    },
+    "HCD:sacramento-adu-findings-081826": {
+      "quote": "The City must amend the Resolution to 1) clarify the applicability of the Historic ADU Standards for detached, attached, and conversion ADUs and 2) create a ministerial review process for all ADUs, regardless of whether they are attached to or located within a historic resource.",
+      "quote_ok": false
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "Therefore, the City must amend the Ordinance to clarify that an ADU application shall be approved or denied within the timeframes listed in State ADU Law.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 232614,
+    "cached_tokens": 0,
+    "completion_tokens": 21073,
+    "total_s": 414.9,
+    "cost_usd": 0.0338
+  }
+}

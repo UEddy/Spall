@@ -1,0 +1,93 @@
+  [census-check-front-setback-or-coverage-blocks-800-HCD:santa-clarita-adu-03242023] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-fire-sprinklers-HCD:anaheim-adu-sb9-findings-032425] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-fire-sprinklers-HCD:lawndale-adu-findings-091526] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-front-setback-or-coverage-blocks-800-HCD:oceanside-adu-findings-061726] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-front-setback-or-coverage-blocks-800-HCD:el-monte-adu-findings-062426] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-front-setback-or-coverage-blocks-800-HCD:ross-adu-findings-053124] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-front-setback-or-coverage-blocks-800-HCD:glendale-adu-findings-120723] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-fire-sprinklers-HCD:fountain-valley-adu-findings-120624] prompt=2,325 cached=0 out=1,028 ttft=0.69s ttfa=11.57s total=11.73s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:fort-bragg-adu-findings-090524] prompt=10,408 cached=10,240 out=770 ttft=0.41s ttfa=11.45s total=11.78s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:la-quinta-adu-findings-062426] prompt=2,810 cached=0 out=1,201 ttft=0.87s ttfa=10.39s total=12.11s
+  [census-check-fire-sprinklers-HCD:napa-county-adu-findings-060126] prompt=3,838 cached=384 out=823 ttft=0.42s ttfa=11.98s total=12.35s
+  [census-check-height-HCD:ross-adu-findings-053124] prompt=6,750 cached=0 out=358 ttft=1.66s ttfa=4.3s total=4.53s
+  [census-check-maximum-unit-size-HCD:berkeley-adu-findings-061626] prompt=2,605 cached=384 out=145 ttft=1.18s ttfa=3.91s total=4.02s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:santa-cruz-adu-findings-020624] prompt=5,266 cached=384 out=1,460 ttft=0.41s ttfa=18.03s total=18.73s
+  [census-check-impact-fees-HCD:santa-clarita-adu-03242023] prompt=5,403 cached=5,248 out=635 ttft=0.25s ttfa=6.01s total=6.88s
+  [census-check-maximum-unit-size-HCD:ross-adu-findings-053124] prompt=6,772 cached=6,656 out=457 ttft=1.66s ttfa=5.75s total=6.09s
+  [census-check-minimum-lot-size-HCD:kings-county-adu-findings-091624] prompt=4,615 cached=0 out=210 ttft=0.84s ttfa=2.93s total=3.01s
+  [census-check-maximum-unit-size-HCD:martinez-adu-findings-071426] prompt=2,017 cached=0 out=1,073 ttft=0.56s ttfa=12.72s total=13.71s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:glendale-adu-findings-120723] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-front-setback-or-coverage-blocks-800-HCD:oceanside-adu-findings-061726] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-front-setback-or-coverage-blocks-800-HCD:santa-clarita-adu-03242023] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}  [census-check-front-setback-or-coverage-blocks-800-HCD:ross-adu-findings-053124] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}  [census-check-fire-sprinklers-HCD:anaheim-adu-sb9-findings-032425] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-front-setback-or-coverage-blocks-800-HCD:el-monte-adu-findings-062426] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+
+
+  [census-check-fire-sprinklers-HCD:lawndale-adu-findings-091526] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-height-HCD:santa-clarita-adu-03242023] prompt=5,395 cached=0 out=1,847 ttft=0.23s ttfa=19.13s total=19.76s
+  [census-check-maximum-unit-size-HCD:hermosa-beach-adu-findings-122925] prompt=2,662 cached=384 out=1,463 ttft=0.28s ttfa=15.33s total=15.9s
+  [census-check-maximum-unit-size-HCD:santa-cruz-adu-findings-020624] prompt=5,266 cached=5,120 out=1,173 ttft=0.23s ttfa=12.76s total=13.72s
+  [census-check-multifamily-counts-HCD:kings-county-adu-findings-091624] prompt=4,620 cached=4,480 out=357 ttft=1.04s ttfa=3.54s total=3.78s
+  [census-check-multifamily-counts-HCD:san-pablo-adu-findings-052026] prompt=3,227 cached=0 out=282 ttft=0.54s ttfa=2.17s total=2.69s
+  [census-check-multifamily-counts-HCD:santa-clarita-adu-03242023] prompt=5,402 cached=5,248 out=765 ttft=0.17s ttfa=6.57s total=7.17s
+  [census-check-owner-occupancy-HCD:larkspur-adu-findings-070726] prompt=2,767 cached=0 out=674 ttft=1.14s ttfa=6.56s total=7.48s
+  [census-check-owner-occupancy-HCD:needles-adu-findings-072224] prompt=6,438 cached=0 out=941 ttft=0.82s ttfa=11.25s total=11.53s
+  [census-check-minimum-unit-size-HCD:santa-monica-adu-findings-022624] prompt=6,219 cached=384 out=2,024 ttft=0.34s ttfa=23.93s total=24.41s
+  [census-check-multifamily-counts-HCD:ross-adu-findings-053124] prompt=6,757 cached=6,656 out=2,004 ttft=0.8s ttfa=23.55s total=23.74s
+  [census-check-owner-occupancy-HCD:san-marino-adu-findings-8262024] prompt=6,274 cached=384 out=1,203 ttft=0.29s ttfa=14.56s total=14.7s
+  [census-check-owner-occupancy-HCD:sacramento-adu-findings-081826] prompt=4,550 cached=0 out=763 ttft=6.53s ttfa=18.41s total=18.75s
+  [census-check-parking-HCD:santa-clarita-adu-03242023] prompt=5,409 cached=5,248 out=669 ttft=0.32s ttfa=6.45s total=6.97s
+  [census-check-parking-HCD:el-monte-adu-findings-062426] prompt=5,101 cached=0 out=865 ttft=0.72s ttfa=8.06s total=9.62s
+  [census-check-owner-occupancy-HCD:santa-clarita-adu-03242023] prompt=5,412 cached=5,248 out=2,006 ttft=0.32s ttfa=17.85s total=18.88s
+  [census-check-review-process-HCD:santa-cruz-adu-findings-020624] prompt=5,256 cached=5,120 out=401 ttft=0.29s ttfa=3.97s total=4.4s
+  [census-check-review-process-HCD:san-diego-county-adu-findings-092424] prompt=4,491 cached=0 out=681 ttft=1.34s ttfa=8.12s total=9.31s
+  [census-check-parking-HCD:coronado-adu-findings-121025] prompt=10,510 cached=384 out=2,097 ttft=0.77s ttfa=21.46s total=21.68s
+  [census-check-side-rear-setbacks-HCD:santa-clarita-adu-03242023] prompt=5,392 cached=5,248 out=1,051 ttft=0.32s ttfa=11.12s total=12.17s
+  [census-check-side-rear-setbacks-HCD:port-hueneme-adu-ta-012424] prompt=6,522 cached=384 out=2,400 ttft=0.9s ttfa=23.22s total=23.6s
+  [census-check-fire-sprinklers-HCD:anaheim-adu-sb9-findings-032425] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-front-setback-or-coverage-blocks-800-HCD:glendale-adu-findings-120723] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-check-fire-sprinklers-HCD:lawndale-adu-findings-091526] prompt=3,602 cached=0 out=573 ttft=0.89s ttfa=6.22s total=6.46s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:oceanside-adu-findings-061726] prompt=7,476 cached=0 out=564 ttft=1.66s ttfa=6.0s total=6.56s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:ross-adu-findings-053124] prompt=6,772 cached=6,656 out=746 ttft=0.89s ttfa=7.14s total=7.55s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:el-monte-adu-findings-062426] prompt=5,109 cached=4,992 out=1,528 ttft=0.56s ttfa=20.86s total=21.81s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:santa-clarita-adu-03242023] prompt=5,417 cached=5,248 out=2,452 ttft=0.24s ttfa=26.15s total=26.84s
+  [census-check-front-setback-or-coverage-blocks-800-HCD:glendale-adu-findings-120723] prompt=5,633 cached=384 out=473 ttft=0.26s ttfa=4.89s total=5.48s
+  [census-check-fire-sprinklers-HCD:anaheim-adu-sb9-findings-032425] prompt=5,853 cached=0 out=905 ttft=1.73s ttfa=11.99s total=13.39s
+check fire-sprinklers HCD:anaheim-adu-sb9-findings-032425 no 
+check fire-sprinklers HCD:fountain-valley-adu-findings-120624 no 
+check fire-sprinklers HCD:lawndale-adu-findings-091526 no 
+check fire-sprinklers HCD:napa-county-adu-findings-060126 no 
+check front-setback-or-coverage-blocks-800 HCD:el-monte-adu-findings-062426 no 
+check front-setback-or-coverage-blocks-800 HCD:fort-bragg-adu-findings-090524 yes quote ok
+check front-setback-or-coverage-blocks-800 HCD:glendale-adu-findings-120723 yes 
+check front-setback-or-coverage-blocks-800 HCD:la-quinta-adu-findings-062426 no 
+check front-setback-or-coverage-blocks-800 HCD:oceanside-adu-findings-061726 yes quote ok
+check front-setback-or-coverage-blocks-800 HCD:ross-adu-findings-053124 yes quote ok
+check front-setback-or-coverage-blocks-800 HCD:santa-clarita-adu-03242023 yes quote ok
+check front-setback-or-coverage-blocks-800 HCD:santa-cruz-adu-findings-020624 yes quote ok
+check height HCD:ross-adu-findings-053124 yes quote ok
+check height HCD:santa-clarita-adu-03242023 yes quote ok
+check impact-fees HCD:santa-clarita-adu-03242023 yes quote ok
+check maximum-unit-size HCD:berkeley-adu-findings-061626 no 
+check maximum-unit-size HCD:hermosa-beach-adu-findings-122925 yes quote ok
+check maximum-unit-size HCD:martinez-adu-findings-071426 no 
+check maximum-unit-size HCD:ross-adu-findings-053124 yes quote ok
+check maximum-unit-size HCD:santa-cruz-adu-findings-020624 yes quote ok
+check minimum-lot-size HCD:kings-county-adu-findings-091624 no 
+check minimum-unit-size HCD:santa-monica-adu-findings-022624 yes quote ok
+check multifamily-counts HCD:kings-county-adu-findings-091624 yes 
+check multifamily-counts HCD:ross-adu-findings-053124 no 
+check multifamily-counts HCD:san-pablo-adu-findings-052026 yes 
+check multifamily-counts HCD:santa-clarita-adu-03242023 yes quote ok
+check owner-occupancy HCD:larkspur-adu-findings-070726 yes quote ok
+check owner-occupancy HCD:needles-adu-findings-072224 yes quote ok
+check owner-occupancy HCD:sacramento-adu-findings-081826 yes 
+check owner-occupancy HCD:san-marino-adu-findings-8262024 no 
+check owner-occupancy HCD:santa-clarita-adu-03242023 yes quote ok
+check parking HCD:coronado-adu-findings-121025 yes quote ok
+check parking HCD:el-monte-adu-findings-062426 yes 
+check parking HCD:santa-clarita-adu-03242023 yes quote ok
+check review-process HCD:san-diego-county-adu-findings-092424 yes quote ok
+check review-process HCD:santa-cruz-adu-findings-020624 yes quote ok
+check side-rear-setbacks HCD:port-hueneme-adu-ta-012424 yes 
+check side-rear-setbacks HCD:santa-clarita-adu-03242023 yes quote ok
+38 pairs checked

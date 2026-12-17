@@ -1,0 +1,192 @@
+{
+  "fire-sprinklers|HCD:anaheim-adu-sb9-findings-032425": {
+    "answer": "no",
+    "quote": "This satisfies State ADU Law, but Government Code section 66314, subdivision (d)(12) and section 66323, subdivision (c), also require that",
+    "quote_ok": false
+  },
+  "fire-sprinklers|HCD:fountain-valley-adu-findings-120624": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "fire-sprinklers|HCD:lawndale-adu-findings-091526": {
+    "answer": "no",
+    "quote": "While ADUs shall not be required to provide fire sprinklers if they are not required for the primary residence, and the construction of an ADU may not trigger the requirement for fire sprinklers to be installed in the existing primary dwelling",
+    "quote_ok": false
+  },
+  "fire-sprinklers|HCD:napa-county-adu-findings-060126": {
+    "answer": "no",
+    "quote": "Fire sprinklers shall not be required for a second unit if they are not required for the primary residence.",
+    "quote_ok": false
+  },
+  "front-setback-or-coverage-blocks-800|HCD:el-monte-adu-findings-062426": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "front-setback-or-coverage-blocks-800|HCD:fort-bragg-adu-findings-090524": {
+    "answer": "yes",
+    "quote": "The Ordinance is ambiguous regarding whether development standards other than parking requirements, front setbacks or height limits would be waived.",
+    "quote_ok": true
+  },
+  "front-setback-or-coverage-blocks-800|HCD:glendale-adu-findings-120723": {
+    "answer": "yes",
+    "quote": "Regardless of front setback requirements, the City must allow for an 800 square foot attached or detached ADU with four-foot side and rear yard setbacks. The City must amend the Ordinance to comply with State ADU Law.",
+    "quote_ok": false
+  },
+  "front-setback-or-coverage-blocks-800|HCD:la-quinta-adu-findings-062426": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "front-setback-or-coverage-blocks-800|HCD:oceanside-adu-findings-061726": {
+    "answer": "yes",
+    "quote": "ADUs detached from a multifamily dwelling pursuant to subdivision (a)(4) of Government Code section 66323 are not subject to a maximum floor area or front setback requirements. The City must amend the Ordinance to note the exception.",
+    "quote_ok": true
+  },
+  "front-setback-or-coverage-blocks-800|HCD:ross-adu-findings-053124": {
+    "answer": "yes",
+    "quote": "Restricting an attached ADU to 50 percent of the total area of the primary and neglecting to include the restrictions on zoning clearances, additional review, and front setback requirements to allow for an 800 square foot minimum attached or detached ADU, violates Government Code section 66321, subdivisions (b)(2) and (b)(3).",
+    "quote_ok": true
+  },
+  "front-setback-or-coverage-blocks-800|HCD:santa-clarita-adu-03242023": {
+    "answer": "yes",
+    "quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards",
+    "quote_ok": true
+  },
+  "front-setback-or-coverage-blocks-800|HCD:santa-cruz-adu-findings-020624": {
+    "answer": "yes",
+    "quote": "However, local agencies may not establish any maximum size for an ADU based upon limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size for either attached or detached dwellings that does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks",
+    "quote_ok": true
+  },
+  "height|HCD:ross-adu-findings-053124": {
+    "answer": "yes",
+    "quote": "limiting the height to 16 feet for all ADUs would not follow State ADU Law. Therefore, the Town must amend this section to allow for these provisions.",
+    "quote_ok": true
+  },
+  "height|HCD:santa-clarita-adu-03242023": {
+    "answer": "yes",
+    "quote": "The Ordinance requires an “Adjustment Permit” for any ADU in excess of 16 feet in height. This permit is not described in this Ordinance; it appears to be a non-ministerial process.",
+    "quote_ok": true
+  },
+  "impact-fees|HCD:santa-clarita-adu-03242023": {
+    "answer": "yes",
+    "quote": "For clarity, the Ordinance must be revised to include the exemption of ADUs less than 750 square feet from impact fees.",
+    "quote_ok": true
+  },
+  "maximum-unit-size|HCD:berkeley-adu-findings-061626": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "maximum-unit-size|HCD:hermosa-beach-adu-findings-122925": {
+    "answer": "yes",
+    "quote": "This is an incomplete recreation of the exceptions required in Government Code section 66321, subdivision (b)(3); the City must add floor area ratio and minimum lot size as two other conditions that may not restrict a unit to be below 800 square feet to come into consistency with State ADU Law.",
+    "quote_ok": true
+  },
+  "maximum-unit-size|HCD:martinez-adu-findings-071426": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "maximum-unit-size|HCD:ross-adu-findings-053124": {
+    "answer": "yes",
+    "quote": "Restricting an attached ADU to 50 percent of the total area of the primary and neglecting to include the restrictions on zoning clearances, additional review, and front setback requirements to allow for an 800 square foot minimum attached or detached ADU, violates Government Code section 66321, subdivisions (b)(2) and (b)(3).",
+    "quote_ok": true
+  },
+  "maximum-unit-size|HCD:santa-cruz-adu-findings-020624": {
+    "answer": "yes",
+    "quote": "However, local agencies may not establish any maximum size for an ADU based upon limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size for either attached or detached dwellings that does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks",
+    "quote_ok": true
+  },
+  "minimum-lot-size|HCD:kings-county-adu-findings-091624": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "minimum-unit-size|HCD:santa-monica-adu-findings-022624": {
+    "answer": "yes",
+    "quote": "The\nminimum size of an ADU or JADU is 220 square feet of floor area.” However,\nGovernment Code section 65852.2, subdivision (j)(1), allows an efficiency\nunit",
+    "quote_ok": true
+  },
+  "multifamily-counts|HCD:kings-county-adu-findings-091624": {
+    "answer": "yes",
+    "quote": "The Ordinance is ambiguous regarding whether it would allow multifamily lots to host two detached ADUs and conversion ADUs, which both must be allowed by-right under subdivision (a), regardless of whether there is already an attached ADU on the property.",
+    "quote_ok": false
+  },
+  "multifamily-counts|HCD:ross-adu-findings-053124": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "multifamily-counts|HCD:san-pablo-adu-findings-052026": {
+    "answer": "yes",
+    "quote": "The City must amend its Ordinance to provide existing multifamily primaries up to eight detached ADUs, not to exceed the number of primary dwellings on the lot.",
+    "quote_ok": false
+  },
+  "multifamily-counts|HCD:santa-clarita-adu-03242023": {
+    "answer": "yes",
+    "quote": "Therefore, the City must amend the Ordinance to allow for a combination of ADUs for multifamily dwellings.",
+    "quote_ok": true
+  },
+  "owner-occupancy|HCD:larkspur-adu-findings-070726": {
+    "answer": "yes",
+    "quote": "Section 18.23.070 A. – Owner-Occupancy – The Ordinance states, “The Owner shall reside in either the remaining portion of the primary residence or the newly created JADU.”",
+    "quote_ok": true
+  },
+  "owner-occupancy|HCD:needles-adu-findings-072224": {
+    "answer": "yes",
+    "quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owneroccupant requirement…” Therefore, the City must remove these sections from the Ordinance.",
+    "quote_ok": true
+  },
+  "owner-occupancy|HCD:sacramento-adu-findings-081826": {
+    "answer": "yes",
+    "quote": "Findings 2 (\"Unit Format Combination\"), 3 (\"Street Site Setback\"), and 5 (\"Owner Occupancy\") have not been adequately addressed in the Ordinance.",
+    "quote_ok": false
+  },
+  "owner-occupancy|HCD:san-marino-adu-findings-8262024": {
+    "answer": "no",
+    "quote": "",
+    "quote_ok": false
+  },
+  "owner-occupancy|HCD:santa-clarita-adu-03242023": {
+    "answer": "yes",
+    "quote": "owner-occupancy is always required where a lot includes a Junior ADU (JADU). However, Government Code section 65852.22, subdivision (a)(2), states that owner-occupancy ... shall not be required if the owner is another government agency, land trust, or housing organization. The ordinance must be revised to align with Government Code section 65852.22, subdivision (a)(2).",
+    "quote_ok": true
+  },
+  "parking|HCD:coronado-adu-findings-121025": {
+    "answer": "yes",
+    "quote": "If an ADU or JADU replaces an existing garage or other required parking, replacement spaces shall be provided.” However, State ADU Law limits replacement parking requirements:",
+    "quote_ok": true
+  },
+  "parking|HCD:el-monte-adu-findings-062426": {
+    "answer": "yes",
+    "quote": "However, the City must also not impose parking standards “(w)here the accessory dwelling unit is located within an architecturally and historically significant historic district.”",
+    "quote_ok": false
+  },
+  "parking|HCD:santa-clarita-adu-03242023": {
+    "answer": "yes",
+    "quote": "the Ordinance should clarify and define amenities, and shall not require that off street parking spaces be replaced when a garage, carport, or covered parking structure is demolished in conjunction with the construction of an ADU or converted to an ADU",
+    "quote_ok": true
+  },
+  "review-process|HCD:san-diego-county-adu-findings-092424": {
+    "answer": "yes",
+    "quote": "The application of a “substantial evidence” threshold violates State ADU Law.",
+    "quote_ok": true
+  },
+  "review-process|HCD:santa-cruz-adu-findings-020624": {
+    "answer": "yes",
+    "quote": "The slope permit process and the alternative site configurations present a discretionary approval process and subjective standards for compliance in violation of these subdivisions.",
+    "quote_ok": true
+  },
+  "side-rear-setbacks|HCD:port-hueneme-adu-ta-012424": {
+    "answer": "yes",
+    "quote": "Therefore, the City must amend the Ordinance to comply with State ADU Law and should clearly indicate what “sufficient for fire and safety” means so that subjective standards are not being applied.",
+    "quote_ok": false
+  },
+  "side-rear-setbacks|HCD:santa-clarita-adu-03242023": {
+    "answer": "yes",
+    "quote": "However, side lot line setbacks, established in statute, apply to the street sides of a corner lot. ... Therefore, the City must remove this section or clarify that the provision applies to front setbacks only.",
+    "quote_ok": true
+  }
+}

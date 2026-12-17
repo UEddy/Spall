@@ -1,0 +1,214 @@
+  [census-map-HCD:santa-clarita-adu-03242023] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:ross-adu-findings-053124] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:santa-cruz-adu-findings-020624] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:port-hueneme-adu-nov-070924] prompt=3,107 cached=0 out=617 ttft=0.72s ttfa=7.84s total=8.9s
+  [census-map-HCD:piedmont-adu-041023] prompt=2,362 cached=0 out=1,680 ttft=1.55s ttfa=18.36s total=22.17s
+  [census-map-HCD:santa-cruz-adu-findings-020624] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:ross-adu-findings-053124] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:santa-clarita-adu-03242023] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:modesto-adu-11272023] prompt=3,360 cached=0 out=2,845 ttft=1.63s ttfa=30.3s total=32.01s
+  [census-map-HCD:glendale-adu-nov-061924] prompt=5,357 cached=0 out=2,894 ttft=1.75s ttfa=32.04s total=36.24s
+  [census-map-HCD:port-hueneme-adu-ta-012424] prompt=6,940 cached=0 out=4,088 ttft=0.42s ttfa=46.82s total=47.86s
+  [census-map-HCD:oakland-adu-07052023] prompt=7,136 cached=384 out=6,472 ttft=0.64s ttfa=70.67s total=74.83s
+  [census-map-HCD:kings-county-adu-findings-091624] prompt=5,028 cached=0 out=3,712 ttft=1.2s ttfa=45.32s total=47.8s
+  [census-map-HCD:santa-monica-adu-findings-022624] prompt=6,630 cached=384 out=7,246 ttft=0.54s ttfa=82.32s total=84.4s
+  [census-map-HCD:santa-cruz-adu-findings-020624] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:ross-adu-findings-053124] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:santa-clarita-adu-03242023] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:burlingame-adu-findings-041124] prompt=6,758 cached=0 out=9,436 ttft=1.92s ttfa=112.02s total=114.67s
+  [census-map-HCD:san-marino-adu-findings-8262024] prompt=6,672 cached=384 out=11,197 ttft=0.48s ttfa=107.2s total=109.16s
+  [census-map-HCD:los-angeles-adu-findings-111924] prompt=6,880 cached=384 out=7,269 ttft=0.38s ttfa=57.15s total=59.23s
+  [census-map-HCD:san-diego-county-adu-findings-092424] prompt=4,894 cached=0 out=6,715 ttft=1.14s ttfa=98.29s total=99.55s
+  [census-map-HCD:glendale-adu-findings-120723] prompt=6,026 cached=384 out=13,949 ttft=0.54s ttfa=150.8s total=153.69s
+  [census-map-HCD:half-moon-bay-adu-findings-11062024] prompt=6,930 cached=0 out=7,581 ttft=1.45s ttfa=81.22s total=83.57s
+  [census-map-HCD:contra-costa-county-adu-findings-122424] prompt=3,555 cached=0 out=3,326 ttft=0.68s ttfa=34.18s total=34.47s
+  [census-map-HCD:fountain-valley-adu-findings-120624] prompt=2,739 cached=0 out=4,515 ttft=0.93s ttfa=63.39s total=63.87s
+  [census-map-HCD:anaheim-adu-sb9-findings-032425] prompt=6,267 cached=0 out=2,334 ttft=0.6s ttfa=31.73s total=32.51s
+  [census-map-HCD:napa-county-adu-findings-02182025] prompt=3,192 cached=0 out=3,569 ttft=1.7s ttfa=40.2s total=40.71s
+  [census-map-HCD:irvine-adu-ta-032725] prompt=3,224 cached=0 out=1,716 ttft=1.13s ttfa=22.35s total=25.89s
+  [census-map-HCD:rancho-cordova-adu-findings-102324] prompt=4,564 cached=0 out=8,525 ttft=0.74s ttfa=117.37s total=119.57s
+  [census-map-HCD:cupertino-adu-findings-04242025] prompt=3,607 cached=384 out=1,216 ttft=0.41s ttfa=19.09s total=23.38s
+  [census-map-HCD:needles-adu-findings-072224] prompt=6,836 cached=0 out=14,000 ttft=1.82s ttfa=190.29s total=194.69s
+  [census-map-HCD:santa-cruz-adu-findings-020624] attempt 4 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:santa-clarita-adu-03242023] attempt 4 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:ross-adu-findings-053124] attempt 4 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:menifee-adu-findings-063025] prompt=4,074 cached=0 out=2,127 ttft=0.67s ttfa=26.97s total=28.16s
+  [census-map-HCD:carmel-adu-ta-100825] prompt=3,370 cached=0 out=296 ttft=1.44s ttfa=3.05s total=4.69s
+  [census-map-HCD:dana-point-adu-nov-121024] prompt=13,529 cached=0 out=9,023 ttft=2.16s ttfa=92.32s total=94.04s
+  [census-map-HCD:upland-adu-findings-070825] prompt=2,797 cached=0 out=3,228 ttft=0.59s ttfa=38.07s total=38.34s
+  [census-map-HCD:davis-adu-ta-100825] prompt=3,366 cached=0 out=456 ttft=0.82s ttfa=5.0s total=6.5s
+  [census-map-HCD:coachella-adu-ta-100825] prompt=3,372 cached=0 out=861 ttft=0.35s ttfa=13.02s total=15.1s
+  [census-map-HCD:fairfield-adu-ta-100825] prompt=3,371 cached=0 out=593 ttft=0.26s ttfa=6.48s total=8.11s
+  [census-map-HCD:glendale-adu-follow-up-nov-081525] prompt=4,124 cached=384 out=2,425 ttft=0.25s ttfa=36.6s total=38.71s
+  [census-map-HCD:fort-bragg-adu-findings-090524] prompt=10,801 cached=0 out=15,585 ttft=0.38s ttfa=214.41s total=218.64s
+  [census-map-HCD:norwalk-adu-ta-100825] prompt=3,377 cached=0 out=579 ttft=1.22s ttfa=10.89s total=10.94s
+  [census-map-HCD:hemet-adu-ta-100825] prompt=3,395 cached=384 out=1,286 ttft=1.73s ttfa=20.78s total=20.88s
+  [census-map-HCD:dana-point-adu-nov-081325] prompt=19,250 cached=0 out=7,598 ttft=0.32s ttfa=70.27s total=73.86s
+  [census-map-HCD:ojai-adu-ta-100825] prompt=3,381 cached=0 out=1,167 ttft=0.37s ttfa=18.3s total=18.36s
+  [census-map-HCD:oxnard-adu-ta-100825] prompt=3,374 cached=0 out=1,844 ttft=0.34s ttfa=22.04s total=22.54s
+  [census-map-HCD:ukiah-adu-findings-04242025] prompt=5,821 cached=0 out=8,579 ttft=0.31s ttfa=101.25s total=104.72s
+  [census-map-HCD:vallejo-adu-ta-100825] prompt=3,379 cached=0 out=1,567 ttft=0.43s ttfa=25.56s total=27.24s
+  [census-map-HCD:calabasas-adu-ta-12052025] prompt=4,534 cached=0 out=1,140 ttft=0.73s ttfa=14.0s total=16.82s
+  [census-map-HCD:orange-county-adu-ta-12052025] prompt=4,533 cached=0 out=639 ttft=1.32s ttfa=8.91s total=8.97s
+  [census-map-HCD:merced-county-adu-ta-100825] prompt=3,374 cached=0 out=3,850 ttft=2.84s ttfa=67.47s total=67.47s
+  [census-map-HCD:stockton-adu-ta-12052025] prompt=4,534 cached=0 out=1,165 ttft=0.37s ttfa=17.68s total=17.73s
+  [census-map-HCD:simi-valley-adu-findings-102925] prompt=6,639 cached=0 out=5,266 ttft=1.23s ttfa=46.22s total=49.26s
+  [census-map-HCD:alameda-cou-adu-findings-043025] prompt=9,966 cached=0 out=13,113 ttft=0.38s ttfa=131.71s total=134.52s
+  [census-map-HCD:temple-city-adu-ta-12052025] prompt=4,536 cached=0 out=901 ttft=0.39s ttfa=18.93s total=18.99s
+  [census-map-HCD:yorba-linda-adu-ta-12052025] prompt=4,551 cached=0 out=1,395 ttft=0.36s ttfa=18.48s total=18.53s
+  [census-map-HCD:bradbury-adu-ta-100825] prompt=3,365 cached=0 out=11,668 ttft=0.65s ttfa=120.32s total=124.7s
+  [census-map-HCD:los-angeles-county-adu-findings-120125] prompt=2,780 cached=0 out=3,730 ttft=0.43s ttfa=51.01s total=55.3s
+  [census-map-HCD:west-covina-adu-nopv-01122026] prompt=1,851 cached=0 out=218 ttft=0.59s ttfa=1.36s total=2.73s
+  [census-map-HCD:hermosa-beach-adu-findings-122925] prompt=3,055 cached=384 out=849 ttft=0.31s ttfa=14.61s total=16.57s
+  [census-map-HCD:oakland-adu-findings-121025] prompt=2,441 cached=0 out=1,768 ttft=0.36s ttfa=20.12s total=21.94s
+  [census-map-HCD:roseville-adu-findings-010626] prompt=3,365 cached=0 out=1,832 ttft=0.93s ttfa=19.35s total=20.8s
+  [census-map-HCD:palmdale-adu-findings-021126] prompt=2,888 cached=384 out=1,817 ttft=0.7s ttfa=20.21s total=20.92s
+  [census-map-HCD:hayward-adu-ta-100825] prompt=3,381 cached=384 out=9,871 ttft=0.33s ttfa=125.93s total=132.69s
+  [census-map-HCD:half-moon-bay-adu-ta-02272026] prompt=3,437 cached=384 out=1,911 ttft=0.28s ttfa=26.56s total=28.47s
+  [census-map-HCD:santa-clarita-adu-sb9-findings-121025] prompt=6,173 cached=0 out=4,921 ttft=0.73s ttfa=54.73s total=56.41s
+  [census-map-HCD:tustin-adu-ta-02272026] prompt=3,428 cached=0 out=222 ttft=4.86s ttfa=9.22s total=9.29s
+  [census-map-HCD:south-pasadena-adu-ta-02272026] prompt=3,429 cached=0 out=1,115 ttft=1.01s ttfa=19.59s total=19.66s
+  [census-map-HCD:los-angeles-adu-ta-3242026] prompt=3,157 cached=384 out=546 ttft=0.26s ttfa=7.79s total=8.3s
+  [census-map-HCD:oceanside-adu-ta-02272026] prompt=3,441 cached=0 out=2,572 ttft=2.24s ttfa=45.37s total=45.37s
+  [census-map-HCD:coronado-adu-findings-121025] prompt=10,911 cached=0 out=8,050 ttft=0.89s ttfa=81.52s total=85.36s
+  [census-map-HCD:poway-adu-ta-100825] prompt=3,375 cached=0 out=9,736 ttft=0.24s ttfa=144.55s total=148.31s
+  [census-map-HCD:san-clemente-adu-ta-02272026] prompt=3,457 cached=384 out=4,268 ttft=0.33s ttfa=57.56s total=57.68s
+  [census-map-HCD:garden-grove-adu-findings-03302026] prompt=4,475 cached=3,840 out=2,634 ttft=0.23s ttfa=35.97s total=38.28s
+  [census-map-HCD:sacramento-adu-findings-012026] prompt=2,869 cached=384 out=7,402 ttft=0.33s ttfa=84.87s total=87.3s
+  [census-map-HCD:san-bernardino-adu-findings-042226] prompt=6,232 cached=0 out=2,578 ttft=1.61s ttfa=29.44s total=30.99s
+  [census-map-HCD:hermosa-beach-sub-compliant-050826] prompt=1,433 cached=0 out=127 ttft=0.53s ttfa=1.03s total=2.22s
+  [census-map-HCD:la-mesa-adu-ta-05112026] prompt=3,208 cached=0 out=232 ttft=0.26s ttfa=2.02s total=3.15s
+  [census-map-HCD:anaheim-adu-ta-05082026] prompt=3,374 cached=0 out=659 ttft=1.55s ttfa=12.8s total=14.69s
+  [census-map-HCD:lakewood-adu-ta-05112026] prompt=3,226 cached=384 out=628 ttft=0.47s ttfa=9.47s total=9.53s
+  [census-map-HCD:monterey-adu-ta-05112026] prompt=3,225 cached=384 out=538 ttft=0.4s ttfa=4.2s total=7.79s
+  [census-map-HCD:san-carlos-adu-findings-050626] prompt=9,902 cached=384 out=2,877 ttft=1.06s ttfa=29.7s total=32.11s
+  [census-map-HCD:mountain-view-adu-ta-05112026] prompt=3,220 cached=384 out=905 ttft=0.24s ttfa=15.15s total=17.39s
+  [census-map-HCD:fremont-adu-ta-06122026] prompt=1,473 cached=0 out=110 ttft=0.54s ttfa=1.1s total=1.68s
+  [census-map-HCD:santa-clarita-adu-03242023] attempt 5 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:santa-cruz-adu-findings-020624] attempt 5 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:ross-adu-findings-053124] attempt 5 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:west-covina-adu-findings-022426] prompt=7,890 cached=0 out=7,229 ttft=0.75s ttfa=109.46s total=113.94s
+  [census-map-HCD:west-sacramento-adu-findings-04072026] prompt=6,650 cached=0 out=5,573 ttft=0.39s ttfa=71.34s total=76.65s
+  [census-map-HCD:covina-adu-findings-060226] prompt=3,433 cached=2,816 out=1,923 ttft=1.01s ttfa=27.8s total=28.61s
+  [census-map-HCD:thousand-oaks-adu-findings-060126] prompt=2,914 cached=384 out=2,847 ttft=0.26s ttfa=43.14s total=47.17s
+  [census-map-HCD:calabasas-adu-findings-05042026] prompt=6,161 cached=0 out=7,326 ttft=1.43s ttfa=88.63s total=95.95s
+  [census-map-HCD:la-quinta-adu-findings-062426] prompt=3,203 cached=2,560 out=3,107 ttft=1.5s ttfa=30.17s total=30.77s
+  [census-map-HCD:larkspur-adu-findings-070726] prompt=3,165 cached=2,560 out=3,517 ttft=0.77s ttfa=26.38s total=27.52s
+  [census-map-HCD:los-altos-hills-adu-findings-071426] prompt=2,313 cached=0 out=660 ttft=0.95s ttfa=7.01s total=10.17s
+  [census-map-HCD:berkeley-adu-findings-061626] prompt=2,998 cached=0 out=4,779 ttft=2.84s ttfa=78.97s total=80.08s
+  [census-map-HCD:san-pablo-adu-findings-052026] prompt=3,635 cached=0 out=7,516 ttft=1.01s ttfa=93.87s total=98.73s
+  [census-map-HCD:gardena-adu-findings-05082026] prompt=4,577 cached=384 out=8,450 ttft=0.21s ttfa=104.26s total=110.58s
+  [census-map-HCD:san-diego-county-adu-findings-070726] prompt=2,859 cached=0 out=4,848 ttft=1.3s ttfa=55.93s total=57.57s
+  [census-map-HCD:sacramento-adu-findings-081826] prompt=4,948 cached=0 out=2,559 ttft=1.31s ttfa=24.44s total=29.64s
+  [census-map-HCD:san-juan-capistrano-adu-findings-081126] prompt=2,532 cached=384 out=3,431 ttft=0.27s ttfa=39.86s total=41.62s
+  [census-map-HCD:martinez-adu-findings-071426] prompt=2,410 cached=384 out=5,171 ttft=0.82s ttfa=58.28s total=59.58s
+  [census-map-HCD:napa-county-adu-findings-060126] prompt=4,252 cached=384 out=11,284 ttft=0.24s ttfa=130.4s total=135.34s
+  [census-map-HCD:el-monte-adu-findings-062426] prompt=5,502 cached=4,864 out=6,940 ttft=1.23s ttfa=100.89s total=102.18s
+  [census-map-HCD:anaheim-adu-ta-09012026] prompt=2,599 cached=384 out=1,993 ttft=0.35s ttfa=24.54s total=25.5s
+  [census-map-HCD:oceanside-adu-findings-061726] prompt=7,869 cached=7,296 out=12,891 ttft=1.6s ttfa=147.24s total=149.72s
+  [census-map-HCD:colusa-adu-findings-072426] prompt=6,219 cached=384 out=9,604 ttft=0.28s ttfa=98.91s total=103.82s
+  [census-map-HCD:san-bruno-adu-findings-082826] prompt=5,982 cached=384 out=10,840 ttft=0.38s ttfa=127.06s total=131.26s
+  [census-map-HCD:lawndale-adu-findings-091526] prompt=4,016 cached=0 out=11,682 ttft=1.67s ttfa=175.26s total=177.4s
+  [census-map-HCD:ross-adu-findings-053124] attempt 6 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+FAILED HCD:ross-adu-findings-053124: census-map-HCD:ross-adu-findings-053124: all 6 attempts failed: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [census-map-HCD:santa-clarita-adu-03242023] attempt 6 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+FAILED HCD:santa-clarita-adu-03242023: census-map-HCD:santa-clarita-adu-03242023: all 6 attempts failed: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+map HCD:piedmont-adu-041023: ['multifamily-counts']
+map HCD:oakland-adu-07052023: ['front-setback-or-coverage-blocks-800', 'height', 'maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking']
+map HCD:modesto-adu-11272023: ['front-setback-or-coverage-blocks-800', 'maximum-unit-size', 'minimum-lot-size', 'parking', 'side-rear-setbacks']
+map HCD:glendale-adu-findings-120723: ['maximum-unit-size', 'minimum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking']
+map HCD:port-hueneme-adu-ta-012424: ['multifamily-counts']
+  [census-map-HCD:santa-cruz-adu-findings-020624] attempt 6 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+FAILED HCD:santa-cruz-adu-findings-020624: census-map-HCD:santa-cruz-adu-findings-020624: all 6 attempts failed: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+map HCD:santa-monica-adu-findings-022624: ['front-setback-or-coverage-blocks-800', 'height', 'review-process']
+map HCD:burlingame-adu-findings-041124: ['front-setback-or-coverage-blocks-800', 'height', 'impact-fees', 'maximum-unit-size', 'parking', 'review-process', 'side-rear-setbacks']
+map HCD:glendale-adu-nov-061924: ['height', 'owner-occupancy', 'parking', 'side-rear-setbacks']
+map HCD:port-hueneme-adu-nov-070924: []
+map HCD:needles-adu-findings-072224: ['front-setback-or-coverage-blocks-800', 'height', 'maximum-unit-size', 'minimum-unit-size', 'parking', 'review-process', 'side-rear-setbacks']
+map HCD:san-marino-adu-findings-8262024: ['height', 'multifamily-counts', 'parking', 'review-process', 'side-rear-setbacks']
+map HCD:fort-bragg-adu-findings-090524: ['fire-sprinklers', 'height', 'impact-fees', 'multifamily-counts', 'parking']
+map HCD:kings-county-adu-findings-091624: ['front-setback-or-coverage-blocks-800', 'owner-occupancy', 'parking', 'side-rear-setbacks']
+map HCD:san-diego-county-adu-findings-092424: ['front-setback-or-coverage-blocks-800', 'multifamily-counts', 'parking']
+map HCD:rancho-cordova-adu-findings-102324: ['fire-sprinklers', 'front-setback-or-coverage-blocks-800', 'height', 'parking']
+map HCD:half-moon-bay-adu-findings-11062024: ['front-setback-or-coverage-blocks-800', 'height', 'multifamily-counts', 'parking', 'review-process', 'side-rear-setbacks']
+map HCD:los-angeles-adu-findings-111924: ['front-setback-or-coverage-blocks-800', 'height', 'impact-fees', 'multifamily-counts', 'owner-occupancy', 'review-process']
+map HCD:fountain-valley-adu-findings-120624: []
+map HCD:dana-point-adu-nov-121024: ['front-setback-or-coverage-blocks-800', 'maximum-unit-size', 'multifamily-counts', 'parking', 'review-process', 'side-rear-setbacks']
+map HCD:contra-costa-county-adu-findings-122424: ['multifamily-counts', 'parking']
+map HCD:napa-county-adu-findings-02182025: ['multifamily-counts', 'parking']
+map HCD:anaheim-adu-sb9-findings-032425: ['front-setback-or-coverage-blocks-800', 'review-process']
+map HCD:irvine-adu-ta-032725: ['review-process']
+map HCD:cupertino-adu-findings-04242025: ['maximum-unit-size', 'multifamily-counts', 'parking']
+map HCD:ukiah-adu-findings-04242025: ['fire-sprinklers', 'height', 'impact-fees', 'maximum-unit-size', 'multifamily-counts', 'parking', 'review-process']
+map HCD:alameda-cou-adu-findings-043025: ['fire-sprinklers', 'front-setback-or-coverage-blocks-800', 'maximum-unit-size', 'multifamily-counts', 'parking', 'review-process']
+map HCD:menifee-adu-findings-063025: ['multifamily-counts', 'parking']
+map HCD:upland-adu-findings-070825: ['review-process']
+map HCD:dana-point-adu-nov-081325: ['front-setback-or-coverage-blocks-800', 'height', 'maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking', 'review-process', 'side-rear-setbacks']
+map HCD:glendale-adu-follow-up-nov-081525: ['multifamily-counts']
+map HCD:bradbury-adu-ta-100825: ['impact-fees', 'maximum-unit-size', 'minimum-lot-size', 'multifamily-counts', 'owner-occupancy', 'parking', 'review-process']
+map HCD:carmel-adu-ta-100825: []
+map HCD:coachella-adu-ta-100825: []
+map HCD:davis-adu-ta-100825: []
+map HCD:fairfield-adu-ta-100825: []
+map HCD:hayward-adu-ta-100825: ['impact-fees', 'maximum-unit-size', 'minimum-lot-size', 'multifamily-counts', 'owner-occupancy', 'parking', 'review-process']
+map HCD:hemet-adu-ta-100825: []
+map HCD:merced-county-adu-ta-100825: []
+map HCD:norwalk-adu-ta-100825: []
+map HCD:ojai-adu-ta-100825: []
+map HCD:oxnard-adu-ta-100825: []
+map HCD:poway-adu-ta-100825: ['maximum-unit-size', 'minimum-lot-size', 'owner-occupancy', 'parking']
+map HCD:vallejo-adu-ta-100825: []
+map HCD:simi-valley-adu-findings-102925: ['front-setback-or-coverage-blocks-800', 'maximum-unit-size', 'multifamily-counts', 'parking', 'review-process', 'side-rear-setbacks']
+map HCD:los-angeles-county-adu-findings-120125: ['front-setback-or-coverage-blocks-800', 'height', 'multifamily-counts']
+map HCD:calabasas-adu-ta-12052025: []
+map HCD:orange-county-adu-ta-12052025: []
+map HCD:stockton-adu-ta-12052025: []
+map HCD:temple-city-adu-ta-12052025: []
+map HCD:yorba-linda-adu-ta-12052025: []
+map HCD:coronado-adu-findings-121025: ['front-setback-or-coverage-blocks-800', 'height', 'impact-fees', 'maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'review-process']
+map HCD:oakland-adu-findings-121025: ['front-setback-or-coverage-blocks-800']
+map HCD:santa-clarita-adu-sb9-findings-121025: ['fire-sprinklers', 'front-setback-or-coverage-blocks-800', 'height', 'maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking', 'side-rear-setbacks']
+map HCD:hermosa-beach-adu-findings-122925: ['front-setback-or-coverage-blocks-800', 'owner-occupancy']
+map HCD:roseville-adu-findings-010626: ['fire-sprinklers', 'maximum-unit-size', 'multifamily-counts', 'parking']
+map HCD:west-covina-adu-nopv-01122026: []
+map HCD:sacramento-adu-findings-012026: ['front-setback-or-coverage-blocks-800', 'multifamily-counts', 'owner-occupancy', 'side-rear-setbacks']
+map HCD:palmdale-adu-findings-021126: ['fire-sprinklers', 'maximum-unit-size', 'owner-occupancy']
+map HCD:west-covina-adu-findings-022426: ['fire-sprinklers', 'front-setback-or-coverage-blocks-800', 'height', 'maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking', 'review-process']
+map HCD:half-moon-bay-adu-ta-02272026: []
+map HCD:oceanside-adu-ta-02272026: []
+map HCD:san-clemente-adu-ta-02272026: []
+map HCD:south-pasadena-adu-ta-02272026: []
+map HCD:tustin-adu-ta-02272026: []
+map HCD:los-angeles-adu-ta-3242026: ['multifamily-counts']
+map HCD:garden-grove-adu-findings-03302026: ['front-setback-or-coverage-blocks-800', 'minimum-unit-size', 'parking', 'review-process']
+map HCD:west-sacramento-adu-findings-04072026: ['fire-sprinklers', 'height', 'maximum-unit-size', 'multifamily-counts', 'parking', 'review-process']
+map HCD:san-bernardino-adu-findings-042226: ['height', 'impact-fees', 'review-process', 'side-rear-setbacks']
+map HCD:calabasas-adu-findings-05042026: ['fire-sprinklers', 'front-setback-or-coverage-blocks-800', 'height', 'impact-fees', 'multifamily-counts', 'owner-occupancy', 'parking', 'review-process']
+map HCD:san-carlos-adu-findings-050626: ['front-setback-or-coverage-blocks-800', 'height', 'impact-fees', 'maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking', 'side-rear-setbacks']
+map HCD:anaheim-adu-ta-05082026: []
+map HCD:gardena-adu-findings-05082026: ['front-setback-or-coverage-blocks-800', 'impact-fees', 'maximum-unit-size', 'owner-occupancy', 'review-process', 'side-rear-setbacks']
+map HCD:hermosa-beach-sub-compliant-050826: []
+map HCD:la-mesa-adu-ta-05112026: []
+map HCD:lakewood-adu-ta-05112026: []
+map HCD:monterey-adu-ta-05112026: []
+map HCD:mountain-view-adu-ta-05112026: []
+map HCD:san-pablo-adu-findings-052026: ['front-setback-or-coverage-blocks-800', 'maximum-unit-size', 'review-process', 'side-rear-setbacks']
+map HCD:napa-county-adu-findings-060126: ['front-setback-or-coverage-blocks-800', 'height', 'maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking']
+map HCD:thousand-oaks-adu-findings-060126: ['multifamily-counts', 'owner-occupancy']
+map HCD:covina-adu-findings-060226: ['side-rear-setbacks']
+map HCD:fremont-adu-ta-06122026: []
+map HCD:berkeley-adu-findings-061626: ['multifamily-counts']
+map HCD:oceanside-adu-findings-061726: ['fire-sprinklers', 'height', 'maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking', 'side-rear-setbacks']
+map HCD:el-monte-adu-findings-062426: ['fire-sprinklers', 'height', 'multifamily-counts', 'owner-occupancy', 'review-process']
+map HCD:la-quinta-adu-findings-062426: ['maximum-unit-size', 'owner-occupancy', 'review-process']
+map HCD:larkspur-adu-findings-070726: ['multifamily-counts', 'review-process']
+map HCD:san-diego-county-adu-findings-070726: ['maximum-unit-size', 'multifamily-counts', 'owner-occupancy', 'parking', 'review-process']
+map HCD:los-altos-hills-adu-findings-071426: ['review-process']
+map HCD:martinez-adu-findings-071426: ['front-setback-or-coverage-blocks-800', 'review-process']
+map HCD:colusa-adu-findings-072426: ['fire-sprinklers', 'front-setback-or-coverage-blocks-800', 'maximum-unit-size', 'owner-occupancy', 'parking', 'review-process', 'side-rear-setbacks']
+map HCD:san-juan-capistrano-adu-findings-081126: ['front-setback-or-coverage-blocks-800', 'owner-occupancy', 'review-process']
+map HCD:sacramento-adu-findings-081826: ['front-setback-or-coverage-blocks-800', 'height', 'review-process']
+map HCD:san-bruno-adu-findings-082826: ['fire-sprinklers', 'height', 'maximum-unit-size', 'multifamily-counts', 'parking', 'review-process']
+map HCD:anaheim-adu-ta-09012026: ['review-process']
+map HCD:lawndale-adu-findings-091526: ['height', 'multifamily-counts', 'parking', 'review-process']
+96 letters mapped of 99

@@ -1,0 +1,68 @@
+{
+  "rule": "minimum-unit-size",
+  "setup": "closest40",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:piedmont-adu-041023",
+    "HCD:oakland-adu-07052023",
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:napa-county-adu-findings-02182025",
+    "HCD:cupertino-adu-findings-04242025",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:coachella-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:merced-county-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:vallejo-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "found": {
+    "HCD:glendale-adu-findings-120723": {
+      "quote": "Therefore, application of size minimums to ADUs is inconsistent with State ADU Law. The City must amend the Ordinance or clarify that the minimum size allowance allowed for “dwelling units” in 30.11.050 do not apply to ADU and JADUs.",
+      "quote_ok": true
+    },
+    "HCD:santa-monica-adu-findings-022624": {
+      "quote": "The minimum size of an ADU or JADU is 220 square feet of floor area.” ... This definition provides for a minimum of 150 square feet. Therefore, the City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": false
+    },
+    "HCD:garden-grove-adu-findings-03302026": {
+      "quote": "minimum sizes based on the number of bedrooms provided: a. Efficiency units: 150 square feet; b. Studio: 220 square feet; c. One bedroom: 500 square feet; d. Two or more bedrooms: 700 square feet.” ... The City must amend the Ordinance to remove these restrictions from ADUs developed pursuant to Government Code section 66323, subdivision (a).",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 230192,
+    "cached_tokens": 0,
+    "completion_tokens": 9731,
+    "total_s": 124.36,
+    "cost_usd": 0.0279
+  }
+}

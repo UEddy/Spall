@@ -1,0 +1,96 @@
+{
+  "rule": "multifamily-counts",
+  "setup": "closest20",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:ross-adu-findings-053124",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:cupertino-adu-findings-04242025",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:menifee-adu-findings-063025",
+    "HCD:glendale-adu-follow-up-nov-081525",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:sacramento-adu-findings-012026",
+    "HCD:los-angeles-adu-ta-3242026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:colusa-adu-findings-072426",
+    "HCD:san-bruno-adu-findings-082826",
+    "HCD:lawndale-adu-findings-091526"
+  ],
+  "found": {
+    "HCD:santa-clarita-adu-03242023": {
+      "quote": "This appears to prohibit the combination of units build subject to Government Code section 65852.2, subdivisions (e)(1)(C), which refers to conversions of existing space within the multifamily dwelling, and (e)(1)(D) which allows for two detached ADUs.",
+      "quote_ok": true
+    },
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "Subdivision (a)(4) allows for two detached ADUs, whereas the Ordinance only allows for one.",
+      "quote_ok": true
+    },
+    "HCD:kings-county-adu-findings-091624": {
+      "quote": "The Ordinance is ambiguous regarding whether it would allow multifamily lots to host two detached ADUs and conversion ADUs, which both must be allowed by-right under subdivision (a), regardless of whether there is already an attached ADU on the property.",
+      "quote_ok": false
+    },
+    "HCD:san-diego-county-adu-findings-092424": {
+      "quote": "However, limiting the development of ADUs to one per single-family lot or single-family primary dwelling and to one format of ADU on a multifamily lot is inconsistent with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-121024": {
+      "quote": "The City also denies attached ADUs and detached ADUs on lots with multifamily dwellings.",
+      "quote_ok": true
+    },
+    "HCD:cupertino-adu-findings-04242025": {
+      "quote": "The Ordinance as written limits the number of ADUs that can be created on lots with existing or proposed duplexes.",
+      "quote_ok": true
+    },
+    "HCD:menifee-adu-findings-063025": {
+      "quote": "Restricting detached ADUs for existing multifamily dwellings to two units and limiting the approval of detached ADUS to only existing multifamily dwellings rather than existing and proposed multifamily dwellings, violates State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:glendale-adu-follow-up-nov-081525": {
+      "quote": "In other words, local agencies must approve applications for units under both Government Code section 66323, subdivisions (a)(1) and (a)(2) on a single-family lot, and for units under both subdivisions (a)(3) and (a)(4) on a multifamily lot.",
+      "quote_ok": true
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "it restricts the allowable number of multifamily detached ADUs below what is allowed in State ADU Law",
+      "quote_ok": true
+    },
+    "HCD:sacramento-adu-findings-012026": {
+      "quote": "The Municipal Code allows, on a lot with a multifamily primary dwelling, “Not more than two [detached] accessory dwelling units”.",
+      "quote_ok": true
+    },
+    "HCD:west-sacramento-adu-findings-04072026": {
+      "quote": "Therefore, the City must amend the Ordinance to correctly identify the number of ADUs that may be created on a multifamily lot.",
+      "quote_ok": true
+    },
+    "HCD:calabasas-adu-findings-05042026": {
+      "quote": "The Ordinance states, “A single accessory dwelling unit, or junior accessory dwelling unit may be allowed on a legal lot.” However, this section of the Ordinance does not fully describe what is allowed by State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:san-pablo-adu-findings-052026": {
+      "quote": "The City must amend the Ordinance to provide existing multifamily primaries up to eight detached ADUs, not to exceed the number of primary dwellings on the lot.",
+      "quote_ok": true
+    },
+    "HCD:san-bruno-adu-findings-082826": {
+      "quote": "Therefore, the City must amend the Ordinance to allow the unit combinations required by State ADU Law as described above and update the height limitation applied to detached ADUs on multifamily lots to be compliant with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:lawndale-adu-findings-091526": {
+      "quote": "Therefore, the City must amend its Ordinance to allow for at least one ADU under Government Code section 66314, as well as all applicable combinations of ADUs under Government Code section 66323.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 149259,
+    "cached_tokens": 0,
+    "completion_tokens": 14715,
+    "total_s": 157.59,
+    "cost_usd": 0.0223
+  }
+}

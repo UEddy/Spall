@@ -1,0 +1,88 @@
+{
+  "rule": "maximum-unit-size",
+  "setup": "closest20",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:ross-adu-findings-053124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:hermosa-beach-adu-findings-122925",
+    "HCD:palmdale-adu-findings-021126",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:san-diego-county-adu-findings-070726",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "found": {
+    "HCD:modesto-adu-11272023": {
+      "quote": "While this requirement conforms with State ADU Law, Government Code section 65852.2, subdivision (c)(2)(C), prevents jurisdictions from precluding the development of an attached ADU of at least 800 square feet, regardless of size in relation to the primary dwelling. Therefore, the City should amend its ordinance to clarify the correct size maximums for attached ADUs.",
+      "quote_ok": true
+    },
+    "HCD:glendale-adu-findings-120723": {
+      "quote": "Therefore, the City must allow for at least an 800 square foot ADU, even if the resulting floor area ratio would be greater than 50%. The City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:santa-cruz-adu-findings-020624": {
+      "quote": "However, local agencies may not establish any maximum size for an ADU based upon limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size for either attached or detached dwellings that does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks",
+      "quote_ok": true
+    },
+    "HCD:ross-adu-findings-053124": {
+      "quote": "Restricting an attached ADU to 50 percent of the total area of the primary and neglecting to include the restrictions on zoning clearances, additional review, and front setback requirements to allow for an 800 square foot minimum attached or detached ADU, violates Government Code section 66321, subdivisions (b)(2) and (b)(3).",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards.” Therefore, the City must amend the Ordinance to note the allowance.",
+      "quote_ok": true
+    },
+    "HCD:alameda-cou-adu-findings-043025": {
+      "quote": "The Ordinance applies the 50 percent standard to properties with both existing and proposed primary dwellings, whereas statute only applies it when there is an existing primary dwelling. The Ordinance limits ADU floor area to 800 square feet, whereas statute prohibits limits lower than 850 or 1,000 square feet, depending on the number of bedrooms.",
+      "quote_ok": true
+    },
+    "HCD:dana-point-adu-nov-081325": {
+      "quote": "The total floor area of the detached ADU shall not exceed 1200 square feet.” However, no floor area limit is contained within or may be applied to an ADU approved pursuant to Government Code section 66323, subdivision (a)(4).",
+      "quote_ok": true
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "It also restricts detached ADUs on lots with existing or proposed multi-family dwelling to 800 square feet. In State ADU Law, detached ADUs on multifamily lots that comply with Government Code section 66323, subdivision (a)(4) do not have maximum sizes.",
+      "quote_ok": true
+    },
+    "HCD:palmdale-adu-findings-021126": {
+      "quote": "The maximum square footage of detached accessory dwelling units on lots with existing multifamily residential dwellings shall be 800 square feet each.” However, Government Code section 66323, subdivision (a)(4) does not address a size maximum, and units subject to section 66314 may be restricted to the size maximums described in section 66321",
+      "quote_ok": true
+    },
+    "HCD:san-pablo-adu-findings-052026": {
+      "quote": "However, size maximums for detached units created subject to Government Code section 66314 may be no less than 850 square feet or 1,000 square feet for units with more than one bedroom per section 66321, subdivision (b)(2). The City must provide for these maximum sizes.",
+      "quote_ok": true
+    },
+    "HCD:napa-county-adu-findings-060126": {
+      "quote": "However, this is another unlawful development standard that is strictly prohibited under Government Code section 66323. Furthermore, maximum size allowances for units subject to section 66314 are, as stated in section 66321, subdivision (b)(2), 850 square feet of interior livable space or 1,000 square feet of interior livable space for units with more than one bedroom.",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "The Ordinance applies a maximum floor area based on 50 percent of the floor area of the existing primary dwelling (“50 percent rule”) without State ADU Law required limits on that standard. The City must amend the Ordinance to remove the arbitrary 50 percent rule",
+      "quote_ok": true
+    },
+    "HCD:la-quinta-adu-findings-062426": {
+      "quote": "In addition, Government Code section 66321, subdivision (b)(2) prohibits a local agency from establishing via ordinance a maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than 850 square feet of interior livable space or 1,000 square feet of interior livable space for an ADU that provides more than one bedroom.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 160461,
+    "cached_tokens": 0,
+    "completion_tokens": 22563,
+    "total_s": 454.85,
+    "cost_usd": 0.0273
+  }
+}

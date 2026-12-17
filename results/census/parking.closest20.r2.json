@@ -1,0 +1,76 @@
+{
+  "rule": "parking",
+  "setup": "closest20",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:menifee-adu-findings-063025",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:hayward-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:norwalk-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:san-diego-county-adu-findings-070726",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "found": {
+    "HCD:santa-clarita-adu-03242023": {
+      "quote": "the Ordinance should clarify and define amenities, and shall not require that off street parking spaces be replaced when a garage, carport, or covered parking structure is demolished in conjunction with the construction of an ADU or converted to an ADU",
+      "quote_ok": true
+    },
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "The Ordinance exempts garage conversion ADUs from replacement parking requirements but does not exempt ADUs converted from covered parking structures, like carports.",
+      "quote_ok": true
+    },
+    "HCD:half-moon-bay-adu-findings-11062024": {
+      "quote": "Requiring additional offstreet parking for ADUs outside of the requirements of this subdivision violates State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:ukiah-adu-findings-04242025": {
+      "quote": "the City must amend the Ordinance to include non-replacement of uncovered parking when uncovered parking is used to construct or is converted to an ADU",
+      "quote_ok": true
+    },
+    "HCD:menifee-adu-findings-063025": {
+      "quote": "The City must amend the Ordinance to include non-replacement of uncovered parking when uncovered parking is used to construct or is converted to an ADU.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "However, State ADU Law includes several exceptions to ADU parking requirements that are absent from the Ordinance.",
+      "quote_ok": true
+    },
+    "HCD:san-carlos-adu-findings-050626": {
+      "quote": "The Ordinance requires JADU replacement parking even though no additional parking requirement is allowed in connection with a JADU application.",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "The Ordinance omits uncovered parking spaces. The City must amend the Ordinance to reflect that when an uncovered parking space is replaced with an ADU, no replacement parking is required.",
+      "quote_ok": true
+    },
+    "HCD:san-diego-county-adu-findings-070726": {
+      "quote": "The impact of unlawfully requiring replacement parking is to create an additional parking space, which is inconsistent with State JADU Law.",
+      "quote_ok": true
+    },
+    "HCD:san-bruno-adu-findings-082826": {
+      "quote": "in addition to the instances listed, Government Code section 66314, subdivision (d)(11) also establishes that the Ordinance shall not require replacement parking when an uncovered parking space is demolished in conjunction with the construction of an ADU or converted to an ADU",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 135930,
+    "cached_tokens": 0,
+    "completion_tokens": 4996,
+    "total_s": 1422.94,
+    "cost_usd": 0.0161
+  }
+}

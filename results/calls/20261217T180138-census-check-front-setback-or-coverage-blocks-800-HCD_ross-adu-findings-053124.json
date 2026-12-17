@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "census-check-front-setback-or-coverage-blocks-800-HCD:ross-adu-findings-053124",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 26266,
+    "corpus_sha": "spall-74f2bcd15a07a6a235a28e5b74707c8b0c0b79a7",
+    "question": "The loaded document is one HCD letter. Does HCD, in this letter, tell the city or\ncounty that its ordinance has the following kind of rule and that the rule does not comply with\nState ADU Law (asking for it to be removed or changed)?\n\nfront-setback-or-coverage-blocks-800: applying front setbacks, lot coverage, floor area ratio or open space rules so that they could block an 800 square foot ADU with four-foot side and rear setbacks\n\nA description of the law, or a city rule HCD accepts, does not count.\nReturn JSON: {\"answer\": \"yes\" or \"no\", \"quote\": \"verbatim words from the letter that decide it, or \"\"\"}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "census-check-front-setback-or-coverage-blocks-800-HCD:ross-adu-findings-053124",
+    "text": "```json\n{\"answer\": \"yes\", \"quote\": \"Restricting an attached ADU to 50 percent of the total area of the primary and neglecting to include the restrictions on zoning clearances, additional review, and front setback requirements to allow for an 800 square foot minimum attached or detached ADU, violates Government Code section 66321, subdivisions (b)(2) and (b)(3).\"}\n```",
+    "reasoning_chars": 3874,
+    "prompt_tokens": 6772,
+    "cached_tokens": 6656,
+    "completion_tokens": 746,
+    "reasoning_tokens": 659,
+    "ttft_s": 0.89,
+    "ttfa_s": 7.14,
+    "total_s": 7.55,
+    "cost_usd": 0.0005,
+    "cache_key": "spall-74f2bcd15a07a6a235a28e5b74707c8b0c0b79a7",
+    "approx_prompt_tokens": 6718,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "rule": "fire-sprinklers",
+  "setup": "closest20",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:palmdale-adu-findings-021126",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:half-moon-bay-adu-ta-02272026",
+    "HCD:oceanside-adu-ta-02272026",
+    "HCD:san-clemente-adu-ta-02272026",
+    "HCD:south-pasadena-adu-ta-02272026",
+    "HCD:tustin-adu-ta-02272026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:colusa-adu-findings-072426",
+    "HCD:san-bruno-adu-findings-082826",
+    "HCD:lawndale-adu-findings-091526"
+  ],
+  "found": {
+    "HCD:fort-bragg-adu-findings-090524": {
+      "quote": "The Ordinance does not reflect State ADU Law because it does not specify that fire sprinklers shall not be required for an ADU specifically and because it causes confusion by omitting that an ADU does not trigger the requirement for fire sprinklers in the primary dwelling. Therefore, the City must amend the Ordinance to reflect the fire sprinkler language in State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:ukiah-adu-findings-04242025": {
+      "quote": "Therefore, the City must amend the Ordinance to reflect that and ADU may not trigger a requirement that fire sprinklers be installed in the primary dwelling.",
+      "quote_ok": true
+    },
+    "HCD:palmdale-adu-findings-021126": {
+      "quote": "Government Code section 66314, subdivision (d)(12) expands on this to state ... The City must add this language to the Municipal Code.",
+      "quote_ok": true
+    },
+    "HCD:west-covina-adu-findings-022426": {
+      "quote": "The City must amend the Ordinance to add that the construction of an ADU shall not trigger a requirement for fire sprinklers to be installed in the existing primary dwelling.",
+      "quote_ok": true
+    },
+    "HCD:west-sacramento-adu-findings-04072026": {
+      "quote": "This provision is not limited to certain ADU types as is done in the Ordinance. Therefore, the City must amend the Ordinance to establish that fire sprinklers shall not be required for any ADU unless required for the primary residence and building any ADU shall not trigger a requirement for sprinklers to be added to the existing primary dwelling.",
+      "quote_ok": true
+    },
+    "HCD:napa-county-adu-findings-060126": {
+      "quote": "Government Code section 66323, subdivision (d) further clarifies that ... The County must add this language to this section of the Ordinance.",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "The Ordinance is missing the second sentence about the construction of an ADU not triggering a fire sprinkler requirement in the primary dwelling. The City must amend the Ordinance to include the entirety of State ADU Law regarding fire sprinklers.",
+      "quote_ok": true
+    },
+    "HCD:colusa-adu-findings-072426": {
+      "quote": "Because the Ordinance could require sprinklers in an existing building based on floor area increases associated with the construction of an ADU or JADU, the City must amend the Ordinance to clarify that ADU and JADU construction shall not trigger a requirement to install fire sprinklers in an existing primary or multifamily dwelling.",
+      "quote_ok": true
+    },
+    "HCD:san-bruno-adu-findings-082826": {
+      "quote": "Therefore, the City must amend the Ordinance so that the creation of an ADU shall not trigger a requirement for fire sprinklers to be installed in the existing primary dwelling.",
+      "quote_ok": true
+    },
+    "HCD:lawndale-adu-findings-091526": {
+      "quote": "The City must amend the Ordinance to clarify that ADUs may not trigger sprinkler requirements.",
+      "quote_ok": false
+    }
+  },
+  "call": {
+    "prompt_tokens": 133471,
+    "cached_tokens": 0,
+    "completion_tokens": 9338,
+    "total_s": 128.56,
+    "cost_usd": 0.018
+  }
+}

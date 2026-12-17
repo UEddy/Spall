@@ -1,0 +1,132 @@
+{
+  "rule": "maximum-unit-size",
+  "setup": "closest40",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:oakland-adu-07052023",
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:ross-adu-findings-053124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:anaheim-adu-sb9-findings-032425",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:hayward-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:norwalk-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:santa-clarita-adu-sb9-findings-121025",
+    "HCD:hermosa-beach-adu-findings-122925",
+    "HCD:palmdale-adu-findings-021126",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:gardena-adu-findings-05082026",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:san-diego-county-adu-findings-070726",
+    "HCD:los-altos-hills-adu-findings-071426",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "found": {
+    "HCD:oakland-adu-07052023": {
+      "quote": "Therefore, the City must amend the tables to note that no size maximums apply to any converted unit or any detached unit with a multifamily primary dwelling.",
+      "quote_ok": true
+    },
+    "HCD:modesto-adu-11272023": {
+      "quote": "While this requirement conforms with State ADU Law, Government Code section 65852.2, subdivision (c)(2)(C), prevents jurisdictions from precluding the development of an attached ADU of at least 800 square feet, regardless of size in relation to the primary dwelling. Therefore, the City should amend its ordinance to clarify the correct size maximums for attached ADUs.",
+      "quote_ok": true
+    },
+    "HCD:glendale-adu-findings-120723": {
+      "quote": "Therefore, the City must allow for at least an 800 square foot ADU, even if the resulting floor area ratio would be greater than 50%. The City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:santa-cruz-adu-findings-020624": {
+      "quote": "However, local agencies may not establish any maximum size for an ADU based upon limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size for either attached or detached dwellings that does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks",
+      "quote_ok": true
+    },
+    "HCD:ross-adu-findings-053124": {
+      "quote": "Restricting an attached ADU to 50 percent of the total area of the primary ... violates Government Code section 66321, subdivisions (b)(2) and (b)(3). Therefore, the Town must amend these sections to allow for these provisions.",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "Any requirement for a zoning clearance or separate zoning review or any other minimum or maximum size for an accessory dwelling unit, size based upon a percentage of the proposed or existing primary dwelling ... Therefore, the City must amend the Ordinance to note the allowance.",
+      "quote_ok": true
+    },
+    "HCD:alameda-cou-adu-findings-043025": {
+      "quote": "However, State ADU Law requires the County to allow an ADU to have a floor area of 850 square feet or 1,000 square feet if it contains more than one bedroom. The ordinance limits ADU floor area here unless the ADU is located in the same building envelope as the primary dwelling unit, a requirement not found in statute.",
+      "quote_ok": false
+    },
+    "HCD:dana-point-adu-nov-081325": {
+      "quote": "However, no floor area limit is contained within or may be applied to an ADU approved pursuant to Government Code section 66323, subdivision (a)(4). The City must amend the Ordinance to delete this requirement.",
+      "quote_ok": false
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "In State ADU Law, detached ADUs on multifamily lots that comply with Government Code section 66323, subdivision (a)(4) do not have maximum sizes. The City must amend the Ordinance to include this exception.",
+      "quote_ok": false
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "While the Ordinance’s maximum floor areas quoted above may be valid for certain ADUs, they are not valid for three of the four types enumerated in Government Code section 66323 ... State ADU Law does not allow any maximum floor area to be imposed on these units.",
+      "quote_ok": true
+    },
+    "HCD:santa-clarita-adu-sb9-findings-121025": {
+      "quote": "Therefore, units created in structures that the City does not consider \"legally built accessory structures\" may not be precluded by a maximum size requirement. The City must amend the Ordinance to exempt all conversions from size requirements.",
+      "quote_ok": true
+    },
+    "HCD:hermosa-beach-adu-findings-122925": {
+      "quote": "This is an incomplete recreation of the exceptions required in Government Code section 66321, subdivision (b)(3); the City must add floor area ratio and minimum lot size as two other conditions that may not restrict a unit to be below 800 square feet to come into consistency with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:palmdale-adu-findings-021126": {
+      "quote": "However, Government Code section 66323, subdivision (a)(4) does not address a size maximum, and units subject to section 66314 may be restricted to the size maximums described in section 66321, subdivision (b)(2) ... The City must amend the Municipal Code to remove the restriction to 800 square feet for a detached unit with a multifamily primary dwelling.",
+      "quote_ok": true
+    },
+    "HCD:san-carlos-adu-findings-050626": {
+      "quote": "However, limiting the size of all Statewide Exemption ADUs to 800 square feet is inconsistent with State ADU Law. Government Code section 66323, subdivision (a) requires ministerial approval of a unit that conforms to that subdivision without reference to maximum square footage.",
+      "quote_ok": true
+    },
+    "HCD:gardena-adu-findings-05082026": {
+      "quote": "However, Government Code section 66321, subdivision (b)(2), authorizes 850 square feet of interior livable space, or 1,000 square feet of interior livable space for an ADU with more than one bedroom ... Moreover, “eight hundred square feet” is more restrictive than State ADU Law; therefore, the Ordinance must be amended to precisely reflect state law.",
+      "quote_ok": true
+    },
+    "HCD:san-pablo-adu-findings-052026": {
+      "quote": "However, size maximums for detached units created subject to Government Code section 66314 may be no less than 850 square feet or 1,000 square feet for units with more than one bedroom per section 66321, subdivision (b)(2). The City must provide for these maximum sizes.",
+      "quote_ok": true
+    },
+    "HCD:napa-county-adu-findings-060126": {
+      "quote": "However, this is another unlawful development standard that is strictly prohibited under Government Code section 66323. Furthermore, maximum size allowances for units subject to section 66314 are, as stated in section 66321, subdivision (b)(2), 850 square feet of interior livable space or 1,000 square feet of interior livable space for units with more than one bedroom.",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "The Ordinance applies a maximum floor area based on 50 percent of the floor area of the existing primary dwelling (“50 percent rule”) without State ADU Law required limits on that standard. The City must amend the Ordinance to remove the arbitrary 50 percent rule",
+      "quote_ok": true
+    },
+    "HCD:la-quinta-adu-findings-062426": {
+      "quote": "The City’s Ordinance distorts the statutory requirements of Government Code section 66321. State ADU Law requires an exemption for units 800 square feet or smaller to size restrictions based on a percentage of the primary, among other constraints.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 238554,
+    "cached_tokens": 0,
+    "completion_tokens": 18205,
+    "total_s": 152.58,
+    "cost_usd": 0.033
+  }
+}

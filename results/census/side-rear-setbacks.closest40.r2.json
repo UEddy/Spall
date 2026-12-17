@@ -1,0 +1,108 @@
+{
+  "rule": "side-rear-setbacks",
+  "setup": "closest40",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:port-hueneme-adu-ta-012424",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:ross-adu-findings-053124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:san-marino-adu-findings-8262024",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:los-angeles-adu-findings-111924",
+    "HCD:contra-costa-county-adu-findings-122424",
+    "HCD:anaheim-adu-sb9-findings-032425",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:los-angeles-county-adu-findings-120125",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:santa-clarita-adu-sb9-findings-121025",
+    "HCD:sacramento-adu-findings-012026",
+    "HCD:palmdale-adu-findings-021126",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:gardena-adu-findings-05082026",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:covina-adu-findings-060226",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:colusa-adu-findings-072426",
+    "HCD:sacramento-adu-findings-081826",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "found": {
+    "HCD:santa-clarita-adu-03242023": {
+      "quote": "ADUs shall comply with corner and reverse corner setbacks unless it can be demonstrated that a four-foot side setback does not create a safety hazard. ... Therefore, the City must remove this section or clarify that the provision applies to front setbacks only.",
+      "quote_ok": true
+    },
+    "HCD:modesto-adu-11272023": {
+      "quote": "A 15-foot “street side” setback is therefore not permissible regarding ADU development.",
+      "quote_ok": true
+    },
+    "HCD:burlingame-adu-findings-041124": {
+      "quote": "If any portion of the detached ADU is located forward of the rear 40 percent of the lot, it shall comply with the setback requirements of the applicable zoning district in which it is located. ... Therefore, the City must amend the Ordinance to clarify these conditions, regardless of the setback requirements imposed in the “applicable zoning district”.",
+      "quote_ok": true
+    },
+    "HCD:needles-adu-findings-072224": {
+      "quote": "A detached Accessory Dwelling Unit must have a minimum set back of five feet from side and rear property lines. ... Therefore, the City must amend the Ordinance to comply with State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:san-marino-adu-findings-8262024": {
+      "quote": "Any “street-facing side yard setback” regulations that imposes further restrictive setback requirements would conflict with state law. Therefore, the City must amend its ordinance to remove these requirements.",
+      "quote_ok": true
+    },
+    "HCD:half-moon-bay-adu-findings-11062024": {
+      "quote": "ADUs created under Government Code section 66323 are not subject to design review criteria or setbacks aside from the four-foot side and rear setbacks established for new detached ADUs. The City must remove the unlawful setback requirements.",
+      "quote_ok": true
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "This referenced municipal code section would require “outside stairs” providing ingress and egress to a second story to have a rear setback of 18 feet, side setbacks of 8 feet, and 20 feet front setbacks. ... As a result, this provision creates a setback requirement for ADUs that exceed what is allowed by State ADU Law.",
+      "quote_ok": true
+    },
+    "HCD:coronado-adu-findings-121025": {
+      "quote": "On reversed corner lots (as defined in Section 18.41.020), the rear setback for an attached ADU located on the second floor shall be a minimum of five (5) feet, unless classified as a statewide exemption ADU. ... Therefore, the City must amend the Ordinance to allow conversions within existing structures and to allow a minimum of 4-foot setback.",
+      "quote_ok": false
+    },
+    "HCD:santa-clarita-adu-sb9-findings-121025": {
+      "quote": "ADUs shall comply with corner and reverse corner setbacks unless it can be demonstrated that a four (4) foot setback does not create a safety hazard. ... these terms may not be applied as a development standard.",
+      "quote_ok": true
+    },
+    "HCD:san-carlos-adu-findings-050626": {
+      "quote": "On reversed corner lots (as defined in Section 18.41.020), the rear setback for an attached ADU located on the second floor shall be a minimum of five (5) feet, unless classified as a statewide exemption ADU. ... Therefore, the City must amend the Ordinance to allow conversions within existing structures and to allow a minimum of 4-foot setback.",
+      "quote_ok": true
+    },
+    "HCD:covina-adu-findings-060226": {
+      "quote": "Setbacks above the first floor, often referred to as “stepbacks,” must not exceed the maximum allowable side and rear setbacks of four feet in State ADU Law. The City must remove this additional setback requirement for ADUs that are two stories.",
+      "quote_ok": true
+    },
+    "HCD:oceanside-adu-findings-061726": {
+      "quote": "The City must amend the Ordinance to 1) not apply side or rear setbacks greater than four feet to new-construction ADUs that comply with the applicable height allowance, even if that allowance is greater than 16 feet, and 2) clarify that maximum floor areas do not apply in the context of subdivision (a)(4) of Government Code section 66323.",
+      "quote_ok": true
+    },
+    "HCD:colusa-adu-findings-072426": {
+      "quote": "By adding the “legally constructed” qualifier and by imposing a five-foot side and rear setback above a garage, the Ordinance is more restrictive than State ADU Law.",
+      "quote_ok": true
+    }
+  },
+  "call": {
+    "prompt_tokens": 259499,
+    "cached_tokens": 55680,
+    "completion_tokens": 24632,
+    "total_s": 509.82,
+    "cost_usd": 0.0333
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "rule": "owner-occupancy",
+  "setup": "closest20",
+  "run": 2,
+  "letters_in_context": [
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:coachella-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:merced-county-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:vallejo-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:gardena-adu-findings-05082026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:el-monte-adu-findings-062426"
+  ],
+  "found": {
+    "HCD:dana-point-adu-nov-081325": {
+      "quote": "While this requirement is appropriate to apply to a JADU, it is not permitted for an ADU.",
+      "quote_ok": true
+    },
+    "HCD:simi-valley-adu-findings-102925": {
+      "quote": "",
+      "quote_ok": false
+    }
+  },
+  "call": {
+    "prompt_tokens": 138993,
+    "cached_tokens": 50944,
+    "completion_tokens": 1428,
+    "total_s": 27.79,
+    "cost_usd": 0.01
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "city": "gardena-ord-1883",
+  "setup": "law_only",
+  "run": 3,
+  "letters_in_context": [],
+  "prompt_tokens": 57856,
+  "cached_tokens": 0,
+  "completion_tokens": 26333,
+  "ttft_s": 1.0,
+  "ttfa_s": 584.73,
+  "total_s": 608.75,
+  "cost_usd": 0.019,
+  "predictions": [
+    {
+      "city_section": "18.13.070(H)(4)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The JADU deed restriction requires the owner to live in the single-family dwelling or the JADU in every case, but State ADU Law forbids an owner-occupancy requirement when the JADU has separate sanitation facilities (or when the owner is a governmental agency, land trust, or housing organization).",
+      "city_quote": "A restriction that the owner resides in either the single-family dwelling or the junior accessory dwelling unit.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.050(H)(1)",
+      "topic": "parking",
+      "problem": "The ordinance requires one parking space for every ADU that has at least one bedroom, but a 66323 Unit is subject to no local development standard beyond those in Section 66323, and HCD reads that to bar parking requirements on 66323 Units.",
+      "city_quote": "Parking shall be required at the rate of one space for each accessory dwelling unit that contains at least one bedroom.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.050(F)(4)",
+      "topic": "setbacks",
+      "problem": "The ordinance requires every ADU to sit behind the front yard setback, but HCD reads Section 66323 as barring local standards, including front setbacks, on 66323 Units.",
+      "city_quote": "An attached or detached accessory dwelling unit shall be located behind the front yard setback",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "However, if the ADU is a unit described under Government Code section 66323, then the local agency cannot impose local standards, including front setbacks, and may not require the unit to be built in an alternate location",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.040(A)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance allows only one ADU per residential lot except as Section 18.13.060(A) permits, but State ADU Law requires ministerial approval of any combination of the units described in Section 66323, which on a single-family lot means at least one converted ADU, one JADU, and one new detached ADU.",
+      "city_quote": "Unless otherwise allowed by Section 18.13.060(A), only one accessory dwelling unit may be allowed per residential lot.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.040(E)(1)(a)",
+      "topic": "fees_and_utility_connections",
+      "problem": "The ordinance exempts only ADUs under 750 square feet from impact fees and says nothing about JADUs, while State ADU Law exempts ADUs with 750 square feet of interior livable space or less and JADUs with 500 square feet or less.",
+      "city_quote": "No impact fee shall be imposed on any accessory dwelling unit less than 750 square feet in size.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.050(B)",
+      "topic": "design_and_objective_standards",
+      "problem": "The ordinance requires every ADU to have a separate entrance placed on a different plane from the primary dwelling's entrance, a design standard that Section 66323 does not authorize for 66323 Units.",
+      "city_quote": "An accessory dwelling unit shall have a separate entrance from the primary dwelling which shall be located on a different plane than the entrance for the primary dwelling in the case of a single-family dwelling.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

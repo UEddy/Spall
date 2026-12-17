@@ -1,0 +1,138 @@
+{
+  "city": "napa-county-ch-18-104",
+  "quoted_spans": 26,
+  "still_present": 1,
+  "rate": 0.038461538461538464,
+  "spans": [
+    {
+      "letter": "HCD:napa-county-adu-findings-02182025",
+      "quote": "A local agency shall not impose\nany objective development or design standard that is not authorized by this section\nupon any accessory dwelling unit that meets the requirements of any of paragraphs\n(1) to (4), inclusive, of subdivision (a).",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-02182025",
+      "quote": "Accessory\ndwelling units are allowed on a legal lot… that contains an existing or proposed\nsingle family dwelling or an existing or proposed multifamily unit that is\nprecluded from transient occupancy.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-02182025",
+      "quote": "Section 66314 establishes the maximum standards that a local\nagency shall use to evaluate a proposed accessory dwelling unit on a lot that\nincludes a proposed or existing single-family dwelling. No additional standards,\nother than those provided in Section 66314, shall be used or imposed, including\n",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-02182025",
+      "quote": "Prior to the issuance\nof a building permit for the accessory dwelling unit, the owner shall record a\ncovenant with the Napa County Recorder’s Office in a form approved by county\ncounsel to prohibit renting the accessory dwelling unit for fewer than 30\nconsecutive calendar days.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-02182025",
+      "quote": "No additional standards, other\nthan those provided in Section 66314, shall be used or imposed, including an\nowner-occupant requirement, except that a local agency may require that the\nproperty may be used for rentals of terms 30 days or longer.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-02182025",
+      "quote": "When a permit application\nfor an accessory dwelling unit is submitted with a permit application to create a\nnew single-family dwelling or a new multifamily dwelling on the same lot,\nprovided that the accessory dwelling unit or the parcel satisfies any other criteria\nlisted in this subdivision.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "Notwithstanding Sections 66314 to 66322, inclusive, a local agency shall\nministerially approve an application for a building permit within a residential or\nmixed-use zone to create any of the following units, or any combination of the\nfollowing units: (1) One accessory dwelling unit and one junior a",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "[o]ne detached, new\nconstruction, accessory dwelling unit that does not exceed four-foot side and\nrear yard setbacks…",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "shall either\napprove or deny the application to create or serve",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "either attached to, or\nlocated within, the proposed or existing primary dwelling, including attached\ngarages, storage areas or similar uses, or an accessory structure or detached\nfrom the proposed or existing primary dwelling and located on the same lot as\nthe proposed or existing primary dwelling, ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "a local agency shall ministerially\napprove an application for a building permit within a residential or mixed-use\nzone to create any of the following",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "Fire sprinklers\nshall not be required for a second unit if they are not required for the primary\nresidence.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "The construction of an accessory dwelling unit or a junior accessory\n\n\fBrian Bordona, Planning Director\nPage 3\ndwelling unit shall not trigger a requirement for fire sprinklers to be installed in\nthe existing multifamily dwelling.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "When a permit application for an accessory dwelling unit is submitted with a\npermit application to create a new single-family dwelling or a new multifamily\ndwelling on the same lot, provided that the accessory dwelling unit or the parcel\nsatisfies any other criteria listed in this subdivision.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "At the time\nof application for a second unit, the property owner shall acknowledge in writing\nthat (a) the second unit may not be sold separately.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "…a\ncovenant in a form approved by the county to notify future owners of the\nrequirements of this subsection.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "No additional\nstandards, other than those provided in Section 66314, shall be used or\nimposed, including an owner occupant requirement, except that a local agency\nmay require that the property may be used for rentals of terms 30 days or\nlonger.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "Limits on lot\ncoverage, floor area ratio, open space, and size must permit or shall be waived\nto allow an eight hundred square foot detached or attached second unit sixteen\nfeet high with four-foot side and rear yards, if the proposed second unit is in\ncompliance with all other development standards",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "(a)ny requirement for a zoning clearance or separate zoning\n\n\fBrian Bordona, Planning Director\nPage 4\nreview or any other minimum or maximum size for an accessory dwelling unit,\nsize based upon a percentage of the proposed or existing primary dwelling, or\nlimits on lot coverage, floor area ratio, op",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "The maximum distance that a detached second unit may be from the nearest\nportion of the living area of the existing legal single-family dwelling or multifamily dwelling on the same parcel shall be five hundred feet, measured along\na level, horizontal straight line, unless a greater distance is requi",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "The total floor area of an attached second unit\nshall not exceed fifty percent of the existing primary dwelling or eight hundred\nsquare feet, whichever is greater.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "If a permitted junior accessory dwelling unit does not\ninclude a separate bathroom, the permitted junior accessory dwelling unit shall\ninclude a separate entrance from the main entrance to the structure, with an\ninterior entry to the main living area.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "The junior accessory dwelling unit must be created within the walls of an existing\n2\n\nGov. Code, § 66321, subd. (b).\n\n\fBrian Bordona, Planning Director\nPage 5\nor proposed primary dwelling.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "For purposes of this subdivision,\nenclosed uses within the residence, such as attached garages, are considered a\npart of the proposed or existing single-family residence.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "At the time of application for a junior accessory dwelling unit, the property owner\nshall acknowledge in writing that (a) the owner must occupy as a principal\nresidence either the primary dwelling or the junior accessory dwelling unit, unless\nthe owner is another governmental agency, land trust, or ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:napa-county-adu-findings-060126",
+      "quote": "(i)f the junior accessory dwelling unit has\nshared sanitation facilities with the existing structure…",
+      "in_current_code": false
+    }
+  ]
+}

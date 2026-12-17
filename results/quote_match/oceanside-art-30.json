@@ -1,0 +1,263 @@
+{
+  "city": "oceanside-art-30",
+  "quoted_spans": 51,
+  "still_present": 15,
+  "rate": 0.29411764705882354,
+  "spans": [
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Owner\noccupancy of either primary dwelling or JADU is required by state law unless the\nowner is another governmental agency, land trust, or housing organization or has\nseparate sanitation facilities from the primary dwelling unit.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "(o)wner-occupancy shall not be required if the junior accessory\ndwelling unit has separate sanitation facilities, or if the owner is another\ngovernmental agency, land trust, or housing organization.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "or if the JADU has separate sanitation facilities.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Allowable\nsquare footage: The net square footage of interior livable space for a proposed\nADU or JADU.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "space in a dwelling\nintended for human habitation, including living, sleeping, eating, cooking, or\nsanitation.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "The following shall be permitted within a residential or mixed-use zone\nconsistent with Government Code 66323:",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "…a local agency shall ministerially approve [emphasis added] an\napplication for a building permit within a residential or mixed-use zone to create\nany of the following units, or any combination of the following units.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "any of the following units, or any combination of the\nfollowing [Government Code section 66323] units",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "A height limitation as provided in subparagraph (A), (B), or (C) of\nsubdivision (b) of Government Code Section 66321.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "…subparagraph (A), (B), or (C) of paragraph\n(4) of subdivision (b) of Section 66321.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "A Junior ADU\n(JADU) may be established within the space of the primary dwelling, including an\nattached garage or accessory structure.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "…a structure that is accessory and incidental to a\ndwelling located on the same lot",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "contained\nGov. Code, § 66313, subd. (e).\nGov. Code, § 66323, subd. (a).\n5\nGov. Code, § 66314, subd. (d)(3).\n6\nGov. Code, §§ 66323, subds. (a)(2)(B), (a)(4)(A)(i); 66321, subd. (a)(4).\n3\n4\n\n\fDarlene Nicandro, Director\nPage 3\nentirely within a single-family residence.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "A\nJADU may be established within the space of the primary dwelling in combination\nwith the construction of one ADU as follows.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "[o]ne accessory dwelling unit\nand one junior accessory dwelling unit per lot with a proposed or existing singlefamily dwelling",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "[o]ne detached, new construction, accessory dwelling unit",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Existing livable space of multi-family dwelling units shall not be converted to\nADUs.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "The accessory dwelling unit is\neither attached to, or located within, the proposed or existing primary dwelling…",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Detached\nADUs may be constructed above existing detached accessory structures,\nincluding garages or similar structures, subject to maximum height and setback\nrequirements of the underlying zoning district.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "ADUs and\nJADUs shall comply with all applicable Building Code requirements.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "[l]ocal\nbuilding code requirements that apply to detached dwellings, except that the\nconstruction of an accessory dwelling unit shall not constitute a Group R\noccupancy change under the local building code, as described in Section 310 of\nthe California Building Code (Title 24 of the California Code ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "ADUs shall not be\nrequired to provide fire sprinklers if they are not required for the primary\ndwelling.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Accessory\ndwelling units shall not be required to provide fire sprinklers if they are not\nrequired for the primary residence. The construction of an accessory dwelling\nunit shall not trigger a requirement for fire sprinklers to be installed in the existing\nprimary dwelling.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "No passageway to\nthe primary dwelling shall be required.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "[n]o passageway shall be required in conjunction with the construction of an\naccessory dwelling unit",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "a pathway that is\nunobstructed clear to the sky and extends from a street to one entrance of the\naccessory dwelling unit.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "An ADU\nattached to an existing primary dwelling shall have a minimum size of 150 square\nfeet and shall not exceed 50 percent of the total existing or proposed living area\nof the primary dwelling, except as provided by the Statewide Exemption ADU\nprovisions in Section 3006 D.1.d.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "…a local\nagency shall not establish by ordinance … (2) A maximum square footage\nrequirement for either an attached or detached accessory dwelling unit that is\nless than either of the following: (A) Eight hundred fifty square feet of interior\nlivable space. (B) One thousand square feet of interior li",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Statewide Exemption ADU By-Right Provision: An attached or detached ADU\nwith a maximum size of 850 square-feet or 1,000 square-foot with more than one\nbedroom shall be permitted in any circumstance subject to four-foot side and rear\nsetbacks, and compliance with all building codes. No minimum lot si",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "A local agency shall not impose any objective\ndevelopment or design standard that is not authorized by this section upon any\nunit that meets the requirements of any of paragraphs (1) to (4), inclusive, of\nsubdivision (a).",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "JADUs\nshall have an independent exterior entrance from the primary dwelling, but may\nalso include shared access between the two units.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "If a permitted junior accessory dwelling unit does not include a separate\nbathroom, the permitted junior accessory dwelling unit shall include a separate\nentrance from the main entrance to the structure, with an interior entry to the\nmain living area.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "An attached or\ndetached ADU not exceeding 850 square feet or 1,000 square feet with more\nthan one bedroom, and a height no greater than 16 feet shall provide a setback\nof no more than four feet from the side and rear property lines. ADUs exceeding\nthe maximum square footage or height specified in th",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "No setback shall be required for an existing living area or\naccessory structure or a structure constructed in the same location and to the\nsame dimensions as an existing structure that is converted to an accessory\ndwelling unit or to a portion of an accessory dwelling unit, and a setback of no\nmore ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Cornices and eaves may project into the required yards by no more than one\nfoot.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "ADUs\nexceeding 800 square feet shall meet the front yard setback of the underlying\nzoning district.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "[a] local agency shall not\nimpose any objective development or design standard that is not authorized by\nthis section upon any unit that meets the requirements of any of paragraphs (1)\nto (4), inclusive, of subdivision (a).",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "No setback shall be\nrequired for an existing garage or accessory structure converted, or portion\nthereof, to an ADU and no setback shall be required for a new structure\nconstructed in the same location and same dimensions as an existing structure.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "No setback shall be required for an existing\nliving area or accessory structure or a structure constructed in the same location\nand to the same dimensions as an existing structure that is converted to an\naccessory dwelling unit or to a portion of an accessory dwelling unit, and a\nsetback of no more ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "An ADU\nconstructed above an existing garage or dwelling unit, exceeding 16-feet in\nheight, shall meet the side and rear setbacks of the underlying zoning district.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Staircases\nserving an ADU shall provide a setback of no less than four feet from the side\nand rear property lines subject to approval by the Fire Department.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "[t]he side and rear setbacks are sufficient for fire and safety",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "ADUs exceeding\n850 square feet or 1,000 square feet with more than one bedroom, and/or a\nheight of 16 feet shall comply with the height and maximum lot coverage of the\nunderlying zoning district unless the ADU is constructed in accordance with\nGovernment Code Section 66323.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "One additional off-street\nparking space shall be required per unit; with exceptions per Section 3006\nD.5.g.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "one parking\nspace per accessory dwelling unit or per bedroom, whichever is less",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "When a garage, carport, or covered parking structure that provides the\nrequired spaces for the primary dwelling is demolished or converted in\nconjunction with the construction of an ADU, no replacement parking shall be\nrequired.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "Except as\notherwise provided in Government Code Section 66341, an ADU/JADU shall not\nbe sold or otherwise conveyed separate from the primary dwelling.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "The property owner shall\nrecord a covenant, approved as to form by the City Attorney, declaring\ncompliance with each and every condition referenced in this section.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "No\nadditional standards, other than those provided in Section 66314, shall be used\nor imposed, including an owner-occupant requirement, except that a local agency\nmay require that the property may be used for rentals of terms 30 days or\nlonger.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "(1) A prohibition on the sale of the junior accessory\ndwelling unit separate from the sale of the single-family residence, including a\nstatement that the deed restriction may be enforced against future purchasers.\n(2) A restriction on the size and attributes of the junior accessory dwelling unit\ntha",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:oceanside-adu-findings-061726",
+      "quote": "[r]equire that a\ndemolition permit for a detached garage that is to be replaced with an accessory\ndwelling unit be reviewed with the application for the accessory dwelling unit and\nissued at the same time.",
+      "in_current_code": false
+    }
+  ]
+}

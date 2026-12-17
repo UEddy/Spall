@@ -1,0 +1,10 @@
+{
+  "city": "Oceanside",
+  "kind": "html",
+  "source": "https://gocodebook.com/library/us/ca/oceanside-zoning/article-30-site-regulations-citywide",
+  "role": "holdout",
+  "id": "oceanside-art-30",
+  "chars": 295863,
+  "sha256": "0b3d2eb49e7e9a11",
+  "fetched": "2026-12-17"
+}

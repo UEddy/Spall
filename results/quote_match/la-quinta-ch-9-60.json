@@ -1,0 +1,63 @@
+{
+  "city": "la-quinta-ch-9-60",
+  "quoted_spans": 11,
+  "still_present": 5,
+  "rate": 0.45454545454545453,
+  "spans": [
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "The total\nfloor area of an attached accessory dwelling unit shall not exceed fifty (50)\npercent of the primary dwelling if there is an existing primary dwelling or eight\nhundred fifty (850) square feet, or one thousand (1,000) square feet for a unit that\nprovides more than one (1) bedroom.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "Any\nrequirement for a zoning clearance or separate zoning review or any other\nminimum or maximum size for an accessory dwelling unit, size based upon a\npercentage of the proposed or existing primary dwelling, or limits on lot coverage,\nfloor area ratio, open space, front setbacks, and minimum lot si",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "One (1) accessory dwelling unit and one (1) junior accessory dwelling unit…\npermitted per lot.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "shall either approve or deny the\napplication to create or serve",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "[t]he accessory\ndwelling unit is either attached to, or located within, the proposed or existing\nprimary dwelling, including attached garages, storage areas or similar uses, or an\naccessory structure or detached from the proposed or existing primary dwelling\nand located on the same lot as the propos",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "a local agency\nshall ministerially approve an application for a building permit within a residential\nor mixed-use zone to create any of the following",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "any of the\nfollowing units, or any combination of the following units…",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "Owner-occupancy in the single family\nresidence in which the junior accessory dwelling unit is permitted is required. The\nowner may reside in either the remaining portion of the structure or the newly\ncreated junior accessory dwelling unit.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "If the junior accessory dwelling unit has shared\nsanitation facilities with the existing structure, [the ordinance shall] require owneroccupancy in the single family residence in which the junior accessory dwelling\nunit will be permitted.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "The director, or\nhis/her designee, shall either approve or deny the application within sixty (60)\ndays from the date City receives a complete application if there is an existing\nsingle-family or multifamily dwelling on the lot.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:la-quinta-adu-findings-062426",
+      "quote": "whether an application to create or\nserve an accessory dwelling unit is complete and provide written notice of this\ndetermination to the applicant not later than 15 business days after the permitting\nagency received the application.",
+      "in_current_code": false
+    }
+  ]
+}

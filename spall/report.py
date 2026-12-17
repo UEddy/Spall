@@ -57,6 +57,24 @@ def calls_summary() -> dict:
     }
 
 
+def sweep_calls(prefix: str, cities: list[str]) -> dict:
+    """Latest logged call per city for one sweep mode: total estimated cost and median seconds."""
+    latest = {}
+    for c in _load("calls/*.json"):
+        r = c.get("result", {})
+        name = r.get("name", "")
+        if name.startswith(prefix) and name[len(prefix):] in cities and r.get("prompt_tokens"):
+            latest[name] = r  # _load returns files in time order, so the last one wins
+    rs = list(latest.values())
+    if not rs:
+        return {}
+    secs = sorted(r.get("total_s") or 0 for r in rs)
+    return {"n": len(rs),
+            "cost": sum(savant.cost(r["prompt_tokens"], r.get("cached_tokens") or 0, r.get("completion_tokens") or 0) for r in rs),
+            "prompt": max(r["prompt_tokens"] for r in rs),
+            "secs": secs[len(secs) // 2]}
+
+
 def blind_tables(scores: list[dict]) -> tuple[list[list[str]], list[list[str]], dict]:
     rows, totals = [], {s: defaultdict(float) for s in SETUPS}
     by_topic: dict[str, dict[str, list[int]]] = defaultdict(lambda: {s: [0, 0] for s in SETUPS})
@@ -127,15 +145,7 @@ def build() -> Path:
         md += [_md_table(["Rejected rule", "Cities", "City texts", "HCD rejected it in", "Law"], prow), ""]
         hc = _handcheck()
         if hc:
-            n = defaultdict(int)
-            for v in hc.values():
-                n[v["verdict"]] += 1
-            md += ["### Hand check", "",
-                   f"Every kept match was read by hand against the city text, the letter and the statute "
-                   f"(`data/review/sweep_handcheck.json`): {n['holds']} hold, {n['weak']} are related but not the same rule, "
-                   f"{n['wrong']} are wrong.", ""]
-            md += [f"* {v['city_doc']} {v['city_section']} ({v['verdict']}): {v.get('note', '')}"
-                   for v in hc.values() if v["verdict"] != "holds"] + [""]
+            md += _handcheck_md(hc)
 
     if scores:
         # why predictions were dropped, and recall when predictions whose only fault is citing a real
@@ -169,25 +179,57 @@ def build() -> Path:
     retr = (_load("sweep_retrieval.json") or [None])[0]
     if sweep and retr:
         cmp_ = analysis.compare(sweep, retr)
+        cids = [c.split(":")[-1] for c in sweep.get("cities", [])]
+        fc, rc = sweep_calls("sweep.", cids), sweep_calls("sweep_retrieval.", cids)
         hc = _handcheck()
-        def held(s):
-            return sum(1 for it in s.get("kept", [])
-                       if hc.get((it.get("city_doc", "").split(":")[-1], it.get("city_section", "")), {}).get("verdict") == "holds")
+        def held(mode):
+            got = [v for v in hc.values() if mode in v.get("sampled_from", [])]
+            ok = sum(1 for v in got if v["verdict"] == "holds")
+            return f"{ok} of {len(got)}" if got else "not checked"
+        def wrong(mode):
+            got = [v for v in hc.values() if mode in v.get("sampled_from", [])]
+            return str(sum(1 for v in got if v["verdict"] == "wrong")) if got else "not checked"
         md += ["## Sweep: whole library against retrieval", "",
                "The same sweep question asked two ways. Whole library: every letter and every city text in one cached",
                "prompt. Retrieval: one prompt per city with the law, the handbook, that city's text and the 20 letters a",
-               "section-level BM25 search ranks closest to it.", "",
+               "section-level BM25 search ranks closest to it. Matches are counted once per city and letter here",
+               f"(the sweeps kept {len(sweep.get('kept', []))} and {len(retr.get('kept', []))} rows before that).", "",
                _md_table(["", "Whole library", "Retrieval"],
                          [["Matches kept", str(cmp_["full_n"]), str(cmp_["retrieval_n"])],
-                          ["Held up in the hand check", str(held(sweep)), str(held(retr))],
+                          ["Random sample read by hand: held up", held("full"), held("retrieval")],
+                          ["Random sample read by hand: wrong", wrong("full"), wrong("retrieval")],
                           ["Found only by this mode", str(len(cmp_["full_only"])), str(len(cmp_["retrieval_only"]))],
-                          ["Found by both", str(len(cmp_["both"])), str(len(cmp_["both"]))]]), ""]
+                          ["Found by both", str(len(cmp_["both"])), str(len(cmp_["both"]))]]
+                         + ([["Prompt per call (tokens)", f"{fc['prompt']:,}", f"up to {rc['prompt']:,}"],
+                             ["Estimated cost, all calls", f"${fc['cost']:.2f} for {fc['n']}", f"${rc['cost']:.2f} for {rc['n']}"],
+                             ["Median time per call", f"{fc['secs'] / 60:.0f} min", f"{rc['secs'] / 60:.0f} min"]] if fc and rc else [])), "",
+               "The whole-library prompt is two to three times larger but costs less in total, because after the first",
+               "call it is read from the cache at a tenth of the input price. Each retrieval prompt is different,",
+               "so none of it is cached.", ""]
+
+    if sweep and retr:
+        lib = _lib()
+        has = sorted(c.id for c in lib.cities if "less than 750 square feet" in " ".join(c.index.words))
+        got = {m: {x.get("city_doc") for x in s_.get("kept", []) if "750" in (x.get("pattern") or "")}
+               for m, s_ in (("full", sweep), ("retrieval", retr))}
+        if has:
+            md += ["### One known rule, checked in every city text", "",
+                   "HCD told San Bernardino that waiving impact fees only for ADUs of \"less than 750\" square feet is",
+                   "unlawful, because the statute's waiver covers 750 square feet or less. A plain text search finds",
+                   f"that wording in {len(has)} of the {len(lib.cities)} loaded city texts. Which sweep flagged each one:", "",
+                   _md_table(["City text", "Whole library", "Retrieval"],
+                             [[c.split(":")[-1], "yes" if c in got["full"] else "no", "yes" if c in got["retrieval"] else "no"]
+                              for c in has]),
+                   "",
+                   f"Whole library {sum(c in got['full'] for c in has)} of {len(has)}, retrieval "
+                   f"{sum(c in got['retrieval'] for c in has)} of {len(has)}, the two together "
+                   f"{sum(c in got['full'] | got['retrieval'] for c in has)} of {len(has)}.", ""]
 
     if sweep:
         rows = analysis.copies(_lib(), sweep, _handcheck())
         if rows:
             md += ["### The same wording in other cities", "",
-                   "For each sweep match that held up, the other loaded city texts that share at least 70% of the",
+                   "For each whole-library sweep match not marked weak or wrong by hand, the other loaded city texts that share at least 70% of the",
                    "city quote word for word. Same words are a lead, not a finding: the text around them can change",
                    "what the rule does.", "",
                    _md_table(["City text", "Same wording as", "Rule", "Words in common", "Sweep flagged it too"],
@@ -229,11 +271,37 @@ def _lib():
     return Library.load() if hasattr(Library, "load") else Library()
 
 
+def _hkey(it: dict) -> tuple:
+    return tuple(str(it.get(k, "")).split(":")[-1] for k in ("city_doc", "city_section", "letter_doc"))
+
+
 def _handcheck() -> dict:
     p = config.ROOT / "data" / "review" / "sweep_handcheck.json"
     if not p.exists():
         return {}
-    return {(r["city_doc"], r["city_section"]): r for r in json.loads(p.read_text())["items"]}
+    return {_hkey(r): r for r in json.loads(p.read_text())["items"]}
+
+
+def _handcheck_md(hc: dict) -> list[str]:
+    """Per-mode counts for the random sample of sweep matches read by hand."""
+    meta = json.loads((config.ROOT / "data" / "review" / "sweep_handcheck.json").read_text())
+    rows = []
+    for mode, label in (("full", "Whole library"), ("retrieval", "Retrieval")):
+        got = [v for v in hc.values() if mode in v.get("sampled_from", [])]
+        if not got:
+            continue
+        n = defaultdict(int)
+        for v in got:
+            n[v["verdict"]] += 1
+        rows.append([label, str(len(got)), str(n["holds"]), str(n["weak"]), str(n["wrong"])])
+    out = ["### Hand check", "",
+           f"A random sample of the kept matches (seed {meta.get('seed')}) was read by hand against the city text, the",
+           "letter and the statute (`data/review/sweep_handcheck.json`). Weak means the city has a related rule,",
+           "but something in its text makes HCD's reasoning a poor fit.", "",
+           _md_table(["Sweep", "Sampled", "Hold", "Weak", "Wrong"], rows), ""]
+    out += [f"* {v['city_doc']} {v['city_section']} ({v['verdict']}): {v.get('note', '')}"
+            for v in hc.values() if v["verdict"] != "holds"] + [""]
+    return out
 
 
 def _html(md_lines: list[str], sweep: dict | None) -> None:
@@ -272,7 +340,7 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
         body.append("<h2>Every sweep match, with its checked quotes</h2>")
         hc = _handcheck()
         for it in sweep["kept"]:
-            v = hc.get((it.get("city_doc", "").split(":")[-1], it.get("city_section", "")), {})
+            v = hc.get(_hkey(it), {})
             body.append(
                 "<div class=m>"
                 f"<p><b>{html.escape(it.get('city_doc', ''))}</b> {html.escape(it.get('city_section', ''))}"

@@ -177,6 +177,134 @@ the answer keys are in `results/answer_keys/`.
 | adu-unit-cap | 1 | CITY:santa-barbara-ord-5974 | Menifee | Gov. Code 66323(a) |
 | height-measured-from-lowest-floor | 1 | CITY:winters-ord-2026-03 | San Bernardino | Gov. Code 66314(d)(8); CBC 202 |
 
+### Hand check
+
+A random sample of the kept matches (seed 20261217) was read by hand against the city text, the
+letter and the statute (`data/review/sweep_handcheck.json`). Weak means the city has a related rule,
+but something in its text makes HCD's reasoning a poor fit.
+
+| Sweep | Sampled | Hold | Weak | Wrong |
+|---|---|---|---|---|
+| Whole library | 40 | 34 | 6 | 0 |
+| Retrieval | 40 | 33 | 4 | 3 |
+
+* alameda-county-adu-2026 17.55.070.2 (wrong): Alameda County's six-foot separation applies only to ADUs over 800 sq ft and expressly excepts units built under Gov. Code 66323. HCD's West Covina finding was about imposing the separation on 66323 units, which the county text already exempts.
+* alameda-county-adu-2026 17.55.150.1 (weak): The county bars requiring correction of nonconforming zoning conditions but lets it require California Building Code compliance for unaffected structures with no health-and-safety qualifier, which touches 66322(b). HCD's Dana Point finding was a different rule: barring ADUs on lots with nonconforming parking or driveways for traffic reasons.
+* arcadia-adu-code 9102.01.080(F)(9) (weak): Arcadia's visibility rule applies only to an ADU on a property that is itself listed in the California Register. HCD's objection was to the 600-foot radius around listed properties, and 66314(b)(1) expressly allows standards that prevent adverse impacts on listed property, so the reasoning may not carry over.
+* canyon-lake-adu-ord-2026 9.32.090(f) (weak): Canyon Lake's (f) limits the no-setback rule to an existing legal structure, the qualifier HCD rejected in Colusa. But subsection (c) of the same section already waives setbacks for any existing structure with no legal qualifier, so the problem is an internal inconsistency rather than the same outright rule.
+* colton-ord-o-01-25 18.48.150(f)(2)(A) (wrong): Colton imposes a 25-foot front setback, but its (f)(1) text says that no front setback, FAR, lot coverage or open-space limit may require the ADU to be under 800 sq ft. That is the 66321(b)(3) carve-out San Carlos lacked, so on this point Colton already complies.
+* colusa-ord-568 SEC 49.06 (a) (weak): Colusa 49.06(a) itself says no development standards may block an 800 sq ft, 16-foot ADU with four-foot side and rear setbacks, which already covers front setbacks; the real problem is 49.06(b), which keeps front setbacks unless building elsewhere is physically infeasible. HCD's Los Angeles point was also advisory (adding front setbacks and zoning review to the restated exception).
+* downey-ord-26-1544 9414.12(e) (weak): Downey 9414.12(e) requires ADU design features to match the primary dwelling, much like West Covina's matching rule, but the same 9414.12 ends by exempting ADUs and JADUs created under 66323 from design standards, which was HCD's main ground (66323(b)). Only the open-ended 'including but not limited to' wording remains as a possible objectivity issue under 66313(i).
+* downey-ord-26-1544 Section 9414.08(b)(5)(ii) (weak): Downey bans second-floor balconies and decks, as Burlingame did, but Downey exempts ADUs of 800 sq ft or less from design standards and separately states that 66323 units are not subject to design standards. Whether the balcony ban counts as a design standard is unclear, so HCD's point about precluding 66323 units may not apply the same way.
+* gardena-ord-1883 18.13.025(F) (wrong): Gardena 18.13.025(A)-(E) already gives the 66311.7 protections for unpermitted ADUs and JADUs built before January 1, 2020 with no sunset. The 2030 date in (F) is a separate enforcement-delay notice that tracks Health and Safety Code 17980.12, so San Carlos's problem (a sunset and wrong date on its only pathway) does not apply.
+* gardena-ord-1883 18.13.050(F)(1) (weak): Gardena 18.13.050(F)(1) waives setbacks only for a 'legally existing' accessory structure converted to an ADU, a legality condition like the 'legally established' garage HCD rejected for San Carlos under 66322(b). But here it limits a setback exemption rather than where an ADU may go, and Gardena 18.13.020(D) and 18.13.025 separately bar denial over unpermitted structures, so HCD's reasoning may not carry over the same way.
+* la-habra-ord-cc2025-05 18.12.150.K.7.d (weak): La Habra K.7.d requires a 10-foot separation for detached ADUs, like West Covina's rule. But HCD objected only as applied to 66323 units, and La Habra's N section approves those units 'notwithstanding any other provision of this section' with its own standards, and section L waives building separation for an 800 sq ft ADU. So the separation rule may not reach 66323 units.
+* morro-bay-doc-21222 17.30.040.J.1 (weak): Morro Bay J.1 says ADU applications shall be 'considered and approved ministerially' within 60 days, and uses 'acted upon' only for the companion primary-dwelling permit. Simi Valley's objection was to 'act on' language for the ADU decision itself. The match is partial: Morro Bay never says 'approve or deny', but it does not use the 'act on' wording for the ADU application.
+* santa-barbara-ord-5974 30.185.040.E.3.b (weak): Santa Barbara E.3.b imposes ADU owner-occupancy in RS zones for applications on or after January 1, 2025, the outdated sunset-based rule HCD faulted in San Carlos after AB 976. But Santa Barbara's clause applies only 'unless otherwise prohibited by state law', and 66315 now prohibits it, so the provision may limit itself rather than impose the requirement.
+
+### Recall if misplaced law quotes were kept
+
+The same answers scored again, keeping predictions whose only fault was quoting real statute or
+handbook text but naming the wrong document for it. The city quote still has to match.
+
+| Setup | Recall as scored | Recall with those kept |
+|---|---|---|
+| Plus every letter | 54% (28/52) | 58% (30/52) |
+| Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | 50% (13/26) | 54% (14/26) |
+| Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | 46% (12/26) | 58% (15/26) |
+| Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | 46% (12/26) | 50% (13/26) |
+| Same as about 2M, with the ADU documents shuffled in among the filler | 62% (16/26) | 62% (16/26) |
+
+## Sweep: whole library against retrieval
+
+The same sweep question asked two ways. Whole library: every letter and every city text in one cached
+prompt. Retrieval: one prompt per city with the law, the handbook, that city's text and the 20 letters a
+section-level BM25 search ranks closest to it. Matches are counted once per city and letter here
+(the sweeps kept 128 and 132 rows before that).
+
+|  | Whole library | Retrieval |
+|---|---|---|
+| Matches kept | 101 | 75 |
+| Random sample read by hand: held up | 34 of 40 | 33 of 40 |
+| Random sample read by hand: wrong | 0 | 3 |
+| Found only by this mode | 74 | 48 |
+| Found by both | 27 | 27 |
+| Prompt per call (tokens) | 668,676 | up to 268,081 |
+| Estimated cost, all calls | $0.40 for 17 | $0.51 for 17 |
+| Median time per call | 8 min | 6 min |
+
+The whole-library prompt is two to three times larger but costs less in total, because after the first
+call it is read from the cache at a tenth of the input price. Each retrieval prompt is different,
+so none of it is cached.
+
+### One known rule, checked in every city text
+
+HCD told San Bernardino that waiving impact fees only for ADUs of "less than 750" square feet is
+unlawful, because the statute's waiver covers 750 square feet or less. A plain text search finds
+that wording in 9 of the 17 loaded city texts. Which sweep flagged each one:
+
+| City text | Whole library | Retrieval |
+|---|---|---|
+| alameda-county-adu-2026 | yes | no |
+| arcadia-adu-code | no | yes |
+| colton-ord-o-01-25 | yes | yes |
+| east-palo-alto-adu-2024 | yes | yes |
+| gardena-ord-1883 | yes | yes |
+| la-habra-ord-cc2025-05 | yes | no |
+| pleasant-hill-ord-983 | yes | no |
+| san-juan-capistrano-ord-1136 | yes | yes |
+| winters-ord-2026-03 | no | yes |
+
+Whole library 7 of 9, retrieval 6 of 9, the two together 9 of 9.
+
+### The same wording in other cities
+
+For each whole-library sweep match not marked weak or wrong by hand, the other loaded city texts that share at least 70% of the
+city quote word for word. Same words are a lead, not a finding: the text around them can change
+what the rule does.
+
+| City text | Same wording as | Rule | Words in common | Sweep flagged it too |
+|---|---|---|---|---|
+| winters-ord-2026-03 | arcadia-adu-code 9102.01.080(E)(2)(E) | height-measured-grade-to-peak | 23 of 30 | yes |
+| pleasant-hill-ord-983 | arcadia-adu-code 9102.01.080(E)(7)(D) | jadu-deed-restriction-extra-terms | 22 of 22 | no |
+| san-juan-capistrano-ord-1136 | arcadia-adu-code 9102.01.080(E)(7)(D) | jadu-deed-restriction-extra-terms | 22 of 22 | no |
+| pleasant-hill-ord-983 | arcadia-adu-code 9102.01.080(F)(1)(B) | attached-adu-50-percent-cap | 29 of 29 | no |
+| san-juan-capistrano-ord-1136 | arcadia-adu-code 9102.01.080(F)(1)(B) | attached-adu-50-percent-cap | 28 of 29 | no |
+| winters-ord-2026-03 | arcadia-adu-code 9102.01.080(F)(1)(B) | attached-adu-50-percent-cap | 29 of 29 | no |
+| east-palo-alto-adu-2024 | canyon-lake-adu-ord-2026 9.32.150(b)(1) | one-adu-or-jadu-not-both | 13 of 19 | no |
+| pleasant-hill-ord-983 | canyon-lake-adu-ord-2026 9.32.150(b)(1) | one-adu-or-jadu-not-both | 14 of 19 | no |
+| arcadia-adu-code | colton-ord-o-01-25 §18.48.150(e)(1)(B) | jadu-in-multifamily | 30 of 34 | no |
+| arcadia-adu-code | colton-ord-o-01-25 §18.48.150(e)(7)(C) | jadu-owner-occupancy-blanket | 13 of 13 | no |
+| arcadia-adu-code | colton-ord-o-01-25 §18.48.150(e)(8)(E) | jadu-deed-restriction-extra-contents | 27 of 39 | no |
+| pleasant-hill-ord-983 | colton-ord-o-01-25 §18.48.150(e)(8)(E) | jadu-deed-restriction-extra-contents | 27 of 39 | no |
+| san-juan-capistrano-ord-1136 | colton-ord-o-01-25 §18.48.150(e)(8)(E) | jadu-deed-restriction-extra-contents | 31 of 39 | no |
+| winters-ord-2026-03 | colton-ord-o-01-25 §18.48.150(e)(8)(E) | jadu-deed-restriction-extra-contents | 39 of 39 | no |
+| arcadia-adu-code | colton-ord-o-01-25 §18.48.150(g)(1)(A) | impact-fee-750-threshold | 17 of 17 | no |
+| pleasant-hill-ord-983 | colton-ord-o-01-25 §18.48.150(g)(1)(A) | impact-fee-750-threshold | 17 of 17 | yes |
+| arcadia-adu-code | colton-ord-o-01-25 §18.48.150(f)(9) | historic-600-foot-visibility | 24 of 35 | yes |
+| winters-ord-2026-03 | colton-ord-o-01-25 §18.48.150(f)(9) | historic-600-foot-visibility | 35 of 35 | yes |
+| arcadia-adu-code | colton-ord-o-01-25 §18.48.150(f)(1)(C) | 800-square-foot-floor-not-850 | 36 of 36 | no |
+| winters-ord-2026-03 | colton-ord-o-01-25 §18.48.150(f)(7)(E) | minimum-interior-dimensions | 26 of 26 | yes |
+| arcadia-adu-code | colton-ord-o-01-25 §18.48.150(d)(1)(B) | unit-combination-limited | 27 of 33 | no |
+| la-habra-ord-cc2025-05 | gardena-ord-1883 18.13.070.B | jadu-efficiency-kitchen-appliance-requirements | 33 of 42 | no |
+| arcadia-adu-code | pleasant-hill-ord-983 18.15.050 J.2.a | unpermitted-adu-cutoff-date-2018 | 22 of 23 | no |
+| colton-ord-o-01-25 | pleasant-hill-ord-983 18.15.050 J.2.a | unpermitted-adu-cutoff-date-2018 | 22 of 23 | no |
+| san-juan-capistrano-ord-1136 | pleasant-hill-ord-983 18.15.050 J.2.a | unpermitted-adu-cutoff-date-2018 | 22 of 23 | no |
+| winters-ord-2026-03 | pleasant-hill-ord-983 18.15.050 J.2.a | unpermitted-adu-cutoff-date-2018 | 22 of 23 | no |
+| arcadia-adu-code | pleasant-hill-ord-983 18.15.050 I.1.a | impact-fee-750-square-foot-threshold | 17 of 17 | no |
+| colton-ord-o-01-25 | pleasant-hill-ord-983 18.15.050 I.1.a | impact-fee-750-square-foot-threshold | 17 of 17 | yes |
+| arcadia-adu-code | winters-ord-2026-03 17.98.050 B.5 | height-measured-from-lowest-floor | 23 of 23 | yes |
+| colton-ord-o-01-25 | winters-ord-2026-03 17.98.060 G.5 | minimum-interior-dimensions | 26 of 26 | yes |
+| colton-ord-o-01-25 | winters-ord-2026-03 17.98.060 H | historic-600-foot-visibility | 35 of 35 | yes |
+| arcadia-adu-code | winters-ord-2026-03 17.98.030 C.3.b | act-on-instead-of-approve-or-deny | 22 of 22 | no |
+| colton-ord-o-01-25 | winters-ord-2026-03 17.98.030 C.3.b | act-on-instead-of-approve-or-deny | 22 of 22 | no |
+| pleasant-hill-ord-983 | winters-ord-2026-03 17.98.030 C.3.b | act-on-instead-of-approve-or-deny | 22 of 22 | no |
+| san-juan-capistrano-ord-1136 | winters-ord-2026-03 17.98.030 C.3.b | act-on-instead-of-approve-or-deny | 22 of 22 | no |
+
+## Builder mode hand check
+
+Each builder verdict on the sample letter was read against the statute text: 9 of 9 hold (`data/review/builder_handcheck.json`). The letter is made up and its items are clear-cut.
+
 ## Builder mode (sample letter)
 
 allowed: 3, not_allowed: 6
@@ -186,4 +314,4 @@ allowed: 3, not_allowed: 6
 * Savant calls logged: 93
 * Prompt tokens: 34,799,614 (of which cached: 13,342,592); output tokens: 1,856,703
 * Largest single prompt: 2,165,767 tokens
-* Cost: SubQ publishes no per-token price we could find; see the billing console. Token counts above are from the API's own usage field.
+* Estimated cost of every call above: $3.21, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.

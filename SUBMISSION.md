@@ -12,6 +12,10 @@ The rules ask for the X post first, then the form.
    stay public until the winners are announced.
 2. Record the demo from `DEMO.md` (2 minutes or less).
 3. Check `results/SUMMARY.md` shows the latest numbers.
+4. Put the site on Vercel: on vercel.com, Add New > Project, import `UEddy/Spall`, keep the
+   settings `vercel.json` sets (no build, output folder `docs`) and deploy. The landing page is
+   `docs/index.html` and the full results are at `/results`. If you like, add the Vercel link to
+   the X post and the repo's About box.
 
 ## X post draft
 
@@ -36,6 +40,6 @@ Attach the demo video. The text is under X's 280-character limit (links count as
 | X post link | the link to the post above |
 | Eligibility checkbox | yours to tick |
 
-Short description (449 characters):
+Short description (471 characters):
 
-> Spall puts California's whole ADU rulebook in one Savant request: state law, HCD's handbook, 99 HCD review letters and 17 city ordinances. It finds city rules HCD has already rejected elsewhere (Winters adopted a fee rule HCD had rejected in San Bernardino the month before), checks every quote word for word, and sorts a builder's corrections letter. Blind test: 33% of HCD's findings from the law alone, 54% with every letter, 46% past 2M tokens.
+> Spall puts California's whole ADU rulebook in one Savant request: state law, HCD's handbook, 99 HCD review letters and 17 city ordinances. It finds city rules HCD has already rejected elsewhere, checks every quote word for word, and sorts a builder's corrections letter. Against 20-letter retrieval it made 0 wrong matches in a hand-checked sample (retrieval 3) at lower cost. Blind test: 33% of HCD's findings from the law alone, 54% with every letter, 62% at 2M tokens.

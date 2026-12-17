@@ -139,7 +139,8 @@ Order follows what matters most for the entry. Mark `[x]` when done, with a one-
 - [x] README: what, how Savant is used and why one window, blind-test numbers, sweep table, cost and TTFT, limits, not legal advice, CrossBeam credit
 - [x] DEMO.md: script of 2 minutes or less, opening on one clause rejected in one city and still in force in others
 - [x] SUBMISSION.md: X post draft (273 chars by X's count) (repo link, video, @subquadratic, #BuiltWithSavant, #contest) and entry-form notes
-- [ ] Hand over to Eddy: make public, record, post, submit
+- [x] Second sweep and baseline (17 Dec): sweep re-run one city per call over the cached 668,676-token library (17 calls, ~$0.40 est.), plus a retrieval sweep (law, handbook, city, 20 BM25-closest letters; ~$0.51 est.). Random hand check of 40 matches each (seed 20261217): whole library 34 hold, 6 weak, 0 wrong; retrieval 33/4/3. "Less than 750" fee rule in 9 city texts: whole library flagged 7, retrieval 6, together 9. Shuffled ~2M blind setup: 62% (16/26). Lenient re-score of misplaced law quotes in `results/scores_lenient/`. Same-wording check across city texts in the report. Landing page at docs/index.html (Vercel, outputDirectory docs), results page at docs/results.html
+- [ ] Hand over to Eddy: make public, import on Vercel, record, post, submit
 
 ## 7b. Repo conventions (decided by Eddy, 16 Dec)
 

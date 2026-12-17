@@ -52,7 +52,8 @@ def copies(lib: Library, sweep: dict, handcheck: dict | None = None) -> list[dic
         kept_shingles.setdefault(k.get("city_doc"), set()).update(_shingles(words(k.get("city_quote", ""))))
     rows, seen = [], set()
     for it in sweep.get("kept", []):
-        verdict = handcheck.get((it.get("city_doc", "").split(":")[-1], it.get("city_section", "")), {}).get("verdict")
+        key = tuple(str(it.get(k, "")).split(":")[-1] for k in ("city_doc", "city_section", "letter_doc"))
+        verdict = handcheck.get(key, {}).get("verdict")
         if verdict and verdict != "holds":
             continue  # only spread matches that held up by hand (or have not been checked yet)
         qw = words(it.get("city_quote", ""))

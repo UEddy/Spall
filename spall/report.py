@@ -189,29 +189,77 @@ def preregistered(scores: list[dict]) -> list[str]:
     return out
 
 
+def _sign_p(a: int, b: int) -> float:
+    from math import comb
+    n, k = a + b, min(a, b)
+    return min(1.0, 2 * sum(comb(n, i) for i in range(k + 1)) / 2 ** n) if n else 1.0
+
+
+def _fmt_p(p: float) -> str:
+    return "<0.001" if p < 0.001 else f"{p:.3f}"
+
+
 def census_md() -> list[str]:
     s = (_load("census/summary.json") or [None])[0]
     if not s:
         return []
     lab = {"all_letters": "Every letter, one call", "closest20": "20 closest letters (BM25 passages)",
            "closest40": "40 closest letters (BM25 passages)"}
+    order = lambda kv: list(lab).index(kv[0]) if kv[0] in lab else 9
     rows = [[lab.get(k, k), str(v["runs"]), _pct(v["correct"], v["truth"]) + f" ({v['correct']}/{v['truth']})",
              _pct(v["correct"], v["found"]) + f" ({v['correct']}/{v['found']})" if v["found"] else "-",
              _pct(v["truth_loaded"], v["truth"])]
-            for k, v in sorted(s["by_setup"].items(), key=lambda kv: list(lab).index(kv[0]) if kv[0] in lab else 9)]
-    per = defaultdict(dict)
+            for k, v in sorted(s["by_setup"].items(), key=order)]
+    truth = s["truth"]
+    caught, loaded = {}, {}
+    per = defaultdict(lambda: defaultdict(lambda: [0, 0]))
     for r in s["runs"]:
-        if r["run"] == 1:
-            per[r["rule"]][r["setup"]] = f"{r['correct']}/{r['truth']}"
-    prow = [[rule] + [v.get(k, "-") for k in lab] for rule, v in sorted(per.items())]
+        key = (r["rule"], r["run"], r["setup"])
+        caught[key] = set(truth[r["rule"]]) - set(r["missed"])
+        per[r["rule"]][r["setup"]][0] += r["correct"]
+        per[r["rule"]][r["setup"]][1] += r["truth"]
+    for f in sorted((config.RESULTS / "census").glob("*.json")):
+        if f.name in ("map.json", "checks.json", "summary.json"):
+            continue
+        x = json.loads(f.read_text())
+        loaded[(x["rule"], x.get("run", 1), x["setup"])] = set(x.get("letters_in_context") or [])
+    prow = [[rule] + [f"{v[k][0]}/{v[k][1]}" if k in v else "-" for k in lab] for rule, v in sorted(per.items())]
+    comp, reach = [], []
+    for other in ("closest40", "closest20"):
+        a = b = gone = got = 0
+        for (rule, run, setup), c in caught.items():
+            if setup != "all_letters" or (rule, run, other) not in caught:
+                continue
+            o = caught[(rule, run, other)]
+            a += len(c - o)
+            b += len(o - c)
+            missing = set(truth[rule]) - loaded.get((rule, run, other), set())
+            gone += len(missing)
+            got += len(missing & c)
+        comp.append([f"Every letter vs {lab[other]}", str(a), str(b), _fmt_p(_sign_p(a, b))])
+        reach.append([lab[other], str(gone), f"{got} ({_pct(got, gone)})" if gone else "-"])
     return ["## Census: which letters reject each kind of rule", "",
             "For 12 kinds of local rule, the question is which of the 99 HCD letters tell a city its rule breaks",
             "State ADU Law. Truth comes from one small call per letter, with disagreements settled by a separate",
             "single-letter call; every counted letter has a quote that passed the word check. Plan in",
-            "`BLIND_TEST_PLAN.md`, written before the runs.", "",
+            "`BLIND_TEST_PLAN.md`, written before the runs. Recall and precision are pooled over the 12 rules",
+            "and two runs, as planned.", "",
             _md_table(["Setup", "Runs", "Recall", "Precision", "True letters loaded at all"], rows), "",
-            "### Run 1, letters found per rule", "",
-            _md_table(["Rule"] + list(lab.values()), prow), ""]
+            "### Letters found per rule, both runs", "",
+            _md_table(["Rule"] + list(lab.values()), prow), "",
+            "### Not in the plan: run for run, and letters the search never loaded", "",
+            "Exploratory. For each rule and run, a true letter counts for one setup when that setup found it and",
+            "the other did not. Letters within one rule are not independent samples, so treat the p-values as a",
+            "rough guide.", "",
+            _md_table(["Comparison", "Found only by the first", "Found only by the second", "Sign test p"], comp), "",
+            "True letters a search setup did not load at all, summed over rules and runs, and how many of them the",
+            "every-letter call found in the same run:", "",
+            _md_table(["Search setup", "True letters not loaded", "Found by the every-letter call"], reach), "",
+            "Notes: some census calls were refused by the API's limit on calls in progress (HTTP 429) before they",
+            "produced an answer; those were sent again until they ran, which the plan's single retry did not",
+            "foresee. For fire sprinklers, the every-letter call read the rule narrowly (sprinklers required in an",
+            "ADU when not required for the house) and answered that no letter matched, both runs; the per-letter",
+            "truth read it more broadly. No rule was dropped.", ""]
 
 
 def build() -> Path:

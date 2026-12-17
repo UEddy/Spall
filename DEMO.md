@@ -25,11 +25,13 @@ library's matches cite a letter retrieval's search never picked for that city. A
 reported launch prices the sweep cost 32 cents for all 16 cities, because the library is cached."
 
 **1:10 to 1:35. Does the extra context help?**
-On screen: the blind-test table.
-Say: "We hid each test city's own HCD letter and asked Savant to find what HCD found, three runs
-each. With the law alone it found 36 percent of HCD's findings. With every letter in the window,
-58 percent. Against the law alone, that gain is well beyond run-to-run noise. At two million tokens, with the ADU
-documents shuffled among unrelated law, 54 percent."
+On screen: the blind-test chart, then the census chart.
+Say: "We tested it two ways, with the plan pushed to the repo first. Blind: seven new cities,
+each city's own HCD letter hidden. Every letter roughly matched a search tuned for this corpus,
+and both beat the law alone by a wide margin. Then a census: which of 99 letters reject parking
+rules, owner occupancy, and ten other kinds of rule. A 40-letter search never even loaded 30
+percent of the right letters. One call over all of them found 56 percent, against 50 for that
+search and 33 for a 20-letter one."
 
 **1:35 to 1:55. Builder mode.**
 On screen: `python -m spall builder data/samples/sample-corrections-letter.txt` and its output.

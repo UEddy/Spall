@@ -94,8 +94,10 @@ statute it rests on is in a third document. Retrieval has to guess which few doc
 before reading any of them. Savant reads all of them at once, so it can line up a clause in
 city A with a finding HCD wrote to city B and the code section both depend on.
 
-The blind test measures this with the same model and question at different amounts of context.
-The sweep comparison below measures it against a retrieval pipeline on the same documents.
+Three tests below measure this against retrieval on the same documents. On the blind test, one
+call over the whole library came out even with a tuned search and ahead of a plain one. On the
+census, which asks which letters reject a kind of rule, the whole library found more, because the
+search never loaded 30% of the right letters. The sweep comparison checks matches by hand.
 
 ## Blind test
 
@@ -105,66 +107,101 @@ A separate call reads HCD's real letter to build an answer key; every HCD quote 
 checked against the letter. A third call, which sees only the two lists, matches predictions
 to findings.
 
-Test cities are those whose reviewed ordinance we could fetch from the city's own website and
-confirm by matching the ordinance text HCD quoted: Gardena (Ord. 1883, HCD letter 8 May 2026)
-and Colusa (Ord. 568, HCD letter 24 July 2026).
+We ran it in two rounds.
 
-Both cities together. The first three setups were run three times per city, so each covers 78
-findings; the 2M shuffled setup twice per city; the others once. The per-run rows are in
-[`results/SUMMARY.md`](results/SUMMARY.md).
+* **Round 1, while building Spall:** Gardena (Ord. 1883) and Colusa (Ord. 568), 26 findings.
+  These two cities shaped the prompts, so they are not a clean test.
+* **Round 2, planned first:** [`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) was pushed before any
+  round-2 call. It fixes seven new cities (Garden Grove, El Monte, La Quinta, Oceanside,
+  Larkspur, Covina and Los Angeles County, 75 findings), five runs per setup, the main
+  comparison, the test, and the rule for calling a winner. Each answer key was checked by hand
+  before scoring; the edits are listed in the key files.
 
-| Setup | Cities | Runs | Recall | Extra predictions | Dropped by quote check | Largest prompt |
-|---|---|---|---|---|---|---|
-| Law and handbook only | colusa-ord-568, gardena-ord-1883 | 6 | 36% (28/78) | 14 | 0 | 57,856 |
-| Plus the 10 closest letters (BM25) | colusa-ord-568, gardena-ord-1883 | 6 | 50% (39/78) | 49 | 1 | 151,376 |
-| Plus every letter | colusa-ord-568, gardena-ord-1883 | 6 | 58% (45/78) | 56 | 13 | 422,417 |
-| Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 50% (13/26) | 14 | 2 | 1,015,450 |
-| Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 21 | 10 | 1,984,258 |
-| Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 16 | 8 | 2,165,767 |
-| Same as about 2M, with the ADU documents shuffled in among the filler | colusa-ord-568, gardena-ord-1883 | 4 | 54% (28/52) | 35 | 0 | 1,984,276 |
+### Round 2 result
 
-By type of finding (caught / HCD findings, summed over runs):
+**Main comparison, fixed in advance:** every letter against the 20 letters a section-level BM25
+search ranks closest to the city's text, 35 matched runs. 44 findings were caught only with
+every letter and 52 only with the 20 closest letters. Two-sided sign test p = 0.48, so by the
+rule set in advance **the two are even**.
 
-| Finding type | Law and handbook only | Plus the 10 closest letters (BM25) | Plus every letter | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | Same as about 2M, with the ADU documents shuffled in among the filler |
-|---|---|---|---|---|---|---|---|
-| setbacks | 6/15 | 12/15 | 12/15 | 4/5 | 4/5 | 3/5 | 6/10 |
-| review_process_and_timelines | 0/12 | 3/12 | 6/12 | 0/4 | 1/4 | 1/4 | 4/8 |
-| unit_size_and_count | 3/12 | 4/12 | 4/12 | 1/4 | 0/4 | 1/4 | 4/8 |
-| definitions_and_other | 0/6 | 0/6 | 2/6 | 0/2 | 1/2 | 1/2 | 0/4 |
-| design_and_objective_standards | 3/6 | 3/6 | 3/6 | 1/2 | 1/2 | 1/2 | 1/4 |
-| jadu | 0/6 | 3/6 | 2/6 | 2/2 | 1/2 | 1/2 | 3/4 |
-| owner_occupancy_and_deed_restrictions | 6/6 | 6/6 | 6/6 | 2/2 | 2/2 | 2/2 | 4/4 |
-| zones_and_lot_eligibility | 0/3 | 0/3 | 0/3 | 0/1 | 0/1 | 0/1 | 0/2 |
-| conversions_and_nonconforming | 3/3 | 3/3 | 3/3 | 1/1 | 1/1 | 1/1 | 2/2 |
-| fire_safety_and_building_code | 3/3 | 2/3 | 3/3 | 1/1 | 1/1 | 0/1 | 2/2 |
-| parking | 3/3 | 3/3 | 3/3 | 1/1 | 0/1 | 1/1 | 2/2 |
-| fees_and_utility_connections | 1/3 | 0/3 | 1/3 | 0/1 | 0/1 | 0/1 | 0/2 |
+| Setup | Runs | Recall per run | Extra predictions per run | Caught in at least one run |
+|---|---|---|---|---|
+| Law and handbook only | 21 | 27% (60/225) | 5.3 | 44% (33/75) |
+| Plus the 10 closest letters (BM25) | 35 | 38% (144/375) | 7.7 | 64% (48/75) |
+| Plus the 20 closest letters (section-level BM25) | 35 | 46% (173/375) | 10.4 | 68% (51/75) |
+| Plus every letter | 35 | 44% (165/375) | 9.5 | 69% (52/75) |
 
-**What this shows.** More of HCD's letters means more of HCD's findings found: 36% with the
-law and handbook alone, 50% with the 10 closest letters, 58% with every letter. Each run is
-compared with the same city's run of the other setup, finding by finding:
-
-| Comparison | Caught only by the first | Caught only by the second | Sign test p |
+| Comparison, run for run | Caught only by the first | Caught only by the second | Sign test p |
 |---|---|---|---|
-| Every letter vs law and handbook only | 20 | 3 | <0.001 |
-| 10 closest letters vs law and handbook only | 13 | 2 | 0.007 |
-| Every letter vs 10 closest letters | 11 | 5 | 0.21 |
+| Every letter vs 20 closest by section (main) | 44 | 52 | 0.48 |
+| Every letter vs 10 closest (whole-text BM25) | 65 | 44 | 0.055 |
+| Every letter vs law and handbook only | 51 | 16 | <0.001 |
+| 20 closest by section vs law and handbook only | 49 | 16 | <0.001 |
+| Main comparison, all nine cities | 67 | 61 | 0.66 |
 
-HCD's letters clearly help. Every letter caught at least as many findings as the 10 closest
-letters in all six paired runs and more in five, but with two cities that gap is not
-statistically settled. The gain is largest on setbacks and on review process and timelines,
-the kind of finding HCD explains in other cities' letters rather than spelling out in the
-statute. More context also means more quotes to get wrong: 13 predictions with every letter
-were dropped by the quote check, 1 in all the smaller-setup runs. Most drops quoted real
-statute or handbook text but named the wrong document for it; counting those would lift
-every-letter recall from 58% to 60% (`results/scores_lenient/`). The headline numbers don't
-count them.
+**What this shows.**
+
+* **HCD's letters help a lot.** With every letter, Savant finds 44% of HCD's findings per run,
+  against 27% from the law and handbook alone, well beyond run-to-run noise.
+* **One call over the whole library does as well as a good search, without the search.** The
+  section-level BM25 baseline was built for this corpus and ranks letters by their closest
+  section, not the whole letter. Every letter matched it with no retrieval step at all, but did
+  not beat it. Against plain whole-text BM25, every letter was ahead (65 to 44), just short of
+  the p < 0.05 line set in advance.
+* **More text, more misquotes.** Over the nine cities, 113 predictions with every letter were
+  dropped by the quote check, against 42 with the 20 closest letters. The check stops them
+  reaching the page, but they are attempts that went wrong.
+* **Each run is a sample.** One run with every letter catches 44% of HCD's findings; five runs
+  together catch 69%.
+
+Not in the plan, so exploratory: with round 1's two cities added, every letter leads plain BM25
+84 to 52 (p = 0.008) and stays even with section-level BM25. Per-run rows, both rounds and the
+results by type of finding are in [`results/SUMMARY.md`](results/SUMMARY.md).
+
+The blind test asks about one ordinance, which is the kind of question a good search can serve.
+The census below asks a question no single search query can serve.
+
+## Census: a question a search can't narrow
+
+Some questions need every letter at once. For 12 kinds of local rule (owner occupancy, parking,
+height, unit size and so on), we asked: **which of the 99 HCD letters tell a city that its rule of
+this kind breaks State ADU Law?** Every answer must quote the letter, and quotes are checked by
+script. The setups, the two runs per rule and the measures were added to
+[`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) before the first census call.
+
+Truth comes from one small call per letter that reads only that letter, with every disagreement
+settled by a fresh single-letter call. Each counted letter has a quote that passed the word check.
+That gives 304 letter-rule pairs; over two runs, 608.
+
+| Setup | Recall | Precision | True letters in the prompt at all |
+|---|---|---|---|
+| Every letter, one call (about 420k tokens) | **56%** (340/608) | 96% | 100% |
+| 40 closest letters by BM25 passage | 50% (306/608) | 98% | 70% |
+| 20 closest letters by BM25 passage | 33% (202/608) | 97% | 43% |
+
+**What this shows.**
+
+* **A search can't find what it didn't load.** The 40-letter search left 30% of the right letters
+  out of the prompt, so its recall could never pass 70%. Of the 180 true letters it never loaded,
+  the every-letter call found 91 in the same run.
+* **The gap is largest where HCD's findings are spread thin.** On parking, every letter found 69 of
+  80 against 29 for the 40 closest; on owner occupancy, 35 of 62 against 18. Search did better on
+  multifamily counts (42 against 32) and side and rear setbacks (23 against 18).
+* **Not settled, and one rule went the other way.** Run for run, every letter found 121 true letters
+  the 40 closest missed, and missed 87 they found (sign test p = 0.02). That test was not in the plan,
+  and letters within one rule aren't independent, so we call it a lead. On fire sprinklers, the
+  every-letter call read the rule narrowly and answered "none" both times, scoring 0 of 28.
+* **Precision is high for all three.** Nearly every letter any setup named was right.
+
+Calls the API refused with HTTP 429 (too many in progress) before answering were sent again until
+they ran; the plan's one retry didn't foresee that. Per-rule tables are in
+[`results/SUMMARY.md`](results/SUMMARY.md).
 
 ## Past 2M tokens
 
 To test long-context accuracy, we kept every letter and added unrelated Government Code
-sections (Titles 7, 5 and 4: planning, local agencies, cities) as filler, then asked the same
-question. Both cities:
+sections (Titles 7, 5 and 4: planning, local agencies, cities) as filler, then asked the blind-test
+question for the two round-1 cities. These runs came before the plan, so they are exploratory:
 
 | Prompt | Runs per city | Recall | Dropped by quote check | Time to first token | Total time |
 |---|---|---|---|---|---|
@@ -235,8 +272,8 @@ finding.
 
 ## Cost and speed
 
-Totals over all 165 Savant calls in this repo: 61,075,665 prompt tokens (29,650,176 of them
-served from cache) and 3,282,752 output tokens, about **$5.08** at Savant's launch prices as
+Totals over all 676 Savant calls in this repo: 115,570,925 prompt tokens (63,062,016 of them
+served from cache) and 9,815,847 output tokens, about **$10.79** at Savant's launch prices as
 reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's
 own docs list no price, so dollar figures are estimates; token counts come from the API's usage
 field, and `SPALL_PRICE_*` in `.env` changes the prices.
@@ -246,7 +283,7 @@ field, and `SPALL_PRICE_*` in `.env` changes the prices.
 | Whole-library sweep, first city (library not cached yet) | 557,690 | about $0.07 | 16.2 s | 8.5 min |
 | Whole-library sweep, each later city (557,312 tokens cached) | 557,683 to 557,691 | $0.01 to $0.02 | 3.6 to 8.9 s | 3 to 8 min (median 7) |
 | Builder mode, sample letter | 419,674 | about $0.05 | 17.4 s | 5.4 min |
-| Blind test, every letter | 418,906 to 422,417 | about $0.06 | 7.9 to 65.5 s | 4.7 to 7.8 min |
+| Blind test, every letter (45 runs) | 418,906 to 470,340 | about $0.06 | 1.5 to 65.5 s | 2.5 to 14.3 min (median 5.1) |
 | Blind test, past 2M | 2,162,256 to 2,165,767 | about $0.24 | 51.0 to 68.5 s | 7.2 to 9.0 min |
 
 Caching cut the sweep's input cost per call by about 90% and its time to first token from 16 s
@@ -287,9 +324,12 @@ stored as a secret.
 
 ## Limits
 
-* **Two blind-test cities.** Gardena and Colusa give 26 HCD findings in total. The three main
-  setups were run three times per city and compared run for run (see the sign tests above);
-  the filler setups have one or two runs per city, so their differences are within noise.
+* **The blind test's main result is a tie.** Against section-level BM25 the whole library is even
+  (p = 0.48); its lead over plain BM25 (p = 0.055) is just short of the line set in advance. Round 1
+  and the past-2M runs came before the plan and are exploratory.
+* **The census truth has edges.** It comes from Savant reading one letter at a time, with quotes
+  checked, not from a lawyer. Some letters are judgment calls, and on fire sprinklers the
+  every-letter call read the rule more narrowly than the truth did.
 * **The judge is also Savant.** Every match it made is saved in `results/scores/` with both
   texts, so anyone can check it.
 * **An extra prediction is not necessarily wrong.** HCD's letters don't claim to list every

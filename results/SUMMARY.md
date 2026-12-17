@@ -3,6 +3,83 @@
 Built by `python -m spall report` from the JSON files in `results/`. Every quote shown passed
 the word-for-word check against the loaded source; items that failed are counted, not shown.
 
+## Pre-registered blind test
+
+Fixed in `BLIND_TEST_PLAN.md` before any run: seven cities whose letters had not been used to build
+or tune Spall, five runs per setup (law only: three). Answer keys were checked by hand before scoring.
+
+**Primary result.** Every letter against the 20 closest letters by section, over 35 matched runs: 44 findings caught only with every letter, 52 only with the 20 closest; two-sided sign test p = 0.475. By the rule set in advance, the difference is within noise.
+
+| Secondary comparison | Matched runs | Only the first | Only the second | Sign test p |
+|---|---|---|---|---|
+| Plus every letter vs Plus the 10 closest letters (BM25) | 35 | 65 | 44 | 0.055 |
+| Plus every letter vs Law and handbook only | 21 | 51 | 16 | <0.001 |
+| Plus the 20 closest letters (section-level BM25) vs Law and handbook only | 21 | 49 | 16 | <0.001 |
+| Same as primary, all 9 test cities | 45 | 67 | 61 | 0.659 |
+
+| Setup | Runs | Recall per run, pooled | Extra predictions per run | Caught in any run |
+|---|---|---|---|---|
+| Plus every letter | 35 | 44% (165/375) | 9.5 | 69% (52/75) |
+| Plus the 20 closest letters (section-level BM25) | 35 | 46% (173/375) | 10.4 | 68% (51/75) |
+| Plus the 10 closest letters (BM25) | 35 | 38% (144/375) | 7.7 | 64% (48/75) |
+| Law and handbook only | 21 | 27% (60/225) | 5.3 | 44% (33/75) |
+
+## Census: which letters reject each kind of rule
+
+For 12 kinds of local rule, the question is which of the 99 HCD letters tell a city its rule breaks
+State ADU Law. Truth comes from one small call per letter, with disagreements settled by a separate
+single-letter call; every counted letter has a quote that passed the word check. Plan in
+`BLIND_TEST_PLAN.md`, written before the runs. Recall and precision are pooled over the 12 rules
+and two runs, as planned.
+
+| Setup | Runs | Recall | Precision | True letters loaded at all |
+|---|---|---|---|---|
+| Every letter, one call | 24 | 56% (340/608) | 96% (340/353) | 100% |
+| 20 closest letters (BM25 passages) | 24 | 33% (202/608) | 97% (202/209) | 43% |
+| 40 closest letters (BM25 passages) | 24 | 50% (306/608) | 98% (306/312) | 70% |
+
+### Letters found per rule, both runs
+
+| Rule | Every letter, one call | 20 closest letters (BM25 passages) | 40 closest letters (BM25 passages) |
+|---|---|---|---|
+| fire-sprinklers | 0/28 | 15/28 | 11/28 |
+| front-setback-or-coverage-blocks-800 | 58/74 | 29/74 | 57/74 |
+| height | 41/56 | 31/56 | 43/56 |
+| impact-fees | 14/24 | 4/24 | 14/24 |
+| maximum-unit-size | 42/64 | 26/64 | 34/64 |
+| minimum-lot-size | 1/8 | 0/8 | 1/8 |
+| minimum-unit-size | 4/8 | 3/8 | 4/8 |
+| multifamily-counts | 32/84 | 26/84 | 42/84 |
+| owner-occupancy | 35/62 | 6/62 | 18/62 |
+| parking | 69/80 | 20/80 | 29/80 |
+| review-process | 26/80 | 28/80 | 30/80 |
+| side-rear-setbacks | 18/40 | 14/40 | 23/40 |
+
+### Not in the plan: run for run, and letters the search never loaded
+
+Exploratory. For each rule and run, a true letter counts for one setup when that setup found it and
+the other did not. Letters within one rule are not independent samples, so treat the p-values as a
+rough guide.
+
+| Comparison | Found only by the first | Found only by the second | Sign test p |
+|---|---|---|---|
+| Every letter vs 40 closest letters (BM25 passages) | 121 | 87 | 0.022 |
+| Every letter vs 20 closest letters (BM25 passages) | 196 | 58 | <0.001 |
+
+True letters a search setup did not load at all, summed over rules and runs, and how many of them the
+every-letter call found in the same run:
+
+| Search setup | True letters not loaded | Found by the every-letter call |
+|---|---|---|
+| 40 closest letters (BM25 passages) | 180 | 91 (51%) |
+| 20 closest letters (BM25 passages) | 348 | 186 (53%) |
+
+Notes: some census calls were refused by the API's limit on calls in progress (HTTP 429) before they
+produced an answer; those were sent again until they ran, which the plan's single retry did not
+foresee. For fire sprinklers, the every-letter call read the rule narrowly (sprinklers required in an
+ADU when not required for the house) and answered that no letter matched, both runs; the per-letter
+truth read it more broadly. No rule was dropped.
+
 ## Blind test
 
 Each city's own HCD letters are left out. A Savant judge matches predictions to HCD's findings;
@@ -16,36 +93,181 @@ the answer keys are in `results/answer_keys/`.
 | colusa-ord-568 | Plus the 10 closest letters (BM25) | 1 | 17 | 8 | 47% | 5 | 0 | 141,206 | 3.2 |
 | colusa-ord-568 | Plus the 10 closest letters (BM25) | 2 | 17 | 9 | 53% | 10 | 0 | 141,206 | 140.5 |
 | colusa-ord-568 | Plus the 10 closest letters (BM25) | 3 | 17 | 10 | 59% | 6 | 0 | 141,206 | 9.7 |
+| colusa-ord-568 | Plus the 10 closest letters (BM25) | 4 | 17 | 8 | 47% | 4 | 0 | 141,206 | 4.7 |
+| colusa-ord-568 | Plus the 10 closest letters (BM25) | 5 | 17 | 10 | 59% | 10 | 0 | 141,206 | 2.1 |
+| colusa-ord-568 | Plus the 20 closest letters (section-level BM25) | 1 | 17 | 8 | 47% | 5 | 0 | 199,719 | 8.0 |
+| colusa-ord-568 | Plus the 20 closest letters (section-level BM25) | 2 | 17 | 7 | 41% | 4 | 0 | 199,719 | 3.5 |
+| colusa-ord-568 | Plus the 20 closest letters (section-level BM25) | 3 | 17 | 9 | 53% | 7 | 0 | 199,719 | 4.4 |
+| colusa-ord-568 | Plus the 20 closest letters (section-level BM25) | 4 | 17 | 9 | 53% | 9 | 0 | 199,719 | 3.0 |
+| colusa-ord-568 | Plus the 20 closest letters (section-level BM25) | 5 | 17 | 8 | 47% | 1 | 0 | 199,719 | 2.2 |
 | colusa-ord-568 | Plus every letter | 1 | 17 | 9 | 53% | 8 | 2 | 418,906 | 9.7 |
 | colusa-ord-568 | Plus every letter | 2 | 17 | 10 | 59% | 9 | 5 | 418,906 | 9.0 |
 | colusa-ord-568 | Plus every letter | 3 | 17 | 12 | 71% | 11 | 1 | 418,906 | 9.6 |
+| colusa-ord-568 | Plus every letter | 4 | 17 | 10 | 59% | 8 | 0 | 418,906 | 9.9 |
+| colusa-ord-568 | Plus every letter | 5 | 17 | 14 | 82% | 12 | 4 | 418,906 | 1.8 |
 | colusa-ord-568 | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | 1 | 17 | 8 | 47% | 8 | 1 | 1,011,939 | 20.9 |
 | colusa-ord-568 | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | 1 | 17 | 9 | 53% | 12 | 3 | 1,980,747 | 49.2 |
 | colusa-ord-568 | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | 1 | 17 | 8 | 47% | 6 | 3 | 2,162,256 | 51.0 |
 | colusa-ord-568 | Same as about 2M, with the ADU documents shuffled in among the filler | 1 | 17 | 12 | 71% | 12 | 0 | 1,980,765 | 64.4 |
 | colusa-ord-568 | Same as about 2M, with the ADU documents shuffled in among the filler | 2 | 17 | 8 | 47% | 5 | 0 | 1,980,765 | 51.2 |
+| covina-ch-17-69 | Law and handbook only | 1 | 7 | 3 | 43% | 5 | 0 | 57,934 | 1.5 |
+| covina-ch-17-69 | Law and handbook only | 2 | 7 | 3 | 43% | 2 | 0 | 57,934 | 0.9 |
+| covina-ch-17-69 | Law and handbook only | 3 | 7 | 3 | 43% | 6 | 0 | 57,934 | 1.7 |
+| covina-ch-17-69 | Plus the 10 closest letters (BM25) | 1 | 7 | 3 | 43% | 4 | 1 | 140,473 | 6.3 |
+| covina-ch-17-69 | Plus the 10 closest letters (BM25) | 2 | 7 | 4 | 57% | 8 | 0 | 140,473 | 1.6 |
+| covina-ch-17-69 | Plus the 10 closest letters (BM25) | 3 | 7 | 4 | 57% | 9 | 0 | 140,473 | 4.5 |
+| covina-ch-17-69 | Plus the 10 closest letters (BM25) | 4 | 7 | 4 | 57% | 8 | 1 | 140,473 | 2.9 |
+| covina-ch-17-69 | Plus the 10 closest letters (BM25) | 5 | 7 | 4 | 57% | 6 | 0 | 140,473 | 3.9 |
+| covina-ch-17-69 | Plus the 20 closest letters (section-level BM25) | 1 | 7 | 6 | 86% | 13 | 1 | 191,603 | 9.4 |
+| covina-ch-17-69 | Plus the 20 closest letters (section-level BM25) | 2 | 7 | 5 | 71% | 9 | 1 | 191,603 | 2.6 |
+| covina-ch-17-69 | Plus the 20 closest letters (section-level BM25) | 3 | 7 | 4 | 57% | 8 | 1 | 191,603 | 2.2 |
+| covina-ch-17-69 | Plus the 20 closest letters (section-level BM25) | 4 | 7 | 5 | 71% | 10 | 2 | 191,603 | 3.6 |
+| covina-ch-17-69 | Plus the 20 closest letters (section-level BM25) | 5 | 7 | 6 | 86% | 10 | 0 | 191,603 | 4.0 |
+| covina-ch-17-69 | Plus every letter | 1 | 7 | 5 | 71% | 10 | 0 | 423,639 | 15.8 |
+| covina-ch-17-69 | Plus every letter | 2 | 7 | 4 | 57% | 9 | 5 | 423,639 | 7.6 |
+| covina-ch-17-69 | Plus every letter | 3 | 7 | 4 | 57% | 10 | 2 | 423,639 | 4.3 |
+| covina-ch-17-69 | Plus every letter | 4 | 7 | 5 | 71% | 5 | 3 | 423,639 | 4.7 |
+| covina-ch-17-69 | Plus every letter | 5 | 7 | 5 | 71% | 9 | 0 | 423,639 | 5.9 |
+| el-monte-ch-17-110 | Law and handbook only | 1 | 18 | 4 | 22% | 9 | 0 | 65,420 | 0.2 |
+| el-monte-ch-17-110 | Law and handbook only | 2 | 18 | 9 | 50% | 14 | 0 | 65,420 | 0.2 |
+| el-monte-ch-17-110 | Law and handbook only | 3 | 18 | 4 | 22% | 6 | 0 | 65,420 | 0.2 |
+| el-monte-ch-17-110 | Plus the 10 closest letters (BM25) | 1 | 18 | 7 | 39% | 8 | 1 | 158,425 | 11.8 |
+| el-monte-ch-17-110 | Plus the 10 closest letters (BM25) | 2 | 18 | 5 | 28% | 12 | 1 | 158,425 | 4.1 |
+| el-monte-ch-17-110 | Plus the 10 closest letters (BM25) | 3 | 18 | 6 | 33% | 9 | 0 | 158,425 | 3.4 |
+| el-monte-ch-17-110 | Plus the 10 closest letters (BM25) | 4 | 18 | 7 | 39% | 6 | 1 | 158,425 | 10.1 |
+| el-monte-ch-17-110 | Plus the 10 closest letters (BM25) | 5 | 18 | 11 | 61% | 12 | 0 | 158,425 | 7.8 |
+| el-monte-ch-17-110 | Plus the 20 closest letters (section-level BM25) | 1 | 18 | 9 | 50% | 15 | 0 | 210,757 | 4.0 |
+| el-monte-ch-17-110 | Plus the 20 closest letters (section-level BM25) | 2 | 18 | 7 | 39% | 14 | 0 | 210,757 | 0.8 |
+| el-monte-ch-17-110 | Plus the 20 closest letters (section-level BM25) | 3 | 18 | 8 | 44% | 15 | 3 | 210,757 | 2.8 |
+| el-monte-ch-17-110 | Plus the 20 closest letters (section-level BM25) | 4 | 18 | 11 | 61% | 15 | 0 | 210,757 | 1.7 |
+| el-monte-ch-17-110 | Plus the 20 closest letters (section-level BM25) | 5 | 18 | 12 | 67% | 18 | 0 | 210,757 | 0.9 |
+| el-monte-ch-17-110 | Plus every letter | 1 | 18 | 6 | 33% | 10 | 5 | 429,056 | 8.5 |
+| el-monte-ch-17-110 | Plus every letter | 2 | 18 | 7 | 39% | 4 | 6 | 429,056 | 1.8 |
+| el-monte-ch-17-110 | Plus every letter | 3 | 18 | 8 | 44% | 7 | 2 | 429,056 | 1.6 |
+| el-monte-ch-17-110 | Plus every letter | 4 | 18 | 8 | 44% | 11 | 1 | 429,056 | 1.5 |
+| el-monte-ch-17-110 | Plus every letter | 5 | 18 | 9 | 50% | 7 | 6 | 429,056 | 1.7 |
+| garden-grove-ch-9-54 | Law and handbook only | 1 | 11 | 1 | 9% | 7 | 0 | 57,406 | 0.8 |
+| garden-grove-ch-9-54 | Law and handbook only | 2 | 11 | 2 | 18% | 7 | 0 | 57,406 | 0.2 |
+| garden-grove-ch-9-54 | Law and handbook only | 3 | 11 | 3 | 27% | 10 | 0 | 57,406 | 0.4 |
+| garden-grove-ch-9-54 | Plus the 10 closest letters (BM25) | 1 | 11 | 3 | 27% | 9 | 0 | 143,606 | 10.5 |
+| garden-grove-ch-9-54 | Plus the 10 closest letters (BM25) | 2 | 11 | 3 | 27% | 5 | 0 | 143,606 | 4.9 |
+| garden-grove-ch-9-54 | Plus the 10 closest letters (BM25) | 3 | 11 | 4 | 36% | 6 | 0 | 143,606 | 2.4 |
+| garden-grove-ch-9-54 | Plus the 10 closest letters (BM25) | 4 | 11 | 4 | 36% | 6 | 0 | 143,606 | 4.4 |
+| garden-grove-ch-9-54 | Plus the 10 closest letters (BM25) | 5 | 11 | 5 | 45% | 9 | 0 | 143,606 | 2.7 |
+| garden-grove-ch-9-54 | Plus the 20 closest letters (section-level BM25) | 1 | 11 | 3 | 27% | 12 | 0 | 203,119 | 12.8 |
+| garden-grove-ch-9-54 | Plus the 20 closest letters (section-level BM25) | 2 | 11 | 4 | 36% | 7 | 1 | 203,119 | 10.9 |
+| garden-grove-ch-9-54 | Plus the 20 closest letters (section-level BM25) | 3 | 11 | 3 | 27% | 11 | 2 | 203,119 | 13.9 |
+| garden-grove-ch-9-54 | Plus the 20 closest letters (section-level BM25) | 4 | 11 | 3 | 27% | 11 | 0 | 203,119 | 10.9 |
+| garden-grove-ch-9-54 | Plus the 20 closest letters (section-level BM25) | 5 | 11 | 3 | 27% | 11 | 1 | 203,119 | 11.5 |
+| garden-grove-ch-9-54 | Plus every letter | 1 | 11 | 2 | 18% | 11 | 2 | 422,069 | 16.4 |
+| garden-grove-ch-9-54 | Plus every letter | 2 | 11 | 2 | 18% | 15 | 3 | 422,069 | 27.4 |
+| garden-grove-ch-9-54 | Plus every letter | 3 | 11 | 3 | 27% | 10 | 0 | 422,069 | 27.4 |
+| garden-grove-ch-9-54 | Plus every letter | 4 | 11 | 4 | 36% | 12 | 1 | 422,069 | 30.4 |
+| garden-grove-ch-9-54 | Plus every letter | 5 | 11 | 2 | 18% | 9 | 2 | 422,069 | 24.9 |
 | gardena-ord-1883 | Law and handbook only | 1 | 9 | 2 | 22% | 4 | 0 | 57,856 | 1.3 |
 | gardena-ord-1883 | Law and handbook only | 2 | 9 | 1 | 11% | 4 | 0 | 57,856 | 0.8 |
 | gardena-ord-1883 | Law and handbook only | 3 | 9 | 3 | 33% | 3 | 0 | 57,856 | 1.0 |
 | gardena-ord-1883 | Plus the 10 closest letters (BM25) | 1 | 9 | 4 | 44% | 11 | 0 | 151,376 | 1.3 |
 | gardena-ord-1883 | Plus the 10 closest letters (BM25) | 2 | 9 | 4 | 44% | 9 | 0 | 151,376 | 1.2 |
 | gardena-ord-1883 | Plus the 10 closest letters (BM25) | 3 | 9 | 4 | 44% | 8 | 1 | 151,376 | 3.4 |
+| gardena-ord-1883 | Plus the 10 closest letters (BM25) | 4 | 9 | 4 | 44% | 7 | 0 | 151,376 | 5.3 |
+| gardena-ord-1883 | Plus the 10 closest letters (BM25) | 5 | 9 | 4 | 44% | 9 | 0 | 151,376 | 5.5 |
+| gardena-ord-1883 | Plus the 20 closest letters (section-level BM25) | 1 | 9 | 5 | 56% | 10 | 1 | 199,401 | 4.2 |
+| gardena-ord-1883 | Plus the 20 closest letters (section-level BM25) | 2 | 9 | 7 | 78% | 7 | 0 | 199,401 | 2.4 |
+| gardena-ord-1883 | Plus the 20 closest letters (section-level BM25) | 3 | 9 | 4 | 44% | 8 | 0 | 199,401 | 0.9 |
+| gardena-ord-1883 | Plus the 20 closest letters (section-level BM25) | 4 | 9 | 2 | 22% | 10 | 0 | 199,401 | 1.1 |
+| gardena-ord-1883 | Plus the 20 closest letters (section-level BM25) | 5 | 9 | 3 | 33% | 9 | 0 | 199,401 | 0.9 |
 | gardena-ord-1883 | Plus every letter | 1 | 9 | 4 | 44% | 7 | 4 | 422,417 | 7.9 |
 | gardena-ord-1883 | Plus every letter | 2 | 9 | 5 | 56% | 7 | 1 | 422,417 | 65.5 |
 | gardena-ord-1883 | Plus every letter | 3 | 9 | 5 | 56% | 14 | 0 | 422,417 | 9.8 |
+| gardena-ord-1883 | Plus every letter | 4 | 9 | 4 | 44% | 11 | 6 | 422,417 | 13.3 |
+| gardena-ord-1883 | Plus every letter | 5 | 9 | 3 | 33% | 10 | 1 | 422,417 | 2.7 |
 | gardena-ord-1883 | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | 1 | 9 | 5 | 56% | 6 | 1 | 1,015,450 | 21.0 |
 | gardena-ord-1883 | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | 1 | 9 | 3 | 33% | 9 | 7 | 1,984,258 | 49.8 |
 | gardena-ord-1883 | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | 1 | 9 | 4 | 44% | 10 | 5 | 2,165,767 | 68.5 |
 | gardena-ord-1883 | Same as about 2M, with the ADU documents shuffled in among the filler | 1 | 9 | 4 | 44% | 10 | 0 | 1,984,276 | 44.2 |
 | gardena-ord-1883 | Same as about 2M, with the ADU documents shuffled in among the filler | 2 | 9 | 4 | 44% | 8 | 0 | 1,984,276 | 44.0 |
+| la-county-ord-2025 | Law and handbook only | 1 | 5 | 1 | 20% | 5 | 1 | 60,362 | 0.8 |
+| la-county-ord-2025 | Law and handbook only | 2 | 5 | 2 | 40% | 5 | 2 | 60,362 | 1.2 |
+| la-county-ord-2025 | Law and handbook only | 3 | 5 | 1 | 20% | 5 | 1 | 60,362 | 0.7 |
+| la-county-ord-2025 | Plus the 10 closest letters (BM25) | 1 | 5 | 0 | 0% | 7 | 5 | 146,973 | 11.0 |
+| la-county-ord-2025 | Plus the 10 closest letters (BM25) | 2 | 5 | 1 | 20% | 6 | 4 | 146,973 | 5.1 |
+| la-county-ord-2025 | Plus the 10 closest letters (BM25) | 3 | 5 | 1 | 20% | 15 | 5 | 146,973 | 1.8 |
+| la-county-ord-2025 | Plus the 10 closest letters (BM25) | 4 | 5 | 1 | 20% | 8 | 4 | 146,973 | 4.8 |
+| la-county-ord-2025 | Plus the 10 closest letters (BM25) | 5 | 5 | 1 | 20% | 5 | 4 | 146,973 | 2.6 |
+| la-county-ord-2025 | Plus the 20 closest letters (section-level BM25) | 1 | 5 | 1 | 20% | 8 | 4 | 206,127 | 12.4 |
+| la-county-ord-2025 | Plus the 20 closest letters (section-level BM25) | 2 | 5 | 1 | 20% | 8 | 3 | 206,127 | 2.2 |
+| la-county-ord-2025 | Plus the 20 closest letters (section-level BM25) | 3 | 5 | 1 | 20% | 7 | 4 | 206,127 | 5.2 |
+| la-county-ord-2025 | Plus the 20 closest letters (section-level BM25) | 4 | 5 | 1 | 20% | 7 | 4 | 206,127 | 3.6 |
+| la-county-ord-2025 | Plus the 20 closest letters (section-level BM25) | 5 | 5 | 1 | 20% | 8 | 5 | 206,127 | 5.0 |
+| la-county-ord-2025 | Plus every letter | 1 | 5 | 2 | 40% | 13 | 4 | 426,720 | 8.6 |
+| la-county-ord-2025 | Plus every letter | 2 | 5 | 1 | 20% | 10 | 4 | 426,720 | 2.0 |
+| la-county-ord-2025 | Plus every letter | 3 | 5 | 1 | 20% | 10 | 5 | 426,720 | 1.9 |
+| la-county-ord-2025 | Plus every letter | 4 | 5 | 1 | 20% | 11 | 6 | 426,720 | 1.8 |
+| la-county-ord-2025 | Plus every letter | 5 | 5 | 1 | 20% | 10 | 5 | 426,720 | 1.8 |
+| la-quinta-ch-9-60 | Law and handbook only | 1 | 5 | 1 | 20% | 3 | 0 | 89,111 | 2.0 |
+| la-quinta-ch-9-60 | Law and handbook only | 2 | 5 | 2 | 40% | 3 | 0 | 89,111 | 1.4 |
+| la-quinta-ch-9-60 | Law and handbook only | 3 | 5 | 1 | 20% | 3 | 0 | 89,111 | 0.8 |
+| la-quinta-ch-9-60 | Plus the 10 closest letters (BM25) | 1 | 5 | 2 | 40% | 7 | 0 | 175,818 | 3.4 |
+| la-quinta-ch-9-60 | Plus the 10 closest letters (BM25) | 2 | 5 | 1 | 20% | 7 | 0 | 175,818 | 3.6 |
+| la-quinta-ch-9-60 | Plus the 10 closest letters (BM25) | 3 | 5 | 2 | 40% | 9 | 0 | 175,818 | 1.0 |
+| la-quinta-ch-9-60 | Plus the 10 closest letters (BM25) | 4 | 5 | 2 | 40% | 9 | 0 | 175,818 | 0.8 |
+| la-quinta-ch-9-60 | Plus the 10 closest letters (BM25) | 5 | 5 | 2 | 40% | 6 | 0 | 175,818 | 0.9 |
+| la-quinta-ch-9-60 | Plus the 20 closest letters (section-level BM25) | 1 | 5 | 1 | 20% | 9 | 0 | 226,385 | 4.5 |
+| la-quinta-ch-9-60 | Plus the 20 closest letters (section-level BM25) | 2 | 5 | 2 | 40% | 10 | 0 | 226,385 | 2.4 |
+| la-quinta-ch-9-60 | Plus the 20 closest letters (section-level BM25) | 3 | 5 | 1 | 20% | 7 | 0 | 226,385 | 1.0 |
+| la-quinta-ch-9-60 | Plus the 20 closest letters (section-level BM25) | 4 | 5 | 2 | 40% | 8 | 2 | 226,385 | 1.8 |
+| la-quinta-ch-9-60 | Plus the 20 closest letters (section-level BM25) | 5 | 5 | 4 | 80% | 11 | 0 | 226,385 | 2.6 |
+| la-quinta-ch-9-60 | Plus every letter | 1 | 5 | 1 | 20% | 7 | 2 | 455,046 | 10.4 |
+| la-quinta-ch-9-60 | Plus every letter | 2 | 5 | 1 | 20% | 7 | 0 | 455,046 | 2.6 |
+| la-quinta-ch-9-60 | Plus every letter | 3 | 5 | 5 | 100% | 8 | 3 | 455,046 | 8.9 |
+| la-quinta-ch-9-60 | Plus every letter | 4 | 5 | 3 | 60% | 6 | 3 | 455,046 | 2.3 |
+| la-quinta-ch-9-60 | Plus every letter | 5 | 5 | 3 | 60% | 8 | 3 | 455,046 | 2.0 |
+| larkspur-ch-18-23 | Law and handbook only | 1 | 7 | 2 | 29% | 3 | 0 | 60,634 | 1.4 |
+| larkspur-ch-18-23 | Law and handbook only | 2 | 7 | 2 | 29% | 7 | 0 | 60,634 | 11.4 |
+| larkspur-ch-18-23 | Law and handbook only | 3 | 7 | 1 | 14% | 3 | 0 | 60,634 | 0.6 |
+| larkspur-ch-18-23 | Plus the 10 closest letters (BM25) | 1 | 7 | 2 | 29% | 7 | 1 | 153,557 | 12.3 |
+| larkspur-ch-18-23 | Plus the 10 closest letters (BM25) | 2 | 7 | 3 | 43% | 7 | 0 | 153,557 | 7.3 |
+| larkspur-ch-18-23 | Plus the 10 closest letters (BM25) | 3 | 7 | 3 | 43% | 6 | 0 | 153,557 | 3.0 |
+| larkspur-ch-18-23 | Plus the 10 closest letters (BM25) | 4 | 7 | 3 | 43% | 10 | 0 | 153,557 | 2.1 |
+| larkspur-ch-18-23 | Plus the 10 closest letters (BM25) | 5 | 7 | 3 | 43% | 7 | 0 | 153,557 | 6.8 |
+| larkspur-ch-18-23 | Plus the 20 closest letters (section-level BM25) | 1 | 7 | 4 | 57% | 10 | 0 | 204,060 | 3.8 |
+| larkspur-ch-18-23 | Plus the 20 closest letters (section-level BM25) | 2 | 7 | 4 | 57% | 13 | 0 | 204,060 | 1.2 |
+| larkspur-ch-18-23 | Plus the 20 closest letters (section-level BM25) | 3 | 7 | 4 | 57% | 7 | 0 | 204,060 | 1.5 |
+| larkspur-ch-18-23 | Plus the 20 closest letters (section-level BM25) | 4 | 7 | 4 | 57% | 9 | 0 | 204,060 | 1.4 |
+| larkspur-ch-18-23 | Plus the 20 closest letters (section-level BM25) | 5 | 7 | 4 | 57% | 7 | 0 | 204,060 | 1.1 |
+| larkspur-ch-18-23 | Plus every letter | 1 | 7 | 4 | 57% | 14 | 0 | 426,607 | 9.1 |
+| larkspur-ch-18-23 | Plus every letter | 2 | 7 | 4 | 57% | 7 | 1 | 426,607 | 3.2 |
+| larkspur-ch-18-23 | Plus every letter | 3 | 7 | 4 | 57% | 9 | 0 | 426,607 | 1.7 |
+| larkspur-ch-18-23 | Plus every letter | 4 | 7 | 4 | 57% | 10 | 0 | 426,607 | 2.3 |
+| larkspur-ch-18-23 | Plus every letter | 5 | 7 | 4 | 57% | 15 | 2 | 426,607 | 1.7 |
+| oceanside-art-30 | Law and handbook only | 1 | 22 | 6 | 27% | 1 | 1 | 111,515 | 6.8 |
+| oceanside-art-30 | Law and handbook only | 2 | 22 | 5 | 23% | 2 | 1 | 111,515 | 0.7 |
+| oceanside-art-30 | Law and handbook only | 3 | 22 | 4 | 18% | 5 | 0 | 111,515 | 0.8 |
+| oceanside-art-30 | Plus the 10 closest letters (BM25) | 1 | 22 | 5 | 23% | 6 | 1 | 194,210 | 12.5 |
+| oceanside-art-30 | Plus the 10 closest letters (BM25) | 2 | 22 | 12 | 55% | 10 | 1 | 194,210 | 6.0 |
+| oceanside-art-30 | Plus the 10 closest letters (BM25) | 3 | 22 | 10 | 45% | 5 | 1 | 194,210 | 4.3 |
+| oceanside-art-30 | Plus the 10 closest letters (BM25) | 4 | 22 | 7 | 32% | 4 | 2 | 194,210 | 4.0 |
+| oceanside-art-30 | Plus the 10 closest letters (BM25) | 5 | 22 | 9 | 41% | 11 | 1 | 194,210 | 3.5 |
+| oceanside-art-30 | Plus the 20 closest letters (section-level BM25) | 1 | 22 | 11 | 50% | 14 | 2 | 247,309 | 5.8 |
+| oceanside-art-30 | Plus the 20 closest letters (section-level BM25) | 2 | 22 | 7 | 32% | 9 | 1 | 247,309 | 1.5 |
+| oceanside-art-30 | Plus the 20 closest letters (section-level BM25) | 3 | 22 | 7 | 32% | 11 | 1 | 247,309 | 1.4 |
+| oceanside-art-30 | Plus the 20 closest letters (section-level BM25) | 4 | 22 | 9 | 41% | 8 | 2 | 247,309 | 1.2 |
+| oceanside-art-30 | Plus the 20 closest letters (section-level BM25) | 5 | 22 | 15 | 68% | 14 | 1 | 247,309 | 2.7 |
+| oceanside-art-30 | Plus every letter | 1 | 22 | 8 | 36% | 15 | 7 | 470,340 | 14.0 |
+| oceanside-art-30 | Plus every letter | 2 | 22 | 14 | 64% | 7 | 1 | 470,340 | 9.6 |
+| oceanside-art-30 | Plus every letter | 3 | 22 | 9 | 41% | 9 | 2 | 470,340 | 8.7 |
+| oceanside-art-30 | Plus every letter | 4 | 22 | 10 | 45% | 7 | 1 | 470,340 | 2.0 |
+| oceanside-art-30 | Plus every letter | 5 | 22 | 11 | 50% | 9 | 2 | 470,340 | 2.2 |
 
 ### All test cities together
 
 | Setup | Cities | Runs | Recall | Extra predictions | Dropped by quote check | Largest prompt |
 |---|---|---|---|---|---|---|
-| Law and handbook only | colusa-ord-568, gardena-ord-1883 | 6 | 36% (28/78) | 14 | 0 | 57,856 |
-| Plus the 10 closest letters (BM25) | colusa-ord-568, gardena-ord-1883 | 6 | 50% (39/78) | 49 | 1 | 151,376 |
-| Plus every letter | colusa-ord-568, gardena-ord-1883 | 6 | 58% (45/78) | 56 | 13 | 422,417 |
+| Law and handbook only | colusa-ord-568, covina-ch-17-69, el-monte-ch-17-110, garden-grove-ch-9-54, gardena-ord-1883, la-county-ord-2025, la-quinta-ch-9-60, larkspur-ch-18-23, oceanside-art-30 | 27 | 29% (88/303) | 125 | 6 | 111,515 |
+| Plus the 10 closest letters (BM25) | colusa-ord-568, covina-ch-17-69, el-monte-ch-17-110, garden-grove-ch-9-54, gardena-ord-1883, la-county-ord-2025, la-quinta-ch-9-60, larkspur-ch-18-23, oceanside-art-30 | 45 | 41% (209/505) | 348 | 35 | 194,210 |
+| Plus the 20 closest letters (section-level BM25) | colusa-ord-568, covina-ch-17-69, el-monte-ch-17-110, garden-grove-ch-9-54, gardena-ord-1883, la-county-ord-2025, la-quinta-ch-9-60, larkspur-ch-18-23, oceanside-art-30 | 45 | 47% (235/505) | 434 | 42 | 247,309 |
+| Plus every letter | colusa-ord-568, covina-ch-17-69, el-monte-ch-17-110, garden-grove-ch-9-54, gardena-ord-1883, la-county-ord-2025, la-quinta-ch-9-60, larkspur-ch-18-23, oceanside-art-30 | 45 | 48% (241/505) | 428 | 113 | 470,340 |
 | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 50% (13/26) | 14 | 2 | 1,015,450 |
 | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 21 | 10 | 1,984,258 |
 | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 16 | 8 | 2,165,767 |
@@ -59,28 +281,32 @@ those findings: a small value means the split is unlikely if the two setups were
 
 | Comparison | Matched runs | Caught only by the first | Caught only by the second | Sign test p |
 |---|---|---|---|---|
-| Plus every letter vs Law and handbook only | 6 | 20 | 3 | <0.001 |
-| Plus the 10 closest letters (BM25) vs Law and handbook only | 6 | 13 | 2 | 0.007 |
-| Plus every letter vs Plus the 10 closest letters (BM25) | 6 | 11 | 5 | 0.210 |
+| Plus every letter vs Law and handbook only | 27 | 71 | 19 | <0.001 |
+| Plus the 10 closest letters (BM25) vs Law and handbook only | 27 | 55 | 23 | <0.001 |
+| Plus every letter vs Plus the 10 closest letters (BM25) | 45 | 84 | 52 | 0.008 |
+| Plus every letter vs Plus the 20 closest letters (section-level BM25) | 45 | 67 | 61 | 0.659 |
+| Plus the 20 closest letters (section-level BM25) vs Law and handbook only | 27 | 63 | 18 | <0.001 |
 | Same as about 2M, with the ADU documents shuffled in among the filler vs Plus every letter | 4 | 6 | 6 | 1.000 |
 | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) vs Plus every letter | 2 | 1 | 2 | 1.000 |
 
 ### Recall by finding type
 
-| Finding type | Law and handbook only | Plus the 10 closest letters (BM25) | Plus every letter | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | Same as about 2M, with the ADU documents shuffled in among the filler |
-|---|---|---|---|---|---|---|---|
-| setbacks | 6/15 | 12/15 | 12/15 | 4/5 | 4/5 | 3/5 | 6/10 |
-| review_process_and_timelines | 0/12 | 3/12 | 6/12 | 0/4 | 1/4 | 1/4 | 4/8 |
-| unit_size_and_count | 3/12 | 4/12 | 4/12 | 1/4 | 0/4 | 1/4 | 4/8 |
-| definitions_and_other | 0/6 | 0/6 | 2/6 | 0/2 | 1/2 | 1/2 | 0/4 |
-| design_and_objective_standards | 3/6 | 3/6 | 3/6 | 1/2 | 1/2 | 1/2 | 1/4 |
-| jadu | 0/6 | 3/6 | 2/6 | 2/2 | 1/2 | 1/2 | 3/4 |
-| owner_occupancy_and_deed_restrictions | 6/6 | 6/6 | 6/6 | 2/2 | 2/2 | 2/2 | 4/4 |
-| zones_and_lot_eligibility | 0/3 | 0/3 | 0/3 | 0/1 | 0/1 | 0/1 | 0/2 |
-| conversions_and_nonconforming | 3/3 | 3/3 | 3/3 | 1/1 | 1/1 | 1/1 | 2/2 |
-| fire_safety_and_building_code | 3/3 | 2/3 | 3/3 | 1/1 | 1/1 | 0/1 | 2/2 |
-| parking | 3/3 | 3/3 | 3/3 | 1/1 | 0/1 | 1/1 | 2/2 |
-| fees_and_utility_connections | 1/3 | 0/3 | 1/3 | 0/1 | 0/1 | 0/1 | 0/2 |
+| Finding type | Law and handbook only | Plus the 10 closest letters (BM25) | Plus the 20 closest letters (section-level BM25) | Plus every letter | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | Same as about 2M, with the ADU documents shuffled in among the filler |
+|---|---|---|---|---|---|---|---|---|
+| setbacks | 18/45 | 51/75 | 51/75 | 48/75 | 4/5 | 4/5 | 3/5 | 6/10 |
+| unit_size_and_count | 16/45 | 23/75 | 29/75 | 36/75 | 1/4 | 0/4 | 1/4 | 4/8 |
+| design_and_objective_standards | 11/39 | 21/65 | 33/65 | 27/65 | 1/2 | 1/2 | 1/2 | 1/4 |
+| review_process_and_timelines | 0/30 | 10/50 | 6/50 | 18/50 | 0/4 | 1/4 | 1/4 | 4/8 |
+| jadu | 2/27 | 14/45 | 15/45 | 12/45 | 2/2 | 1/2 | 1/2 | 3/4 |
+| owner_occupancy_and_deed_restrictions | 19/21 | 32/35 | 31/35 | 34/35 | 2/2 | 2/2 | 2/2 | 4/4 |
+| fire_safety_and_building_code | 4/18 | 8/30 | 10/30 | 13/30 | 1/1 | 1/1 | 0/1 | 2/2 |
+| conversions_and_nonconforming | 3/15 | 9/25 | 12/25 | 11/25 | 1/1 | 1/1 | 1/1 | 2/2 |
+| parking | 5/15 | 16/25 | 19/25 | 17/25 | 1/1 | 0/1 | 1/1 | 2/2 |
+| definitions_and_other | 0/12 | 6/20 | 8/20 | 7/20 | 0/2 | 1/2 | 1/2 | 0/4 |
+| zones_and_lot_eligibility | 3/12 | 6/20 | 12/20 | 8/20 | 0/1 | 0/1 | 0/1 | 0/2 |
+| height | 5/12 | 8/20 | 3/20 | 5/20 | 0/0 | 0/0 | 0/0 | 0/0 |
+| rental_terms_and_sale | 1/6 | 5/10 | 5/10 | 3/10 | 0/0 | 0/0 | 0/0 | 0/0 |
+| fees_and_utility_connections | 1/6 | 0/10 | 1/10 | 2/10 | 0/1 | 0/1 | 0/1 | 0/2 |
 
 ## Sweep
 
@@ -218,7 +444,9 @@ Counted over the runs that record a reason (runs before the reason was logged co
 
 | Reason | Predictions |
 |---|---|
-| law quote is real text, but from another statute or the handbook | 2 |
+| law quote is real text, but from another statute or the handbook | 94 |
+| city quote not found in the city's text | 85 |
+| law quote not found anywhere in the library | 5 |
 
 ### Recall if misplaced law quotes were kept
 
@@ -374,7 +602,7 @@ allowed: 3, not_allowed: 6
 
 ## Cost and speed
 
-* Savant calls logged: 165
-* Prompt tokens: 61,075,665 (of which cached: 29,650,176); output tokens: 3,282,752
+* Savant calls logged: 676
+* Prompt tokens: 115,570,925 (of which cached: 63,062,016); output tokens: 9,815,847
 * Largest single prompt: 2,165,767 tokens
-* Estimated cost of every call above: $5.08, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.
+* Estimated cost of every call above: $10.79, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.

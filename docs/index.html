@@ -119,7 +119,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 <div class="page">
 <header class="top">
   <a class="word" href="./">Spall</a>
-  <nav aria-label="Page"><a href="#how">How it works</a><a href="#retrieval">Against retrieval</a><a href="#test">Blind test</a><a href="#elsewhere">Beyond ADUs</a><a href="results">All results</a></nav>
+  <nav aria-label="Page"><a href="#how">How it works</a><a href="#retrieval">Against retrieval</a><a href="#test">Blind test</a><a href="#census">Census</a><a href="#elsewhere">Beyond ADUs</a><a href="results">All results</a></nav>
 </header>
 
 <main>
@@ -196,29 +196,45 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 <section id="test" class="grid">
   <div class="main">
     <h2>Does reading everything find more?</h2>
-    <p>We tested it blind. For two cities, Savant gets the ordinance HCD reviewed, with that city's own HCD letter taken out of the library, and has to find what HCD found. A separate call scores the answers against HCD's real letter.</p>
+    <p>We tested it blind, with the plan pushed to the repo before the first run. Seven cities Spall had never been tuned on: for each, Savant gets the ordinance HCD reviewed, with that city's own HCD letters taken out of the library, and has to find what HCD found. A separate call scores the answers against HCD's real letter, checked by hand. Five runs per setup.</p>
     <div class="chart" aria-describedby="chart-table">
-<div class="c-row" tabindex="0"><div class="c-label">Law and handbook only<small>about 56k tokens</small></div><div class="c-track"><div class="c-fill" style="width:35.9%"></div><span class="c-val" style="left:35.9%">36%</span></div><div class="tip">No HCD letters. 28 of 78 findings over 6 runs.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Plus the 10 closest letters<small>about 150k tokens</small></div><div class="c-track"><div class="c-fill" style="width:50.0%"></div><span class="c-val" style="left:50.0%">50%</span></div><div class="tip">BM25 picks the 10 letters closest to the city&#x27;s text. 39 of 78 over 6 runs.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Plus every letter<small>about 420k tokens</small></div><div class="c-track"><div class="c-fill" style="width:57.7%"></div><span class="c-val" style="left:57.7%">58%</span></div><div class="tip">All 99 letters minus the city&#x27;s own. 45 of 78 over 6 runs.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Plus filler law<small>about 1M tokens</small></div><div class="c-track"><div class="c-fill" style="width:50.0%"></div><span class="c-val" style="left:50.0%">50%</span></div><div class="tip">Gov. Code Title 7 added in front. 13 of 26, one run per city.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Plus more filler law<small>about 2M tokens</small></div><div class="c-track"><div class="c-fill" style="width:46.2%"></div><span class="c-val" style="left:46.2%">46%</span></div><div class="tip">Gov. Code Titles 5 and 7 in front. 12 of 26, one run per city.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Same, shuffled<small>about 2M tokens</small></div><div class="c-track"><div class="c-fill" style="width:53.8%"></div><span class="c-val" style="left:53.8%">54%</span></div><div class="tip">ADU documents shuffled in among the filler. 28 of 52 over 4 runs.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Past 2M tokens<small>about 2.17M tokens</small></div><div class="c-track"><div class="c-fill" style="width:46.2%"></div><span class="c-val" style="left:46.2%">46%</span></div><div class="tip">Gov. Code Titles 4, 5 and 7 in front. 12 of 26, one run per city.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Law and handbook only<small>no letters</small></div><div class="c-track"><div class="c-fill" style="width:26.7%"></div><span class="c-val" style="left:26.7%">27%</span></div><div class="tip">No HCD letters. 60 of 225 findings over 21 runs.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Plus the 10 closest letters<small>whole-text BM25</small></div><div class="c-track"><div class="c-fill" style="width:38.4%"></div><span class="c-val" style="left:38.4%">38%</span></div><div class="tip">BM25 picks the 10 letters closest to the city's text. 144 of 375 over 35 runs.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Plus the 20 closest letters<small>section-level BM25</small></div><div class="c-track"><div class="c-fill" style="width:46.1%"></div><span class="c-val" style="left:46.1%">46%</span></div><div class="tip">Letters ranked by their closest section. 173 of 375 over 35 runs.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Plus every letter<small>420k to 470k tokens</small></div><div class="c-track"><div class="c-fill" style="width:44.0%"></div><span class="c-val" style="left:44.0%">44%</span></div><div class="tip">All 99 letters minus the city's own, no search. 165 of 375 over 35 runs.</div></div>
 <div class="axis"><span></span><div><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
-<details id="chart-table"><summary>Show as a table</summary><table><tr><th>Setup</th><th>Prompt size</th><th>HCD findings caught</th></tr>
-<tr><td>Law and handbook only</td><td>about 56k tokens</td><td>28 of 78 (36%)</td></tr>
-<tr><td>Plus the 10 closest letters</td><td>about 150k tokens</td><td>39 of 78 (50%)</td></tr>
-<tr><td>Plus every letter</td><td>about 420k tokens</td><td>45 of 78 (58%)</td></tr>
-<tr><td>Plus filler law</td><td>about 1M tokens</td><td>13 of 26 (50%)</td></tr>
-<tr><td>Plus more filler law</td><td>about 2M tokens</td><td>12 of 26 (46%)</td></tr>
-<tr><td>Same, shuffled</td><td>about 2M tokens</td><td>28 of 52 (54%)</td></tr>
-<tr><td>Past 2M tokens</td><td>about 2.17M tokens</td><td>12 of 26 (46%)</td></tr>
+<details id="chart-table"><summary>Show as a table</summary><table><tr><th>Setup</th><th>HCD findings caught per run</th><th>Caught in any of 5 runs</th></tr>
+<tr><td>Law and handbook only</td><td>60 of 225 (27%)</td><td>33 of 75 (44%), 3 runs</td></tr>
+<tr><td>Plus the 10 closest letters</td><td>144 of 375 (38%)</td><td>48 of 75 (64%)</td></tr>
+<tr><td>Plus the 20 closest letters</td><td>173 of 375 (46%)</td><td>51 of 75 (68%)</td></tr>
+<tr><td>Plus every letter</td><td>165 of 375 (44%)</td><td>52 of 75 (69%)</td></tr>
 </table></details></div>
+    <p>Run for run, every letter and the 20 closest letters came out even: 44 findings only one caught against 52 only the other caught (sign test p = 0.48). One call over the whole library matched a search built for this corpus without needing one. Against plain BM25 it led 65 to 44 (p = 0.055), and against the law alone 51 to 16 (p &lt; 0.001).</p>
   </div>
   <div class="aside">
-    <p>Each bar counts HCD findings caught across Colusa and Gardena. The first three setups ran three times per city, the shuffled one twice, the rest once.</p>
-    <p>Run for run, every letter caught 20 findings law-only missed and missed 3 it caught (sign test p &lt; 0.001). Against the 10 closest letters the split was 11 to 5, which two cities can't settle. At about 2 million tokens with the ADU documents shuffled in, recall was 54% against 58% with no filler, a gap within noise. With the filler placed before the ADU documents instead, single runs scored 46% to 50%.</p>
+    <p>The main comparison, the test and the rule for calling a winner are in <a href="https://github.com/UEddy/Spall/blob/main/BLIND_TEST_PLAN.md">the plan</a>. By that rule the main result is a tie, and we report it as one.</p>
+    <p>Earlier, past 2 million tokens: on the two cities used while building Spall, every letter shuffled in among about 2M tokens of unrelated law caught 54% against 58% with no filler, a gap within noise.</p>
+  </div>
+</section>
+
+<section id="census" class="grid">
+  <div class="main">
+    <h2>Which letters reject parking rules?</h2>
+    <p>Some questions need every letter at once. For 12 kinds of local rule, we asked which of the 99 HCD letters reject that kind of rule, quoting each one. Truth comes from reading the letters one at a time, every quote checked. Two runs per rule.</p>
+    <div class="chart" aria-describedby="census-table">
+<div class="c-row" tabindex="0"><div class="c-label">20 closest letters<small>BM25 by passage</small></div><div class="c-track"><div class="c-fill" style="width:33.2%"></div><span class="c-val" style="left:33.2%">33%</span></div><div class="tip">202 of 608 true letters found. Only 43% of them were in the prompt.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">40 closest letters<small>BM25 by passage</small></div><div class="c-track"><div class="c-fill" style="width:50.3%"></div><span class="c-val" style="left:50.3%">50%</span></div><div class="tip">306 of 608 found. Only 70% of them were in the prompt.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Every letter, one call<small>about 420k tokens</small></div><div class="c-track"><div class="c-fill" style="width:55.9%"></div><span class="c-val" style="left:55.9%">56%</span></div><div class="tip">340 of 608 found. Every true letter was in the prompt.</div></div>
+<div class="axis"><span></span><div><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
+<details id="census-table"><summary>Show as a table</summary><table><tr><th>Setup</th><th>True letters found</th><th>True letters in the prompt</th></tr>
+<tr><td>20 closest letters</td><td>202 of 608 (33%)</td><td>43%</td></tr>
+<tr><td>40 closest letters</td><td>306 of 608 (50%)</td><td>70%</td></tr>
+<tr><td>Every letter, one call</td><td>340 of 608 (56%)</td><td>100%</td></tr>
+</table></details></div>
+    <p>A search can't find a letter it never loaded. The 40-letter search left out 180 true letters across the runs; the every-letter call found 91 of them. On parking it found 69 of 80 against 29, on owner occupancy 35 of 62 against 18. Search did better on multifamily counts, and on fire sprinklers the every-letter call read the rule narrowly and found none.</p>
+  </div>
+  <div class="aside">
+    <p>Precision was 96% to 98% for all three. Run for run, every letter found 121 letters the 40 closest missed and missed 87 they found. That comparison wasn't in the plan, so we treat it as a lead, not a result.</p>
   </div>
 </section>
 
@@ -250,7 +266,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
     <ul>
       <li>Sweep matches are leads for a person to check, not rulings. Claude reviewers, not lawyers, checked 40 random matches from each sweep, and every verdict is published.</li>
       <li>City texts are the rules as adopted in the loaded ordinance. A city may have changed them since.</li>
-      <li>The blind test covers two cities. Only the gain from adding HCD's letters is beyond run-to-run noise; smaller gaps aren't.</li>
+      <li>On the planned blind test, the whole library tied with a tuned search. The census lead over search is not settled, and its truth comes from Savant reading one letter at a time, not from a lawyer.</li>
       <li>Spall reports what the documents show. It is not legal advice.</li>
     </ul>
   </div>

@@ -16,16 +16,16 @@ canyon-lake-adu-ord-2026,Canyon Lake,pdf,https://public.destinyhosted.com/canyod
 la-habra-ord-cc2025-05,La Habra,pdf,https://www.lahabraca.gov/DocumentCenter/View/15672/ORDINANCE-CC2025-05,,sweep,
 colton-ord-o-01-25,Colton,pdf,https://coltonca.gov/DocumentCenter/View/8467/Ordinance-No-O-01-25_2-04-2025,,sweep,
 los-alamitos-ord-2025-13,Los Alamitos,html,https://cityoflosalamitos.org/Archive.aspx?ADID=586,,excluded,
-martinez-ch-22-43,Martinez,html,https://gocodebook.com/library/us/ca/martinez-zoning/title-22/chapter-22.43-accessory-dwelling-units-and-junior-accessory-dwelling-units,main,holdout,martinez-adu-findings-071426
-west-covina-div-2,West Covina,html,https://gocodebook.com/library/us/ca/west-covina-zoning/division-2-accessory-dwelling-units-and-junior-accessory-dwelling-units,main,holdout,west-covina-adu-findings-022426
+martinez-ch-22-43,Martinez,html,https://gocodebook.com/library/us/ca/martinez-zoning/title-22/chapter-22.43-accessory-dwelling-units-and-junior-accessory-dwelling-units,main,excluded,martinez-adu-findings-071426
+west-covina-div-2,West Covina,html,https://gocodebook.com/library/us/ca/west-covina-zoning/division-2-accessory-dwelling-units-and-junior-accessory-dwelling-units,main,excluded,west-covina-adu-findings-022426
 garden-grove-ch-9-54,Garden Grove,html,https://gocodebook.com/library/us/ca/garden-grove-zoning/title-9-land-use/chapter-9.54-accessory-dwelling-units-and-junior-accessory-dwelling-units,main,holdout,garden-grove-adu-findings-03302026
 covina-ch-17-69,Covina,html,https://gocodebook.com/library/us/ca/covina-zoning/title-17-zoning/chapter-17.69-accessory-dwelling-units-and-junior-accessory-dwelling-units,main,holdout,covina-adu-findings-060226
-thousand-oaks-art-45,Thousand Oaks,html,https://gocodebook.com/library/us/ca/thousand-oaks-zoning/chapter-4-zoning/article-45-accessory-dwelling-units,main,holdout,thousand-oaks-adu-findings-060126
+thousand-oaks-art-45,Thousand Oaks,html,https://gocodebook.com/library/us/ca/thousand-oaks-zoning/chapter-4-zoning/article-45-accessory-dwelling-units,main,excluded,thousand-oaks-adu-findings-060126
 larkspur-ch-18-23,Larkspur,html,https://gocodebook.com/library/us/ca/larkspur-zoning/title-18/chapter-18.23,main,holdout,larkspur-adu-findings-070726
-los-altos-hills-art-14,Los Altos Hills,html,https://gocodebook.com/library/us/ca/los-altos-hills-zoning/title-10/chapter-1-zoning/article-14-accessory-dwelling-units,main,holdout,los-altos-hills-adu-findings-071426
-upland-ch-17-37,Upland,html,https://gocodebook.com/library/us/ca/upland-zoning/title-17-zoning-ordinance/part-3-general-regulations/chapter-17.37-accessory-dwelling-units,main,holdout,upland-adu-findings-070825
+los-altos-hills-art-14,Los Altos Hills,html,https://gocodebook.com/library/us/ca/los-altos-hills-zoning/title-10/chapter-1-zoning/article-14-accessory-dwelling-units,main,excluded,los-altos-hills-adu-findings-071426
+upland-ch-17-37,Upland,html,https://gocodebook.com/library/us/ca/upland-zoning/title-17-zoning-ordinance/part-3-general-regulations/chapter-17.37-accessory-dwelling-units,main,excluded,upland-adu-findings-070825
 la-county-ord-2025,Los Angeles County,pdf,https://file.lacounty.gov/SDSInter/bos/supdocs/205125.pdf,,holdout,los-angeles-county-adu-findings-120125
 la-quinta-ch-9-60,La Quinta,html,https://gocodebook.com/library/us/ca/la-quinta/title-9-zoning-1/chapter-9.60-supplemental-residential-regulations,main,holdout,la-quinta-adu-findings-062426
 oceanside-art-30,Oceanside,html,https://gocodebook.com/library/us/ca/oceanside-zoning/article-30-site-regulations-citywide,main,holdout,oceanside-adu-findings-061726
 el-monte-ch-17-110,El Monte,html,https://gocodebook.com/library/us/ca/el-monte-zoning/division-11-regulations-applicable-for-specific-uses/chapter-17.110-standards-for-specific-residential-uses,main,holdout,el-monte-adu-findings-062426
-napa-county-ch-18-104,Napa County,html,https://gocodebook.com/library/us/ca/napa-county/title-18-zoning/chapter-18.104-additional-zoning-district-regulations,main,holdout,napa-county-adu-findings-060126
+napa-county-ch-18-104,Napa County,html,https://gocodebook.com/library/us/ca/napa-county/title-18-zoning/chapter-18.104-additional-zoning-district-regulations,main,excluded,napa-county-adu-findings-060126

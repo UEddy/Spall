@@ -1,0 +1,90 @@
+# Held-out blind test: plan, fixed before the runs
+
+Written and pushed on 17 Dec 2026, before any of the runs below were made. The results will be
+reported against this plan whatever they show, including a null result. Anything not listed here
+is labelled exploratory when it is reported.
+
+## The question
+
+Does giving Savant every other city's HCD letter (the whole library, about 440k tokens) catch more
+of HCD's real findings on an ordinance it has not seen than giving it only the letters a retrieval
+step picks?
+
+The earlier blind test (Gardena and Colusa, three runs each) leaned that way but was not conclusive:
+every letter caught 11 findings that the 10 closest letters missed, and missed 5 that they caught
+(sign test p = 0.21). This plan is the confirmatory test.
+
+## Cities
+
+Seven cities, chosen before any blind run by the rule below, from text checks only (no model call):
+
+| City | Text | HCD letter used for the answer key | HCD's ordinance quotes found in the text |
+|---|---|---|---|
+| Garden Grove | Chapter 9.54, current code (GoCodebook mirror) | 30 Mar 2026 | 9 of 12 |
+| El Monte | Chapter 17.110, current code (GoCodebook mirror) | 24 Jun 2026 | 16 of 25 |
+| La Quinta | Chapter 9.60, current code (GoCodebook mirror) | 24 Jun 2026 | 5 of 6 |
+| Oceanside | Article 30, current code (GoCodebook mirror) | 17 Jun 2026 | 15 of 29 |
+| Larkspur | Chapter 18.23, current code (GoCodebook mirror) | 7 Jul 2026 | 5 of 10 |
+| Covina | Chapter 17.69, current code (GoCodebook mirror) | 2 Jun 2026 | 4 of 10 |
+| Los Angeles County | The ordinance HCD reviewed (County Counsel's 29 Jul 2025 transmittal) | 1 Dec 2025 | 2 of 6 |
+
+The rule: the city has an HCD findings letter from 2025 or 2026 in the library; its text can be
+fetched by the GitHub runner; the text is either the ordinance HCD names or the city's current code,
+and was not adopted after the letter; and at least two of the ordinance passages HCD quotes (quotes of
+state law are not counted) are found word for word in it. Most official code sites block the runner,
+so six of the texts come from GoCodebook, a third-party mirror of city codes; the quote check is what
+shows a mirror text is the version HCD read. Los Angeles County's low count comes from the PDF's text
+layer (words run together across line breaks); its date and contents match the ordinance HCD names.
+
+Six other candidates were checked and left out by the same rule: Martinez (0 of 5), Thousand Oaks
+(0 of 7), Upland (0 of 6, since amended), Napa County (1 of 15), and West Covina and Los Altos Hills
+(the mirror page held no code text). Their quote checks are in `results/quote_match/`.
+
+Each city's own letters are left out of every setup, as before. The texts are marked `holdout` in
+`data/manifests/cities.csv`, so they stay out of the sweep.
+
+## Setups and runs
+
+- **Every letter** (`all_letters`): law, handbook, every other city's HCD letter, the city's text. 5 runs.
+- **20 closest letters, by section** (`closest20s`): law, handbook, and the 20 letters a section-level
+  BM25 search ranks closest to the city's text (the same retrieval the sweep's baseline uses). 5 runs.
+- **10 closest letters** (`closest10`): as in the earlier blind test, whole-text BM25. 5 runs.
+- **Law and handbook only** (`law_only`): 3 runs.
+
+Same prompt, model and checks for all of them. Gardena and Colusa get runs 4 and 5 of `all_letters`
+and `closest10`, and runs 1 to 5 of `closest20s`, for the secondary pooled test.
+
+## Answer keys
+
+Savant extracts HCD's findings from each city's letter in a separate call, as before. Before any run
+is scored, each key is checked by hand against the letter and the city's text. The only edits allowed:
+removing an item that is not a finding about the ordinance (a general reminder, for example), splitting
+or merging items to follow HCD's own list, and removing a finding whose provision is not in the fetched
+text (the city amended it, or the mirror lacks it). Every edit is listed in the key file.
+
+## Scoring
+
+A Savant judge matches each run's predictions to the key, seeing only the two lists, as before.
+Predictions are shown only if their city quote and law quote pass the word-for-word check.
+
+## Primary test
+
+Seven new cities, runs 1 to 5, **every letter against the 20 closest letters by section**. For each
+city and run number, a finding counts for a setup when that setup caught it and the other did not.
+Two-sided exact sign test on those counts, pooled over cities and runs. The whole library is better
+if p < 0.05 and it has more such findings; retrieval is better if p < 0.05 the other way; otherwise
+the difference is within noise.
+
+## Secondary results
+
+1. Every letter against the 10 closest letters, seven new cities.
+2. Every letter against law and handbook only.
+3. The primary comparison pooled over all nine cities (adding Gardena and Colusa, runs 1 to 5).
+4. Extra predictions per run (shown predictions that match no finding), every letter against 20 closest.
+5. Findings caught in at least one of the five runs, per setup.
+6. Cost and time per run.
+
+## Fixed in advance
+
+No runs are added after the results are seen, and no city is dropped after it is scored. A call that
+fails is retried once; a run that still fails is reported as missing.

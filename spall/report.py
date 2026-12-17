@@ -21,6 +21,7 @@ SETUPS = _CORE + EXTRA_SETUPS
 SETUP_LABEL = {
     "law_only": "Law and handbook only",
     "closest10": "Plus the 10 closest letters (BM25)",
+    "closest20s": "Plus the 20 closest letters (section-level BM25)",
     "all_letters": "Plus every letter",
     "all_letters_1m": "Every letter plus Gov. Code Title 7 as filler (about 1M tokens)",
     "all_letters_2m": "Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens)",
@@ -118,6 +119,7 @@ def paired(scores: list[dict], a: str, b: str) -> tuple[int, int, int, float]:
 
 
 PAIRS = [("all_letters", "law_only"), ("closest10", "law_only"), ("all_letters", "closest10"),
+         ("all_letters", "closest20s"), ("closest20s", "law_only"),
          ("all_letters_2m_mixed", "all_letters"), ("all_letters_2m", "all_letters")]
 
 

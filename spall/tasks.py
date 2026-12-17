@@ -8,9 +8,11 @@ from pathlib import Path
 from . import config, prompts, savant
 from .corpus import Doc, Library, approx_tokens, render
 from .quotes import check, words
-from .retrieve import BM25
+from .retrieve import BM25, closest_by_section
 
-SETUPS = ("law_only", "closest10", "all_letters")
+SETUPS = ("law_only", "closest10", "closest20s", "all_letters")
+# closest20s is the stronger retrieval baseline the sweep uses: the city's text is cut into ~250-word
+# chunks, each chunk retrieves its own closest letters, and the 20 best by summed reciprocal rank are kept.
 # Stress setup: every letter plus ~8.6M chars of unrelated real California law, to push past 2M tokens.
 # all_letters_1m uses Gov. Code Title 7 as filler (about 1.0M tokens), all_letters_2m adds Title 5
 # (about 2.0M), and all_letters_xl adds Title 4 as well (about 2.17M for Gardena).
@@ -100,6 +102,9 @@ def _setup_docs(lib: Library, setup: str, city: Doc, jurisdiction: str) -> list[
         bm = BM25([d.text for d in pool])
         picked = set(bm.top(city.text, 10))
         letters = [d for i, d in enumerate(pool) if i in picked]
+    elif setup == "closest20s":
+        picked = closest_by_section([d.text for d in pool], city.text, 20)
+        letters = [pool[i] for i in sorted(picked)]
     elif setup == "all_letters":
         letters = pool
     elif setup in EXTRA_SETUPS:

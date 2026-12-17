@@ -6,6 +6,8 @@
   quote-match CITY      how much HCD-quoted ordinance text is still in CITY's code today
   answer-key CITY       extract HCD's findings for CITY from its letter (separate call)
   blind CITY [SETUP..]  run the blind test for CITY (setups: law_only closest10 all_letters; also all_letters_1m, all_letters_2m, all_letters_xl)
+  blind-grid N C1/C2 S1/S2   blind runs for every city x setup, N calls at a time (setup@2 = second run)
+  judge-grid N C1/C2 S1/S2   score those runs the same way
   rescore CITY [SETUP..] re-score saved judge answers without a new call
   judge CITY [SETUP..]  score blind-test runs against the answer key
   judge-lenient CITY [SETUP..]  same, also counting predictions whose only fault is citing real law
@@ -148,6 +150,29 @@ def main(argv: list[str] | None = None) -> None:
             else:
                 r = (tasks.blind_run if cmd == "blind" else tasks.judge)(lib, cid, j, s)
             print(cid, s, {k: v for k, v in r.items() if k not in ("predictions", "pairs", "letters_in_context", "by_topic")})
+    elif cmd in ("blind-grid", "judge-grid"):
+        # blind-grid WORKERS CITY/CITY SETUP/SETUP: every city x setup, several calls at once.
+        # A run whose result file already exists is skipped, so a stopped grid can be resumed.
+        from concurrent.futures import ThreadPoolExecutor
+        workers, cities, setups = int(args[0]), args[1].split("/"), args[2].split("/")
+        sub = "blind" if cmd == "blind-grid" else "scores"
+
+        def one(job):
+            cid, s = job
+            _, _, stem = tasks._split_setup(s)
+            if (config.RESULTS / sub / f"{cid}.{stem}.json").exists():
+                return f"{cid} {s}: already done"
+            j, _ = _city_args(cid)
+            try:
+                r = (tasks.blind_run if cmd == "blind-grid" else tasks.judge)(lib, cid, j, s)
+            except BaseException as e:  # one failed call should not stop the others
+                return f"{cid} {s}: FAILED {type(e).__name__}: {e}"
+            keep = ("prompt_tokens", "total_s") if cmd == "blind-grid" else ("key_findings", "caught", "shown_predictions")
+            return f"{cid} {s}: " + json.dumps({k: r.get(k) for k in keep})
+
+        with ThreadPoolExecutor(workers) as ex:
+            for line in ex.map(one, [(c, s) for c in cities for s in setups]):
+                print(line, flush=True)
     elif cmd == "rescore":  # re-score saved judge answers; no API call
         cid, setups = args[0], args[1:] or list(tasks.SETUPS + tasks.EXTRA_SETUPS)
         j, _ = _city_args(cid)

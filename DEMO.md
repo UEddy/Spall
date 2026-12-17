@@ -20,7 +20,7 @@ two, through a different letter."
 On screen: one sweep match with its three quotes (city, HCD letter, statute).
 Say: "Every quote you see was checked word for word against its source. Quotes that don't
 match are dropped. Then reviewers who didn't know which method made a match checked 40 random
-matches from each sweep: about two in three hold up either way. About half the whole
+matches from each sweep: 26 of 40 held up for the whole library, 30 of 40 for retrieval. About half the whole
 library's matches cite a letter retrieval's search never picked for that city. At Savant's
 reported launch prices the sweep cost 32 cents for all 16 cities, because the library is cached."
 

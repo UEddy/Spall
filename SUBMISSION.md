@@ -20,7 +20,7 @@ The rules ask for the X post first, then the form.
 ## X post draft
 
 ```
-Spall reads California's entire ADU rulebook in one Savant call: state law, HCD's handbook, 99 HCD letters, 16 city ordinances. It flags city rules HCD rejected elsewhere and checks each quote word for word.
+Spall reads California's ADU rulebook in one Savant call: state law, HCD's handbook, 99 HCD letters, 16 city ordinances. It flags city rules HCD rejected elsewhere and checks each quote word for word.
 
 https://github.com/UEddy/Spall
 
@@ -40,6 +40,6 @@ Attach the demo video. The text is under X's 280-character limit (links count as
 | X post link | the link to the post above |
 | Eligibility checkbox | yours to tick |
 
-Short description (459 characters):
+Short description (452 characters):
 
-> Spall puts California's ADU rulebook in one Savant request: state law, HCD's handbook, 99 HCD letters and 16 city ordinances. It finds city rules HCD has already rejected elsewhere, checks every quote word for word, and sorts a builder's corrections letter. Pre-registered tests: on 7 unseen cities it matched a tuned search; asked which letters reject each of 12 kinds of rule, it found 56% against 50% for a 40-letter search, which never loaded 30% of them.
+> Spall puts California's ADU rulebook in one Savant request: state law, HCD's handbook, 99 HCD letters and 16 city ordinances. It finds city rules HCD has already rejected elsewhere, checks every quote word for word, and sorts a builder's corrections letter. Planned tests: on 7 unseen cities it matched a tuned search; asked which letters reject each of 12 kinds of rule, it found 56% against 50% for a 40-letter search, which never loaded 30% of them.

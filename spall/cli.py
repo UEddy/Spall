@@ -19,7 +19,7 @@
   judge-lenient CITY [SETUP..]  same, also counting predictions whose only fault is citing real law
                         text to the wrong document (saved under results/scores_lenient/)
   sweep [full|retrieval] [BATCH] [WORKERS] [rN]
-                        cross-city sweep; "retrieval" is the short-context baseline (one city per call)
+                        cross-city sweep; "retrieval" is the retrieval baseline (one city per call)
   builder FILE [CITY]   builder mode on a corrections letter text file
   report                write results/*.md and docs/results.html from saved results
 """

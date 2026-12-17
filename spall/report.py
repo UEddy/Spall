@@ -224,6 +224,13 @@ def census_md() -> list[str]:
         x = json.loads(f.read_text())
         loaded[(x["rule"], x.get("run", 1), x["setup"])] = set(x.get("letters_in_context") or [])
     prow = [[rule] + [f"{v[k][0]}/{v[k][1]}" if k in v else "-" for k in lab] for rule, v in sorted(per.items())]
+    cmap = (_load("census/map.json") or [{}])[0].get("letters", {})
+    if cmap:
+        tot = sum(len(v) for v in truth.values())
+        hit = sum(len(set(v) & {lid for lid, r in cmap.items() for i in r.get("items", [])
+                                if i.get("quote_ok") and i.get("rule") == rule}) for rule, v in truth.items())
+        rows.append(["Each letter read alone, all 12 rules at once (the truth's first pass)", f"{len(cmap)} calls, once",
+                     _pct(hit, tot) + f" ({hit}/{tot})", "100% by construction", "100%"])
     comp, reach = [], []
     for other in ("closest40", "closest20"):
         a = b = gone = got = 0
@@ -243,7 +250,8 @@ def census_md() -> list[str]:
             "State ADU Law. Truth comes from one small call per letter, with disagreements settled by a separate",
             "single-letter call; every counted letter has a quote that passed the word check. Plan in",
             "`BLIND_TEST_PLAN.md`, written before the runs. Recall and precision are pooled over the 12 rules",
-            "and two runs, as planned.", "",
+            "and two runs, as planned. The last row is the per-letter pass that helped build the truth, so its",
+            "score is flattered; it shows that reading every letter, one call each, also answers this question.", "",
             _md_table(["Setup", "Runs", "Recall", "Precision", "True letters loaded at all"], rows), "",
             "### Letters found per rule, both runs", "",
             _md_table(["Rule"] + list(lab.values()), prow), "",

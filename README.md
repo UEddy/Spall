@@ -26,8 +26,12 @@ County's text, so its prompt never contained it; it caught the cutoff in one of 
 through HCD's letter to San Carlos. This is one example, not proof; the comparison with
 retrieval is below. What it shows is the
 shape of the problem: the evidence for a city's rule is often in a letter to a different city
-that shares few words with it. In the latest whole-library run, 45 of the 98 kept matches cite
+that shares few words with it. In the first whole-library run, 45 of the 98 kept matches cite
 a letter retrieval never showed that city.
+
+It is also a favourable pick. Across all nine city texts with the same "less than 750" cutoff,
+the first whole-library run flagged 4 and the first retrieval run 7; over all their runs each
+mode found all nine (see "Sweep" below).
 
 Every quote above passed Spall's word-for-word check. These are the rules as written in the
 loaded texts; a city may have changed them since.
@@ -85,6 +89,8 @@ against.
 * Answers are streamed so Spall can log time to first token. Every call is saved to
   `results/calls/` with its prompt tokens, cached tokens, output tokens and timings.
 * Every quote in an answer is checked by [`spall/quotes.py`](spall/quotes.py) before it is shown.
+  The check ignores case and punctuation. A quote with an ellipsis or a bracketed insert is split
+  there, and each piece of two words or more must appear in the named document, in order.
 
 ### Why one window
 
@@ -96,8 +102,9 @@ city A with a finding HCD wrote to city B and the code section both depend on.
 
 Three tests below measure this against retrieval on the same documents. On the blind test, one
 call over the whole library came out even with a tuned search and ahead of a plain one. On the
-census, which asks which letters reject a kind of rule, the whole library found more, because the
-search never loaded 30% of the right letters. The sweep comparison checks matches by hand.
+census, which asks which letters reject a kind of rule, it found more than a top-k search, which
+never loaded 30% of the right letters; reading each letter in its own call did better still. The
+sweep comparison checks matches by hand.
 
 ## Blind test
 
@@ -159,25 +166,26 @@ Not in the plan, so exploratory: with round 1's two cities added, every letter l
 results by type of finding are in [`results/SUMMARY.md`](results/SUMMARY.md).
 
 The blind test asks about one ordinance, which is the kind of question a good search can serve.
-The census below asks a question no single search query can serve.
+The census below asks about all 99 letters at once.
 
-## Census: a question a search can't narrow
+## Census: which letters reject each kind of rule
 
-Some questions need every letter at once. For 12 kinds of local rule (owner occupancy, parking,
-height, unit size and so on), we asked: **which of the 99 HCD letters tell a city that its rule of
-this kind breaks State ADU Law?** Every answer must quote the letter, and quotes are checked by
-script. The setups, the two runs per rule and the measures were added to
-[`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) before the first census call.
+For 12 kinds of local rule (owner occupancy, parking, height, unit size and so on), we asked:
+**which of the 99 HCD letters tell a city that its rule of this kind breaks State ADU Law?** Every
+answer must quote the letter, and quotes are checked by script. The setups, the two runs per rule
+and the measures were added to [`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) before the first census
+call.
 
-Truth comes from one small call per letter that reads only that letter, with every disagreement
-settled by a fresh single-letter call. Each counted letter has a quote that passed the word check.
-That gives 304 letter-rule pairs; over two runs, 608.
+Truth comes from one small call per letter that reads only that letter (about 4,700 tokens each),
+with every disagreement settled by a fresh single-letter call. Each counted letter has a quote
+that passed the word check. That gives 304 letter-rule pairs; over two runs, 608.
 
-| Setup | Recall | Precision | True letters in the prompt at all |
-|---|---|---|---|
-| Every letter, one call (about 420k tokens) | **56%** (340/608) | 96% | 100% |
-| 40 closest letters by BM25 passage | 50% (306/608) | 98% | 70% |
-| 20 closest letters by BM25 passage | 33% (202/608) | 97% | 43% |
+| Setup | Calls per run | Recall | Precision | True letters in the prompt at all |
+|---|---|---|---|---|
+| Every letter, one call per rule (about 420k tokens) | 12 | **56%** (340/608) | 96% | 100% |
+| 40 closest letters by BM25 passage | 12 | 50% (306/608) | 98% | 70% |
+| 20 closest letters by BM25 passage | 12 | 33% (202/608) | 97% | 43% |
+| Each letter read alone, all 12 rules at once (the truth's first pass) | 99 | 97% (294/304) | 100% by construction | 100% |
 
 **What this shows.**
 
@@ -187,11 +195,14 @@ That gives 304 letter-rule pairs; over two runs, 608.
 * **The gap is largest where HCD's findings are spread thin.** On parking, every letter found 69 of
   80 against 29 for the 40 closest; on owner occupancy, 35 of 62 against 18. Search did better on
   multifamily counts (42 against 32) and side and rear setbacks (23 against 18).
+* **Reading each letter alone does better still on this question.** 99 small calls ($0.27 in all)
+  found 294 of the 304 pairs. That figure flatters it, because the same calls helped set the truth,
+  but a census like this doesn't need one large window: it needs every letter read, in one call or
+  many. What it shows is the cost of a top-k search, not the need for a 4M window.
 * **Not settled, and one rule went the other way.** Run for run, every letter found 121 true letters
-  the 40 closest missed, and missed 87 they found (sign test p = 0.02). That test was not in the plan,
+  the 40 closest missed and missed 87 they found (sign test p = 0.02). That test was not in the plan,
   and letters within one rule aren't independent, so we call it a lead. On fire sprinklers, the
   every-letter call read the rule narrowly and answered "none" both times, scoring 0 of 28.
-* **Precision is high for all three.** Nearly every letter any setup named was right.
 
 Calls the API refused with HTTP 429 (too many in progress) before answering were sent again until
 they ran; the plan's one retry didn't foresee that. Per-rule tables are in
@@ -215,9 +226,9 @@ With the ADU documents shuffled in among ~1.98M tokens of filler, recall over fo
 54% against 58% at ~420k tokens with no filler. Matched run for run, each setup caught 6
 findings the other missed, so at this sample size we can't tell them apart. The two shuffled
 runs per city gave 16 and 12 of 26, which shows how much one run moves. With all the filler in
-front, recall was 46% to 50% (one run per city), and 8 to 10 predictions per run past ~2M
-quoted something that isn't in the source. The quote check caught all of them, so none
-reached the page.
+front, recall was 46% to 50% (one run per city), and the quote check dropped 10 predictions
+over the two ~1.98M runs and 8 over the two past-2M runs, 3 to 7 per run. Most quoted real law
+but named the wrong document for it, or quoted city text that isn't there. None reached the page.
 
 ## Sweep: whole library against retrieval
 

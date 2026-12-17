@@ -30,13 +30,15 @@ For 12 kinds of local rule, the question is which of the 99 HCD letters tell a c
 State ADU Law. Truth comes from one small call per letter, with disagreements settled by a separate
 single-letter call; every counted letter has a quote that passed the word check. Plan in
 `BLIND_TEST_PLAN.md`, written before the runs. Recall and precision are pooled over the 12 rules
-and two runs, as planned.
+and two runs, as planned. The last row is the per-letter pass that helped build the truth, so its
+score is flattered; it shows that reading every letter, one call each, also answers this question.
 
 | Setup | Runs | Recall | Precision | True letters loaded at all |
 |---|---|---|---|---|
 | Every letter, one call | 24 | 56% (340/608) | 96% (340/353) | 100% |
 | 20 closest letters (BM25 passages) | 24 | 33% (202/608) | 97% (202/209) | 43% |
 | 40 closest letters (BM25 passages) | 24 | 50% (306/608) | 98% (306/312) | 70% |
+| Each letter read alone, all 12 rules at once (the truth's first pass) | 99 calls, once | 97% (294/304) | 100% by construction | 100% |
 
 ### Letters found per rule, both runs
 

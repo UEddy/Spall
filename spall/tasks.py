@@ -301,7 +301,7 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
 
     mode="full": every call carries the whole library (law, handbook, all 99 letters, every
     city text) as one cached prefix, and asks about `batch` cities at a time.
-    mode="retrieval": the short-context baseline. Each city gets its own prompt with law,
+    mode="retrieval": the retrieval baseline. Each city gets its own prompt with law,
     handbook, the 20 letters a section-level BM25 search ranks closest to that city's text,
     and that city's text only. Same question, same checks.
     """

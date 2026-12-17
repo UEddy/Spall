@@ -1,4 +1,4 @@
-"""BM25 retrieval, used only as the short-context baseline.
+"""BM25 retrieval, used only as the retrieval baseline.
 
 The "10 closest letters" setup gives Savant state law, the handbook and the ten
 HCD letters that BM25 ranks as most similar to the city's ADU chapter. It is the

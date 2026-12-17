@@ -235,6 +235,8 @@ def fetch_cities(force: bool = False, only: list[str] | None = None) -> list[str
     for row in read_manifest("cities.csv"):
         if only and row["id"] not in only:
             continue
+        if row.get("role") == "excluded":
+            continue
         out = config.TEXT / "cities" / f"{row['id']}.txt"
         if out.exists() and not force:
             done.append(row["id"])
@@ -245,6 +247,9 @@ def fetch_cities(force: bool = False, only: list[str] | None = None) -> list[str
             print(f"  FAIL city {row['id']} ({row['kind']}): {type(e).__name__}: {e}")
             continue
         time.sleep(PAUSE)
+        if text.lstrip().startswith("%PDF"):
+            print(f"  FAIL city {row['id']}: got raw PDF bytes, not text")
+            continue
         if len(text) < 1500:
             print(f"  WARN city {row['id']}: only {len(text)} chars")
         _write("cities", row["id"], text, {"city": row["city"], "kind": row["kind"],

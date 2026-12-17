@@ -76,30 +76,3 @@ def check(quote: str, source: SourceIndex | str) -> QuoteCheck:
             return QuoteCheck(False, "not found in source", total)
         pos = hit + 1
     return QuoteCheck(True, "verbatim", total)
-
-
-def filter_items(items: list[dict], fields: dict[str, callable]) -> tuple[list[dict], list[dict]]:
-    """Keep items whose quotes all verify.
-
-    fields maps an item key holding a quote to a function item -> SourceIndex|None
-    (None means the cited source is not loaded, which fails the item).
-    Returns (kept, dropped) with a `quote_checks` record on every item.
-    """
-    kept, dropped = [], []
-    for it in items:
-        checks, ok = {}, True
-        for key, src_fn in fields.items():
-            q = it.get(key)
-            if not q:
-                continue
-            src = src_fn(it)
-            if src is None:
-                checks[key] = {"ok": False, "reason": "cited source not loaded"}
-                ok = False
-                continue
-            c = check(q, src)
-            checks[key] = {"ok": c.ok, "reason": c.reason, "words": c.n_words}
-            ok &= c.ok
-        it = {**it, "quote_checks": checks}
-        (kept if ok else dropped).append(it)
-    return kept, dropped

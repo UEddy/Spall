@@ -7,6 +7,8 @@
 """
 from __future__ import annotations
 
+import re
+
 from .corpus import Library
 from .quotes import words
 
@@ -92,3 +94,30 @@ def compare(full: dict, retr: dict) -> dict:
     f, r = keys(full), keys(retr)
     return {"full_only": sorted(f - r), "retrieval_only": sorted(r - f), "both": sorted(f & r),
             "full_n": len(f), "retrieval_n": len(r)}
+
+
+def _sec(s: str) -> str:
+    s = re.sub(r"(?i)^(sec(tion)?\.?|§)\s*", "", (s or "").strip())
+    return re.sub(r"[^0-9a-z().]", "", s.lower())
+
+
+def reach(full: dict, retr: dict) -> list[dict]:
+    """For each whole-library match: was its letter among the letters retrieval gave that city?
+
+    Retrieval only ever shows a city the 20 letters BM25 ranks closest to its text, so a match whose
+    letter falls outside that set is one the retrieval prompt could not have made with that letter.
+    `retrieval_same_section` says whether retrieval flagged the same city section with any letter.
+    """
+    ctx = {c["name"].split(".", 1)[-1]: {x.split(":")[-1] for x in c.get("letters_in_context", [])}
+           for c in retr.get("calls", []) if c.get("letters_in_context")}
+    r_secs = {(it.get("city_doc", "").split(":")[-1], _sec(it.get("city_section", ""))) for it in retr.get("kept", [])}
+    out = []
+    for it in full.get("kept", []):
+        city = it.get("city_doc", "").split(":")[-1]
+        if city not in ctx:
+            continue
+        letter = it.get("letter_doc", "").split(":")[-1]
+        out.append({**{k: it.get(k) for k in ("city_doc", "city_section", "letter_doc", "letter_jurisdiction", "pattern")},
+                    "letter_in_retrieval_context": letter in ctx[city],
+                    "retrieval_same_section": (city, _sec(it.get("city_section", ""))) in r_secs})
+    return out

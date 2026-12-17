@@ -1,5 +1,5 @@
 {
- "what": "Hand check of a random sample of the sweep matches: 40 drawn from the whole-library sweep (results/sweep.json) and 40 from the retrieval sweep (results/sweep_retrieval.json), with Python's random.Random(20261217). Each was read against the city text, HCD's letter and the statute.",
+ "what": "Check of a random sample of the sweep matches: 40 drawn from the first whole-library sweep (17 city texts, kept as results/archive/sweep_17cities.json) and 40 from the retrieval sweep (results/sweep_retrieval.json), drawn by scripts/sample_handcheck.py with seed 20261217. Each was checked against the full city text, HCD's letter and the statute by a separate Claude reviewer (not Savant, not a lawyer), who knew which sweep the match came from.",
  "checked": "2026-12-17",
  "seed": 20261217,
  "sample": {
@@ -17,7 +17,7 @@
    ],
    [
     "colton-ord-o-01-25",
-    "\u00a718.48.150(f)(1)(C)",
+    "§18.48.150(f)(1)(C)",
     "alameda-cou-adu-findings-043025"
    ],
    [
@@ -37,7 +37,7 @@
    ],
    [
     "colton-ord-o-01-25",
-    "\u00a718.48.150(f)(6)(A)",
+    "§18.48.150(f)(6)(A)",
     "dana-point-adu-nov-081325"
    ],
    [
@@ -67,7 +67,7 @@
    ],
    [
     "colton-ord-o-01-25",
-    "\u00a718.48.150(f)(9)",
+    "§18.48.150(f)(9)",
     "san-bernardino-adu-findings-042226"
    ],
    [
@@ -117,7 +117,7 @@
    ],
    [
     "colton-ord-o-01-25",
-    "\u00a718.48.150(e)(8)(E)",
+    "§18.48.150(e)(8)(E)",
     "san-juan-capistrano-adu-findings-081126"
    ],
    [
@@ -132,7 +132,7 @@
    ],
    [
     "colton-ord-o-01-25",
-    "\u00a718.48.150(e)(1)(B)",
+    "§18.48.150(e)(1)(B)",
     "modesto-adu-11272023"
    ],
    [
@@ -167,12 +167,12 @@
    ],
    [
     "colton-ord-o-01-25",
-    "\u00a718.48.150(e)(7)(B)",
+    "§18.48.150(e)(7)(B)",
     "santa-clarita-adu-sb9-findings-121025"
    ],
    [
     "colton-ord-o-01-25",
-    "\u00a718.48.150(e)(7)(C)",
+    "§18.48.150(e)(7)(C)",
     "hermosa-beach-adu-findings-122925"
    ],
    [
@@ -187,7 +187,7 @@
    ],
    [
     "colton-ord-o-01-25",
-    "\u00a718.48.150(f)(7)(E)",
+    "§18.48.150(f)(7)(E)",
     "san-bernardino-adu-findings-042226"
    ],
    [
@@ -612,7 +612,7 @@
   },
   {
    "city_doc": "colton-ord-o-01-25",
-   "city_section": "\u00a718.48.150(e)(1)(B)",
+   "city_section": "§18.48.150(e)(1)(B)",
    "letter_doc": "modesto-adu-11272023",
    "verdict": "holds",
    "note": "Colton lets a JADU be created on lots zoned for multifamily use (and in mixed-use zones under (e)(1)(A)), with no limit to single-family zones. That is what HCD told Modesto to change, since JADUs are authorized only in single-family residential zones (now 66333).",
@@ -622,7 +622,7 @@
   },
   {
    "city_doc": "colton-ord-o-01-25",
-   "city_section": "\u00a718.48.150(e)(7)(B)",
+   "city_section": "§18.48.150(e)(7)(B)",
    "letter_doc": "santa-clarita-adu-sb9-findings-121025",
    "verdict": "holds",
    "note": "Colton makes all ADUs permitted on or after January 1, 2025 subject to owner occupancy, the same rule HCD told Santa Clarita AB 976 removed. Colton's 'unless applicable law requires otherwise' hedge does not cure it, because the rule as written still imposes owner occupancy.",
@@ -632,7 +632,7 @@
   },
   {
    "city_doc": "colton-ord-o-01-25",
-   "city_section": "\u00a718.48.150(e)(7)(C)",
+   "city_section": "§18.48.150(e)(7)(C)",
    "letter_doc": "hermosa-beach-adu-findings-122925",
    "verdict": "holds",
    "note": "Colton requires owner occupancy for all JADUs, word for word the Hermosa Beach text. As of 2026, 66333(b) requires it only when the JADU shares sanitation facilities.",
@@ -642,7 +642,7 @@
   },
   {
    "city_doc": "colton-ord-o-01-25",
-   "city_section": "\u00a718.48.150(e)(8)(E)",
+   "city_section": "§18.48.150(e)(8)(E)",
    "letter_doc": "san-juan-capistrano-adu-findings-081126",
    "verdict": "holds",
    "note": "Colton's required deed restriction includes the director-enforcement and legal-action clause, the same extra item HCD told San Juan Capistrano to remove from the JADU deed restriction under 66333(c).",
@@ -652,7 +652,7 @@
   },
   {
    "city_doc": "colton-ord-o-01-25",
-   "city_section": "\u00a718.48.150(f)(1)(C)",
+   "city_section": "§18.48.150(f)(1)(C)",
    "letter_doc": "alameda-cou-adu-findings-043025",
    "verdict": "holds",
    "note": "Colton's 75 percent cap on attached ADUs (and its FAR and other limits) is floored at 800 sq ft, not 850 or 1,000 sq ft. That matches HCD's Alameda County finding that 66321(b)(2) bars a size limit below 850 or 1,000 sq ft.",
@@ -662,7 +662,7 @@
   },
   {
    "city_doc": "colton-ord-o-01-25",
-   "city_section": "\u00a718.48.150(f)(6)(A)",
+   "city_section": "§18.48.150(f)(6)(A)",
    "letter_doc": "dana-point-adu-nov-081325",
    "verdict": "holds",
    "note": "Colton requires one off-street space per ADU and has no exemption for efficiency units without a bedroom. That is the omission HCD flagged in Dana Point under the one-space-per-unit-or-per-bedroom rule.",
@@ -672,7 +672,7 @@
   },
   {
    "city_doc": "colton-ord-o-01-25",
-   "city_section": "\u00a718.48.150(f)(7)(E)",
+   "city_section": "§18.48.150(f)(7)(E)",
    "letter_doc": "san-bernardino-adu-findings-042226",
    "verdict": "holds",
    "note": "Colton's (f) ADU-permit track sets a 10-foot minimum interior width and seven-foot wall height in the zoning code, word for word the San Bernardino provision HCD said must be replaced by building code requirements under 66314(d)(8).",
@@ -682,7 +682,7 @@
   },
   {
    "city_doc": "colton-ord-o-01-25",
-   "city_section": "\u00a718.48.150(f)(9)",
+   "city_section": "§18.48.150(f)(9)",
    "letter_doc": "san-bernardino-adu-findings-042226",
    "verdict": "holds",
    "note": "Colton bars any ADU within 600 feet of a California Register property from being visible from the public right-of-way, the identical 600-foot rule HCD called arbitrary and unreasonable under 66311 in San Bernardino.",

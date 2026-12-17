@@ -86,3 +86,17 @@ def test_copies_finds_same_wording_in_another_city():
     rows = analysis.copies(lib, sweep)
     assert [r["city_doc"] for r in rows] == ["CITY:b"]
     assert rows[0]["sweep_flagged_same_rule"] is False
+
+
+def test_loader_skips_raw_pdf_bytes(tmp_path, monkeypatch):
+    from spall import config, corpus
+    d = tmp_path / "cities"
+    d.mkdir()
+    (d / "good.txt").write_text("Sec. 1. Accessory dwelling units shall be permitted.")
+    (d / "bad.txt").write_text("%PDF-1.4\n1 0 obj\n<< /Type /Catalog >>")
+    monkeypatch.setattr(config, "TEXT", tmp_path)
+    assert [stem for stem, _, _ in corpus._load_dir("cities")] == ["good"]
+
+
+def test_empty_quote_never_verifies():
+    assert not quotes.check("", SRC).ok

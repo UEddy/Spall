@@ -48,7 +48,12 @@ def _load_dir(sub: str) -> list[tuple[str, str, dict]]:
     for t in sorted(d.glob("*.txt")) if d.exists() else []:
         meta_p = t.with_suffix(".json")
         meta = json.loads(meta_p.read_text()) if meta_p.exists() else {}
-        out.append((t.stem, t.read_text(), meta))
+        text = t.read_text(errors="replace")
+        if text.lstrip().startswith("%PDF"):
+            # An adapter saved raw PDF bytes instead of text: nothing in it can be cited or quoted.
+            print(f"  SKIP {sub}/{t.name}: raw PDF bytes, not extracted text")
+            continue
+        out.append((t.stem, text, meta))
     return out
 
 

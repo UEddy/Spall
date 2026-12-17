@@ -8,10 +8,12 @@ from __future__ import annotations
 import glob
 import html
 import json
+import re
 from collections import defaultdict
 from pathlib import Path
 
 from . import analysis, config, savant
+from .quotes import words
 from .tasks import EXTRA_SETUPS, SETUPS as _CORE
 
 SETUPS = _CORE + EXTRA_SETUPS
@@ -178,8 +180,13 @@ def build() -> Path:
 
     retr = (_load("sweep_retrieval.json") or [None])[0]
     if sweep and retr:
-        cmp_ = analysis.compare(sweep, retr)
-        cids = [c.split(":")[-1] for c in sweep.get("cities", [])]
+        # compare like with like: only the city texts both sweeps read
+        both_c = set(sweep.get("cities", [])) & set(retr.get("cities", []))
+        retr = {**retr, "cities": [c for c in retr.get("cities", []) if c in both_c],
+                "kept": [x for x in retr.get("kept", []) if x.get("city_doc") in both_c]}
+        sweep_cmp = {**sweep, "kept": [x for x in sweep.get("kept", []) if x.get("city_doc") in both_c]}
+        cmp_ = analysis.compare(sweep_cmp, retr)
+        cids = [c.split(":")[-1] for c in sorted(both_c)]
         fc, rc = sweep_calls("sweep.", cids), sweep_calls("sweep_retrieval.", cids)
         hc = _handcheck()
         def held(mode):
@@ -193,11 +200,12 @@ def build() -> Path:
                "The same sweep question asked two ways. Whole library: every letter and every city text in one cached",
                "prompt. Retrieval: one prompt per city with the law, the handbook, that city's text and the 20 letters a",
                "section-level BM25 search ranks closest to it. Matches are counted once per city and letter here",
-               f"(the sweeps kept {len(sweep.get('kept', []))} and {len(retr.get('kept', []))} rows before that).", "",
+               f"(the sweeps kept {len(sweep_cmp.get('kept', []))} and {len(retr.get('kept', []))} rows before that), over the",
+               f"{len(both_c)} city texts both sweeps read.", "",
                _md_table(["", "Whole library", "Retrieval"],
                          [["Matches kept", str(cmp_["full_n"]), str(cmp_["retrieval_n"])],
-                          ["Random sample read by hand: held up", held("full"), held("retrieval")],
-                          ["Random sample read by hand: wrong", wrong("full"), wrong("retrieval")],
+                          ["Random sample checked: held up", held("full"), held("retrieval")],
+                          ["Random sample checked: wrong", wrong("full"), wrong("retrieval")],
                           ["Found only by this mode", str(len(cmp_["full_only"])), str(len(cmp_["retrieval_only"]))],
                           ["Found by both", str(len(cmp_["both"])), str(len(cmp_["both"]))]]
                          + ([["Prompt per call (tokens)", f"{fc['prompt']:,}", f"up to {rc['prompt']:,}"],
@@ -209,14 +217,20 @@ def build() -> Path:
 
     if sweep and retr:
         lib = _lib()
-        has = sorted(c.id for c in lib.cities if "less than 750 square feet" in " ".join(c.index.words))
-        got = {m: {x.get("city_doc") for x in s_.get("kept", []) if "750" in (x.get("pattern") or "")}
-               for m, s_ in (("full", sweep), ("retrieval", retr))}
+        has = sorted(c.id for c in lib.cities if c.id in both_c and "less than 750 square feet" in " ".join(c.index.words))
+
+        def is750(x):
+            q = " ".join(words(x.get("city_quote") or ""))
+            return "750" in (x.get("pattern") or "") or "less than 750" in q
+        got = {m: {x.get("city_doc") for x in s_.get("kept", []) if is750(x)}
+               for m, s_ in (("full", sweep_cmp), ("retrieval", retr))}
         if has:
             md += ["### One known rule, checked in every city text", "",
                    "HCD told San Bernardino that waiving impact fees only for ADUs of \"less than 750\" square feet is",
                    "unlawful, because the statute's waiver covers 750 square feet or less. A plain text search finds",
-                   f"that wording in {len(has)} of the {len(lib.cities)} loaded city texts. Which sweep flagged each one:", "",
+                   f"that wording in {len(has)} of the {len(both_c)} city texts. A sweep counts as flagging a city if",
+                   "a kept match quotes the \"less than 750\" wording or is filed under a rule name that says 750,",
+                   "whichever letter it cites.", "",
                    _md_table(["City text", "Whole library", "Retrieval"],
                              [[c.split(":")[-1], "yes" if c in got["full"] else "no", "yes" if c in got["retrieval"] else "no"]
                               for c in has]),
@@ -225,11 +239,42 @@ def build() -> Path:
                    f"{sum(c in got['retrieval'] for c in has)} of {len(has)}, the two together "
                    f"{sum(c in got['full'] | got['retrieval'] for c in has)} of {len(has)}.", ""]
 
+        rows = analysis.reach(sweep_cmp, retr)
+        if rows:
+            out_ = [r for r in rows if not r["letter_in_retrieval_context"]]
+            alone = [r for r in out_ if not r["retrieval_same_section"]]
+            pairs = {(r["city_doc"], r["letter_doc"]) for r in rows}
+            pairs_out = {(r["city_doc"], r["letter_doc"]) for r in out_}
+            hc = _handcheck()
+            samp = [(r, hc.get(_hkey(r))) for r in rows]
+            samp = [(r, v) for r, v in samp if v and "full" in v.get("sampled_from", [])]
+            def tally(sel):
+                n = defaultdict(int)
+                for _, v in sel:
+                    n[v["verdict"]] += 1
+                return f"{n['holds']} hold, {n['weak']} weak, {n['wrong']} wrong" if sel else "none sampled"
+            md += ["### Matches retrieval could not have made", "",
+                   "Retrieval shows each city only the 20 letters BM25 ranks closest to its text. The retrieval sweep",
+                   "records which 20 those were, so each whole-library match can be checked against them.", "",
+                   _md_table(["", "Whole-library matches"],
+                             [["Kept rows", str(len(rows))],
+                              ["Letter was not among retrieval's 20 for that city", f"{len(out_)} ({len(pairs_out)} of {len(pairs)} city-letter pairs)"],
+                              ["... and retrieval did not flag the same city section with any letter", str(len(alone))],
+                              ["Random sample, letter outside retrieval's 20", tally([x for x in samp if not x[0]["letter_in_retrieval_context"]])],
+                              ["Random sample, letter inside retrieval's 20", tally([x for x in samp if x[0]["letter_in_retrieval_context"]])]]), ""]
+            held_alone = [r for r, v in samp if v["verdict"] == "holds" and not r["letter_in_retrieval_context"]
+                          and not r["retrieval_same_section"]]
+            if held_alone:
+                md += ["Sampled matches that held up, whose letter retrieval never showed that city and whose section",
+                       "retrieval did not flag:", ""]
+                md += [f"* {r['city_doc'].split(':')[-1]} {r['city_section']}: HCD's letter to {r.get('letter_jurisdiction', '')}"
+                       for r in held_alone] + [""]
+
     if sweep:
         rows = analysis.copies(_lib(), sweep, _handcheck())
         if rows:
             md += ["### The same wording in other cities", "",
-                   "For each whole-library sweep match not marked weak or wrong by hand, the other loaded city texts that share at least 70% of the",
+                   "For each whole-library sweep match not marked weak or wrong in the check, the other loaded city texts that share at least 70% of the",
                    "city quote word for word. Same words are a lead, not a finding: the text around them can change",
                    "what the rule does.", "",
                    _md_table(["City text", "Same wording as", "Rule", "Words in common", "Sweep flagged it too"],
@@ -294,22 +339,39 @@ def _handcheck_md(hc: dict) -> list[str]:
         for v in got:
             n[v["verdict"]] += 1
         rows.append([label, str(len(got)), str(n["holds"]), str(n["weak"]), str(n["wrong"])])
-    out = ["### Hand check", "",
-           f"A random sample of the kept matches (seed {meta.get('seed')}) was read by hand against the city text, the",
-           "letter and the statute (`data/review/sweep_handcheck.json`). Weak means the city has a related rule,",
-           "but something in its text makes HCD's reasoning a poor fit.", "",
+    out = ["### Sample check", "",
+           f"A random sample of the kept matches ({len(meta.get('sample', {}).get('full', []))} per sweep, seed {meta.get('seed')},",
+           "drawn by `scripts/sample_handcheck.py`) was checked against the full city text, the HCD letter and",
+           "the statute (`data/review/sweep_handcheck.json`). The checks were done by separate Claude reviewers,",
+           "not by Savant and not yet by a lawyer; the reviewers saw which sweep each match came from.",
+           "Weak means the city has a related rule, but something in its text makes HCD's reasoning a poor fit.", "",
            _md_table(["Sweep", "Sampled", "Hold", "Weak", "Wrong"], rows), ""]
     out += [f"* {v['city_doc']} {v['city_section']} ({v['verdict']}): {v.get('note', '')}"
             for v in hc.values() if v["verdict"] != "holds"] + [""]
     return out
 
 
+def _inline(text: str) -> str:
+    t = html.escape(text)
+    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    t = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", t)
+    return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', t)
+
+
 def _html(md_lines: list[str], sweep: dict | None) -> None:
     body = []
     in_table = False
+    para: list[str] = []
+
+    def flush():
+        if para:
+            body.append(f"<p>{_inline(' '.join(para))}</p>")
+            para.clear()
     # some entries hold a whole table joined with newlines; split them so each row is its own line
     md_lines = [ln for entry in md_lines for ln in entry.split("\n")]
     for line in md_lines:
+        if not line.strip() or line.startswith(("|", "#", "* ")):
+            flush()
         if line.startswith("|"):
             cells = [c.strip() for c in line.strip("|").split("|")]
             if set("".join(cells)) <= set("-"):
@@ -317,9 +379,9 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
             if not in_table:
                 body.append("<table>")
                 in_table = True
-                body.append("<tr>" + "".join(f"<th>{html.escape(c)}</th>" for c in cells) + "</tr>")
+                body.append("<tr>" + "".join(f"<th>{_inline(c)}</th>" for c in cells) + "</tr>")
                 continue
-            body.append("<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in cells) + "</tr>")
+            body.append("<tr>" + "".join(f"<td>{_inline(c)}</td>" for c in cells) + "</tr>")
             continue
         if in_table:
             body.append("</table>")
@@ -331,9 +393,10 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
         elif line.startswith("# "):
             body.append(f"<h1>{html.escape(line[2:])}</h1>")
         elif line.startswith("* "):
-            body.append(f"<p class=b>{html.escape(line[2:])}</p>")
+            body.append(f"<p class=b>{_inline(line[2:])}</p>")
         elif line.strip():
-            body.append(f"<p>{html.escape(line)}</p>")
+            para.append(line.strip())
+    flush()
     if in_table:
         body.append("</table>")
     if sweep and sweep.get("kept"):
@@ -350,12 +413,13 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
                 f"<blockquote>{html.escape(it.get('letter_quote', ''))}</blockquote>"
                 f"<p>{html.escape(it.get('law_cite', ''))}: <i>{html.escape(it.get('law_quote', ''))}</i></p>"
                 f"<p class=s>{html.escape(it.get('why_same', ''))}</p>"
-                + (f"<p class=s><b>Hand check: {html.escape(v['verdict'])}.</b> {html.escape(v.get('note', ''))}</p>" if v else "")
+                + (f"<p class=s><b>Sample check: {html.escape(v['verdict'])}.</b> {html.escape(v.get('note', ''))}</p>" if v else "")
                 + "</div>")
     css = ("body{font:400 16px/1.55 'Public Sans',system-ui,sans-serif;max-width:1000px;margin:2em auto;padding:0 20px;color:#1F2B44;"
            "font-variant-numeric:tabular-nums}a{color:#1F2B44;text-underline-offset:3px}h1,h2{font-weight:800;letter-spacing:-.02em}"
            "table{border-collapse:collapse;margin:1em 0;font-size:13px;display:block;overflow-x:auto}"
            "td,th{border-bottom:1px solid #D8DDE5;padding:6px 12px 6px 0;text-align:left;vertical-align:top}th{font-weight:600}"
+           "code{font:13px/1.4 ui-monospace,Menlo,monospace;background:#EEF1F5;padding:1px 4px;border-radius:3px}"
            "blockquote{margin:.3em 0;padding-left:14px;border-left:3px solid #C9372C;font-family:'Source Serif 4',Georgia,serif}"
            ".m{border-top:1px solid #D8DDE5;padding:.8em 0}.s{color:#5B6577}.b{margin:.2em 0}")
     fonts = ("<link rel=stylesheet href=\"https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800"

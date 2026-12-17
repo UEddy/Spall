@@ -1,0 +1,17 @@
+  [sweep_retrieval.arcadia-adu-code.r2] prompt=202,356 cached=0 out=23,689 ttft=9.45s ttfa=227.36s total=263.28s
+  [sweep_retrieval.alameda-county-adu-2026.r2] prompt=201,034 cached=0 out=20,952 ttft=4.87s ttfa=320.4s total=325.96s
+  [sweep_retrieval.berkeley-ord-7983.r2] prompt=190,820 cached=0 out=17,004 ttft=10.33s ttfa=341.42s total=358.84s
+  [sweep_retrieval.colton-ord-o-01-25.r2] prompt=199,052 cached=0 out=22,750 ttft=5.09s ttfa=227.76s total=251.67s
+  [sweep_retrieval.canyon-lake-adu-ord-2026.r2] prompt=179,796 cached=0 out=25,939 ttft=3.68s ttfa=273.79s total=315.12s
+  [sweep_retrieval.colusa-ord-568.r2] prompt=199,811 cached=0 out=19,014 ttft=5.56s ttfa=382.14s total=408.38s
+  [sweep_retrieval.downey-ord-26-1544.r2] prompt=202,501 cached=78,976 out=32,555 ttft=2.85s ttfa=331.37s total=346.65s
+  [sweep_retrieval.east-palo-alto-adu-2024.r2] prompt=205,596 cached=0 out=21,383 ttft=14.41s ttfa=321.35s total=407.88s
+  [sweep_retrieval.gardena-ord-1883.r2] prompt=199,492 cached=0 out=26,016 ttft=4.25s ttfa=246.46s total=273.55s
+  [sweep_retrieval.morro-bay-doc-21222.r2] prompt=178,101 cached=50,944 out=14,778 ttft=9.34s ttfa=290.86s total=319.46s
+  [sweep_retrieval.pleasant-hill-ord-983.r2] prompt=200,559 cached=0 out=24,310 ttft=17.73s ttfa=445.0s total=492.1s
+  [sweep_retrieval.san-diego-o-21989.r2] prompt=222,179 cached=0 out=22,890 ttft=5.15s ttfa=283.69s total=293.08s
+  [sweep_retrieval.la-habra-ord-cc2025-05.r2] prompt=197,680 cached=0 out=34,150 ttft=14.98s ttfa=613.27s total=682.74s
+  [sweep_retrieval.winters-ord-2026-03.r2] prompt=191,625 cached=0 out=28,128 ttft=6.09s ttfa=210.74s total=240.26s
+  [sweep_retrieval.santa-barbara-ord-5974.r2] prompt=204,310 cached=0 out=28,437 ttft=4.51s ttfa=224.95s total=259.67s
+  [sweep_retrieval.san-juan-capistrano-ord-1136.r2] prompt=197,964 cached=0 out=27,048 ttft=15.88s ttfa=544.66s total=593.49s
+145 kept, 23 dropped; 130 patterns

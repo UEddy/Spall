@@ -250,7 +250,7 @@ def main(argv: list[str] | None = None) -> None:
     elif cmd == "builder":
         from pathlib import Path
         text = Path(args[0]).read_text()
-        r = tasks.builder(lib, text, city=args[1] if len(args) > 1 else None,
+        r = tasks.builder(lib, text, city=" ".join(args[1:]).title() if len(args) > 1 else None,
                           name=Path(args[0]).stem)
         print(json.dumps({k: v for k, v in r.items() if k != "items"}, indent=2))
     elif cmd == "report":

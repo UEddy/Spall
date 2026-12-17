@@ -199,6 +199,119 @@ def _fmt_p(p: float) -> str:
     return "<0.001" if p < 0.001 else f"{p:.3f}"
 
 
+def provision(it: dict) -> tuple[str, str]:
+    """A flagged city provision: city text plus normalised section number, else the city quote."""
+    from .tasks import _norm_section
+    city = str(it.get("city_doc", "")).split(":")[-1]
+    return city, _norm_section(it.get("city_section") or "") or " ".join(words(it.get("city_quote") or ""))
+
+
+def _fisher_p(a: int, b: int, c: int, d: int) -> float:
+    """Two-sided Fisher exact test on the 2x2 table [[a, b], [c, d]]."""
+    from math import comb
+    n1, n2, m = a + b, c + d, a + c
+    tot = comb(n1 + n2, m)
+    pr = lambda x: comb(n1, x) * comb(n2, m - x) / tot
+    p0 = pr(a)
+    return min(1.0, sum(pr(x) for x in range(max(0, m - n2), min(n1, m) + 1) if pr(x) <= p0 * (1 + 1e-9)))
+
+
+def _is750(x: dict) -> bool:
+    q = " ".join(words(x.get("city_quote") or ""))
+    return "750" in (x.get("pattern") or "") or "less than 750" in q
+
+
+def third_md() -> list[str]:
+    """The third planned test: the whole library in one call per city against one call per city and letter."""
+    runs = [(f"Whole library, run {i}", f) for i, f in enumerate(("sweep.json", "sweep.r2.json", "sweep.r3.json"), 1)]
+    runs += [(f"Per pair, run {i}", f) for i, f in enumerate(("sweep_pairs.json", "sweep_pairs.r2.json"), 1)]
+    data = {lab: (_load(f) or [None])[0] for lab, f in runs}
+    data = {k: v for k, v in data.items() if v}
+    if not any(v.get("mode") == "pairs" for v in data.values()):
+        return []
+    lib = _lib()
+    has750 = sorted(c.id for c in lib.cities if "less than 750 square feet" in " ".join(c.index.words))
+    provs = {k: {provision(x) for x in v.get("kept", [])} for k, v in data.items()}
+    rows = []
+    for k, v in data.items():
+        calls = v.get("calls", [])
+        pt = sum(c.get("prompt_tokens") or 0 for c in calls)
+        ct = sum(c.get("cached_tokens") or 0 for c in calls)
+        cost = sum(savant.cost(c.get("prompt_tokens") or 0, c.get("cached_tokens") or 0, c.get("completion_tokens") or 0)
+                   for c in calls)
+        secs = sum(c.get("total_s") or 0 for c in calls)
+        wall = sum((v.get("wall_s_by_city") or {}).values())
+        got750 = {x.get("city_doc") for x in v.get("kept", []) if _is750(x)} & set(has750)
+        pairs = {(provision(x), str(x.get("letter_doc", "")).split(":")[-1]) for x in v.get("kept", [])}
+        rows.append([k, f"{len(calls):,}", f"{pt / 1e6:.1f}M ({_pct(ct, pt)} cached)", f"${cost:.2f}",
+                     f"{secs / 3600:.1f} h" + (f" ({wall / 3600:.1f} h wall)" if wall else ""),
+                     str(len(v.get("kept", []))), str(len(v.get("dropped", []))), str(len(provs[k])),
+                     str(len(pairs)), f"{len(got750)} of {len(has750)}"])
+    md = ["## Third test: whole library against one call per city and letter", "",
+          "Planned in `BLIND_TEST_PLAN.md` before any per-pair call. The same sweep question asked two ways:",
+          "whole library (one call per city with all 99 letters and all 16 city texts cached) and per pair (one",
+          "call per city and letter, holding the law, the handbook, that city's text and that one letter).",
+          "A city provision is a city text plus its normalised section number.", "",
+          _md_table(["Run", "Calls", "Prompt tokens", "Est. cost", "Summed call time", "Matches kept",
+                     "Dropped by the quote check", "City provisions flagged", "Provision and letter pairs",
+                     "Texts with the 750 sq ft cutoff flagged"], rows), ""]
+    # precision
+    p = config.ROOT / "data" / "review" / "pairs_handcheck.json"
+    rate = {}
+    if p.exists():
+        meta = json.loads(p.read_text())
+        cnt = {m: defaultdict(int) for m in ("pairs", "full")}
+        for r in meta["items"]:
+            for m in r.get("sampled_from", []):
+                cnt[m][r["verdict"]] += 1
+        prow = []
+        for m, lab in (("pairs", "Per pair, run 1"), ("full", "Whole library, run 1")):
+            c = cnt[m]
+            n = sum(c.values())
+            rate[m] = c["holds"] / n if n else 0
+            prow.append([lab, str(n), f"{c['holds']} ({_pct(c['holds'], n)})", str(c["weak"]), str(c["wrong"])])
+        a, b = cnt["pairs"]["holds"], sum(cnt["pairs"].values()) - cnt["pairs"]["holds"]
+        c_, d = cnt["full"]["holds"], sum(cnt["full"].values()) - cnt["full"]["holds"]
+        md += ["### Precision: a random sample checked by reviewers", "",
+               meta.get("what", ""), "",
+               _md_table(["Run", "Checked", "Holds up", "Weak", "Wrong"], prow), "",
+               f"Two-sided Fisher exact test, holds up against the rest: p = {_fmt_p(_fisher_p(a, b, c_, d))}.", ""]
+    # reach
+    if rate:
+        r1 = [(k, len(provs[k])) for k in ("Per pair, run 1", "Whole library, run 1") if k in provs]
+        md += ["### Reach: provisions flagged times the sampled hold-up rate", "",
+               _md_table(["Run", "City provisions flagged", "Sampled hold-up rate", "Estimated provisions that hold up"],
+                         [[k, str(n), _pct(round(rate["pairs" if k.startswith("Per") else "full"] * 100), 100),
+                           f"about {n * rate['pairs' if k.startswith('Per') else 'full']:.0f}"] for k, n in r1]), ""]
+    # repeatability
+    rep = []
+    for mode in ("Whole library", "Per pair"):
+        ks = [k for k in provs if k.startswith(mode)]
+        for k in ks:
+            others = set().union(*[provs[o] for o in ks if o != k]) if len(ks) > 1 else set()
+            if others:
+                again = len(provs[k] & others)
+                rep.append([k, str(len(provs[k])), f"{again} ({_pct(again, len(provs[k]))})"])
+    full_ks = [k for k in provs if k.startswith("Whole library")]
+    md += ["### Repeatability", "",
+           "For each run, how many of its flagged provisions another run of the same mode flags again:", "",
+           _md_table(["Run", "Provisions flagged", "Flagged again by another run of the same mode"], rep), ""]
+    if len(full_ks) >= 3:
+        votes = defaultdict(int)
+        for k in full_ks:
+            for x in provs[k]:
+                votes[x] += 1
+        md += [f"Provisions flagged in at least two of the three whole-library runs: "
+               f"{sum(1 for v in votes.values() if v >= 2)} (of {len(votes)} flagged by any).", ""]
+    pk = [k for k in provs if k.startswith("Per pair")]
+    if "Whole library, run 1" in provs and pk:
+        u_full = set().union(*[provs[k] for k in full_ks])
+        u_pair = set().union(*[provs[k] for k in pk])
+        md += [f"Across all runs, {len(u_full)} provisions were flagged by the whole library and {len(u_pair)} by",
+               f"per-pair calls; {len(u_full & u_pair)} by both.", ""]
+    return md
+
+
 def census_md() -> list[str]:
     s = (_load("census/summary.json") or [None])[0]
     if not s:
@@ -282,6 +395,7 @@ def build() -> Path:
     if scores:
         md += preregistered(scores)
     md += census_md()
+    md += third_md()
 
     if scores:
         rows, topic_rows, totals = blind_tables(scores)

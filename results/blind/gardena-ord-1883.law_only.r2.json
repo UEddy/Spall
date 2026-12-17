@@ -1,0 +1,95 @@
+{
+  "city": "gardena-ord-1883",
+  "setup": "law_only",
+  "run": 2,
+  "letters_in_context": [],
+  "prompt_tokens": 57856,
+  "cached_tokens": 0,
+  "completion_tokens": 18822,
+  "ttft_s": 0.79,
+  "ttfa_s": 511.67,
+  "total_s": 545.07,
+  "cost_usd": 0.0,
+  "predictions": [
+    {
+      "city_section": "18.13.050(H)(1)",
+      "topic": "parking",
+      "problem": "Requires one parking space for every ADU with at least one bedroom, but State ADU Law authorizes no parking standard at all for 66323 Units, so this condition cannot be applied to them.",
+      "city_quote": "Parking shall be required at the rate of one space for each accessory dwelling unit that contains at least one bedroom. No parking spaces shall be required for a studio unit or for an accessory dwelling unit created within an existing living space.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.070(H)(4)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "Requires a recorded deed restriction that the owner reside in the single-family dwelling or the JADU, which State JADU Law does not allow when the JADU has separate sanitation facilities (the ordinance only exempts government, land trust or housing organization owners).",
+      "city_quote": "A restriction that the owner resides in either the single-family dwelling or the junior accessory dwelling unit. Notwithstanding the foregoing, this restriction shall not apply if the owner of the single-family dwelling is a governmental agency, land trust, or housing organization;",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.050(B)",
+      "topic": "design_and_objective_standards",
+      "problem": "Requires the ADU entrance to be on a different plane from the primary dwelling entrance, a design standard beyond those State ADU Law lists for 66323 Units.",
+      "city_quote": "An accessory dwelling unit shall have a separate entrance from the primary dwelling which shall be located on a different plane than the entrance for the primary dwelling in the case of a single-family dwelling.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "A local agency may not impose development or design standards, including both local standards and standards found in State ADU Law, on 66323 Units that are not specifically listed in Government Code section 66323.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.040(E)(1)(a)",
+      "topic": "fees_and_utility_connections",
+      "problem": "Exempts impact fees only for ADUs smaller than 750 square feet, so an ADU of exactly 750 square feet of interior livable space, and a JADU of 500 square feet or less, would still be charged fees that State ADU Law prohibits.",
+      "city_quote": "No impact fee shall be imposed on any accessory dwelling unit less than 750 square feet in size.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.13.050(F)(3)",
+      "topic": "setbacks",
+      "problem": "Requires six feet of separation from buildings on the same or adjacent lots, which operates as a side or rear setback larger than the four-foot maximum State ADU Law allows and is applied even to conversions for which no setback may be required.",
+      "city_quote": "An attached or detached accessory dwelling unit shall be at least six feet from all other buildings on the lot or on any adjacent lot.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

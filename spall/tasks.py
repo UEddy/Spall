@@ -166,13 +166,38 @@ def blind_run(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict
     q = (prompts.BLIND_TEST_MIXED if setup.endswith("_mixed") else prompts.BLIND_TEST).format(
         city=jurisdiction, city_doc=city.id)
     res = savant.ask(f"blind.{city_id}.{stem}", corpus, q, instructions=prompts.INSTRUCTIONS)
-    preds = savant.parse_json(res.text)
+    return _blind_out(lib, city, city_id, setup, run_n, stem, docs, res)
+
+
+def _blind_out(lib, city, city_id, setup, run_n, stem, docs, res) -> dict:
+    preds = savant.as_list(savant.parse_json(res.text))
     preds = [_verify_prediction(lib, p, city) for p in preds if isinstance(p, dict)]
     out = {"city": city_id, "setup": setup, "run": run_n, "letters_in_context": [d.id for d in docs if d.kind == "hcd_letter"],
            "prompt_tokens": res.prompt_tokens, "cached_tokens": res.cached_tokens,
            "completion_tokens": res.completion_tokens, "ttft_s": res.ttft_s, "ttfa_s": res.ttfa_s,
            "total_s": res.total_s, "cost_usd": res.cost_usd, "predictions": preds}
     _save(f"blind/{city_id}.{stem}.json", out)
+    return out
+
+
+def blind_reparse(lib: Library, city_id: str, jurisdiction: str, setup: str) -> dict:
+    """Rebuild a blind-test result from its saved call, with no new API call."""
+    setup, run_n, stem = _split_setup(setup)
+    city = lib.city(city_id)
+    calls = sorted(config.RESULTS.glob(f"calls/*-blind.{city_id}.{stem}.json"))
+    if not calls:
+        raise SystemExit(f"no saved call for {city_id} {stem}")
+    saved = json.loads(calls[-1].read_text())["result"]
+    old = _load(f"blind/{city_id}.{stem}.json") or {}
+    docs = [lib.get(i) for i in old.get("letters_in_context", [])]
+
+    class _R:  # the saved call, in the shape _blind_out reads
+        pass
+    res = _R()
+    res.text = saved["text"]
+    for k in ("prompt_tokens", "cached_tokens", "completion_tokens", "ttft_s", "ttfa_s", "total_s", "cost_usd"):
+        setattr(res, k, old.get(k, saved.get(k)))
+    out = _blind_out(lib, city, city_id, setup, run_n, stem, [d for d in docs if d], res)
     return out
 
 
@@ -401,12 +426,12 @@ def census_map(lib: Library, workers: int = 10) -> dict:
         try:
             res = savant.ask(f"census-map-{d.id}", render([d]), q, instructions=prompts.INSTRUCTIONS,
                              max_tokens=16000)
-            got = savant.parse_json(res.text)
+            got = savant.as_list(savant.parse_json(res.text))
         except Exception as e:  # keep going; a rerun retries only the missing letters
             print(f"FAILED {d.id}: {e}")
             return d.id, None
         items = []
-        for it in got if isinstance(got, list) else []:
+        for it in got:
             if isinstance(it, dict) and it.get("rule") in prompts.CENSUS_RULES:
                 it["quote_ok"] = check(it.get("quote", ""), d.index).ok
                 items.append(it)
@@ -453,11 +478,11 @@ def census_run(lib: Library, rule: str, setup: str) -> dict:
     res = savant.ask(tag, corpus, prompts.CENSUS_ASK.format(rule=rule, desc=desc),
                      instructions=prompts.INSTRUCTIONS)
     try:
-        got = savant.parse_json(res.text)
+        got = savant.as_list(savant.parse_json(res.text))
     except ValueError:
         got = []
     found = {}
-    for it in got if isinstance(got, list) else []:
+    for it in got:
         d = lib.get((it or {}).get("letter_doc", "") or "") if isinstance(it, dict) else None
         if d is None or d.kind != "hcd_letter":
             continue

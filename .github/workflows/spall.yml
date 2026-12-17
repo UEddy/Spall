@@ -47,7 +47,7 @@ jobs:
           IFS=',' read -ra STEPS <<< "$CMD"
           for c in "${STEPS[@]}"; do
             echo "== spall $c"
-            python -u -m spall $c 2>&1 | tee "results/logs/$(date -u +%Y%m%dT%H%M%S)-$(printf '%s' "$c" | xargs | tr ' /' '__').log"
+            python -u -m spall $c 2>&1 | tee "results/logs/$(date -u +%Y%m%dT%H%M%S)-$(printf '%s' "$c" | xargs | tr ' /@' '___' | cut -c1-80).log"
           done
       - name: Commit results
         if: always()

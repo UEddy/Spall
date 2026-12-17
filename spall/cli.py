@@ -13,6 +13,7 @@
                         all_letters closest20 closest40, @2 for a repeat run)
   census-check [N]      settle disagreements between the map and the runs, one letter per call
   census-score          score the census runs (no API call)
+  reparse CITY SETUP..  rebuild blind-test results from their saved calls (no API call)
   rescore CITY [SETUP..] re-score saved judge answers without a new call
   judge CITY [SETUP..]  score blind-test runs against the answer key
   judge-lenient CITY [SETUP..]  same, also counting predictions whose only fault is citing real law
@@ -209,6 +210,11 @@ def main(argv: list[str] | None = None) -> None:
     elif cmd == "census-score":
         r = tasks.census_score()
         print(json.dumps(r["by_setup"], indent=1))
+    elif cmd == "reparse":  # no API call
+        j, _ = _city_args(args[0])
+        for s_ in args[1:]:
+            r = tasks.blind_reparse(lib, args[0], j, s_)
+            print(args[0], s_, len(r["predictions"]), "predictions,", sum(p["verified"] for p in r["predictions"]), "verified")
     elif cmd == "rescore":  # re-score saved judge answers; no API call
         cid, setups = args[0], args[1:] or list(tasks.SETUPS + tasks.EXTRA_SETUPS)
         j, _ = _city_args(cid)

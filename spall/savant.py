@@ -69,7 +69,7 @@ def _mock(name: str, question: str) -> CallResult:
 
 def ask(name: str, corpus: str, question: str, *, instructions: str,
         effort: str = "high", max_tokens: int = 64000, cache: bool = True,
-        retries: int = 6) -> CallResult:
+        retries: int = 10) -> CallResult:
     cache_key = "spall-" + hashlib.sha256(corpus.encode()).hexdigest()[:40]
     summary = {"name": name, "model": config.MODEL, "effort": effort,
                "corpus_chars": len(corpus), "corpus_sha": cache_key,
@@ -160,6 +160,17 @@ def _stream(name, body, headers, summary, cache_key, chars) -> CallResult:
     if not res.text.strip():
         raise RuntimeError(f"empty answer (finish_reason={res.finish_reason})")
     return res
+
+
+def as_list(got) -> list:
+    """A JSON array answer, also when the model wrapped it in an object such as {"findings": [...]}."""
+    if isinstance(got, list):
+        return got
+    if isinstance(got, dict):
+        lists = [v for v in got.values() if isinstance(v, list)]
+        if len(lists) == 1:
+            return lists[0]
+    return []
 
 
 def parse_json(text: str):

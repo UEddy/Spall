@@ -138,6 +138,82 @@ def _md_table(head: list[str], rows: list[list[str]]) -> str:
     return "\n".join(out)
 
 
+def _holdout_cities() -> list[str]:
+    import csv
+    with open(config.MANIFESTS / "cities.csv", newline="") as f:
+        return [r["id"] for r in csv.DictReader(f) if r.get("role") == "holdout"]
+
+
+def preregistered(scores: list[dict]) -> list[str]:
+    """The test fixed in BLIND_TEST_PLAN.md before the runs: seven held-out cities, runs 1 to 5."""
+    new = set(_holdout_cities())
+    sub = [sc for sc in scores if sc["city"] in new and 1 <= sc.get("run", 1) <= 5]
+    if not sub:
+        return []
+    out = ["## Pre-registered blind test", "",
+           "Fixed in `BLIND_TEST_PLAN.md` before any run: seven cities whose letters had not been used to build",
+           "or tune Spall, five runs per setup (law only: three). Answer keys were checked by hand before scoring.", ""]
+    n, a, b, pv = paired(sub, "all_letters", "closest20s")
+    verdict = ("the whole library caught more, and the split is unlikely to be chance" if pv < 0.05 and a > b else
+               "the 20-letter search caught more, and the split is unlikely to be chance" if pv < 0.05 and b > a else
+               "the difference is within noise")
+    out += [f"**Primary result.** Every letter against the 20 closest letters by section, over {n} matched runs: "
+            f"{a} findings caught only with every letter, {b} only with the 20 closest; two-sided sign test "
+            f"p = {'<0.001' if pv < 0.001 else f'{pv:.3f}'}. By the rule set in advance, {verdict}.", ""]
+    rows = []
+    for a_, b_ in [("all_letters", "closest10"), ("all_letters", "law_only"), ("closest20s", "law_only")]:
+        n2, x, y, p2 = paired(sub, a_, b_)
+        if n2:
+            rows.append([f"{SETUP_LABEL[a_]} vs {SETUP_LABEL[b_]}", str(n2), str(x), str(y), "<0.001" if p2 < 0.001 else f"{p2:.3f}"])
+    pooled = [sc for sc in scores if 1 <= sc.get("run", 1) <= 5]
+    n3, x3, y3, p3 = paired(pooled, "all_letters", "closest20s")
+    if n3:
+        rows.append([f"Same as primary, all {len({sc['city'] for sc in pooled})} test cities", str(n3), str(x3), str(y3),
+                     "<0.001" if p3 < 0.001 else f"{p3:.3f}"])
+    out += [_md_table(["Secondary comparison", "Matched runs", "Only the first", "Only the second", "Sign test p"], rows), ""]
+    agg = defaultdict(lambda: {"key": 0, "caught": 0, "extra": 0, "runs": 0, "union": defaultdict(set), "keys": {}, "cost": 0.0, "secs": 0.0})
+    for sc in sub:
+        g = agg[sc["setup"]]
+        g["key"] += sc["key_findings"]; g["caught"] += sc["caught"]; g["extra"] += sc["unmatched_predictions"]
+        g["runs"] += 1; g["keys"][sc["city"]] = sc["key_findings"]
+        g["union"][sc["city"]] |= {p[0] for p in sc.get("pairs", [])}
+        g["cost"] += sc.get("cost_usd") or 0; g["secs"] += sc.get("total_s") or 0
+    rows = []
+    for s in ("all_letters", "closest20s", "closest10", "law_only"):
+        if s in agg:
+            g = agg[s]
+            u, k = sum(len(v) for v in g["union"].values()), sum(g["keys"].values())
+            rows.append([SETUP_LABEL[s], str(g["runs"]), _pct(g["caught"], g["key"]) + f" ({g['caught']}/{g['key']})",
+                         f"{g['extra'] / g['runs']:.1f}", _pct(u, k) + f" ({u}/{k})"])
+    out += [_md_table(["Setup", "Runs", "Recall per run, pooled", "Extra predictions per run", "Caught in any run"], rows), ""]
+    return out
+
+
+def census_md() -> list[str]:
+    s = (_load("census/summary.json") or [None])[0]
+    if not s:
+        return []
+    lab = {"all_letters": "Every letter, one call", "closest20": "20 closest letters (BM25 passages)",
+           "closest40": "40 closest letters (BM25 passages)"}
+    rows = [[lab.get(k, k), str(v["runs"]), _pct(v["correct"], v["truth"]) + f" ({v['correct']}/{v['truth']})",
+             _pct(v["correct"], v["found"]) + f" ({v['correct']}/{v['found']})" if v["found"] else "-",
+             _pct(v["truth_loaded"], v["truth"])]
+            for k, v in sorted(s["by_setup"].items(), key=lambda kv: list(lab).index(kv[0]) if kv[0] in lab else 9)]
+    per = defaultdict(dict)
+    for r in s["runs"]:
+        if r["run"] == 1:
+            per[r["rule"]][r["setup"]] = f"{r['correct']}/{r['truth']}"
+    prow = [[rule] + [v.get(k, "-") for k in lab] for rule, v in sorted(per.items())]
+    return ["## Census: which letters reject each kind of rule", "",
+            "For 12 kinds of local rule, the question is which of the 99 HCD letters tell a city its rule breaks",
+            "State ADU Law. Truth comes from one small call per letter, with disagreements settled by a separate",
+            "single-letter call; every counted letter has a quote that passed the word check. Plan in",
+            "`BLIND_TEST_PLAN.md`, written before the runs.", "",
+            _md_table(["Setup", "Runs", "Recall", "Precision", "True letters loaded at all"], rows), "",
+            "### Run 1, letters found per rule", "",
+            _md_table(["Rule"] + list(lab.values()), prow), ""]
+
+
 def build() -> Path:
     scores = _load("scores/*.json")
     sweep = (_load("sweep.json") or [None])[0]
@@ -146,6 +222,10 @@ def build() -> Path:
     md = ["# Spall results", "",
           "Built by `python -m spall report` from the JSON files in `results/`. Every quote shown passed",
           "the word-for-word check against the loaded source; items that failed are counted, not shown.", ""]
+
+    if scores:
+        md += preregistered(scores)
+    md += census_md()
 
     if scores:
         rows, topic_rows, totals = blind_tables(scores)

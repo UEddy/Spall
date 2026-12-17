@@ -57,7 +57,7 @@ def copies(lib: Library, sweep: dict, handcheck: dict | None = None) -> list[dic
         key = tuple(str(it.get(k, "")).split(":")[-1] for k in ("city_doc", "city_section", "letter_doc"))
         verdict = handcheck.get(key, {}).get("verdict")
         if verdict and verdict != "holds":
-            continue  # only spread matches that held up by hand (or have not been checked yet)
+            continue  # only spread matches that held up in the sample check (or were not sampled)
         qw = words(it.get("city_quote", ""))
         if len(qw) < SHINGLE:
             continue

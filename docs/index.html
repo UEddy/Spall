@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Spall: California ADU rules HCD has already rejected</title>
-<meta name="description" content="Spall reads California's ADU law, HCD's handbook, 99 HCD review letters and 17 city ordinances in one Savant request, and finds city rules HCD has already rejected in another city.">
+<meta name="description" content="Spall reads California's ADU law, HCD's handbook, 99 HCD review letters and 16 city ordinances in one Savant request, and finds city rules HCD has already rejected in another city.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -125,17 +125,17 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 <main>
 <div class="hero">
   <h1>Find city rules the state has already rejected somewhere else.</h1>
-  <p class="lede">Spall reads California's whole ADU rulebook in one request: the state law, HCD's handbook, 99 HCD review letters and the ADU rules of 17 cities and counties. Then it shows where a city repeats a rule HCD has already told another city to remove, with every quote checked word for word.</p>
+  <p class="lede">Spall reads California's whole ADU rulebook in one request: the state law, HCD's handbook, 99 HCD review letters and the ADU rules of 16 cities and counties. Then it shows where a city repeats a rule HCD has already told another city to remove, with every quote checked word for word.</p>
   <div class="actions"><a class="go" href="results">See every match</a><a class="quiet" href="https://github.com/UEddy/Spall">Read the code</a></div>
 </div>
 
-<div class="sheet play grid" aria-label="One example, La Habra">
+<div class="sheet play grid" aria-label="One example, Alameda County">
   <div class="main">
     <div class="r1">
-      <p class="src"><b>La Habra, Ordinance CC 2025-05</b>, adopted August 2025</p>
-      <p class="text">“No impact fee shall be imposed on any ADU <span class="hl">less than 750 square feet</span> in size.”</p>
+      <p class="src"><b>Alameda County, ADU ordinance</b>, final reading January 2026</p>
+      <p class="text">“No Park Dedication impact fees are required for Accessory Dwelling Units measuring <span class="hl">less than 750 square feet</span> in interior livable space …”</p>
     </div>
-    <p class="verdict r4">HCD told San Bernardino that this threshold breaks state law, because the law also exempts an ADU of exactly 750 square feet. La Habra has the same threshold. Spall flagged it by reading every letter against every city text at once. The version that shows each city only its 20 closest letters missed it. All three quotes passed the word-for-word check.</p>
+    <p class="verdict r4">HCD told San Bernardino that this cutoff breaks state law, because the law also exempts an ADU of exactly 750 square feet. Alameda County's ordinance, written to bring it into line with the state, has the same cutoff. Spall's whole-library sweep made the match in both of its runs. The retrieval version never showed Alameda County the San Bernardino letter, so it couldn't. All three quotes passed the word-for-word check.</p>
   </div>
   <div class="notes">
     <div class="r2">
@@ -154,41 +154,42 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
     <h2>Why it reads everything at once</h2>
     <p>HCD doesn't publish one list of the rules it has rejected. Its reasoning sits in letters to single cities. To know whether a city's rule has been turned down anywhere, you have to read every letter against every ordinance.</p>
     <p>Spall puts all of it into one request to Savant, Subquadratic's model with a 4-million-token window, and caches it. Each later question reads the whole library again at a tenth of the input price.</p>
-    <div class="lib" role="img" aria-label="The sweep library: state law and handbook about 55 thousand tokens, 99 HCD letters about 378 thousand, 17 city texts about 183 thousand.">
+    <div class="lib" role="img" aria-label="The sweep library: state law and handbook about 55 thousand tokens, 99 HCD letters about 378 thousand, 16 city texts about 147 thousand.">
       <div class="bar">
         <span style="flex:55;background:var(--law)"></span>
         <span style="flex:378;background:var(--letters)"></span>
-        <span style="flex:183;background:var(--cities)"></span>
+        <span style="flex:147;background:var(--cities)"></span>
       </div>
       <div class="keys">
         <span><i style="background:var(--law)"></i><b>State law and handbook</b> 55k tokens</span>
         <span><i style="background:var(--letters)"></i><b>99 HCD letters</b> 378k</span>
-        <span><i style="background:var(--cities)"></i><b>17 city texts</b> 183k</span>
+        <span><i style="background:var(--cities)"></i><b>16 city texts</b> 147k</span>
       </div>
     </div>
   </div>
   <div class="aside">
-    <p>Token counts are estimates at four characters per token. The sweep request itself measured 671,702 tokens.</p>
-    <p>A whole-library sweep of all 17 city texts took 17 calls and cost about $0.40 at Savant's reported launch prices. After the first call, the library is read from the cache.</p>
+    <p>Token counts are estimates at four characters per token. The sweep request itself measured 557,691 tokens.</p>
+    <p>A whole-library sweep of all 16 city texts took 16 calls and cost about $0.32 at Savant's reported launch prices. After the first call, the library is read from the cache.</p>
   </div>
 </section>
 
 <section id="retrieval" class="grid">
   <div class="main">
     <h2>Whole library, or only the closest letters?</h2>
-    <p>We ran the same sweep a second way. Each city got the law, the handbook and only the 20 HCD letters a keyword search ranks closest to it. Then we read 40 random matches from each sweep by hand.</p>
+    <p>We ran the same sweep a second way. Each city got the law, the handbook and only the 20 HCD letters a keyword search ranks closest to it. Then reviewers who weren't told which sweep a match came from checked 40 random matches from each.</p>
     <table class="cmp">
       <tr><th></th><th>Whole library</th><th>Closest 20 letters</th></tr>
-      <tr><td>Sampled matches that hold up</td><td>34 of 40</td><td>33 of 40</td></tr>
-      <tr><td>Sampled matches that are wrong</td><td>0 of 40</td><td>3 of 40</td></tr>
-      <tr><td>Cities with the “less than 750” fee rule that it flagged</td><td>7 of 9</td><td>6 of 9</td></tr>
-      <tr><td>Prompt per call</td><td>669k tokens</td><td>up to 268k tokens</td></tr>
-      <tr><td>Estimated cost of the 17 calls</td><td>$0.40</td><td>$0.51</td></tr>
+      <tr><td>Sampled matches that hold up</td><td>26 of 40</td><td>30 of 40</td></tr>
+      <tr><td>Sampled matches that are wrong</td><td>3 of 40</td><td>4 of 40</td></tr>
+      <tr><td>Matches citing a letter the search never gave that city</td><td>43 of 81</td><td>none, by design</td></tr>
+      <tr><td>Prompt per call</td><td>558k tokens</td><td>up to 222k tokens</td></tr>
+      <tr><td>Estimated cost of the 16 calls</td><td>$0.32</td><td>$0.48</td></tr>
     </table>
-    <p>Each sweep found matches the other missed, and together they flagged all nine cities with the fee rule. Reading everything was cheaper, because the big prompt is cached and the retrieval prompts are all different.</p>
+    <p>The two are about as precise. They differ in reach: about half of the whole library's matches rest on a letter retrieval's search didn't pick for that city, and those hold up about as often as the rest. Reading everything was also cheaper, because the big prompt is cached and the retrieval prompts are all different.</p>
   </div>
   <div class="aside">
-    <p>Weak matches are a related rule that something else in the city's text softens. Every verdict and its reason is on the results page.</p>
+    <p>The checks were done by Claude reviewers against the full city text, the letter and the statute, not by a lawyer. Weak matches, the rest of each sample, are a related rule that something else in the city's text softens. Every verdict and its reason is on the results page.</p>
+    <p>Two runs of the same sweep don't flag exactly the same rules. Of nine city texts with the “less than 750” cutoff, one whole-library run flagged 7 and the next 4; together, all 9.</p>
   </div>
 </section>
 
@@ -197,27 +198,27 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
     <h2>Does reading everything find more?</h2>
     <p>We tested it blind. For two cities, Savant gets the ordinance HCD reviewed, with that city's own HCD letter taken out of the library, and has to find what HCD found. A separate call scores the answers against HCD's real letter.</p>
     <div class="chart" aria-describedby="chart-table">
-<div class="c-row" tabindex="0"><div class="c-label">Law and handbook only<small>about 56k tokens</small></div><div class="c-track"><div class="c-fill" style="width:32.7%"></div><span class="c-val" style="left:32.7%">33%</span></div><div class="tip">No HCD letters. 17 of 52 findings over 4 runs.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Plus the 10 closest letters<small>about 150k tokens</small></div><div class="c-track"><div class="c-fill" style="width:48.1%"></div><span class="c-val" style="left:48.1%">48%</span></div><div class="tip">BM25 picks the 10 letters closest to the city&#x27;s text. 25 of 52 over 4 runs.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Plus every letter<small>about 420k tokens</small></div><div class="c-track"><div class="c-fill" style="width:53.8%"></div><span class="c-val" style="left:53.8%">54%</span></div><div class="tip">All 99 letters minus the city&#x27;s own. 28 of 52 over 4 runs.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Law and handbook only<small>about 56k tokens</small></div><div class="c-track"><div class="c-fill" style="width:35.9%"></div><span class="c-val" style="left:35.9%">36%</span></div><div class="tip">No HCD letters. 28 of 78 findings over 6 runs.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Plus the 10 closest letters<small>about 150k tokens</small></div><div class="c-track"><div class="c-fill" style="width:50.0%"></div><span class="c-val" style="left:50.0%">50%</span></div><div class="tip">BM25 picks the 10 letters closest to the city&#x27;s text. 39 of 78 over 6 runs.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Plus every letter<small>about 420k tokens</small></div><div class="c-track"><div class="c-fill" style="width:57.7%"></div><span class="c-val" style="left:57.7%">58%</span></div><div class="tip">All 99 letters minus the city&#x27;s own. 45 of 78 over 6 runs.</div></div>
 <div class="c-row" tabindex="0"><div class="c-label">Plus filler law<small>about 1M tokens</small></div><div class="c-track"><div class="c-fill" style="width:50.0%"></div><span class="c-val" style="left:50.0%">50%</span></div><div class="tip">Gov. Code Title 7 added in front. 13 of 26, one run per city.</div></div>
 <div class="c-row" tabindex="0"><div class="c-label">Plus more filler law<small>about 2M tokens</small></div><div class="c-track"><div class="c-fill" style="width:46.2%"></div><span class="c-val" style="left:46.2%">46%</span></div><div class="tip">Gov. Code Titles 5 and 7 in front. 12 of 26, one run per city.</div></div>
-<div class="c-row" tabindex="0"><div class="c-label">Same, shuffled<small>about 2M tokens</small></div><div class="c-track"><div class="c-fill" style="width:61.5%"></div><span class="c-val" style="left:61.5%">62%</span></div><div class="tip">ADU documents shuffled in among the filler. 16 of 26, one run per city.</div></div>
+<div class="c-row" tabindex="0"><div class="c-label">Same, shuffled<small>about 2M tokens</small></div><div class="c-track"><div class="c-fill" style="width:53.8%"></div><span class="c-val" style="left:53.8%">54%</span></div><div class="tip">ADU documents shuffled in among the filler. 28 of 52 over 4 runs.</div></div>
 <div class="c-row" tabindex="0"><div class="c-label">Past 2M tokens<small>about 2.17M tokens</small></div><div class="c-track"><div class="c-fill" style="width:46.2%"></div><span class="c-val" style="left:46.2%">46%</span></div><div class="tip">Gov. Code Titles 4, 5 and 7 in front. 12 of 26, one run per city.</div></div>
 <div class="axis"><span></span><div><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
 <details id="chart-table"><summary>Show as a table</summary><table><tr><th>Setup</th><th>Prompt size</th><th>HCD findings caught</th></tr>
-<tr><td>Law and handbook only</td><td>about 56k tokens</td><td>17 of 52 (33%)</td></tr>
-<tr><td>Plus the 10 closest letters</td><td>about 150k tokens</td><td>25 of 52 (48%)</td></tr>
-<tr><td>Plus every letter</td><td>about 420k tokens</td><td>28 of 52 (54%)</td></tr>
+<tr><td>Law and handbook only</td><td>about 56k tokens</td><td>28 of 78 (36%)</td></tr>
+<tr><td>Plus the 10 closest letters</td><td>about 150k tokens</td><td>39 of 78 (50%)</td></tr>
+<tr><td>Plus every letter</td><td>about 420k tokens</td><td>45 of 78 (58%)</td></tr>
 <tr><td>Plus filler law</td><td>about 1M tokens</td><td>13 of 26 (50%)</td></tr>
 <tr><td>Plus more filler law</td><td>about 2M tokens</td><td>12 of 26 (46%)</td></tr>
-<tr><td>Same, shuffled</td><td>about 2M tokens</td><td>16 of 26 (62%)</td></tr>
+<tr><td>Same, shuffled</td><td>about 2M tokens</td><td>28 of 52 (54%)</td></tr>
 <tr><td>Past 2M tokens</td><td>about 2.17M tokens</td><td>12 of 26 (46%)</td></tr>
 </table></details></div>
   </div>
   <div class="aside">
-    <p>Each bar counts HCD findings caught across Colusa and Gardena. The first three setups ran twice per city; the larger ones ran once.</p>
-    <p>At about 2 million tokens, recall fell to 46% when the filler law sat in front of the ADU documents, and rose to 62% when the ADU documents were shuffled in among it. With 26 findings per run, a few either way is noise.</p>
+    <p>Each bar counts HCD findings caught across Colusa and Gardena. The first three setups ran three times per city, the shuffled one twice, the rest once.</p>
+    <p>Run for run, every letter caught 20 findings law-only missed and missed 3 it caught (sign test p &lt; 0.001). Against the 10 closest letters the split was 11 to 5, which two cities can't settle. At about 2 million tokens with the ADU documents shuffled in, recall was 54% against 58% with no filler: no measurable loss.</p>
   </div>
 </section>
 
@@ -247,9 +248,9 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
   <div class="main">
     <h2>What it doesn't claim</h2>
     <ul>
-      <li>Sweep matches are leads for a person to check, not rulings. We read 40 random matches from each sweep by hand and publish every verdict.</li>
+      <li>Sweep matches are leads for a person to check, not rulings. Claude reviewers, not lawyers, checked 40 random matches from each sweep, and every verdict is published.</li>
       <li>City texts are the rules as adopted in the loaded ordinance. A city may have changed them since.</li>
-      <li>The blind test covers two cities, so one or two findings either way is within run-to-run noise.</li>
+      <li>The blind test covers two cities. Only the gain from adding HCD's letters is beyond run-to-run noise; smaller gaps aren't.</li>
       <li>Spall reports what the documents show. It is not legal advice.</li>
     </ul>
   </div>

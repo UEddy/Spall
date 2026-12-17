@@ -1,7 +1,7 @@
 # Spall
 
 **Spall reads California's whole ADU rulebook in one request: the state law, HCD's handbook,
-every HCD review letter we could find, and the ADU ordinances of 17 cities and
+every HCD review letter we could find, and the ADU ordinances of 16 cities and
 counties. Then it shows where a city's rules repeat something HCD has already rejected
 somewhere else, with every quote checked word for word against its source.**
 
@@ -10,24 +10,25 @@ Spall is a research tool. It reports what the documents show. It is not legal ad
 
 ## One example
 
-On 22 April 2026, HCD wrote to San Bernardino that its rule *"No impact fee is required for a
-JADU or for an ADU that has less than 750 square feet of interior livable space"* does not
-follow state law, because the law exempts an ADU of 750 square feet **or less**
-(Gov. Code 66311.5(c)(1)). La Habra's Ordinance CC 2025-05 says: *"No impact fee shall be
-imposed on any ADU less than 750 square feet in size."*
+In January 2026 Alameda County's Board of Supervisors took up the final reading of a new ADU
+ordinance, written, its cover letter says, to bring the county "into compliance with State
+comments". Section 17.55.140 says: *"No Park Dedication impact fees are required for Accessory
+Dwelling Units measuring less than 750 square feet in interior livable space."*
 
-A plain text search finds the same "less than 750" threshold in 9 of the 17 city texts Spall
-loaded, among them Winters' Ordinance 2026-03, adopted the month after HCD's letter. Spall's
-whole-library sweep flagged 7 of the 9, La Habra included. The retrieval version of the same
-sweep, which shows each city only its 20 closest letters, flagged 6 and missed La Habra.
-Together they flagged all 9.
+On 22 April 2026, HCD wrote to San Bernardino about the same cutoff: *"The Ordinance allows for
+impact fees on an ADU with exactly 750 square feet of interior livable space, but State ADU Law
+does not authorize this limitation."* The law exempts an ADU of 750 square feet **or less**
+(Gov. Code 66311.5(c)(1)).
 
-The whole-library sweep also flagged four more Winters rules that the San Bernardino letter
-rejected: no ADU window or door with a "direct line of sight" to an adjoining residential
-property, no ADU visible from a public right-of-way within 600 feet of a property on the
-California Register of Historical Resources, minimum interior dimensions, and height measured
-from the lowest floor. Every quote above passed the word-for-word check. These are the rules as
-adopted in the loaded texts; a city may have changed them since.
+Spall's whole-library sweep made that match in both of its runs. The retrieval version of the
+same sweep could not have: its search ranked the San Bernardino letter outside the 20 letters
+closest to Alameda County's text, so the prompt for Alameda County never contained it. That is
+the case for one long window: the evidence for a city's rule is often in a letter to a
+different city that shares few words with it. In the latest whole-library run, 45 of the 98
+kept matches cite a letter retrieval never showed that city.
+
+Every quote above passed Spall's word-for-word check. These are the rules as written in the
+loaded texts; a city may have changed them since.
 
 ## What it does
 
@@ -91,7 +92,8 @@ statute it rests on is in a third document. Retrieval has to guess which few doc
 before reading any of them. Savant reads all of them at once, so it can line up a clause in
 city A with a finding HCD wrote to city B and the code section both depend on.
 
-The blind test measures this directly: same model, same question, three amounts of context.
+The blind test measures this with the same model and question at different amounts of context.
+The sweep comparison below measures it against a retrieval pipeline on the same documents.
 
 ## Blind test
 
@@ -105,93 +107,120 @@ Test cities are those whose reviewed ordinance we could fetch from the city's ow
 confirm by matching the ordinance text HCD quoted: Gardena (Ord. 1883, HCD letter 8 May 2026)
 and Colusa (Ord. 568, HCD letter 24 July 2026).
 
-Both cities together. The first three setups were run twice per city, so each covers 52
-findings; the larger ones ran once per city (26 findings). The per-run rows are in [`results/SUMMARY.md`](results/SUMMARY.md).
+Both cities together. The first three setups were run three times per city, so each covers 78
+findings; the 2M shuffled setup twice per city; the others once. The per-run rows are in
+[`results/SUMMARY.md`](results/SUMMARY.md).
 
 | Setup | Cities | Runs | Recall | Extra predictions | Dropped by quote check | Largest prompt |
 |---|---|---|---|---|---|---|
-| Law and handbook only | colusa-ord-568, gardena-ord-1883 | 4 | 33% (17/52) | 11 | 0 | 57,856 |
-| Plus the 10 closest letters (BM25) | colusa-ord-568, gardena-ord-1883 | 4 | 48% (25/52) | 35 | 0 | 151,376 |
-| Plus every letter | colusa-ord-568, gardena-ord-1883 | 4 | 54% (28/52) | 31 | 12 | 422,417 |
+| Law and handbook only | colusa-ord-568, gardena-ord-1883 | 6 | 36% (28/78) | 14 | 0 | 57,856 |
+| Plus the 10 closest letters (BM25) | colusa-ord-568, gardena-ord-1883 | 6 | 50% (39/78) | 49 | 1 | 151,376 |
+| Plus every letter | colusa-ord-568, gardena-ord-1883 | 6 | 58% (45/78) | 56 | 13 | 422,417 |
 | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 50% (13/26) | 14 | 2 | 1,015,450 |
 | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 21 | 10 | 1,984,258 |
 | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | colusa-ord-568, gardena-ord-1883 | 2 | 46% (12/26) | 16 | 8 | 2,165,767 |
-| Same as about 2M, with the ADU documents shuffled in among the filler | colusa-ord-568, gardena-ord-1883 | 2 | 62% (16/26) | 22 | 0 | 1,984,276 |
+| Same as about 2M, with the ADU documents shuffled in among the filler | colusa-ord-568, gardena-ord-1883 | 4 | 54% (28/52) | 35 | 0 | 1,984,276 |
 
 By type of finding (caught / HCD findings, summed over runs):
 
 | Finding type | Law and handbook only | Plus the 10 closest letters (BM25) | Plus every letter | Every letter plus Gov. Code Title 7 as filler (about 1M tokens) | Every letter plus Gov. Code Titles 5 and 7 as filler (about 2M tokens) | Every letter plus Gov. Code Titles 4, 5 and 7 as filler (past 2M tokens) | Same as about 2M, with the ADU documents shuffled in among the filler |
 |---|---|---|---|---|---|---|---|
-| setbacks | 3/10 | 8/10 | 7/10 | 4/5 | 4/5 | 3/5 | 4/5 |
-| review_process_and_timelines | 0/8 | 1/8 | 3/8 | 0/4 | 1/4 | 1/4 | 2/4 |
-| unit_size_and_count | 2/8 | 2/8 | 2/8 | 1/4 | 0/4 | 1/4 | 2/4 |
-| definitions_and_other | 0/4 | 0/4 | 2/4 | 0/2 | 1/2 | 1/2 | 0/2 |
-| design_and_objective_standards | 2/4 | 2/4 | 2/4 | 1/2 | 1/2 | 1/2 | 1/2 |
-| jadu | 0/4 | 2/4 | 1/4 | 2/2 | 1/2 | 1/2 | 2/2 |
-| owner_occupancy_and_deed_restrictions | 4/4 | 4/4 | 4/4 | 2/2 | 2/2 | 2/2 | 2/2 |
-| zones_and_lot_eligibility | 0/2 | 0/2 | 0/2 | 0/1 | 0/1 | 0/1 | 0/1 |
-| conversions_and_nonconforming | 2/2 | 2/2 | 2/2 | 1/1 | 1/1 | 1/1 | 1/1 |
-| fire_safety_and_building_code | 2/2 | 2/2 | 2/2 | 1/1 | 1/1 | 0/1 | 1/1 |
-| parking | 2/2 | 2/2 | 2/2 | 1/1 | 0/1 | 1/1 | 1/1 |
-| fees_and_utility_connections | 0/2 | 0/2 | 1/2 | 0/1 | 0/1 | 0/1 | 0/1 |
+| setbacks | 6/15 | 12/15 | 12/15 | 4/5 | 4/5 | 3/5 | 6/10 |
+| review_process_and_timelines | 0/12 | 3/12 | 6/12 | 0/4 | 1/4 | 1/4 | 4/8 |
+| unit_size_and_count | 3/12 | 4/12 | 4/12 | 1/4 | 0/4 | 1/4 | 4/8 |
+| definitions_and_other | 0/6 | 0/6 | 2/6 | 0/2 | 1/2 | 1/2 | 0/4 |
+| design_and_objective_standards | 3/6 | 3/6 | 3/6 | 1/2 | 1/2 | 1/2 | 1/4 |
+| jadu | 0/6 | 3/6 | 2/6 | 2/2 | 1/2 | 1/2 | 3/4 |
+| owner_occupancy_and_deed_restrictions | 6/6 | 6/6 | 6/6 | 2/2 | 2/2 | 2/2 | 4/4 |
+| zones_and_lot_eligibility | 0/3 | 0/3 | 0/3 | 0/1 | 0/1 | 0/1 | 0/2 |
+| conversions_and_nonconforming | 3/3 | 3/3 | 3/3 | 1/1 | 1/1 | 1/1 | 2/2 |
+| fire_safety_and_building_code | 3/3 | 2/3 | 3/3 | 1/1 | 1/1 | 0/1 | 2/2 |
+| parking | 3/3 | 3/3 | 3/3 | 1/1 | 0/1 | 1/1 | 2/2 |
+| fees_and_utility_connections | 1/3 | 0/3 | 1/3 | 0/1 | 0/1 | 0/1 | 0/2 |
 
-**What this shows.** More of HCD's letters means more of HCD's findings found: 33% with the
-law and handbook alone, 48% with the 10 closest letters, 54% with every letter. Every-letter
-beat law-only in all four city runs (Gardena 2 and 1 to 4 and 5 caught, Colusa 7 and 7 to 9
-and 10). The gain is largest on setbacks and on review process and timelines, the kind of
-finding HCD explains in other cities' letters rather than spelling out in the statute.
-Every-letter beat the 10 closest letters by 3 findings out of 52, which is within the noise
-of two cities. More context also means more quotes to get wrong: 12 predictions with every
-letter were dropped by the quote check, none in the smaller setups. Most drops (30 of 32 over
-all runs) quoted real statute or handbook text but named the wrong document for it. Counting
-those would lift every-letter recall from 54% to 58% (`results/scores_lenient/`); the
-headline numbers don't count them.
+**What this shows.** More of HCD's letters means more of HCD's findings found: 36% with the
+law and handbook alone, 50% with the 10 closest letters, 58% with every letter. Each run is
+compared with the same city's run of the other setup, finding by finding:
+
+| Comparison | Caught only by the first | Caught only by the second | Sign test p |
+|---|---|---|---|
+| Every letter vs law and handbook only | 20 | 3 | <0.001 |
+| 10 closest letters vs law and handbook only | 13 | 2 | 0.007 |
+| Every letter vs 10 closest letters | 11 | 5 | 0.21 |
+
+HCD's letters clearly help. Every letter caught at least as many findings as the 10 closest
+letters in all six paired runs and more in five, but with two cities that gap is not
+statistically settled. The gain is largest on setbacks and on review process and timelines,
+the kind of finding HCD explains in other cities' letters rather than spelling out in the
+statute. More context also means more quotes to get wrong: 13 predictions with every letter
+were dropped by the quote check, 1 in all the smaller-setup runs. Most drops quoted real
+statute or handbook text but named the wrong document for it; counting those would lift
+every-letter recall from 58% to 60% (`results/scores_lenient/`). The headline numbers don't
+count them.
 
 ## Past 2M tokens
 
 To test long-context accuracy, we kept every letter and added unrelated Government Code
 sections (Titles 7, 5 and 4: planning, local agencies, cities) as filler, then asked the same
-question. Both cities, one run each:
+question. Both cities:
 
-| Prompt | Recall | Dropped by quote check | Time to first token | Total time |
-|---|---|---|---|---|
-| ~420k tokens (every letter, 4 runs) | 54% (28/52) | 12 | 8 to 66 s | 4 to 8 min |
-| ~1.0M tokens, filler in front | 50% (13/26) | 2 | 21 s | 4.5 to 7 min |
-| ~1.98M tokens, filler in front | 46% (12/26) | 10 | 49 to 50 s | 7 to 9 min |
-| ~1.98M tokens, ADU documents shuffled in among the filler | 62% (16/26) | 0 | 44 to 64 s | 6 to 11 min |
-| 2,162,256 and 2,165,767 tokens, filler in front | 46% (12/26) | 8 | 51 to 68 s | 7 to 9 min |
+| Prompt | Runs per city | Recall | Dropped by quote check | Time to first token | Total time |
+|---|---|---|---|---|---|
+| ~420k tokens (every letter, no filler) | 3 | 58% (45/78) | 13 | 8 to 66 s | 4 to 8 min |
+| ~1.0M tokens, filler in front | 1 | 50% (13/26) | 2 | 21 s | 4.5 to 7 min |
+| ~1.98M tokens, filler in front | 1 | 46% (12/26) | 10 | 49 to 50 s | 7 to 9 min |
+| ~1.98M tokens, ADU documents shuffled in among the filler | 2 | 54% (28/52) | 0 | 44 to 64 s | 5 to 11 min |
+| 2,162,256 and 2,165,767 tokens, filler in front | 1 | 46% (12/26) | 8 | 51 to 68 s | 7 to 9 min |
 
-In the "filler in front" runs, all the filler sat before the ADU documents. When the same
-~1.98M tokens were shuffled so the ADU documents sat among the filler, recall was 62% with no
-quote dropped, the best of any setup. That is one run per city, so we read it as: Savant kept
-its accuracy at 2M tokens, and the earlier dip came from where the documents sat, not from the
-size. Past about 2M tokens with the filler in front, 3 to 7 predictions per run quoted
-something that isn't in the source. The quote check caught all of them, so none reached the page.
+With the ADU documents shuffled in among ~1.98M tokens of filler, recall over four runs was
+54% against 58% at ~420k tokens with no filler. Matched run for run, each setup caught 6
+findings the other missed, so at this sample size we can't tell them apart. The two shuffled
+runs per city gave 16 and 12 of 26, which shows how much one run moves. With all the filler in
+front, recall was 46% to 50% (one run per city), and 8 to 10 predictions per run past ~2M
+quoted something that isn't in the source. The quote check caught all of them, so none
+reached the page.
 
 ## Sweep: whole library against retrieval
 
-The sweep asks, for each of the 17 cities, which of its rules HCD has rejected somewhere else.
+The sweep asks, for each of the 16 cities, which of its rules HCD has rejected somewhere else.
 We ran it two ways on the same documents. **Whole library:** every letter and every city text in
-one cached prompt of 668,676 tokens, one call per city. **Retrieval:** one prompt per city with
+one cached prompt of 557,691 tokens, one call per city. **Retrieval:** one prompt per city with
 the law, the handbook, that city's text and the 20 letters a section-level BM25 search ranks
-closest to it (up to 268,081 tokens). Then we read 40 random matches from each by hand
-(seed 20261217, `data/review/sweep_handcheck.json`).
+closest to it (up to 222,179 tokens). Then we checked 40 random matches from each
+(`scripts/sample_handcheck.py`, `data/review/sweep_handcheck.json`).
 
 | | Whole library | Retrieval |
 |---|---|---|
-| Sampled matches that hold up | 34 of 40 | 33 of 40 |
-| Sampled matches that are wrong | 0 of 40 | 3 of 40 |
-| Cities with the "less than 750" fee rule it flagged | 7 of 9 | 6 of 9 |
-| Matches (one per city and letter) | 101 | 75 |
-| Found only by this mode | 74 | 48 |
-| Estimated cost, 17 calls | $0.40 | $0.51 |
-| Median time per call | 8 min | 6 min |
+| Sampled matches that hold up | 26 of 40 | 30 of 40 |
+| Sampled matches that are weak | 11 of 40 | 6 of 40 |
+| Sampled matches that are wrong | 3 of 40 | 4 of 40 |
+| Matches (one per city and letter) | 81 | 75 |
+| Found only by this mode | 59 | 53 |
+| Matches citing a letter retrieval's search did not give that city | 43 of 81 | none, by design |
+| Estimated cost, 16 calls | $0.32 | $0.48 |
+| Median time per call | 7 min | 6 min |
 
-The rest of the sampled matches are weak: the city has a related rule, but something else in
-its text makes HCD's reasoning a poor fit. Each mode found matches the other missed, so
-retrieval is not a subset of the whole library; together they flagged all nine cities with the
-fee rule. The whole library made no wrong matches in the sample and cost less, because its
-prompt is cached after the first call while every retrieval prompt is different.
+The checks were done by separate Claude reviewers reading the full city text, the HCD letter
+and the statute, with one written rubric (`data/review/handcheck_rubric.md`), 10 matches each,
+not told which sweep a match came from. They are not Savant and not lawyers. Weak means the
+city has a related rule, but something in its text makes HCD's reasoning a poor fit.
+
+What this shows:
+
+* **About as precise.** Roughly two in three sampled matches hold up in either mode, and about
+  one in ten is wrong. The difference between the modes is within what a 40-match sample can show.
+* **Different reach.** The two modes agree on only 22 of their matches. 43 of the whole
+  library's 81 city-letter matches cite a letter that retrieval's search did not put in front
+  of that city, and the sampled ones of those hold up about as often (11 of 18) as the rest
+  (15 of 22). Retrieval cannot make those matches without a better search; the whole library
+  doesn't need one.
+* **Cheaper per run.** The whole-library prompt is larger but costs less in total, because after
+  the first call it is read from the cache at a tenth of the input price. Each retrieval prompt is
+  different, so none of it is cached.
+* **Each run is a sample.** Nine city texts contain HCD's rejected "less than 750 square feet" fee
+  cutoff. This whole-library run flagged 4 of them, the first whole-library run (17 city texts,
+  kept in `results/archive/`) flagged 7, and the two runs together flagged all 9. Retrieval flagged
+  7 in its one run. At about $0.32 a run, running the sweep more than once is the cheap fix.
 
 The report also lists, for each kept match, the other city texts that share at least 70% of the
 city quote word for word, and whether the sweep flagged them too. Same words are a lead, not a
@@ -199,22 +228,22 @@ finding.
 
 ## Cost and speed
 
-Totals over all 93 Savant calls in this repo: 34,799,614 prompt tokens (13,342,592 of them
-served from cache) and 1,856,703 output tokens, about **$3.21** at Savant's launch prices as
+Totals over all 133 Savant calls in this repo: 48,979,814 prompt tokens (21,717,888 of them
+served from cache) and 2,521,106 output tokens, about **$4.20** at Savant's launch prices as
 reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's
 own docs list no price, so dollar figures are estimates; token counts come from the API's usage
 field, and `SPALL_PRICE_*` in `.env` changes the prices.
 
 | Call | Prompt tokens | Estimated cost | Time to first token | Total time |
 |---|---|---|---|---|
-| Whole-library sweep, first city (library not cached yet) | 668,675 | $0.08 | 21.0 s | 8.2 min |
-| Whole-library sweep, each later city (668,288 tokens cached) | 668,668 to 668,676 | $0.01 to $0.03 | 3.3 to 7.8 s | up to 10.6 min (median 8) |
+| Whole-library sweep, first city (library not cached yet) | 557,690 | about $0.07 | 16.2 s | 8.5 min |
+| Whole-library sweep, each later city (557,312 tokens cached) | 557,683 to 557,691 | $0.01 to $0.02 | 3.6 to 8.9 s | 3 to 8 min (median 7) |
 | Builder mode, sample letter | 419,674 | about $0.05 | 17.4 s | 5.4 min |
 | Blind test, every letter | 418,906 to 422,417 | about $0.06 | 7.9 to 65.5 s | 4.7 to 7.8 min |
 | Blind test, past 2M | 2,162,256 to 2,165,767 | about $0.24 | 51.0 to 68.5 s | 7.2 to 9.0 min |
 
-Caching cut the sweep's input cost per call by about 90% and its time to first token from 21 s
-to 3 to 8 s. Time to first token is the first streamed event; Savant reasons before it answers,
+Caching cut the sweep's input cost per call by about 90% and its time to first token from 16 s
+to 4 to 9 s. Time to first token is the first streamed event; Savant reasons before it answers,
 so the answer text itself starts minutes in on the biggest calls (logged as `ttfa_s`).
 
 ## Reproduce it
@@ -238,27 +267,30 @@ stored as a secret.
 
 * **State ADU Law**: Government Code sections 66310 to 66342 (36 sections), from
   california.public.law, a mirror of leginfo.legislature.ca.gov. Leginfo refuses automated
-  requests, so we spot-checked two passages (66314(f), 66317(a)(1)) against leginfo by hand:
+  requests, so we spot-checked two passages (66314(f), 66317(a)(1)) against leginfo:
   identical.
 * **HCD ADU Handbook**, March 2026 update, from hcd.ca.gov.
 * **HCD letters**: 99 letters (findings, technical assistance, notices of violation)
   from HCD's public folder. HCD lists them only in a dashboard, so this is every letter we
   found, not necessarily every letter HCD has sent.
-* **City and county ADU texts**: 17 adopted ordinances or code chapters, only from
-  the city's or county's own website. They show the rules as adopted in that ordinance; later
-  amendments are not checked.
+* **City and county ADU texts**: 16 ordinances or code chapters, only from the city's or
+  county's own website. They show the rules as written in that document; later amendments are
+  not checked. A 17th link (Los Alamitos) turned out to be a PDF notice, not the ordinance, and
+  is excluded (`data/excluded/`).
 
 ## Limits
 
-* **Two blind-test cities.** Gardena and Colusa give 26 HCD findings in total, so one or two
-  findings either way is within run-to-run noise. Each setup was run twice to show that noise.
+* **Two blind-test cities.** Gardena and Colusa give 26 HCD findings in total. The three main
+  setups were run three times per city and compared run for run (see the sign tests above);
+  the filler setups have one or two runs per city, so their differences are within noise.
 * **The judge is also Savant.** Every match it made is saved in `results/scores/` with both
-  texts, so it can be checked by hand.
+  texts, so anyone can check it.
 * **An extra prediction is not necessarily wrong.** HCD's letters don't claim to list every
   problem in an ordinance, so predictions HCD didn't make are counted, not scored as errors.
-* **Sweep matches are leads, not rulings.** We read a random 40 matches from each sweep by hand:
-  34 and 33 hold, 0 and 3 are wrong (`data/review/sweep_handcheck.json`). The other matches
-  were not read one by one. The model also sometimes gives one rule two pattern names.
+* **Sweep matches are leads, not rulings.** In a random 40 from each sweep, 26 and 30 hold up and
+  3 and 4 are wrong. Those checks were done by Claude reviewers, not by a lawyer or HCD, and the
+  other matches were not checked one by one. The model also sometimes gives one rule two
+  pattern names, and two runs of the same sweep don't flag exactly the same rules.
 * **Old texts.** City texts show the rules as adopted in the loaded ordinance or code page.
   Later amendments are not checked.
 * **Very long prompts cost accuracy.** See "Past 2M tokens". The quote filter stops misquotes
@@ -268,7 +300,7 @@ stored as a secret.
 * **Time to first token** is the first streamed event. Savant reasons before it writes, so the
   answer itself starts later; total time is logged too.
 * **The statute comes from a mirror** (california.public.law). Two passages were checked
-  against leginfo by hand.
+  against leginfo.
 * **Not legal advice.**
 
 ## Credit

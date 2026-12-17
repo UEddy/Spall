@@ -104,6 +104,32 @@ def blind_tables(scores: list[dict]) -> tuple[list[list[str]], list[list[str]], 
     return rows, topic_rows, totals
 
 
+def paired(scores: list[dict], a: str, b: str) -> tuple[int, int, int, float]:
+    from math import comb
+    by = defaultdict(dict)
+    for sc in scores:
+        by[sc["setup"]][(sc["city"], sc.get("run", 1))] = {p[0] for p in sc.get("pairs", [])}
+    runs = sorted(set(by[a]) & set(by[b]))
+    a_only = sum(len(by[a][k] - by[b][k]) for k in runs)
+    b_only = sum(len(by[b][k] - by[a][k]) for k in runs)
+    n, k = a_only + b_only, min(a_only, b_only)
+    p = min(1.0, 2 * sum(comb(n, i) for i in range(k + 1)) / 2 ** n) if n else 1.0
+    return len(runs), a_only, b_only, p
+
+
+PAIRS = [("all_letters", "law_only"), ("closest10", "law_only"), ("all_letters", "closest10"),
+         ("all_letters_2m_mixed", "all_letters"), ("all_letters_2m", "all_letters")]
+
+
+def paired_rows(scores: list[dict]) -> list[list[str]]:
+    rows = []
+    for a, b in PAIRS:
+        n, x, y, p = paired(scores, a, b)
+        if n:
+            rows.append([f"{SETUP_LABEL[a]} vs {SETUP_LABEL[b]}", str(n), str(x), str(y), "<0.001" if p < 0.001 else f"{p:.3f}"])
+    return rows
+
+
 def _md_table(head: list[str], rows: list[list[str]]) -> str:
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     out += ["| " + " | ".join(r) + " |" for r in rows]
@@ -132,6 +158,12 @@ def build() -> Path:
                            _pct(int(t["caught"]), int(t["key"])) + f" ({int(t['caught'])}/{int(t['key'])})",
                            str(int(t["unmatched"])), str(int(t["dropped"])), f"{int(t['tokens']):,}"]
                           for s, t in totals.items() if t["key"]]), "",
+               "### Is the difference more than noise?", "",
+               "Each pair of setups compared on the same city and run number. A finding counts for one setup when",
+               "that setup caught it and the other did not in the same run. The p-value is a two-sided sign test on",
+               "those findings: a small value means the split is unlikely if the two setups were equally good.", "",
+               _md_table(["Comparison", "Matched runs", "Caught only by the first", "Caught only by the second", "Sign test p"],
+                         paired_rows(scores)), "",
                "### Recall by finding type", "",
                _md_table(["Finding type"] + [SETUP_LABEL[s] for s in SETUPS if totals[s]["key"]], topic_rows), ""]
 
@@ -161,21 +193,24 @@ def build() -> Path:
                      "law_quote_nowhere": "law quote not found anywhere in the library",
                      "city_quote": "city quote not found in the city's text", "other": "other"}
             md += ["### Why predictions were dropped", "",
+                   "Counted over the runs that record a reason (runs before the reason was logged count only in the totals above).", "",
                    _md_table(["Reason", "Predictions"], [[label.get(r, r), str(k)] for r, k in
                                                          sorted(reasons.items(), key=lambda kv: -kv[1])]), ""]
         lenient = {(d["city"], d["setup"], d.get("run", 1)): d for d in _load("scores_lenient/*.json")}
         if lenient:
-            agg = defaultdict(lambda: [0, 0, 0])
+            agg = defaultdict(lambda: [0, 0, 0, 0])
             for sc in scores:
                 k = (sc["city"], sc["setup"], sc.get("run", 1))
                 if k in lenient:
                     a = agg[sc["setup"]]
-                    a[0] += sc["caught"]; a[1] += lenient[k]["caught"]; a[2] += sc["key_findings"]
+                    a[0] += sc["caught"]; a[1] += lenient[k]["caught"]; a[2] += sc["key_findings"]; a[3] += 1
             md += ["### Recall if misplaced law quotes were kept", "",
                    "The same answers scored again, keeping predictions whose only fault was quoting real statute or",
-                   "handbook text but naming the wrong document for it. The city quote still has to match.", "",
-                   _md_table(["Setup", "Recall as scored", "Recall with those kept"],
-                             [[SETUP_LABEL[s], _pct(a[0], a[2]) + f" ({a[0]}/{a[2]})", _pct(a[1], a[2]) + f" ({a[1]}/{a[2]})"]
+                   "handbook text but naming the wrong document for it. The city quote still has to match. Only runs",
+                   "that were rescored this way are counted, and the judge reads every pair again, so a run can also",
+                   "come out one finding lower.", "",
+                   _md_table(["Setup", "Runs rescored", "Recall as scored", "Recall with those kept"],
+                             [[SETUP_LABEL[s], str(a[3]), _pct(a[0], a[2]) + f" ({a[0]}/{a[2]})", _pct(a[1], a[2]) + f" ({a[1]}/{a[2]})"]
                               for s, a in sorted(agg.items(), key=lambda kv: SETUPS.index(kv[0]) if kv[0] in SETUPS else 99)]), ""]
 
     retr = (_load("sweep_retrieval.json") or [None])[0]
@@ -324,11 +359,17 @@ def _handcheck() -> dict:
     p = config.ROOT / "data" / "review" / "sweep_handcheck.json"
     if not p.exists():
         return {}
-    return {_hkey(r): r for r in json.loads(p.read_text())["items"]}
+    out: dict = {}
+    for r in json.loads(p.read_text())["items"]:
+        k = _hkey(r)
+        if k in out:  # the same match drawn in both samples: one entry per draw, so both are counted
+            k = k + (r["sampled_from"][0],)
+        out[k] = r
+    return out
 
 
 def _handcheck_md(hc: dict) -> list[str]:
-    """Per-mode counts for the random sample of sweep matches read by hand."""
+    """Per-mode counts for the random sample of sweep matches checked by reviewers."""
     meta = json.loads((config.ROOT / "data" / "review" / "sweep_handcheck.json").read_text())
     rows = []
     for mode, label in (("full", "Whole library"), ("retrieval", "Retrieval")):
@@ -339,14 +380,18 @@ def _handcheck_md(hc: dict) -> list[str]:
         for v in got:
             n[v["verdict"]] += 1
         rows.append([label, str(len(got)), str(n["holds"]), str(n["weak"]), str(n["wrong"])])
+    samp = meta.get("sample", {})
+    seeds = ", ".join(f"{lab} seed {samp.get(m, {}).get('seed')}" for m, lab in (("full", "whole library"), ("retrieval", "retrieval"))
+                      if isinstance(samp.get(m), dict))
     out = ["### Sample check", "",
-           f"A random sample of the kept matches ({len(meta.get('sample', {}).get('full', []))} per sweep, seed {meta.get('seed')},",
-           "drawn by `scripts/sample_handcheck.py`) was checked against the full city text, the HCD letter and",
-           "the statute (`data/review/sweep_handcheck.json`). The checks were done by separate Claude reviewers,",
-           "not by Savant and not yet by a lawyer; the reviewers saw which sweep each match came from.",
+           f"A random sample of each sweep's kept matches ({seeds}; `scripts/sample_handcheck.py`) was checked",
+           "against the full city text, the HCD letter and the statute (`data/review/sweep_handcheck.json`). The checks",
+           "were done by separate Claude reviewers, not by Savant and not by a lawyer, all with the same written rubric",
+           "(`data/review/handcheck_rubric.md`). Reviewers were not told which sweep a match came from.",
            "Weak means the city has a related rule, but something in its text makes HCD's reasoning a poor fit.", "",
            _md_table(["Sweep", "Sampled", "Hold", "Weak", "Wrong"], rows), ""]
-    out += [f"* {v['city_doc']} {v['city_section']} ({v['verdict']}): {v.get('note', '')}"
+    lab = {"full": "whole library", "retrieval": "retrieval"}
+    out += [f"* {v['city_doc']} {v['city_section']} ({lab.get(v['sampled_from'][0], '')}, {v['verdict']}): {v.get('note', '')}"
             for v in hc.values() if v["verdict"] != "holds"] + [""]
     return out
 

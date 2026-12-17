@@ -262,7 +262,8 @@ def judge(lib: Library, city_id: str, jurisdiction: str, setup: str, rescore: bo
 
 # ---------------------------------------------------------------- sweep
 
-def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, only: list[str] | None = None) -> dict:
+def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, only: list[str] | None = None,
+          run: str = "") -> dict:
     """Cross-city sweep.
 
     mode="full": every call carries the whole library (law, handbook, all 99 letters, every
@@ -291,6 +292,8 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
             tag = f"sweep_retrieval.{c.id.split(':', 1)[1]}"
         else:
             raise ValueError(mode)
+        if run:
+            tag += f".{run}"
         jobs.append((tag, corpus, prompts.SWEEP.format(n_cities=n, cities=names), picked))
 
     def run(job):
@@ -337,7 +340,8 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
     out = {"mode": mode, "batch": batch, "cities": [d.id for d in cities], "calls": calls, "kept": kept,
            "dropped": dropped,
            "patterns": {k: sorted(v) for k, v in sorted(patterns.items(), key=lambda kv: -len(kv[1]))}}
-    _save("sweep.json" if mode == "full" else f"sweep_{mode}.json", out)
+    stem = "sweep" if mode == "full" else f"sweep_{mode}"
+    _save(f"{stem}.{run}.json" if run else f"{stem}.json", out)
     return out
 
 

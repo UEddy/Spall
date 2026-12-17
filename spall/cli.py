@@ -10,7 +10,7 @@
   judge CITY [SETUP..]  score blind-test runs against the answer key
   judge-lenient CITY [SETUP..]  same, also counting predictions whose only fault is citing real law
                         text to the wrong document (saved under results/scores_lenient/)
-  sweep [full|retrieval] [BATCH] [WORKERS]
+  sweep [full|retrieval] [BATCH] [WORKERS] [rN]
                         cross-city sweep; "retrieval" is the short-context baseline (one city per call)
   builder FILE [CITY]   builder mode on a corrections letter text file
   report                write results/*.md and docs/results.html from saved results
@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 import time
 
@@ -163,7 +164,9 @@ def main(argv: list[str] | None = None) -> None:
         mode = args[0] if args else "full"
         batch = int(args[1]) if len(args) > 1 else (5 if mode == "full" else 1)
         workers = int(args[2]) if len(args) > 2 else 1
-        r = tasks.sweep(lib, batch=batch, mode=mode, workers=workers)
+        run = args[3] if len(args) > 3 else ""  # e.g. r2: a repeat run saved as sweep.r2.json
+        assert not run or re.fullmatch(r"r[0-9]+", run), "run tag must look like r2"
+        r = tasks.sweep(lib, batch=batch, mode=mode, workers=workers, run=run)
         print(len(r["kept"]), "kept,", len(r["dropped"]), "dropped;", len(r["patterns"]), "patterns")
     elif cmd == "builder":
         from pathlib import Path

@@ -1,0 +1,2 @@
+  [blind.gardena-ord-1883.all_letters_2m_mixed] prompt=1,984,276 cached=0 out=31,251 ttft=44.2s ttfa=353.31s total=378.44s
+gardena-ord-1883 all_letters_2m_mixed {'city': 'gardena-ord-1883', 'setup': 'all_letters_2m_mixed', 'run': 1, 'prompt_tokens': 1984276, 'cached_tokens': 0, 'completion_tokens': 31251, 'ttft_s': 44.2, 'ttfa_s': 353.31, 'total_s': 378.44, 'cost_usd': 0.0}

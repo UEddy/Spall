@@ -1,0 +1,2 @@
+  [blind.colusa-ord-568.all_letters_2m_mixed] prompt=1,980,765 cached=0 out=33,077 ttft=64.36s ttfa=594.47s total=642.19s
+colusa-ord-568 all_letters_2m_mixed {'city': 'colusa-ord-568', 'setup': 'all_letters_2m_mixed', 'run': 1, 'prompt_tokens': 1980765, 'cached_tokens': 0, 'completion_tokens': 33077, 'ttft_s': 64.36, 'ttfa_s': 594.47, 'total_s': 642.19, 'cost_usd': 0.0}

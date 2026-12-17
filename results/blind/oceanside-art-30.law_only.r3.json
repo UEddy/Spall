@@ -1,0 +1,159 @@
+{
+  "city": "oceanside-art-30",
+  "setup": "law_only",
+  "run": 3,
+  "letters_in_context": [],
+  "prompt_tokens": 111515,
+  "cached_tokens": 111488,
+  "completion_tokens": 18102,
+  "ttft_s": 0.83,
+  "ttfa_s": 163.09,
+  "total_s": 177.55,
+  "cost_usd": 0.0102,
+  "predictions": [
+    {
+      "city_section": "3006.E",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "Oceanside requires owner-occupancy for every JADU, but State ADU Law forbids an owner-occupancy requirement when the JADU has separate sanitation facilities or the owner is a public agency, land trust or housing organization.",
+      "city_quote": "All JADUs are subject to an owner-occupancy requirement. A natural person with legal or equitable title to the property must reside on the property, in either the primary dwelling or JADU, as the person’s legal domicile and permanent residence.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.6",
+      "topic": "design_and_objective_standards",
+      "problem": "Oceanside requires ADUs to be 'architecturally compatible' with the primary dwelling in design, materials, colors and finishes, which is a subjective standard that State ADU Law does not allow local agencies to impose on ADUs.",
+      "city_quote": "ADUs shall be architecturally compatible with the primary dwelling in terms of design, building and roofing materials, colors, and exterior finishes.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "Language such as “privacy,” “compatibility with neighboring properties,” “promoting design harmony and balance,” “must maintain similar architecture style,” or requiring “high quality materials” are subjective and may not be imposed on ADU development",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.3.c",
+      "topic": "setbacks",
+      "problem": "Oceanside requires every ADU to meet the front yard setback, but State ADU Law forbids front setback rules that can preclude an 800-square-foot ADU with four-foot side and rear setbacks, and bars local standards altogether for 66323 Units.",
+      "city_quote": "All ADUs shall meet the front yard setback.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.1.a",
+      "topic": "unit_size_and_count",
+      "problem": "Oceanside caps an attached ADU at 50 percent of the primary dwelling's living area, but State ADU Law prohibits maximum size limits below 850 square feet (1,000 square feet for an ADU with more than one bedroom).",
+      "city_quote": "An ADU attached to an existing primary dwelling shall have a minimum size of 150 square feet and shall not exceed 50 percent of the total existing or proposed living area of the primary dwelling",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "maximum unit size requirements must allow an ADU of at least 850 square feet of interior livable space, or 1,000 square feet of interior livable space for ADUs with more than one bedroom.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.1.d",
+      "topic": "height",
+      "problem": "Oceanside caps 'Statewide Exemption' ADUs at 16 feet, but State ADU Law requires at least 18 feet for detached ADUs near transit or on multifamily multistory lots and 25 feet for attached ADUs.",
+      "city_quote": "An attached or detached ADU with a maximum size of 850 square-feet or 1,000 square-foot with more than one bedroom shall be permitted in any circumstance subject to a maximum height of 16 feet, four foot side and rear setbacks, and compliance with all building codes.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit that is within one-half of one mile walking distance of a major transit stop or a high-quality transit corridor",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.B.3.f",
+      "topic": "unit_size_and_count",
+      "problem": "Oceanside allows at most one ADU or JADU on a single-family parcel (as a JADU/ADU combination), but State ADU Law requires it to allow at least one converted ADU, one JADU and one new detached ADU together.",
+      "city_quote": "Only one ADU or JADU shall be permitted on a parcel developed with an ... existing or proposed single family residence unless constructed as a JADU and ADU combination in accordance with Section 3006.B.4.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "on single-family lots, local agencies must allow at least one ADU constructed from existing space, one JADU, and one newly constructed detached ADU.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.B.5.c",
+      "topic": "unit_size_and_count",
+      "problem": "Oceanside permits only two detached ADUs on a multifamily site, but State ADU Law requires up to eight detached ADUs on a lot with an existing multifamily dwelling (not to exceed the number of existing units).",
+      "city_quote": "The construction of two detached ADUs with a maximum size of 850 square ... feet, or 1,000 square feet with more than one bedroom, shall be permitted in addition to ADUs created within non-livable space, subject to a maximum height of 16 feet, and four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66323(a)(4)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.B.2",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "Oceanside prohibits ADUs and JADUs on dwellings built under SB 9, but ADU Law and SB 9 are complementary, so ADUs must still be ministerially approved on residential lots that also use SB 9.",
+      "city_quote": "ADUs and JADUs shall not be permitted in conjunction with dwelling units constructed in accordance with both Government Code Section 65852.21 and Section 66411.7 (Senate Bill No. 9).",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "When an SB 9 lot split has not occurred, the lot is eligible to receive up to two primary units under SB 9, as well as whatever combination of ADUs and JADUs it would otherwise be entitled to under ADU Law if SB 9 was not being used.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.4.a",
+      "topic": "height",
+      "problem": "Oceanside makes ADUs over 16 feet tall comply with the base district height limit, which can be lower than the 18-foot (transit or multifamily multistory) and 25-foot (attached) height minimums State ADU Law requires.",
+      "city_quote": "ADUs exceeding 850 square feet or 1,000 square feet with more than one bedroom, and/or a height of 16 feet shall comply with the height and maximum lot coverage of the underlying zoning district.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 16 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

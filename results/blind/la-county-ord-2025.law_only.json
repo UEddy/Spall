@@ -1,0 +1,14 @@
+{
+  "city": "la-county-ord-2025",
+  "setup": "law_only",
+  "run": 1,
+  "letters_in_context": [],
+  "prompt_tokens": 60362,
+  "cached_tokens": 0,
+  "completion_tokens": 599,
+  "ttft_s": 2.31,
+  "ttfa_s": 8.66,
+  "total_s": 11.54,
+  "cost_usd": 0.0063,
+  "predictions": []
+}

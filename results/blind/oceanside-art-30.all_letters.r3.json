@@ -1,0 +1,588 @@
+{
+  "city": "oceanside-art-30",
+  "setup": "all_letters",
+  "run": 3,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:piedmont-adu-041023",
+    "HCD:oakland-adu-07052023",
+    "HCD:modesto-adu-11272023",
+    "HCD:glendale-adu-findings-120723",
+    "HCD:port-hueneme-adu-ta-012424",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:ross-adu-findings-053124",
+    "HCD:glendale-adu-nov-061924",
+    "HCD:port-hueneme-adu-nov-070924",
+    "HCD:needles-adu-findings-072224",
+    "HCD:san-marino-adu-findings-8262024",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:kings-county-adu-findings-091624",
+    "HCD:san-diego-county-adu-findings-092424",
+    "HCD:rancho-cordova-adu-findings-102324",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:los-angeles-adu-findings-111924",
+    "HCD:fountain-valley-adu-findings-120624",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:contra-costa-county-adu-findings-122424",
+    "HCD:napa-county-adu-findings-02182025",
+    "HCD:anaheim-adu-sb9-findings-032425",
+    "HCD:irvine-adu-ta-032725",
+    "HCD:cupertino-adu-findings-04242025",
+    "HCD:ukiah-adu-findings-04242025",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:menifee-adu-findings-063025",
+    "HCD:upland-adu-findings-070825",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:glendale-adu-follow-up-nov-081525",
+    "HCD:bradbury-adu-ta-100825",
+    "HCD:carmel-adu-ta-100825",
+    "HCD:coachella-adu-ta-100825",
+    "HCD:davis-adu-ta-100825",
+    "HCD:fairfield-adu-ta-100825",
+    "HCD:hayward-adu-ta-100825",
+    "HCD:hemet-adu-ta-100825",
+    "HCD:merced-county-adu-ta-100825",
+    "HCD:norwalk-adu-ta-100825",
+    "HCD:ojai-adu-ta-100825",
+    "HCD:oxnard-adu-ta-100825",
+    "HCD:poway-adu-ta-100825",
+    "HCD:vallejo-adu-ta-100825",
+    "HCD:simi-valley-adu-findings-102925",
+    "HCD:los-angeles-county-adu-findings-120125",
+    "HCD:calabasas-adu-ta-12052025",
+    "HCD:orange-county-adu-ta-12052025",
+    "HCD:stockton-adu-ta-12052025",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:yorba-linda-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:oakland-adu-findings-121025",
+    "HCD:santa-clarita-adu-sb9-findings-121025",
+    "HCD:hermosa-beach-adu-findings-122925",
+    "HCD:roseville-adu-findings-010626",
+    "HCD:west-covina-adu-nopv-01122026",
+    "HCD:sacramento-adu-findings-012026",
+    "HCD:palmdale-adu-findings-021126",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:half-moon-bay-adu-ta-02272026",
+    "HCD:san-clemente-adu-ta-02272026",
+    "HCD:south-pasadena-adu-ta-02272026",
+    "HCD:tustin-adu-ta-02272026",
+    "HCD:los-angeles-adu-ta-3242026",
+    "HCD:garden-grove-adu-findings-03302026",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:san-bernardino-adu-findings-042226",
+    "HCD:calabasas-adu-findings-05042026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:anaheim-adu-ta-05082026",
+    "HCD:gardena-adu-findings-05082026",
+    "HCD:hermosa-beach-sub-compliant-050826",
+    "HCD:la-mesa-adu-ta-05112026",
+    "HCD:lakewood-adu-ta-05112026",
+    "HCD:monterey-adu-ta-05112026",
+    "HCD:mountain-view-adu-ta-05112026",
+    "HCD:san-pablo-adu-findings-052026",
+    "HCD:napa-county-adu-findings-060126",
+    "HCD:thousand-oaks-adu-findings-060126",
+    "HCD:covina-adu-findings-060226",
+    "HCD:fremont-adu-ta-06122026",
+    "HCD:berkeley-adu-findings-061626",
+    "HCD:el-monte-adu-findings-062426",
+    "HCD:la-quinta-adu-findings-062426",
+    "HCD:larkspur-adu-findings-070726",
+    "HCD:san-diego-county-adu-findings-070726",
+    "HCD:los-altos-hills-adu-findings-071426",
+    "HCD:martinez-adu-findings-071426",
+    "HCD:colusa-adu-findings-072426",
+    "HCD:san-juan-capistrano-adu-findings-081126",
+    "HCD:sacramento-adu-findings-081826",
+    "HCD:san-bruno-adu-findings-082826",
+    "HCD:anaheim-adu-ta-09012026",
+    "HCD:lawndale-adu-findings-091526"
+  ],
+  "prompt_tokens": 470340,
+  "cached_tokens": 336000,
+  "completion_tokens": 38440,
+  "ttft_s": 8.69,
+  "ttfa_s": 301.26,
+  "total_s": 337.81,
+  "cost_usd": 0.036,
+  "predictions": [
+    {
+      "city_section": "3006.B.1",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "Limits ADUs to zone districts allowing single-family or multifamily use and omits mixed-use zones, although State ADU Law requires ministerial approval within residential or mixed-use zones.",
+      "city_quote": "ADUs are permitted in all zone districts allowing single-family or multifamily use on lots developed with existing or proposed dwellings.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone",
+      "support": [
+        {
+          "doc": "HCD:menifee-adu-findings-063025",
+          "quote": "The Ordinance does not include mixed used zones, which allow for single-family or multi-family residential uses."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.B.f",
+      "topic": "unit_size_and_count",
+      "problem": "Limits a single-family parcel to one ADU or JADU, or a JADU plus one ADU, while State ADU Law requires ministerial approval of any combination of a converted ADU, a detached ADU, and a JADU, plus at least one ADU under section 66314.",
+      "city_quote": "Only one ADU or JADU shall be permitted on a parcel developed with an existing or proposed single family residence unless constructed as a JADU and ADU combination in accordance with Section 3006.B.4.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "support": [
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "The use of the term “any” followed by an enumeration of by-right ADU types permitted indicate that any of these ADU types can be combined on lots with existing or proposed single-family dwellings."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.B.5.a",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "Requires an existing, legally established multifamily structure before multifamily ADUs are allowed, excluding lots with a proposed multifamily dwelling that State ADU Law covers.",
+      "city_quote": "The property shall be developed with an existing, legally established multifamily structure(s).",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(iii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with a proposed multifamily dwelling, not more than two detached accessory dwelling units.",
+      "support": [
+        {
+          "doc": "HCD:half-moon-bay-adu-findings-11062024",
+          "quote": "An ADU created under Government Code section 66323, subdivision (a)(4) may be proposed on any lot with an existing or proposed multifamily dwelling on the lot. Limiting ADUs only to those lots with existing multifamily dwellings violates State ADU Law."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.B.5.c",
+      "topic": "unit_size_and_count",
+      "problem": "Caps detached multifamily ADUs at two units, at 850/1,000 square feet, and at 16 feet, while State ADU Law requires up to eight detached ADUs on an existing multifamily lot not exceeding existing units, no floor-area cap for 66323 units, and at least 18 feet where the multifamily dwelling is multistory or near transit.",
+      "city_quote": "The construction of two detached ADUs with a maximum size of 850 square feet, or 1,000 square feet with more than one bedroom, shall be permitted in addition to ADUs created within non-livable space, subject to a maximum height of 16 feet, and four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii), (b); 66321(b)(4)(C)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any accessory dwelling unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [
+        {
+          "doc": "HCD:cupertino-adu-findings-04242025",
+          "quote": "Therefore, the maximum sizes stated in this section may not apply to any unit created subject to Government Code section 66323, subdivision (a)(4)."
+        },
+        {
+          "doc": "HCD:cupertino-adu-findings-04242025",
+          "quote": "Under State ADU Law, a lot with a proposed or existing duplex not created through the provisions of Government Code section 65852.21, may create up to (1) eight detached ADUs, and (2) at least one ADU converted from non-livable space that meets “state building standards for dwellings.”"
+        },
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "For example, detached ADUs on a lot with an existing or proposed multifamily, multistory dwelling must be allowed 18 feet in height."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": false,
+        "law_quote": false,
+        "support_quotes": [
+          true,
+          true,
+          true
+        ]
+      },
+      "verified": false
+    },
+    {
+      "city_section": "3006.B.5.d",
+      "topic": "conversions_and_nonconforming",
+      "problem": "Bars conversion of existing livable space in multifamily dwellings into ADUs, although State ADU Law allows an ADU located within a proposed or existing primary dwelling and does not limit conversions to non-livable space.",
+      "city_quote": "Existing livable space of multi-family dwelling units shall not be converted to ADUs.",
+      "law_cite": "Gov. Code 66314(d)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "support": [
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "In addition to conversion of non-habitable space, the “located within” language allows for ADUs to be developed within habitable areas of multi-family structures."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.C.1",
+      "topic": "review_process_and_timelines",
+      "problem": "Requires the City to “act on” an ADU/JADU application within 60 days rather than to approve or deny it, and does not set the 15-business-day completeness determination or appeal process State ADU Law requires.",
+      "city_quote": "The City shall ministerially review and act on a building permit application for an ADU or JADU within 60 days after receiving the application.",
+      "law_cite": "Gov. Code 66317(a)(2)-(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "The permitting agency shall either approve or deny the application to create or serve an accessory dwelling unit within 60 days from the date the permitting agency receives a completed application if there is an existing single-family or multifamily dwelling on the lot.",
+      "support": [
+        {
+          "doc": "HCD:ukiah-adu-findings-04242025",
+          "quote": "The Ordinance uses the words “acted on”, but State ADU Law requires the City to “approve or deny” the application."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.C.1",
+      "topic": "review_process_and_timelines",
+      "problem": "Bars an ADU/JADU certificate of occupancy until the primary dwelling has occupancy, without the state emergency exception for ADUs in counties under a Governor’s proclamation.",
+      "city_quote": "A certificate of occupancy for an ADU or JADU shall not be issued before occupancy is granted for the primary dwelling.",
+      "law_cite": "Gov. Code 66328(b)",
+      "law_doc": "LAW:gov-66328",
+      "law_quote": "Notwithstanding subdivision (a), a local agency shall issue a certificate of occupancy for an accessory dwelling unit constructed in a county that is subject to a proclamation of a state of emergency made by the Governor on or after February 1, 2025",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The City must amend the Ordinance to note the exception in section 66328."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.C.5",
+      "topic": "fire_safety_and_building_code",
+      "problem": "Only exempts ADUs from sprinklers when the primary dwelling lacks them, without stating that ADU construction cannot trigger sprinkler requirements in the existing primary dwelling.",
+      "city_quote": "ADUs shall not be required to provide fire sprinklers if they are not required for the primary dwelling.",
+      "law_cite": "Gov. Code 66314(d)(12)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The construction of an accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing primary dwelling.",
+      "support": [
+        {
+          "doc": "HCD:roseville-adu-findings-010626",
+          "quote": "Therefore, the City must amend the Ordinance to clarify that the construction of ADUs do not trigger sprinkler requirements either in the ADU or in the primary dwelling."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.1.a",
+      "topic": "unit_size_and_count",
+      "problem": "Applies the 50-percent-of-primary-dwelling cap to proposed as well as existing primary dwellings and lacks the guarantee that an ADU of at least 800 square feet can be built.",
+      "city_quote": "An ADU attached to an existing primary dwelling shall have a minimum size of 150 square feet and shall not exceed 50 percent of the total existing or proposed living area of the primary dwelling, except as provided by the Statewide Exemption ADU provisions in Section 3006.D.1.d.",
+      "law_cite": "Gov. Code 66314(d)(4); 66321(b)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "If there is an existing primary dwelling, the total floor area of an attached accessory dwelling unit shall not exceed 50 percent of the existing primary dwelling.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "The Ordinance applies the 50 percent standard to properties with both existing and proposed primary dwellings, whereas statute only applies it when there is an existing primary dwelling."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.1.d",
+      "topic": "height",
+      "problem": "Caps Statewide Exemption ADUs at 16 feet, but State ADU Law requires at least 18 feet near transit or on a multifamily multistory lot and up to 25 feet for attached ADUs.",
+      "city_quote": "An attached or detached ADU with a maximum size of 850 square-feet or 1,000 square-foot with more than one bedroom shall be permitted in any circumstance subject to a maximum height of 16 feet, four foot side and rear setbacks, and compliance with all building codes.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit that is within one-half of one mile walking distance of a major transit stop or a high-quality transit corridor",
+      "support": [
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "For example, detached ADUs on a lot with an existing or proposed multifamily, multistory dwelling must be allowed 18 feet in height."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.2.a",
+      "topic": "jadu",
+      "problem": "Measures the JADU limit in square feet rather than 500 square feet of interior livable space and allows a JADU in any “primary dwelling,” though JADUs are limited to single-family residences.",
+      "city_quote": "A JADU shall be constructed entirely within an existing or proposed primary dwelling and shall not exceed 500 square-feet.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "support": [
+        {
+          "doc": "HCD:calabasas-adu-findings-05042026",
+          "quote": "The Ordinance fails to specify ‘interior livable space’ for the size of a JADU."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.3.a",
+      "topic": "setbacks",
+      "problem": "Imposes four-foot side and rear setbacks only for ADUs up to 850/1,000 square feet and 16 feet high, then applies larger underlying-zone setbacks to larger or taller ADUs, contrary to the four-foot cap for non-conversion ADUs and the exemption of 66323 units from local standards.",
+      "city_quote": "ADUs exceeding the maximum square footage or height specified in this provision shall be subject to compliance with setbacks of the underlying zoning district.",
+      "law_cite": "Gov. Code 66314(d)(7); 66323(b)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure or a new structure constructed in the same location and to the same dimensions as an existing structure.",
+      "support": [
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "Therefore, the City must amend the Ordinance to clarify these conditions, regardless of the setback requirements imposed in the “applicable zoning district”."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.3.c",
+      "topic": "setbacks",
+      "problem": "Requires every ADU to meet the front yard setback, which can preclude an 800-square-foot ADU and cannot be applied to units covered by section 66323.",
+      "city_quote": "All ADUs shall meet the front yard setback.",
+      "law_cite": "Gov. Code 66321(b)(3); 66323(b)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-county-adu-findings-120125",
+          "quote": "The County’s Ordinance restricting the location of ADUs is inconsistent with State ADU Law."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.5.a",
+      "topic": "parking",
+      "problem": "Requires one additional off-street parking space per unit without limiting it to one per ADU or bedroom, whichever is less, and without excluding JADUs or efficiency units from parking.",
+      "city_quote": "One additional off-street parking space shall be required per unit; with exceptions per Section 3006.D.5.g.",
+      "law_cite": "Gov. Code 66314(d)(10)(A); 66334(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "Thus, some ADUs contain zero bedrooms, and therefore are not subject to parking requirements."
+        },
+        {
+          "doc": "HCD:kings-county-adu-findings-091624",
+          "quote": "The Ordinance requires JADU replacement parking even though no additional parking requirement is allowed in connection with a JADU application."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true,
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.5.f",
+      "topic": "parking",
+      "problem": "Exempts only garages, carports, and covered parking from replacement when an ADU is built, but State ADU Law also exempts uncovered parking spaces.",
+      "city_quote": "When a garage, carport, or covered parking structure that provides the required spaces for the primary dwelling is demolished or converted in conjunction with the construction of an ADU, no replacement parking shall be required.",
+      "law_cite": "Gov. Code 66314(d)(11)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "When a garage, carport, covered parking structure, or uncovered parking space is demolished in conjunction with the construction of an accessory dwelling unit or converted to an accessory dwelling unit, the local agency shall not require that those offstreet parking spaces be replaced.",
+      "support": [
+        {
+          "doc": "HCD:ukiah-adu-findings-04242025",
+          "quote": "Therefore, the City must amend the Ordinance to include non-replacement of uncovered parking when uncovered parking is used to construct or is converted to an ADU."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.5.g",
+      "topic": "parking",
+      "problem": "Lists only five parking exemptions and omits the exemption when an ADU application is submitted with an application for a new single-family or multifamily dwelling on the same lot.",
+      "city_quote": "Parking Exemption: A parking space for an ADU shall not be required in any of the following instances:",
+      "law_cite": "Gov. Code 66322(a)(6)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "When a permit application for an accessory dwelling unit is submitted with a permit application to create a new single-family dwelling or a new multifamily dwelling on the same lot, provided that the accessory dwelling unit or the parcel satisfies any other criteria listed in this subdivision.",
+      "support": [
+        {
+          "doc": "HCD:roseville-adu-findings-010626",
+          "quote": "The City must amend the Ordinance to reflect all parking exceptions under Government Code section 66322."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.6",
+      "topic": "design_and_objective_standards",
+      "problem": "Requires ADUs to be “architecturally compatible” with the primary dwelling, a subjective standard that is not uniformly verifiable and cannot be imposed on 66323 units.",
+      "city_quote": "ADUs shall be architecturally compatible with the primary dwelling in terms of design, building and roofing materials, colors, and exterior finishes.",
+      "law_cite": "Gov. Code 66314(b)(1); 66313(i)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [
+        {
+          "doc": "HCD:glendale-adu-findings-120723",
+          "quote": "The term “architecturally compatible” is subjective. Therefore, the City must amend the Ordinance to comply with State ADU Law."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.E.1",
+      "topic": "rental_terms_and_sale",
+      "problem": "Prohibits separate sale or conveyance of an ADU/JADU except under an outdated citation, although State ADU Law requires allowing an ADU to be sold separately to a qualified buyer and permits condominium conveyance if locally authorized.",
+      "city_quote": "Except as otherwise provided in Government Code Section 65852.26, an ADU/JADU shall not be sold or otherwise conveyed separate from the primary dwelling.",
+      "law_cite": "Gov. Code 66341; 66342",
+      "law_doc": "LAW:gov-66341",
+      "law_quote": "A local agency shall allow an accessory dwelling unit to be sold or conveyed separately from the primary residence to a qualified buyer if all of the following apply:",
+      "support": [
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "Therefore, the City must amend the Ordinance to note this exception and allow separate conveyance of ADUs."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.E.4",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "Imposes owner-occupancy on every JADU, although State JADU Law allows it only when the JADU shares sanitation facilities and not when the owner is a governmental agency, land trust, or housing organization.",
+      "city_quote": "All JADUs are subject to an owner-occupancy requirement. A natural person with legal or equitable title to the property must reside on the property, in either the primary dwelling or JADU, as the person’s legal domicile and permanent residence.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [
+        {
+          "doc": "HCD:san-carlos-adu-findings-050626",
+          "quote": "Therefore, the City must amend its Ordinance to apply the owner-occupancy exceptions to all JADUs."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.E.5",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "Requires a recorded covenant declaring compliance with all ADU conditions, which is an additional standard prohibited for ADUs and exceeds the limited JADU deed-restriction contents allowed by statute.",
+      "city_quote": "The property owner shall record a covenant, approved as to form by the City Attorney, declaring compliance with each and every condition referenced in this section.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of 30 days or longer.",
+      "support": [
+        {
+          "doc": "HCD:napa-county-adu-findings-060126",
+          "quote": "Although covenants are required for JADUs, they are strictly prohibited for ADUs."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": false,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": false
+    }
+  ]
+}

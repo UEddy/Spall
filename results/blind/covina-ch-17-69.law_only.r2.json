@@ -1,0 +1,95 @@
+{
+  "city": "covina-ch-17-69",
+  "setup": "law_only",
+  "run": 2,
+  "letters_in_context": [],
+  "prompt_tokens": 57934,
+  "cached_tokens": 57856,
+  "completion_tokens": 8424,
+  "ttft_s": 0.87,
+  "ttfa_s": 132.55,
+  "total_s": 150.41,
+  "cost_usd": 0.0048,
+  "predictions": [
+    {
+      "city_section": "17.69.050(A)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance caps each lot at one ADU and one JADU, but State ADU Law requires ministerial approval of any combination of the units described in section 66323, including converted and detached ADUs on multifamily lots.",
+      "city_quote": "No more than one ADU and one JADU shall be permitted on any one lot.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(I)",
+      "topic": "setbacks",
+      "problem": "The ordinance applies the underlying zone's side and rear setbacks to two-story ADUs, while State ADU Law caps the side and rear setback for a non-converted ADU at four feet regardless of the number of stories.",
+      "city_quote": "Side yard and rear yard setbacks of no more than four feet from the side and rear lot lines shall be required for an attached or detached ADU, with the exception of two-story ADUs, for which the underlying development standards shall apply.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure or a new structure constructed in the same location and to the same dimensions as an existing structure.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(J)",
+      "topic": "height",
+      "problem": "The ordinance allows detached ADUs only 16 feet, or 18 feet near transit, on a lot with a multifamily dwelling, while State ADU Law requires 18 feet on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "city_quote": "The maximum height for a detached ADU is 16 feet if it is located on a lot with an existing or proposed single family home or multifamily dwelling unit.",
+      "law_cite": "Gov. Code 66321(b)(4)(C)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(P)",
+      "topic": "design_and_objective_standards",
+      "problem": "The ordinance imposes design requirements framed subjectively (matching or 'similar' colors, finishes and roof pitch) on all ADUs, including 66323 Units, which State ADU Law exempts from local design standards.",
+      "city_quote": "The colors, exterior finishes, and roof pitch of the ADU shall be the same or be similar to the primary dwelling.",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.060(C)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The ordinance requires a recorded owner-occupancy covenant under which the JADU must be discontinued if the owner moves out, even where the JADU has separate sanitation facilities, and State ADU Law says owner-occupancy may not be required in that case.",
+      "city_quote": "If the owner ceases to reside on the property, use of the JADU shall be discontinued and the unit converted into a portion of the primary unit.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

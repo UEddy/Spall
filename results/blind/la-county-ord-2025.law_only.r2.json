@@ -1,0 +1,159 @@
+{
+  "city": "la-county-ord-2025",
+  "setup": "law_only",
+  "run": 2,
+  "letters_in_context": [],
+  "prompt_tokens": 60362,
+  "cached_tokens": 60288,
+  "completion_tokens": 24848,
+  "ttft_s": 1.24,
+  "ttfa_s": 283.19,
+  "total_s": 302.34,
+  "cost_usd": 0.013,
+  "predictions": [
+    {
+      "city_section": "22.140.640(C)(1)(a)",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "The ordinance bans ADUs and JADUs outright on lots in a described geographic area, while State ADU Law lets a local agency limit where ADUs are allowed only on grounds such as water and sewer adequacy, traffic flow and public safety, supported by findings.",
+      "city_quote": "On lots that are located in the area between Old Topanga Canyon Road, the Coastal Zone boundary, the City of Calabasas, and the City of Los Angeles",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(C)(2)(a)",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "It prohibits ADUs and JADUs on Very High Fire Hazard Severity Zone lots in Hillside Management Areas unless the lot has two distinct means of vehicular access, a fire-hazard siting restriction that State ADU Law does not list as a basis for limiting where ADUs may be built.",
+      "city_quote": "an accessory dwelling unit or a junior accessory dwelling unit, except for those described in Subsection H, below, shall be prohibited on the lot, unless it has two distinct means of vehicular access to a highway",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "The presence of a High Fire Hazard Severity Zone is not a conclusive rationale to warrant restricting ADUs. A restriction based on the threat to public safety should be supported with findings detailing the impact of ADUs on public safety.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": false,
+        "support_quotes": []
+      },
+      "verified": false
+    },
+    {
+      "city_section": "22.140.640(G)(1)(a)(ii)(1)(c)",
+      "topic": "unit_size_and_count",
+      "problem": "It caps attached ADUs at 50 percent of the primary dwelling or 1,200 square feet, whichever is less, and guarantees only an 800 square foot unit, while State ADU Law forbids maximum size limits below 850 square feet, or 1,000 square feet for an ADU with more than one bedroom.",
+      "city_quote": "the total floor area of the attached accessory dwelling unit shall not exceed 50 percent of the habitable area of the single-family residence at the time of application submittal, or 1,200 square feet, whichever is less, provided at least an 800 square foot accessory dwelling unit is allowed.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(G)(1)(b)(ii)",
+      "topic": "height",
+      "problem": "It limits detached ADUs on a lot with an existing multifamily dwelling structure to 16 feet, while State ADU Law requires local agencies to allow at least 18 feet in that situation.",
+      "city_quote": "The maximum height for detached accessory dwelling units on a lot containing an existing multi-family dwelling structure or structures shall be 16 feet.",
+      "law_cite": "Gov. Code 66321(b)(4)(C)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(G)(1)(b)(iii)",
+      "topic": "height",
+      "problem": "It ties ADU height to the Planning Area Standards District, Community Standards District or Specific Plan limit (or 25 feet, whichever is less) while guaranteeing only a 16-foot ADU, which can deny attached ADUs the 25 feet, or primary dwelling height, that State ADU Law requires.",
+      "city_quote": "Planning Area Standards Districts, Community Standards Districts, and Specific Plans. Any new accessory dwelling unit, or expanded portion of an existing structure that is part of a proposed accessory dwelling unit, shall not exceed the maximum height specified in a Planning Area Standards District, Community Standards District, or Specific Plan, or 25 feet, whichever is less",
+      "law_cite": "Gov. Code 66321(b)(4)(D)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 25 feet or the height limitation in the local zoning ordinance that applies to the primary dwelling, whichever is lower, for an accessory dwelling unit that is attached to a primary dwelling.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(G)(1)(b)(iv)",
+      "topic": "height",
+      "problem": "It caps ADUs within 200 feet of a scenic route at the height of the residence or 18 feet, whichever is less, which can deny attached ADUs the 25 feet, or primary dwelling height, that State ADU Law requires.",
+      "city_quote": "is located within 200 feet of an adopted route with scenic qualities, Scenic Route, Scenic Drive, or Scenic Highway, the new accessory dwelling unit or expanded portion shall not exceed the height of the single-family or multi-family residential buildingresidence, or 18 feet, whichever is less",
+      "law_cite": "Gov. Code 66321(b)(4)(D)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "25 feet or the height limitation that applies to the primary dwelling in the local zoning ordinance, whichever is lower (Gov. Code, § 66321, subd. (b)(4)(D)).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(G)(1)(e)",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "It requires ADUs in any Fire Hazard Severity Zone to sit at least 200 feet from publicly dedicated open space, a fire-safety siting limit that State ADU Law does not authorize as a ground for restricting where ADUs may be built.",
+      "city_quote": "In any Fire Hazard Severity Zone, as defined in Title 32 (Fire Code) of the County Code, an accessory dwelling unit shall be located at least 200 feet from publicly dedicated open space",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "according to CAL FIRE, the HFHSZ and VHFHSZ maps are intended to govern building materials used in construction and defining zones of defensibility around structures. These are not intended to restrict housing development.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(H)(1)(b)(ii)",
+      "topic": "unit_size_and_count",
+      "problem": "It allows at most two detached ADUs on a lot with an existing or proposed multifamily residence, while State ADU Law requires up to eight detached ADUs on a lot with an existing multifamily dwelling, not exceeding the number of existing units.",
+      "city_quote": "A maximum of two detached accessory dwelling is on a lot with an existing or proposed multi-family residence, provided each accessory dwelling unit has four-foot side and rear yard setbacks",
+      "law_cite": "Gov. Code 66323(a)(4)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(H)(2)(f)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "It requires an owner to live on the lot whenever a JADU exists, while State ADU Law bars an owner-occupancy requirement when the JADU has separate sanitation facilities (and when the owner is a governmental agency, land trust or housing organization).",
+      "city_quote": "If a property contains a junior accessory dwelling unit, either the single-family residence or junior accessory dwelling unit shall be the principal residence of at least one legal owner of the lot",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": false,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "city": "oceanside-art-30",
+  "setup": "law_only",
+  "run": 2,
+  "letters_in_context": [],
+  "prompt_tokens": 111515,
+  "cached_tokens": 111488,
+  "completion_tokens": 28800,
+  "ttft_s": 0.72,
+  "ttfa_s": 262.85,
+  "total_s": 275.35,
+  "cost_usd": 0.0155,
+  "predictions": [
+    {
+      "city_section": "3006.B.3.f",
+      "topic": "unit_size_and_count",
+      "problem": "Oceanside limits a single-family parcel to one ADU or JADU (or a JADU plus one ADU in the formats listed in Section 3006.B.4), while Government Code section 66323 requires ministerial approval of any combination of the units it lists, including a conversion ADU, a JADU and a detached ADU on the same lot.",
+      "city_quote": "existing or proposed single family residence unless constructed as a JADU and ADU combination in accordance with Section 3006.B.4.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.B.5.c",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance permits only two detached ADUs on a multifamily lot (in addition to conversions), while Government Code section 66323(a)(4)(A) requires up to eight detached ADUs on a lot with an existing multifamily dwelling, not to exceed the number of existing units.",
+      "city_quote": "The construction of two detached ADUs with a maximum size of 850 square feet, or 1,000 square feet with more than one bedroom, shall be permitted in addition to ADUs created within non-livable space, subject to a maximum height of 16 feet, and four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": false,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": false
+    },
+    {
+      "city_section": "3006.D.3.a",
+      "topic": "setbacks",
+      "problem": "The four-foot side and rear setback is available only to ADUs of 850 square feet (1,000 with more than one bedroom) or 16 feet or less in height, but Government Code section 66314(d)(7) caps side and rear setbacks at four feet for every ADU that is not a conversion, regardless of size or height.",
+      "city_quote": "ADUs exceeding the maximum square footage or height specified in this provision shall be subject to compliance with setbacks of the underlying zoning district.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "and a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure or a new structure constructed in the same location and to the same dimensions as an existing structure.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.3.c",
+      "topic": "setbacks",
+      "problem": "The ordinance applies the front yard setback to all ADUs, including the 66323 units for which HCD's Handbook says front setbacks may not be imposed.",
+      "city_quote": "All ADUs shall meet the front yard setback.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "For example, 66323 Units do not have to comply with lot coverage, front setbacks, and design standards.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.4.a",
+      "topic": "height",
+      "problem": "The ordinance subjects ADUs over 850 square feet or 16 feet tall to the underlying district's height and lot coverage limits, but Government Code section 66321(b)(4)(B) requires at least 18 feet for a detached ADU within a half-mile of a major transit stop or high-quality transit corridor.",
+      "city_quote": "ADUs exceeding 850 square feet or 1,000 square feet with more than one bedroom, and/or a height of 16 feet shall comply with the height and maximum lot coverage of the underlying zoning district.",
+      "law_cite": "Gov. Code 66321(b)(4)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit that is within one-half of one mile walking distance of a major transit stop or a high-quality transit corridor",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.6",
+      "topic": "design_and_objective_standards",
+      "problem": "The ordinance requires ADUs to be architecturally compatible with the primary dwelling, but State ADU Law requires objective standards that involve no personal or subjective judgment by a public official.",
+      "city_quote": "ADUs shall be architecturally compatible with the primary dwelling in terms of design, building and roofing materials, colors, and exterior finishes.",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.E",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "Oceanside requires owner-occupancy for every JADU, but Government Code section 66333(b) allows that requirement only when the JADU shares sanitation facilities with the existing structure.",
+      "city_quote": "All JADUs are subject to an owner-occupancy requirement. A natural person with legal or equitable title to the property must reside on the property, in either the primary dwelling or JADU, as the person’s legal domicile and permanent residence.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.5.a",
+      "topic": "parking",
+      "problem": "The ordinance requires one off-street parking space for each ADU except in the listed cases, but HCD's Handbook states that no parking requirement may be imposed on 66323 units.",
+      "city_quote": "One additional off-street parking space shall be required per unit; with exceptions per Section 3006.D.5.g.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "In addition, local agencies may not impose parking requirements on 66323 Units.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

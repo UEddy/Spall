@@ -1,0 +1,79 @@
+{
+  "city": "la-quinta-ch-9-60",
+  "setup": "law_only",
+  "run": 3,
+  "letters_in_context": [],
+  "prompt_tokens": 89111,
+  "cached_tokens": 89088,
+  "completion_tokens": 11822,
+  "ttft_s": 0.83,
+  "ttfa_s": 103.93,
+  "total_s": 111.48,
+  "cost_usd": 0.0068,
+  "predictions": [
+    {
+      "city_section": "9.60.090(C)(13)(d)",
+      "topic": "setbacks",
+      "problem": "Subsection (C)(13)(d) makes the front yard setback of the underlying zone apply to units approved under Government Code section 66323, but State ADU Law does not authorize local standards, including front setbacks, for those units.",
+      "city_quote": "The front yard setback of the underlying zone shall apply, unless either the attached or detached units does not permit at least an eight hundred (800) square foot accessory dwelling unit with four (4)-foot side and rear yard setbacks to be constructed in compliance with all other development standards.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "if the ADU is a unit described under Government Code section 66323, then the local agency cannot impose local standards, including front setbacks",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(C)(15)(b)",
+      "topic": "unit_size_and_count",
+      "problem": "Subsection (C)(15)(b) caps detached ADUs on a lot with an existing multifamily dwelling at two, while State ADU Law requires a local agency to allow up to eight detached ADUs on such a lot.",
+      "city_quote": "Not more than two (2) accessory dwelling units that are located on a lot that has an existing or proposed multifamily dwelling, but are detached from that multifamily dwelling are permitted",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(C)(20)",
+      "topic": "fees_and_utility_connections",
+      "problem": "Subsection (C)(20) exempts ADUs of less than 750 square feet from impact fees, leaving an ADU of exactly 750 square feet subject to fees even though State ADU Law exempts ADUs with 750 square feet of interior livable space or less.",
+      "city_quote": "no impact fee shall be imposed upon the development of an accessory dwelling unit less than seven hundred fifty (750) square feet",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(D)(9)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "Subsection (D)(9) requires owner-occupancy for every JADU, but State ADU Law permits an owner-occupancy requirement only where the JADU shares sanitation facilities with the existing structure.",
+      "city_quote": "Owner-occupancy in the single family residence in which the junior accessory dwelling unit is permitted is required.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If the junior accessory dwelling unit has shared sanitation facilities with the existing structure, require owner-occupancy in the single family residence in which the junior accessory dwelling unit will be permitted.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

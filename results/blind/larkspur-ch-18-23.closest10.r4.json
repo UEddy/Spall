@@ -1,0 +1,294 @@
+{
+  "city": "larkspur-ch-18-23",
+  "setup": "closest10",
+  "run": 4,
+  "letters_in_context": [
+    "HCD:oakland-adu-07052023",
+    "HCD:needles-adu-findings-072224",
+    "HCD:san-marino-adu-findings-8262024",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:san-carlos-adu-findings-050626"
+  ],
+  "prompt_tokens": 153557,
+  "cached_tokens": 153472,
+  "completion_tokens": 39124,
+  "ttft_s": 2.12,
+  "ttfa_s": 592.33,
+  "total_s": 636.39,
+  "cost_usd": 0.0211,
+  "predictions": [
+    {
+      "city_section": "18.23.020",
+      "topic": "jadu",
+      "problem": "It defines a JADU as 500 square feet 'in size' rather than 500 square feet of interior livable space, the measure State JADU Law uses for the size limit.",
+      "city_quote": "a unit that is no more than five hundred (500) square feet in size and is contained entirely within a single-family residence",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.040(B)",
+      "topic": "review_process_and_timelines",
+      "problem": "It gives the City 30 calendar days to determine whether an ADU application is complete, while State ADU Law requires the completeness determination and written notice within 15 business days.",
+      "city_quote": "Within thirty (30) calendar days of submittal, the City shall determine application completeness.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "support": [
+        {
+          "doc": "HCD:west-covina-adu-findings-022426",
+          "quote": "The Ordinance fails to reference the correct statutory timelines, contents and accurate decision-making body that is bound by those timelines."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.040(I)",
+      "topic": "conversions_and_nonconforming",
+      "problem": "It allows the City to condition ministerial approval on correcting building code violations, nonconforming zoning conditions or unpermitted structures whenever correction is deemed necessary for health and safety, while State ADU Law bars denial unless the condition both threatens public health and safety and is affected by the construction of the ADU.",
+      "city_quote": "The City shall not require the correction of primary dwelling unit building code violations, nonconforming zoning conditions, or unpermitted structures as a condition of ministerial ADU or JADU approval, unless necessary to protect health and safety.",
+      "law_cite": "Gov. Code 66322(b)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "The local agency shall not deny an application for a permit to create an accessory dwelling unit due to the correction of nonconforming zoning conditions, building code violations, or unpermitted structures that do not present a threat to public health and safety and are not affected by the construction of the accessory dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          false
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.040(J)",
+      "topic": "review_process_and_timelines",
+      "problem": "It makes the issuance of a ministerial ADU permit non-appealable, while State ADU Law requires the permitting agency to provide a written appeal process when an application is found incomplete or denied.",
+      "city_quote": "Notwithstanding anything to the contrary in this Code, the issuance of a ministerial ADU permit is not appealable.",
+      "law_cite": "Gov. Code 66317(d)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "the permitting agency shall provide a process for the applicant to appeal that decision in writing to the governing body of the agency",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(A)(1)",
+      "topic": "unit_size_and_count",
+      "problem": "It caps a single-family parcel at two ADUs plus one JADU and four dwellings total, while State ADU Law requires a converted ADU, a detached new-construction ADU, a JADU and at least one ADU approved under section 66314 to be permitted in combination.",
+      "city_quote": "The City shall not permit more than two (2) total ADUs and one (1) JADU, in addition to the primary residence (no more than four (4) dwellings on a lot).",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "support": [
+        {
+          "doc": "HCD:dana-point-adu-nov-081325",
+          "quote": "This means, on a lot with an existing or proposed single-family dwelling, the City must allow one conversion ADU, one detached ADU, and one JADU."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(A)(2)",
+      "topic": "unit_size_and_count",
+      "problem": "It prohibits a new attached ADU on a single-family parcel that already has a detached ADU or an ADU converted from existing space, while State ADU Law requires those categories to be permitted in combination, in any order of application.",
+      "city_quote": "No new attached ADU shall be allowed for a parcel with a single-family residential use and an existing detached ADU or existing ADU converted from existing space.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "support": [
+        {
+          "doc": "HCD:san-carlos-adu-findings-050626",
+          "quote": "Thus, if the local agency approves an ADU that is created from existing (or proposed) space, and the owner subsequently applies for a detached ADU (or vice versa) that meets the size and setback requirements of this section, the local agency cannot deny the application, nor deny a permit for a JADU under this section."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(F)(2)(c)",
+      "topic": "unit_size_and_count",
+      "problem": "It caps a three-or-more-bedroom ADU at the lesser of 1,200 square feet or 50 percent of the primary dwelling with an 800 square foot floor, which can fall below the 1,000 square foot maximum State ADU Law guarantees for ADUs with more than one bedroom.",
+      "city_quote": "The lesser of (i) one thousand two hundred (1,200) square feet or (ii) fifty (50) percent of the floor area of the primary dwelling (but not less than eight hundred (800) square feet) for an ADU that provides three (3) or more bedrooms.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "The Ordinance limits ADU floor area to 800 square feet, whereas statute prohibits limits lower than 850 or 1,000 square feet, depending on the number of bedrooms."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(I)(1)",
+      "topic": "parking",
+      "problem": "It requires one off-street parking space for every ADU, while State ADU Law caps parking at one space per unit or per bedroom, whichever is less, so an efficiency unit with no bedroom cannot be required to provide a space.",
+      "city_quote": "One (1) off-street parking space is required per ADU (except exemptions below).",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          false
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(I)(5)",
+      "topic": "parking",
+      "problem": "Its exemption from replacement parking covers demolished garages, carports and covered parking structures but not demolished uncovered parking spaces, which State ADU Law also exempts from replacement.",
+      "city_quote": "No replacement parking is required when an existing garage, carport, or covered parking structure is demolished or converted in conjunction with the construction of an ADU or JADU.",
+      "law_cite": "Gov. Code 66314(d)(11)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "When a garage, carport, covered parking structure, or uncovered parking space is demolished in conjunction with the construction of an accessory dwelling unit or converted to an accessory dwelling unit, the local agency shall not require that those offstreet parking spaces be replaced.",
+      "support": [
+        {
+          "doc": "HCD:fort-bragg-adu-findings-090524",
+          "quote": "The Ordinance exempts garage conversion ADUs from replacement parking requirements but does not exempt ADUs converted from covered parking structures, like carports."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(J)(2)",
+      "topic": "design_and_objective_standards",
+      "problem": "It requires windows to be offset 'to maximize privacy' and to avoid line of sight to neighboring windows, which are subjective design goals rather than the objective, uniformly verifiable standards State ADU Law allows.",
+      "city_quote": "Windows shall be located offset from neighbors’ windows to maximize privacy and to avoid line of sight to windows of abutting properties.",
+      "law_cite": "Gov. Code 66313(i); 66314(b)(1)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(S)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "It requires the JADU deed restriction to include an owner-occupancy requirement, while State JADU Law limits the required deed restriction to a prohibition on separate sale and a restriction on the JADU's size and attributes.",
+      "city_quote": "The deed restriction shall include the prohibition on the sale of the JADU separate from the sale of the single-family residence, the requirement for owner occupancy of the JADU or primary residence, and restrictions that ensure continued compliance with a restriction on the size and attributes of the JADU.",
+      "law_cite": "Gov. Code 66333(c)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "shall include both of the following: (1) A prohibition on the sale of the junior accessory dwelling unit separate from the sale of the single-family residence",
+      "support": [
+        {
+          "doc": "HCD:west-covina-adu-findings-022426",
+          "quote": "While prohibiting the rental of a JADU longer than 30 days is authorized by Government Code section 66333, subdivision (g), this restriction is not authorized to be included in a deed restriction that runs with the land."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(V)",
+      "topic": "design_and_objective_standards",
+      "problem": "It requires a professional historic report for ADUs on sites within the Downtown Historic District or listed (or eligible) on the local Historic Resources Inventory, while State ADU Law permits standards to prevent adverse impacts only for property listed in the California Register of Historical Resources.",
+      "city_quote": "An application for a new detached ADU or ADU that will be created by a building addition on property zoned H, any site within the Downtown Historic District, and any site that contains a historic resource listed on the Larkspur Historic Resources Inventory",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "standards that prevent adverse impacts on any real property that is listed in the California Register of Historical Resources",
+      "support": [
+        {
+          "doc": "HCD:dana-point-adu-nov-081325",
+          "quote": "State ADU Law permits objective development standards to protect resources listed on the California Register of Historical Resources,"
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.070(A)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "It requires the owner to occupy the JADU or the primary residence in all cases, while State JADU Law requires owner-occupancy only when the JADU shares sanitation facilities with the existing structure, and never when the owner is a governmental agency, land trust or housing organization.",
+      "city_quote": "The owner shall reside in either the remaining portion of the primary residence or in the newly created JADU. Owner-occupancy shall not be required if the owner is another governmental agency, land trust, or housing organization.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The Ordinance requires owner occupancy regardless of whether the JADU has shared sanitation facilities with the main house and disregards the exceptions to owner occupancy noted above."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    }
+  ]
+}

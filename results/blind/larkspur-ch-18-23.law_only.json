@@ -1,0 +1,95 @@
+{
+  "city": "larkspur-ch-18-23",
+  "setup": "law_only",
+  "run": 1,
+  "letters_in_context": [],
+  "prompt_tokens": 60634,
+  "cached_tokens": 50944,
+  "completion_tokens": 17564,
+  "ttft_s": 1.45,
+  "ttfa_s": 216.22,
+  "total_s": 228.23,
+  "cost_usd": 0.0103,
+  "predictions": [
+    {
+      "city_section": "18.23.040(B)",
+      "topic": "review_process_and_timelines",
+      "problem": "The ordinance gives the City 30 calendar days to determine whether an ADU or JADU application is complete, but State ADU Law requires written notice of that completeness determination within 15 business days of receipt.",
+      "city_quote": "Within thirty (30) calendar days of submittal, the City shall determine application completeness.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.070(A)",
+      "topic": "jadu",
+      "problem": "The ordinance requires owner-occupancy for every JADU, while state law allows that requirement only where the JADU shares sanitation facilities with the primary dwelling (and never where the owner is a governmental agency, land trust or housing organization).",
+      "city_quote": "The owner shall reside in either the remaining portion of the primary residence or in the newly created JADU. Owner-occupancy shall not be required if the owner is another governmental agency, land trust, or housing organization.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If the junior accessory dwelling unit has shared sanitation facilities with the existing structure, require owner-occupancy ... Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(F)(2)(c)",
+      "topic": "unit_size_and_count",
+      "problem": "For a three-or-more-bedroom ADU the ordinance caps size at the lesser of 1,200 square feet or 50 percent of the primary dwelling with a floor of only 800 square feet, so a multi-bedroom ADU can be limited to 800 square feet even though state law requires that at least 1,000 square feet be allowed for an ADU with more than one bedroom.",
+      "city_quote": "The lesser of (i) one thousand two hundred (1,200) square feet or (ii) fifty (50) percent of the floor area of the primary dwelling (but not less than eight hundred (800) square feet) for an ADU that provides three (3) or more bedrooms.",
+      "law_cite": "Gov. Code 66321(b)(2)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(J)",
+      "topic": "design_and_objective_standards",
+      "problem": "The ordinance requires windows to be arranged 'to maximize privacy' and to avoid line of sight to abutting windows, which is a subjective design criterion rather than the objective standard State ADU Law allows a local agency to impose.",
+      "city_quote": "Windows shall be located offset from neighbors’ windows to maximize privacy and to avoid line of sight to windows of abutting properties.",
+      "law_cite": "Gov. Code 66314(b)(1); 66313(i)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "Language such as “privacy,” “compatibility with neighboring properties,” “promoting design harmony and balance,” “must maintain similar architecture style,” or requiring “high quality materials” are subjective and may not be imposed on ADU development",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(A)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance caps a lot at two ADUs plus one JADU in addition to the primary residence, which leaves no room for the additional ADU under section 66314 that HCD reads State ADU Law as requiring on top of the section 66323 units.",
+      "city_quote": "The City shall not permit more than two (2) total ADUs and one (1) JADU, in addition to the primary residence (no more than four (4) dwellings on a lot).",
+      "law_cite": "Gov. Code 66323(a); 66314",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "In addition to the units described in Government Code section 66323, a local agency must allow at least one unit described in Section 66314 and may impose objective development and design standards on such units.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

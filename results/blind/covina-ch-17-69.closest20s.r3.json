@@ -1,0 +1,323 @@
+{
+  "city": "covina-ch-17-69",
+  "setup": "closest20s",
+  "run": 3,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:oakland-adu-07052023",
+    "HCD:santa-cruz-adu-findings-020624",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:ross-adu-findings-053124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:menifee-adu-findings-063025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:temple-city-adu-ta-12052025",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:anaheim-adu-ta-05082026",
+    "HCD:gardena-adu-findings-05082026",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:lawndale-adu-findings-091526"
+  ],
+  "prompt_tokens": 191603,
+  "cached_tokens": 191488,
+  "completion_tokens": 24350,
+  "ttft_s": 2.19,
+  "ttfa_s": 383.83,
+  "total_s": 428.29,
+  "cost_usd": 0.0141,
+  "predictions": [
+    {
+      "city_section": "17.69.030(C)",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "Covina requires the lot to contain an existing primary unit when an ADU or JADU application is submitted, but State ADU Law requires approval on a lot that includes a proposed or existing dwelling.",
+      "city_quote": "The lot shall contain an existing primary unit at the time an application for the ADU or JADU shall be submitted, concurrently for the development of the primary unit.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "support": [
+        {
+          "doc": "HCD:half-moon-bay-adu-findings-11062024",
+          "quote": "There is no requirement for a primary dwelling to be existing prior to the submittal of an ADU or JADU application."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.040(A)",
+      "topic": "setbacks",
+      "problem": "Covina applies the underlying zone's front setback to a detached single-family ADU permitted under section 66323, but no objective development standard outside section 66323 may be imposed on those units.",
+      "city_quote": "A detached ADU must have a minimum four feet of rear and side yard setbacks and maintain the front yard setback requirement of the underlying zoning district, maximum 800 square feet of interior livable space, maximum height of 16 feet.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          false
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.040(A)",
+      "topic": "height",
+      "problem": "Covina caps detached multifamily ADUs at 16 or 18 feet based only on transit proximity, omitting the 18-foot allowance that applies on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "city_quote": "The ADUs are subject to a 16-foot height limit, unless the lot is within one-half of one mile walking distance of a major transit stop or a high-quality transit corridor, in which case the ADU may not exceed 18 feet",
+      "law_cite": "Gov. Code 66321(b)(4)(C)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "support": [
+        {
+          "doc": "HCD:half-moon-bay-adu-findings-11062024",
+          "quote": "Restricting ADUs created under Government Code section 66323, to 16 feet violates State ADU Law."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(A)",
+      "topic": "unit_size_and_count",
+      "problem": "Covina limits a lot to one ADU and one JADU, but State ADU Law requires ministerial approval of any combination of the units listed in section 66323, including a converted ADU, a detached ADU and a JADU.",
+      "city_quote": "No more than one ADU and one JADU shall be permitted on any one lot.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "support": [
+        {
+          "doc": "HCD:west-sacramento-adu-findings-04072026",
+          "quote": "However, State ADU Law allows more than one ADU and one JADU on a lot with a proposed or existing single-family dwelling."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(C)",
+      "topic": "unit_size_and_count",
+      "problem": "Covina caps an attached ADU at 50% of the primary dwelling's living area even where that is below the 850 or 1,000 square feet State ADU Law requires be allowed.",
+      "city_quote": "The maximum floor area for an attached ADU shall not exceed 50% of the existing primary dwelling living area, with a maximum floor area of 850 square feet for a studio or one bedroom and 1,000 square feet with two or more bedrooms.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "The Ordinance applies the 50 percent standard to properties with both existing and proposed primary dwellings, whereas statute only applies it when there is an existing primary dwelling."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(H)(3)",
+      "topic": "parking",
+      "problem": "Covina requires one off-street space for every ADU, but parking may not exceed one space per ADU or per bedroom, whichever is less, so an efficiency unit with no bedroom requires none.",
+      "city_quote": "In addition to the required parking for the primary unit, one off-street parking space shall be provided on the same lot that the ADU is located.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [
+        {
+          "doc": "HCD:oceanside-adu-findings-061726",
+          "quote": "For ADU efficiency units, which have zero bedrooms, no off-street parking may be required."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(H)(2)",
+      "topic": "parking",
+      "problem": "Covina exempts only demolished or converted garages, carports and covered parking from replacement parking, but State ADU Law also exempts demolished uncovered parking spaces.",
+      "city_quote": "When a garage, carport, or covered parking structure is demolished in conjunction with the construction of an ADU or where such structure is converted into an ADU, any off-street parking required for the primary residence that is lost shall not be required to be replaced.",
+      "law_cite": "Gov. Code 66314(d)(11)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "When a garage, carport, covered parking structure, or uncovered parking space is demolished in conjunction with the construction of an accessory dwelling unit or converted to an accessory dwelling unit, the local agency shall not require that those offstreet parking spaces be replaced.",
+      "support": [
+        {
+          "doc": "HCD:menifee-adu-findings-063025",
+          "quote": "The City must amend the Ordinance to include non-replacement of uncovered parking when uncovered parking is used to construct or is converted to an ADU."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(I)(1)",
+      "topic": "setbacks",
+      "problem": "Covina applies the underlying front yard setback to ADUs, but a front setback may not preclude an 800 square foot ADU with four-foot side and rear setbacks, and the statute does not condition relief on feasibility.",
+      "city_quote": "The ADU shall be subject to the same minimum required front yard setback as the main dwelling unit.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit at least an 800 square foot accessory dwelling unit with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards.",
+      "support": [
+        {
+          "doc": "HCD:santa-cruz-adu-findings-020624",
+          "quote": "There exists no legislative provision of feasibility or conditionality regarding the preclusion of front setbacks on ADUs in statute."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": false,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": false
+    },
+    {
+      "city_section": "17.69.050(I)(4)",
+      "topic": "setbacks",
+      "problem": "Covina applies the underlying zoning setbacks to two-story ADUs, but a setback of no more than four feet is required for all ADUs that are not conversions, regardless of height.",
+      "city_quote": "Side yard and rear yard setbacks of no more than four feet from the side and rear lot lines shall be required for an attached or detached ADU, with the exception of two-story ADUs, for which the underlying development standards shall apply.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure or a new structure constructed in the same location and to the same dimensions as an existing structure.",
+      "support": [
+        {
+          "doc": "HCD:oceanside-adu-findings-061726",
+          "quote": "The City must amend the Ordinance to 1) not apply side or rear setbacks greater than four feet to new-construction ADUs that comply with the applicable height allowance, even if that allowance is greater than 16 feet"
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(P)(1)",
+      "topic": "design_and_objective_standards",
+      "problem": "Covina requires ADU colors, finishes and roof pitch to be the same as or 'similar to' the primary dwelling, but ADU standards must be objective and 'similar' is subjective.",
+      "city_quote": "The colors, exterior finishes, and roof pitch of the ADU shall be the same or be similar to the primary dwelling.",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "support": [
+        {
+          "doc": "HCD:half-moon-bay-adu-findings-11062024",
+          "quote": "Imposing subjective criteria on ADUs is not permitted under State ADU Law."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.060(D)",
+      "topic": "jadu",
+      "problem": "Covina requires a JADU to have a separate exterior entrance but does not require an interior entry to the main living area when the JADU lacks its own bathroom, as State JADU Law does.",
+      "city_quote": "A JADU shall have a separate exterior entrance from the primary single-family residence.",
+      "law_cite": "Gov. Code 66333(e)(2)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If a permitted junior accessory dwelling unit does not include a separate bathroom, the permitted junior accessory dwelling unit shall include a separate entrance from the main entrance to the structure, with an interior entry to the main living area.",
+      "support": [
+        {
+          "doc": "HCD:ross-adu-findings-053124",
+          "quote": "State JADU Law has a specific requirement for JADUs to have interior access between the primary home and the JADU if the JADU does not have a separate bathroom facility."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.060(C)",
+      "topic": "jadu",
+      "problem": "Covina requires a recorded covenant containing rental-term limits and a requirement to discontinue the JADU if the owner stops residing there, but a JADU deed restriction may contain only the sale prohibition and the size/attribute restriction State law authorizes.",
+      "city_quote": "the JADU shall not be leased for a period of less than 30 consecutive days. If the owner ceases to reside on the property, use of the JADU shall be discontinued and the unit converted into a portion of the primary unit.",
+      "law_cite": "Gov. Code 66333(c)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require the recordation of a deed restriction, which shall run with the land, shall be filed with the permitting agency, and shall include both of the following: (1) A prohibition on the sale of the junior accessory dwelling unit separate from the sale of the single-family residence",
+      "support": [
+        {
+          "doc": "HCD:west-covina-adu-findings-022426",
+          "quote": "While prohibiting the rental of a JADU longer than 30 days is authorized by Government Code section 66333, subdivision (g), this restriction is not authorized to be included in a deed restriction that runs with the land."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(Q)",
+      "topic": "fees_and_utility_connections",
+      "problem": "Covina exempts only ADUs with less than 750 square feet of interior livable space from impact fees, but the exemption applies to ADUs with 750 square feet or less and to JADUs with 500 square feet or less.",
+      "city_quote": "Impact fees shall not apply to an ADU with less than 750 square feet or less of interior livable space or a JADU with 500 square or less of interior livable space.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "city": "covina-ch-17-69",
+  "setup": "law_only",
+  "run": 3,
+  "letters_in_context": [],
+  "prompt_tokens": 57934,
+  "cached_tokens": 57856,
+  "completion_tokens": 13446,
+  "ttft_s": 1.67,
+  "ttfa_s": 213.69,
+  "total_s": 239.06,
+  "cost_usd": 0.0073,
+  "predictions": [
+    {
+      "city_section": "17.69.050(A)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance limits a lot to one ADU and one JADU, while State ADU Law requires a local agency to ministerially approve any combination of the units listed in Government Code section 66323, including a converted ADU, a JADU and a detached new-construction ADU on one single-family lot.",
+      "city_quote": "No more than one ADU and one JADU shall be permitted on any one lot.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(C)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance caps an attached ADU at 50 percent of the existing primary dwelling's living area with no floor, so on a small primary dwelling the cap can force the allowed size below the 850/1,000 square feet that State ADU Law requires a local agency to permit.",
+      "city_quote": "The maximum floor area for an attached ADU shall not exceed 50% of the existing primary dwelling living area, with a maximum floor area of 850 square feet for a studio or one bedroom and 1,000 square feet with two or more bedrooms.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "Local agencies may utilize a percentage (e.g., not greater than 50 percent) of the existing primary dwelling as a maximum unit size for attached ADUs, but only if it does not restrict an ADU’s size to less than 850 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(G)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance bars an ADU on a parcel that already has a guest house, which eliminates the detached new-construction ADU that State ADU Law requires to be allowed on a lot with a single-family dwelling.",
+      "city_quote": "A parcel with an existing guest house may not also have an ADU; however, a guest house may be converted to an ADU subject to the provisions of this chapter.",
+      "law_cite": "Gov. Code 66323(a)(2)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One detached, new construction, accessory dwelling unit that does not exceed four-foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(H)",
+      "topic": "parking",
+      "problem": "The ordinance requires one off-street parking space for every ADU, which imposes a parking standard on 66323 Units that State ADU Law does not authorize.",
+      "city_quote": "In addition to the required parking for the primary unit, one off-street parking space shall be provided on the same lot that the ADU is located.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(I)",
+      "topic": "setbacks",
+      "problem": "The ordinance applies the underlying zone's side and rear setbacks to two-story ADUs, while State ADU Law caps side and rear setbacks at four feet for ADUs that are not converted from existing structures.",
+      "city_quote": "Side yard and rear yard setbacks of no more than four feet from the side and rear lot lines shall be required for an attached or detached ADU, with the exception of two-story ADUs, for which the underlying development standards shall apply.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure or a new structure constructed in the same location and to the same dimensions as an existing structure.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(J)",
+      "topic": "height",
+      "problem": "The ordinance sets a 16-foot height limit for detached ADUs on every lot, while State ADU Law requires at least 18 feet on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "city_quote": "The maximum height for a detached ADU is 16 feet if it is located on a lot with an existing or proposed single family home or multifamily dwelling unit.",
+      "law_cite": "Gov. Code 66321(b)(4)(C)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(P)",
+      "topic": "design_and_objective_standards",
+      "problem": "The ordinance imposes design requirements such as a mandatory 60-square-foot covered porch on all ADUs, while State ADU Law bars design and development standards on 66323 Units that are not specified in section 66323.",
+      "city_quote": "Each ADU shall provide a covered porch entry with minimum floor area of 60 square feet.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "ADUs created under Government Code section 66323 shall not be subject to design and development standards except for those that are specified in section 66323.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.050(Q)",
+      "topic": "fees_and_utility_connections",
+      "problem": "The ordinance exempts only ADUs smaller than 750 square feet from impact fees, while State ADU Law exempts ADUs that have 750 square feet of interior livable space or less.",
+      "city_quote": "Impact fees shall not apply to an ADU with less than 750 square feet or less of interior livable space or a JADU with 500 square or less of interior livable space.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.69.060(C)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The ordinance makes owner-occupancy a continuing condition of a JADU by requiring its use to end if the owner stops residing on the property, while State ADU Law does not allow an owner-occupancy requirement where the JADU has separate sanitation facilities.",
+      "city_quote": "If the owner ceases to reside on the property, use of the JADU shall be discontinued and the unit converted into a portion of the primary unit.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

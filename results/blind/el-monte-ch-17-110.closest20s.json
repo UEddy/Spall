@@ -1,0 +1,571 @@
+{
+  "city": "el-monte-ch-17-110",
+  "setup": "closest20s",
+  "run": 1,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:oakland-adu-07052023",
+    "HCD:port-hueneme-adu-ta-012424",
+    "HCD:santa-monica-adu-findings-022624",
+    "HCD:burlingame-adu-findings-041124",
+    "HCD:ross-adu-findings-053124",
+    "HCD:needles-adu-findings-072224",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:half-moon-bay-adu-findings-11062024",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:west-covina-adu-findings-022426",
+    "HCD:west-sacramento-adu-findings-04072026",
+    "HCD:san-carlos-adu-findings-050626",
+    "HCD:anaheim-adu-ta-05082026",
+    "HCD:oceanside-adu-findings-061726",
+    "HCD:sacramento-adu-findings-081826",
+    "HCD:san-bruno-adu-findings-082826"
+  ],
+  "prompt_tokens": 210757,
+  "cached_tokens": 0,
+  "completion_tokens": 40607,
+  "ttft_s": 4.0,
+  "ttfa_s": 338.48,
+  "total_s": 384.88,
+  "cost_usd": 0.0414,
+  "predictions": [
+    {
+      "city_section": "17.110.030(B)(1)",
+      "topic": "review_process_and_timelines",
+      "problem": "El Monte requires the city to 'act on' an ADU application within 60 days, but State ADU Law requires the permitting agency to either approve or deny the application within that period.",
+      "city_quote": "The city shall ministerially, and without discretionary review or a hearing, act on the application to create an ADU or a Junior ADU which complies with this section within sixty (60) days from the date the city receives a completed application.",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "The permitting agency shall either approve or deny the application to create or serve an accessory dwelling unit within 60 days from the date the permitting agency receives a completed application if there is an existing single-family or multifamily dwelling on the lot.",
+      "support": [
+        {
+          "doc": "HCD:half-moon-bay-adu-findings-11062024",
+          "quote": "The City is required to issue an approval, or a denial with a full set of comments on how to remedy the application within 60 days of receiving a completed application."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(B)(3)",
+      "topic": "review_process_and_timelines",
+      "problem": "El Monte conditions ADU approval on a Staff Level Zoning Clearance, but State ADU Law prohibits requiring a zoning clearance or separate zoning review as a condition of ADU approval.",
+      "city_quote": "ADUs/Junior ADUs shall be subject to the requirements of this section and approval of a Staff Level Zoning Clearance.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "Any requirement for a zoning clearance or separate zoning review or any other minimum or maximum size for an accessory dwelling unit",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The Ordinance is missing integral items that must be waived pursuant to State ADU Law, including a separate zoning review and size based on a percentage of the primary dwelling."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(C)",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "El Monte bars ADUs on any property developed with an urban dwelling, but State ADU Law allows ADUs and JADUs in addition to SB 9 units where no urban lot split has occurred.",
+      "city_quote": "No ADU or junior ADU shall be permitted on a property developed with an urban dwelling as outlined in Section 17.110.110 of this chapter.",
+      "law_cite": "Gov. Code 66314; 66323",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "When an SB 9 lot split has not occurred, the lot is eligible to receive up to two primary units under SB 9, as well as whatever combination of ADUs and JADUs it would otherwise be entitled to under ADU Law if SB 9 was not being used.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          false
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(D)(1)",
+      "topic": "jadu",
+      "problem": "El Monte allows a JADU to be attached to a multifamily structure, but State JADU Law limits JADUs to one per lot zoned for single-family residences with a single-family residence.",
+      "city_quote": "A junior ADU shall be attached to the existing or proposed primary dwelling or multiple-family structure.",
+      "law_cite": "Gov. Code 66333(a)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Limit the number of junior accessory dwelling units to one per residential lot zoned for single-family residences with a single-family residence built, or proposed to be built, on the lot.",
+      "support": [
+        {
+          "doc": "HCD:ross-adu-findings-053124",
+          "quote": "Therefore, the Town must amend this section to specify that JADUs may not be constructed within multifamily residential zones."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(E)(1)",
+      "topic": "jadu",
+      "problem": "El Monte caps a JADU at 500 square feet without measuring interior livable space, while State JADU Law defines the cap in terms of interior livable space.",
+      "city_quote": "Junior ADU (New or Converted). The maximum square footage for a junior ADU shall be five hundred (500) square feet.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "support": [
+        {
+          "doc": "HCD:san-bruno-adu-findings-082826",
+          "quote": "Therefore, the City must amend the Ordinance to provide that JADU size shall be calculated by measuring the square footage of interior livable space."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(E)(2)",
+      "topic": "unit_size_and_count",
+      "problem": "El Monte limits a new attached ADU to 50 percent of either the existing or proposed primary dwelling and to 850 or 1,000 square feet, but State ADU Law applies the 50 percent cap only where an existing primary dwelling exists and forbids maximums below 850 or 1,000 square feet of interior livable space.",
+      "city_quote": "The total square footage of an attached ADU shall not exceed fifty (50) percent of the existing or proposed primary dwelling. In addition, the attached ADU shall not exceed eight hundred fifty (850) square feet for a studio or one bedroom and one thousand (1,000) square feet for more than one bedroom.",
+      "law_cite": "Gov. Code 66321(b)(2); 66314(d)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "The Ordinance applies the 50 percent standard to properties with both existing and proposed primary dwellings, whereas statute only applies it when there is an existing primary dwelling."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(F)(1)",
+      "topic": "height",
+      "problem": "El Monte caps detached ADUs at 16 feet and makes 18 feet discretionary, but State ADU Law requires at least 16 feet and, in transit-proximate or multifamily-multistory situations, 18 feet plus 2 feet for roof pitch.",
+      "city_quote": "Detached ADU. A maximum height of sixteen (16) feet in all zoning districts. However, a maximum height of eighteen (18) feet may be permitted as follows:",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 16 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit.",
+      "support": [
+        {
+          "doc": "HCD:half-moon-bay-adu-findings-11062024",
+          "quote": "Restricting ADUs created under Government Code section 66323, to 16 feet violates State ADU Law. Therefore, the City must amend this section to allow for all instances set forth in Government Code 66321, subdivision (b)(4)."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(G)",
+      "topic": "setbacks",
+      "problem": "El Monte grants the no-setback exception only for existing 'legal or legal nonconforming' structures, but State ADU Law does not condition the exemption on the converted structure being legal.",
+      "city_quote": "A new structure constructed in the same location and to the same dimensions as an existing legal or legal nonconforming structure.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "support": [
+        {
+          "doc": "HCD:west-sacramento-adu-findings-04072026",
+          "quote": "It also authorizes the legal conversion of unpermitted structures into ADUs, provided the finished ADU complies with building codes."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(H)(4)",
+      "topic": "parking",
+      "problem": "El Monte's parking exemption list omits the historic-district and concurrent-new-dwelling exemptions required by State ADU Law.",
+      "city_quote": "parking requirements shall not apply to ADUs in any of the following circumstances:",
+      "law_cite": "Gov. Code 66322(a)(2), (a)(6)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "When a permit application for an accessory dwelling unit is submitted with a permit application to create a new single-family dwelling or a new multifamily dwelling on the same lot",
+      "support": [
+        {
+          "doc": "HCD:ross-adu-findings-053124",
+          "quote": "Excluding this final exception would not follow State ADU Law. Therefore, the Town must amend this section to include the parking exception in Government Code section 66322, subdivision (a)(6)."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(J)",
+      "topic": "lot_coverage_far_open_space",
+      "problem": "El Monte applies underlying lot coverage and FAR limits to ADUs without the required exception for an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "city_quote": "The roofed area shall be included in the maximum lot coverage and the square footage shall be included in the FAR limits of the underlying zoning district.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards.",
+      "support": [
+        {
+          "doc": "HCD:san-carlos-adu-findings-050626",
+          "quote": "Therefore, the City must amend the Ordinance to remove lot coverage limits."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(L)(2)",
+      "topic": "rental_terms_and_sale",
+      "problem": "El Monte prohibits attached ADUs from being sold separately, but State ADU Law requires local agencies to allow separate conveyance to a qualified buyer under section 66341.",
+      "city_quote": "Attached ADUs or junior ADUs shall not be sold or otherwise conveyed separate from the primary residence.",
+      "law_cite": "Gov. Code 66341",
+      "law_doc": "LAW:gov-66341",
+      "law_quote": "A local agency shall allow an accessory dwelling unit to be sold or conveyed separately from the primary residence to a qualified buyer if all of the following apply:",
+      "support": [
+        {
+          "doc": "HCD:half-moon-bay-adu-findings-11062024",
+          "quote": "However, Government Code section 66341 provides for a narrow exemption to this rule which lists five criteria, all of which must be met in order to be eligible. Prohibiting the separate conveyance of ADUs which meet these criteria violates State ADU Law."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(M)(1)",
+      "topic": "design_and_objective_standards",
+      "problem": "El Monte restricts where attached ADU and JADU entrances may be and bans exterior stairs, but State ADU Law bars such design standards, especially for 66323 units and JADUs.",
+      "city_quote": "For attached ADUs and junior ADUs, the entrance shall be located on the side or rear of the primary dwelling. The additional entrance is prohibited from being located on the front of the primary dwelling unit, facing the public right-of-way. In addition, there shall be no exterior staircase leading to or from an attached ADU or junior ADU.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [
+        {
+          "doc": "HCD:san-carlos-adu-findings-050626",
+          "quote": "Therefore, the City must revise the Ordinance to remove the requirement for JADU entrances not to be located along any street-facing facade."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(M)(2)",
+      "topic": "design_and_objective_standards",
+      "problem": "El Monte bans upper-story balconies and decks on all ADUs, but State ADU Law prohibits imposing design standards on 66323 units that are not authorized by section 66323.",
+      "city_quote": "There shall be no upper story balconies or decks.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "However, these requirements cannot preclude the development of ADUs pursuant to Government Code section 66323, subdivision (a). Therefore, the City must amend the Ordinance to note these exceptions."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(M)(4)",
+      "topic": "design_and_objective_standards",
+      "problem": "El Monte requires garage doors to be removed and a planter installed for converted ADUs, but State ADU Law prohibits imposing such design and landscape standards on 66323 units.",
+      "city_quote": "For ADUs converted from a garage or other existing accessory buildings, the garage door shall be removed and replaced with building doors, windows and/or other design features. In addition, a three (3) foot wide planter shall be installed between the ADU and any driveway.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "However, local development standards provided by the Ordinance pursuant to Government Code sections 66314 to 66322 may not preclude ADUs created under Government Code section 66323, subdivisions (a)(2) and (a)(4), and these restrictions would not be permissible on such units."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(M)(5)",
+      "topic": "design_and_objective_standards",
+      "problem": "El Monte requires all ADUs and JADUs to comply with its Design Guidelines, but State ADU Law allows only objective standards and bars design standards on 66323 units.",
+      "city_quote": "ADUs and junior ADUs shall comply with Chapter 17.140 (Design Guidelines) of this title.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The City must amend the Ordinance to remove the subjective standards on architectural style and material quality."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(M)(6)",
+      "topic": "design_and_objective_standards",
+      "problem": "El Monte lets applicants waive design requirements when compliance is 'deemed infeasible,' a subjective determination that State ADU Law does not allow as a condition of ADU approval.",
+      "city_quote": "If it is deemed infeasible to comply with all the requirements outlined subsections M.1. through M.5. above, the applicant may receive a waiver to one or more of the requirements.",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(R)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "El Monte requires owner occupancy for every JADU, but State JADU Law requires it only when the JADU shares sanitation facilities with the single-family residence and exempts separate-sanitation and agency or land-trust ownership.",
+      "city_quote": "Either the existing primary dwelling or junior ADU on a lot shall be occupied by the owner of the property, unless the owner is another governmental agency, land trust, or housing organization.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The Ordinance requires owner occupancy regardless of whether the JADU has shared sanitation facilities with the main house and disregards the exceptions to owner occupancy noted above."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(S)(1)",
+      "topic": "fees_and_utility_connections",
+      "problem": "El Monte charges impact fees to ADUs of 750 square feet and larger and does not exempt JADUs, but State ADU Law exempts ADUs of 750 square feet or less and JADUs of 500 square feet or less.",
+      "city_quote": "The property owner shall pay all applicable impact fees related to an ADU seven hundred fifty (750) square feet or larger, including but not limited to, parks, traffic, water and sewer impact fees.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "support": [
+        {
+          "doc": "HCD:san-carlos-adu-findings-050626",
+          "quote": "The City must amend the Ordinance to exempt ADUs with 750 square feet of interior livable space or less from impact fees, as well as JADUs with 500 square feet of interior livable space or less."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(T)",
+      "topic": "design_and_objective_standards",
+      "problem": "El Monte applies all unspecified underlying zoning standards to ADUs, but State ADU Law limits ADUs to the standards in sections 66314 and 66323.",
+      "city_quote": "For all other development standards not specified in this section, the development standards of the underlying zoning district shall apply.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          false
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(U)(1)(a)(iii)",
+      "topic": "unit_size_and_count",
+      "problem": "El Monte limits a 66323 conversion ADU to 800 square feet or 50 percent of the primary dwelling, but no floor-area limit may be applied to that ADU type.",
+      "city_quote": "Area. The maximum square footage for an attached ADU shall not exceed eight hundred (800) square feet or fifty (50) percent of the existing or proposed primary dwelling, whichever is less.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [
+        {
+          "doc": "HCD:san-carlos-adu-findings-050626",
+          "quote": "Therefore, ADUs created through the conversion of structures are not subject to maximum floor area size limitations of any kind and the City must amend the Ordinance to note the exception."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(U)(2)(b)(iii)",
+      "topic": "unit_size_and_count",
+      "problem": "El Monte limits each 66323 multifamily detached ADU to 800 square feet, but no floor-area limit may be applied to those units.",
+      "city_quote": "Area. The maximum square footage for each ADU shall be eight hundred (800) square feet.",
+      "law_cite": "Gov. Code 66323(a)(4), (b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Multiple accessory dwelling units, not to exceed the number specified in clause (ii) or (iii), as applicable, that are located on a lot that has an existing or proposed multifamily dwelling, but are detached from that multifamily dwelling",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "The Ordinance does not note the exception and thus limits the floor area of an ADU type it may not limit. The County must amend the Ordinance to note that detached ADUs approved pursuant to Government Code section 66323, subdivision (a)(4) do not have a floor area limit."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(U)(2)(c)",
+      "topic": "unit_size_and_count",
+      "problem": "El Monte allows attached multifamily ADUs and only two detached ADUs on the same site, but State ADU Law allows up to eight detached ADUs on a lot with an existing multifamily dwelling.",
+      "city_quote": "Combination. Attached ADUs and up to two (2) detached ADUs may be established on the same site, subject to the requirements of this subsection.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [
+        {
+          "doc": "HCD:san-bruno-adu-findings-082826",
+          "quote": "Therefore, the City must amend the Ordinance to allow the unit combinations required by State ADU Law as described above and update the height limitation applied to detached ADUs on multifamily lots to be compliant with State ADU Law."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(P)",
+      "topic": "fire_safety_and_building_code",
+      "problem": "El Monte does not state that constructing an ADU cannot trigger fire sprinklers in the existing primary dwelling, as State ADU Law requires.",
+      "city_quote": "ADUs shall not be required to install fire sprinklers if they are not required for the existing single-family dwelling.",
+      "law_cite": "Gov. Code 66314(d)(12)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Accessory dwelling units shall not be required to provide fire sprinklers if they are not required for the primary residence. The construction of an accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing primary dwelling.",
+      "support": [
+        {
+          "doc": "HCD:west-covina-adu-findings-022426",
+          "quote": "The City must amend the Ordinance to add that the construction of an ADU shall not trigger a requirement for fire sprinklers to be installed in the existing primary dwelling."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "17.110.030(U)(1)(c)",
+      "topic": "unit_size_and_count",
+      "problem": "El Monte bars a new detached ADU if an attached ADU exists, but State ADU Law requires permitting the listed unit types in combination.",
+      "city_quote": "Combination. A new construction detached ADU shall not be permitted if the site includes an attached ADU. However, a new construction detached ADU may be permitted if the site includes a junior ADU, subject to the requirements of this subsection.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "support": [
+        {
+          "doc": "HCD:burlingame-adu-findings-041124",
+          "quote": "This allows a homeowner who meets specified requirements to create one (1) converted ADU, one (1) detached, new construction ADU, and one (1) JADU, in any order, totaling three units."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    }
+  ]
+}

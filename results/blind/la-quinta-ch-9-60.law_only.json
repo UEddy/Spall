@@ -1,0 +1,79 @@
+{
+  "city": "la-quinta-ch-9-60",
+  "setup": "law_only",
+  "run": 1,
+  "letters_in_context": [],
+  "prompt_tokens": 89111,
+  "cached_tokens": 0,
+  "completion_tokens": 12116,
+  "ttft_s": 1.99,
+  "ttfa_s": 115.4,
+  "total_s": 123.81,
+  "cost_usd": 0.015,
+  "predictions": [
+    {
+      "city_section": "9.60.090(C)(13)(d)",
+      "topic": "setbacks",
+      "problem": "The ordinance applies the underlying zone's front yard setback (with a fallback only when an 800-square-foot ADU cannot otherwise be built) to ADU/JADU conversions under Gov. Code 66323(a)(1), but section 66323 units are subject only to the standards listed in section 66323, which do not include front setbacks.",
+      "city_quote": "The front yard setback of the underlying zone shall apply",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(C)(16)(b)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance limits detached ADUs on a lot with an existing or proposed multifamily dwelling to two, while State ADU Law requires ministerial approval of up to eight detached ADUs on a lot with an existing multifamily dwelling, not to exceed the number of existing units.",
+      "city_quote": "Not more than two (2) accessory dwelling units that are located on a lot that has an existing or proposed multifamily dwelling, but are detached from that multifamily dwelling are permitted",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(D)(9)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The ordinance requires owner-occupancy of the single-family residence for every JADU (except where the owner is an agency, land trust or housing organization), while State ADU Law permits an owner-occupancy requirement only when the JADU shares sanitation facilities with the existing structure.",
+      "city_quote": "Owner-occupancy in the single family residence in which the junior accessory dwelling unit is permitted is required.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If the junior accessory dwelling unit has shared sanitation facilities with the existing structure, require owner-occupancy in the single family residence in which the junior accessory dwelling unit will be permitted.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(C)(21)",
+      "topic": "fees_and_utility_connections",
+      "problem": "The ordinance exempts impact fees only for ADUs under 750 square feet and does not address JADUs, while State ADU Law bars impact fees on ADUs of 750 square feet or less and on JADUs of 500 square feet or less.",
+      "city_quote": "no impact fee shall be imposed upon the development of an accessory dwelling unit less than seven hundred fifty (750) square feet",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

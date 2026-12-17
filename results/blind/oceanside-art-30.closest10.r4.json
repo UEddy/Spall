@@ -1,0 +1,313 @@
+{
+  "city": "oceanside-art-30",
+  "setup": "closest10",
+  "run": 4,
+  "letters_in_context": [
+    "HCD:santa-clarita-adu-03242023",
+    "HCD:oakland-adu-07052023",
+    "HCD:port-hueneme-adu-ta-012424",
+    "HCD:fort-bragg-adu-findings-090524",
+    "HCD:dana-point-adu-nov-121024",
+    "HCD:alameda-cou-adu-findings-043025",
+    "HCD:dana-point-adu-nov-081325",
+    "HCD:coronado-adu-findings-121025",
+    "HCD:anaheim-adu-ta-05082026",
+    "HCD:sacramento-adu-findings-081826"
+  ],
+  "prompt_tokens": 194210,
+  "cached_tokens": 194176,
+  "completion_tokens": 24199,
+  "ttft_s": 4.02,
+  "ttfa_s": 319.48,
+  "total_s": 356.63,
+  "cost_usd": 0.014,
+  "predictions": [
+    {
+      "city_section": "3006.B.1.f",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance caps a single-family parcel at one ADU or JADU (or a JADU plus one ADU under 3006.B.4), while State ADU Law requires ministerial approval of any combination of the section 66323 units, including one converted ADU, one detached ADU and one JADU.",
+      "city_quote": "Only one ADU or JADU shall be permitted on a parcel developed with an existing or proposed single family residence unless constructed as a JADU and ADU combination in accordance with Section 3006.B.4.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Sections 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": false,
+        "support_quotes": [
+          false
+        ]
+      },
+      "verified": false
+    },
+    {
+      "city_section": "3006.B.4",
+      "topic": "jadu",
+      "problem": "The ordinance allows a JADU to be established in an \"accessory structure,\" but a JADU must be contained within the walls of a single-family residence, with only enclosed uses such as attached garages counting as part of the residence.",
+      "city_quote": "A Junior ADU (JADU) may be established within the space of the primary dwelling, including an attached garage or accessory structure.",
+      "law_cite": "Gov. Code 66333(d)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence. For purposes of this subdivision, enclosed uses within the residence, such as attached garages, are considered a part of the proposed or existing single-family residence.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "A JADU must be within the walls of a single-family residence and cannot be converted from a detached accessory structure per Gov. Code, § 66333, subd. (d)."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.B.5.c",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance allows only two detached ADUs on multifamily lots, caps them at 850/1,000 square feet and 16 feet, and requires an existing multifamily structure, while State ADU Law requires up to eight detached ADUs on a lot with an existing multifamily dwelling with no floor area limit and greater height allowances.",
+      "city_quote": "The construction of two detached ADUs with a maximum size of 850 square feet, or 1,000 square feet with more than one bedroom, shall be permitted in addition to ADUs created within non-livable space, subject to a maximum height of 16 feet, and four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The City must amend the Ordinance to allow the correct and maximum number of detached ADUs from an existing multifamily dwelling and to acknowledge all three detached ADU height allowances described in statute."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": false,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": false
+    },
+    {
+      "city_section": "3006.D.1.a",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance applies the 50-percent-of-primary-dwelling size cap to attached ADUs where the primary dwelling is only proposed, though the statute applies that cap only when there is an existing primary dwelling.",
+      "city_quote": "shall not exceed 50 percent of the total existing or proposed living area of the primary dwelling, except as provided by the Statewide Exemption ADU provisions in Section 3006.D.1.d.",
+      "law_cite": "Gov. Code 66314(d)(4)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "If there is an existing primary dwelling, the total floor area of an attached accessory dwelling unit shall not exceed 50 percent of the existing primary dwelling.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "The Ordinance applies the 50 percent standard to properties with both existing and proposed primary dwellings, whereas statute only applies it when there is an existing primary dwelling."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.3.a",
+      "topic": "setbacks",
+      "problem": "The ordinance subjects ADUs larger than 850/1,000 square feet or taller than 16 feet to the underlying district's side and rear setbacks, while State ADU Law caps side and rear setbacks for non-converted ADUs at four feet.",
+      "city_quote": "ADUs exceeding the maximum square footage or height specified in this provision shall be subject to compliance with setbacks of the underlying zoning district.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure or a new structure constructed in the same location and to the same dimensions as an existing structure.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.3.c",
+      "topic": "setbacks",
+      "problem": "The ordinance requires every ADU to meet the front yard setback, which can preclude the 800-square-foot ADU with four-foot side and rear setbacks that State ADU Law requires local standards to permit.",
+      "city_quote": "All ADUs shall meet the front yard setback.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "Multifamily detached ADUs approved pursuant to section 66323, subdivision (a)(4) do not have a floor area limit and are not subject to front setback requirements, even if they are larger than 800 square feet."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.4.a",
+      "topic": "height",
+      "problem": "The ordinance makes ADUs above 850/1,000 square feet or 16 feet tall comply with the underlying zone's height limit, ignoring the statutory minimum height allowances of 16, 18 and 25 feet.",
+      "city_quote": "ADUs exceeding 850 square feet or 1,000 square feet with more than one bedroom, and/or a height of 16 feet shall comply with the height and maximum lot coverage of the underlying zoning district.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 16 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit.",
+      "support": [
+        {
+          "doc": "HCD:dana-point-adu-nov-081325",
+          "quote": "The City must amend the Ordinance to align with the height allowances in State ADU Law."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.5.a",
+      "topic": "parking",
+      "problem": "The ordinance requires one off-street parking space per ADU without the statutory ceiling of one space per unit or bedroom, whichever is less, so an efficiency unit with no bedroom would still need a space.",
+      "city_quote": "One additional off-street parking space shall be required per unit; with exceptions per Section 3006.D.5.g.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "ADUs which are efficiency units do not have a separate bedroom and instead contain a living room that includes living, sleeping, eating and cooking areas. Thus, some ADUs contain zero bedrooms, and therefore are not subject to parking requirements."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.5.g",
+      "topic": "parking",
+      "problem": "The ordinance's list of parking exemptions omits the statutory exemption for an ADU application filed together with an application for a new single-family or multifamily dwelling on the same lot.",
+      "city_quote": "Parking Exemption: A parking space for an ADU shall not be required in any of the following instances:",
+      "law_cite": "Gov. Code 66322(a)(6)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "When a permit application for an accessory dwelling unit is submitted with a permit application to create a new single-family dwelling or a new multifamily dwelling on the same lot, provided that the accessory dwelling unit or the parcel satisfies any other criteria listed in this subdivision.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "The Ordinance’s list of exceptions is silent on this point. The County should amend the Ordinance to clarify that exceptions to parking requirements apply even when the primary dwelling is proposed concurrently with the ADU."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.C.1",
+      "topic": "review_process_and_timelines",
+      "problem": "The ordinance states that an ADU or JADU filed with a new primary dwelling \"shall not be approved until the primary dwelling receives approval,\" turning the statute's discretionary delay into a mandatory one.",
+      "city_quote": "An ADU or JADU proposed with a permit application for a new primary dwelling shall not be approved until the primary dwelling receives approval.",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "the permitting agency may delay approving or denying the permit application for the accessory dwelling unit until the permitting agency approves or denies the permit application to create the new single-family or multifamily dwelling",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "Namely, State ADU Law allows either the approval or denial of an ADU application to be delayed until the primary dwelling is approved or denied."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.E.4",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The ordinance imposes owner-occupancy on every JADU, while State JADU Law allows that requirement only where the JADU shares sanitation facilities with the house and not where the owner is a governmental agency, land trust or housing organization.",
+      "city_quote": "All JADUs are subject to an owner-occupancy requirement. A natural person with legal or equitable title to the property must reside on the property, in either the primary dwelling or JADU, as the person’s legal domicile and permanent residence.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The Ordinance requires owner occupancy regardless of whether the JADU has shared sanitation facilities with the main house and disregards the exceptions to owner occupancy noted above."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.E.5",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The ordinance requires a recorded covenant for every ADU and JADU, but a local agency may impose no standards beyond section 66314 on an ADU, and a deed restriction is authorized only for JADUs.",
+      "city_quote": "The property owner shall record a covenant, approved as to form by the City Attorney, declaring compliance with each and every condition referenced in this section.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "Covenants and deed restrictions exceed the permissible ADU development standards in Government Code section 66314. The City must amend the Ordinance to remove the deed restriction requirement for ADUs."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    },
+    {
+      "city_section": "3006.D.2.b",
+      "topic": "jadu",
+      "problem": "The ordinance lets a JADU have shared access with the primary dwelling without requiring an interior entry to the main living area when the JADU has no separate bathroom.",
+      "city_quote": "JADUs shall have an independent exterior entrance from the primary dwelling, but may also include shared access between the two units.",
+      "law_cite": "Gov. Code 66333(e)(2)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If a permitted junior accessory dwelling unit does not include a separate bathroom, the permitted junior accessory dwelling unit shall include a separate entrance from the main entrance to the structure, with an interior entry to the main living area.",
+      "support": [
+        {
+          "doc": "HCD:alameda-cou-adu-findings-043025",
+          "quote": "The Ordinance does not include this requirement. The County must amend the Ordinance to require the interior entry when a JADU does not include a separate bathroom."
+        }
+      ],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": [
+          true
+        ]
+      },
+      "verified": true
+    }
+  ]
+}

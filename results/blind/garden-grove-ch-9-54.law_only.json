@@ -1,0 +1,143 @@
+{
+  "city": "garden-grove-ch-9-54",
+  "setup": "law_only",
+  "run": 1,
+  "letters_in_context": [],
+  "prompt_tokens": 57406,
+  "cached_tokens": 384,
+  "completion_tokens": 21914,
+  "ttft_s": 0.81,
+  "ttfa_s": 188.01,
+  "total_s": 204.08,
+  "cost_usd": 0.0167,
+  "predictions": [
+    {
+      "city_section": "9.54.040(B)(2)(a)(ii)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance caps a two-bedroom attached ADU at 50 percent of the primary dwelling's floor area, and at 800 square feet when the primary dwelling is under 1,600 square feet, even though State ADU Law forbids any maximum size below 1,000 square feet for an ADU with more than one bedroom.",
+      "city_quote": "Two or more bedrooms: 1,200 square feet or 50% of the floor area of the primary dwelling unit, whichever is less; provided, however, that if the size of the primary dwelling unit is less than 1,600 square feet, an attached ADU may have a total floor area of up to 800 square feet.",
+      "law_cite": "Gov. Code 66321(b)(2)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.54.040(J)",
+      "topic": "design_and_objective_standards",
+      "problem": "The ordinance requires a laundry space with washer and dryer hook-ups in every ADU, including converted ADUs, which is a development standard that Government Code section 66323 does not authorize for the ADUs a local agency must ministerially permit under that section.",
+      "city_quote": "An attached or detached ADU, including a converted ADU, shall have a laundry space located within the unit or within a garage accessible from the unit that is equipped with washer and dryer hook-ups.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.54.040(K)",
+      "topic": "design_and_objective_standards",
+      "problem": "The ordinance requires a separate hot water heater in every ADU, including converted ADUs, a standard that is not among those Government Code section 66323 authorizes for units that must be permitted under that section.",
+      "city_quote": "An attached or detached ADU, including a converted ADU, shall have a separate hot water heater.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.54.040(G)(1)",
+      "topic": "parking",
+      "problem": "The ordinance requires one off-street parking space for every new attached or detached ADU, which imposes a parking standard on ADUs permitted under Government Code section 66323 even though no parking standard is authorized for those units.",
+      "city_quote": "One off-street parking space must be provided for a new attached or detached ADU.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "HANDBOOK:handbook-2026",
+      "law_quote": "In addition, local agencies may not impose parking requirements on 66323 Units.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.54.050(I)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The JADU deed restriction adds terms beyond the two matters Government Code section 66333(c) allows, requiring owner-occupancy and providing that the JADU automatically becomes unhabitable space when occupancy ends.",
+      "city_quote": "In the event owner occupancy of the property ceases, the JADU shall automatically become unhabitable space, shall not be used as a separate dwelling unit, and shall not be separately rented or leased for any purpose.",
+      "law_cite": "Gov. Code 66333(c)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require the recordation of a deed restriction, which shall run with the land, shall be filed with the permitting agency, and shall include both of the following:",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.54.060(B)",
+      "topic": "rental_terms_and_sale",
+      "problem": "The ordinance allows an ADU or JADU to be rented for exactly 30 days, while State ADU Law requires rental terms longer than 30 days.",
+      "city_quote": "An ADU or JADU that is rented shall be rented for a term that is 30 days or longer.",
+      "law_cite": "Gov. Code 66323(e)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall require that a rental of the accessory dwelling unit created pursuant to this section be for a term longer than 30 days.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.54.060(C)(2)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The ordinance requires the owner to occupy one of the JADU units in every case, while Government Code section 66333(b) requires owner-occupancy only where the JADU shares sanitation facilities with the primary dwelling.",
+      "city_quote": "An owner of record of the lot upon which a JADU is located must occupy either the JADU or the remaining portion of the primary single-family dwelling as his/her/their principal residence.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.54.090(B)",
+      "topic": "fees_and_utility_connections",
+      "problem": "The ordinance exempts only ADUs under 750 square feet from impact fees and gives JADUs no exemption at all, while Government Code section 66311.5(c)(1) bars impact fees on ADUs of 750 square feet or less and on JADUs of 500 square feet or less.",
+      "city_quote": "No impact fee as required by this Code is required for an ADU that is less than 750 square feet in size.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

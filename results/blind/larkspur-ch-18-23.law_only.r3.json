@@ -1,0 +1,79 @@
+{
+  "city": "larkspur-ch-18-23",
+  "setup": "law_only",
+  "run": 3,
+  "letters_in_context": [],
+  "prompt_tokens": 60634,
+  "cached_tokens": 60544,
+  "completion_tokens": 15011,
+  "ttft_s": 0.64,
+  "ttfa_s": 199.66,
+  "total_s": 206.48,
+  "cost_usd": 0.0081,
+  "predictions": [
+    {
+      "city_section": "18.23.040(B)",
+      "topic": "review_process_and_timelines",
+      "problem": "18.23.040(B) gives the City thirty calendar days after submittal to determine application completeness, while State ADU Law requires written notice of that determination within 15 business days of receipt (and a description of how an incomplete application can be made complete).",
+      "city_quote": "Within thirty (30) calendar days of submittal, the City shall determine application completeness.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.070(A)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "18.23.070(A) requires the owner to live in the primary residence or the JADU in every case, but State JADU Law allows owner-occupancy to be required only where the JADU shares sanitation facilities with the existing structure.",
+      "city_quote": "The owner shall reside in either the remaining portion of the primary residence or in the newly created JADU.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(J)",
+      "topic": "design_and_objective_standards",
+      "problem": "18.23.060(J) conditions window placement on 'maximizing privacy' from neighbors, a subjective design criterion that State ADU Law does not allow because local standards must be objective and knowable by the applicant before submittal.",
+      "city_quote": "to maximize privacy and to avoid line of sight to windows of abutting properties",
+      "law_cite": "Gov. Code 66314(b)(1); 66313(i)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "Subjective standards require independent judgement and are open to multiple interpretations.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(F)(2)(c)",
+      "topic": "unit_size_and_count",
+      "problem": "18.23.060(F)(2)(c) caps a three-or-more-bedroom ADU at the lesser of 1,200 square feet or 50 percent of the primary dwelling, with a floor of only 800 square feet, so on a smaller primary dwelling it can bar the 1,000 square feet State ADU Law requires local agencies to allow for an ADU with more than one bedroom.",
+      "city_quote": "The lesser of (i) one thousand two hundred (1,200) square feet or (ii) fifty (50) percent of the floor area of the primary dwelling (but not less than eight hundred (800) square feet) for an ADU that provides three (3) or more bedrooms.",
+      "law_cite": "Gov. Code 66321(b)(2)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

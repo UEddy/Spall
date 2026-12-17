@@ -1,0 +1,95 @@
+{
+  "city": "la-quinta-ch-9-60",
+  "setup": "law_only",
+  "run": 2,
+  "letters_in_context": [],
+  "prompt_tokens": 89111,
+  "cached_tokens": 89088,
+  "completion_tokens": 12094,
+  "ttft_s": 1.4,
+  "ttfa_s": 103.84,
+  "total_s": 112.56,
+  "cost_usd": 0.0069,
+  "predictions": [
+    {
+      "city_section": "9.60.090(C)(4)",
+      "topic": "unit_size_and_count",
+      "problem": "The 50 percent floor-area cap on attached ADUs is stated without ensuring it can never restrict an attached ADU to less than 850 square feet (or 1,000 square feet for a unit with more than one bedroom), which State ADU Law prohibits.",
+      "city_quote": "The total floor area of an attached accessory dwelling unit shall not exceed fifty (50) percent of the primary dwelling if there is an existing primary dwelling",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following:",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(C)(13)(d)",
+      "topic": "setbacks",
+      "problem": "This applies the underlying zone's front yard setback to ADUs and JADUs converted from existing space under section 66323(a)(1), but a local agency may not impose any objective development standard not listed in section 66323 on those units.",
+      "city_quote": "The front yard setback of the underlying zone shall apply, unless either the attached or detached units does not permit at least an eight hundred (800) square foot accessory dwelling unit with four (4)-foot side and rear yard setbacks to be constructed in compliance with all other development standards.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(C)(16)(b)",
+      "topic": "unit_size_and_count",
+      "problem": "This caps detached ADUs on a lot with an existing multifamily dwelling at two, while State ADU Law requires up to eight detached ADUs on such a lot, not exceeding the number of existing units.",
+      "city_quote": "Not more than two (2) accessory dwelling units that are located on a lot that has an existing or proposed multifamily dwelling, but are detached from that multifamily dwelling are permitted",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(D)(9)",
+      "topic": "jadu",
+      "problem": "This requires owner-occupancy for every JADU, but State ADU Law allows owner-occupancy to be required only when the JADU shares sanitation facilities with the existing structure and expressly bars it when the JADU has separate sanitation facilities.",
+      "city_quote": "Owner-occupancy in the single family residence in which the junior accessory dwelling unit is permitted is required. The owner may reside in either the remaining portion of the structure or the newly created junior accessory dwelling unit.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "9.60.090(C)(21)",
+      "topic": "fees_and_utility_connections",
+      "problem": "This exempts from impact fees only ADUs smaller than 750 square feet, so an ADU of exactly 750 square feet of interior livable space could still be charged, while State ADU Law bars impact fees on ADUs that have 750 square feet or less.",
+      "city_quote": "no impact fee shall be imposed upon the development of an accessory dwelling unit less than seven hundred fifty (750) square feet",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

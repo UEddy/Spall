@@ -1,0 +1,159 @@
+{
+  "city": "larkspur-ch-18-23",
+  "setup": "law_only",
+  "run": 2,
+  "letters_in_context": [],
+  "prompt_tokens": 60634,
+  "cached_tokens": 60544,
+  "completion_tokens": 35623,
+  "ttft_s": 11.43,
+  "ttfa_s": 448.58,
+  "total_s": 464.43,
+  "cost_usd": 0.0184,
+  "predictions": [
+    {
+      "city_section": "18.23.040(B)",
+      "topic": "review_process_and_timelines",
+      "problem": "The ordinance gives the City 30 calendar days to determine application completeness, while State ADU Law requires written notice of that determination within 15 business days.",
+      "city_quote": "Within thirty (30) calendar days of submittal, the City shall determine application completeness. If incomplete, the City shall issue a comprehensive written list of missing items, limited to those on the official submittal checklist.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.040(J)",
+      "topic": "review_process_and_timelines",
+      "problem": "The ordinance declares ministerial ADU permit issuance non-appealable and provides no appeal process, while State ADU Law requires a process to appeal an incompleteness determination or denial.",
+      "city_quote": "Notwithstanding anything to the contrary in this Code, the issuance of a ministerial ADU permit is not appealable.",
+      "law_cite": "Gov. Code 66317(d)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "the permitting agency shall provide a process for the applicant to appeal that decision in writing to the governing body of the agency or, if there is no governing body, to the director of the agency, as provided by that agency.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.050(B)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance allows the by-right detached ADU only on a lot that does not already have a detached ADU, while State ADU Law requires the converted-space ADU, JADU, and new detached ADU categories to be allowed in combination.",
+      "city_quote": "One (1) detached, new construction, ADU is allowed per lot, up to eight hundred (800) square feet, with four (4) foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling that does not already have a detached ADU.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "local governments must allow units created pursuant to subparagraphs (1) and (2) together or (3) and (4) together.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(A)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance caps a single-family lot at two ADUs and one JADU, which does not leave room for the additional section 66314 ADU that State ADU Law requires in addition to the section 66323 units.",
+      "city_quote": "The City shall not permit more than two (2) total ADUs and one (1) JADU, in addition to the primary residence (no more than four (4) dwellings on a lot).",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "In addition to the units described in Government Code section 66323, a local agency must allow at least one unit described in Section 66314 and may impose objective development and design standards on such units.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(F)(2)(c)",
+      "topic": "unit_size_and_count",
+      "problem": "For a three-bedroom ADU the ordinance can limit the unit to 800 square feet when the primary dwelling is small, while State ADU Law requires that more-than-one-bedroom ADUs be allowed at least 1,000 square feet.",
+      "city_quote": "The lesser of (i) one thousand two hundred (1,200) square feet or (ii) fifty (50) percent of the floor area of the primary dwelling (but not less than eight hundred (800) square feet) for an ADU that provides three (3) or more bedrooms.",
+      "law_cite": "Gov. Code 66321(b)(2)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(I)(5)",
+      "topic": "parking",
+      "problem": "The ordinance exempts replacement parking only for demolished or converted garages, carports, and covered parking, while State ADU Law also exempts uncovered parking spaces.",
+      "city_quote": "No replacement parking is required when an existing garage, carport, or covered parking structure is demolished or converted in conjunction with the construction of an ADU or JADU.",
+      "law_cite": "Gov. Code 66314(d)(11)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "When a garage, carport, covered parking structure, or uncovered parking space is demolished in conjunction with the construction of an accessory dwelling unit or converted to an accessory dwelling unit, the local agency shall not require that those offstreet parking spaces be replaced.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(J)",
+      "topic": "design_and_objective_standards",
+      "problem": "The ordinance requires windows to be positioned to maximize privacy, a subjective design standard, while State ADU Law allows only objective standards.",
+      "city_quote": "to maximize privacy and to avoid line of sight to windows of abutting properties.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "are subjective and may not be imposed on ADU development",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.060(S)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The required JADU deed restriction includes an owner-occupancy requirement even when the JADU has separate sanitation facilities, while State ADU Law requires owner-occupancy only for JADUs that share sanitation facilities.",
+      "city_quote": "The deed restriction shall include the prohibition on the sale of the JADU separate from the sale of the single-family residence, the requirement for owner occupancy of the JADU or primary residence, and restrictions that ensure continued compliance with a restriction on the size and attributes of the JADU.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "18.23.070(A)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The ordinance requires owner-occupancy for every JADU unless the owner is a governmental agency, land trust, or housing organization, omitting the statutory exception for JADUs with separate sanitation facilities.",
+      "city_quote": "The owner shall reside in either the remaining portion of the primary residence or in the newly created JADU. Owner-occupancy shall not be required if the owner is another governmental agency, land trust, or housing organization.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "city": "la-county-ord-2025",
+  "setup": "law_only",
+  "run": 3,
+  "letters_in_context": [],
+  "prompt_tokens": 60362,
+  "cached_tokens": 60288,
+  "completion_tokens": 32603,
+  "ttft_s": 0.66,
+  "ttfa_s": 385.75,
+  "total_s": 402.54,
+  "cost_usd": 0.0169,
+  "predictions": [
+    {
+      "city_section": "22.140.640(H)(1)(b)(ii)",
+      "topic": "unit_size_and_count",
+      "problem": "The ordinance caps detached ADUs on multifamily lots at two (the same cap appears in Table 22.140.640-A), while State ADU Law requires ministerial approval of up to eight detached ADUs on a lot with an existing multifamily dwelling, not to exceed the number of existing units.",
+      "city_quote": "A maximum of two detached accessory dwelling is on a lot with an existing or proposed multi-family residence, provided each accessory dwelling unit has four-foot side and rear yard setbacks",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(H)(2)(f)",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "problem": "The ordinance requires owner-occupancy for every JADU lot, while State JADU Law permits an owner-occupancy requirement only when the JADU shares sanitation facilities with the primary residence (and exempts governmental agencies, land trusts and housing organizations).",
+      "city_quote": "If a property contains a junior accessory dwelling unit, either the single-family residence or junior accessory dwelling unit shall be the principal residence of at least one legal owner of the lot",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": false,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": false
+    },
+    {
+      "city_section": "22.140.640(G)(1)(a)(ii)(1)(c)",
+      "topic": "unit_size_and_count",
+      "problem": "The provision caps attached ADUs at 50 percent of the primary dwelling's habitable area or 1,200 square feet and guarantees only an 800-square-foot unit, while State ADU Law bars any maximum size requirement below 850 square feet, or 1,000 square feet for an ADU with more than one bedroom.",
+      "city_quote": "the total floor area of the attached accessory dwelling unit shall not exceed 50 percent of the habitable area of the single-family residence at the time of application submittal, or 1,200 square feet, whichever is less, provided at least an 800 square foot accessory dwelling unit is allowed.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(G)(1)(b)(ii)",
+      "topic": "height",
+      "problem": "The ordinance limits detached ADUs on multifamily lots to 16 feet, while State ADU Law requires local agencies to allow at least 18 feet on a lot with an existing or proposed multifamily, multistory dwelling (the ordinance's own Subsection G.1.b.iii(3) acknowledges the 18-foot allowance).",
+      "city_quote": "The maximum height for detached accessory dwelling units on a lot containing an existing multi-family dwelling structure or structures shall be 16 feet.",
+      "law_cite": "Gov. Code 66321(b)(4)(C)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(C)(2)(b)",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "The ordinance prohibits ADUs and JADUs on lots in a Very High Fire Hazard Severity Zone (outside Hillside Management Areas) unless the lot has two distinct means of vehicular access, a siting restriction that is not excepted for the 66323 Units that State ADU Law requires local agencies to approve ministerially.",
+      "city_quote": "Where a lot or any portion thereof is located within a Very High Fire Hazard Severity Zone and is not located within a Hillside Management Area, an accessory dwelling unit or a junior accessory dwelling unit shall be prohibited on the lot, unless it has two distinct means of vehicular access from the lot to a highway",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.172.020(B)(2)",
+      "topic": "conversions_and_nonconforming",
+      "problem": "The ordinance conditions ADU development on a parking-nonconforming single-family lot on bringing both the primary dwelling and the ADU into compliance with the parking chapter, which requires correction of a nonconforming zoning condition as a condition of ADU approval.",
+      "city_quote": "where the single-family residence is nonconforming due to parking standards, sufficient parking shall be provided to ensure that both the single-family residence and the accessory dwelling unit comply with the applicable provisions of Chapter 22.112 (Parking)",
+      "law_cite": "Gov. Code 66323(c)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not require, as a condition for ministerial approval of a permit application for the creation of an accessory dwelling unit or a junior accessory dwelling unit, the correction of nonconforming zoning conditions.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    },
+    {
+      "city_section": "22.140.640(C)(1)(a)",
+      "topic": "zones_and_lot_eligibility",
+      "problem": "The ordinance prohibits ADUs on lots in a mapped area of the Santa Monica Mountains without tying the prohibition to water or sewer adequacy or to documented traffic or public safety impacts, the only bases State ADU Law allows for limiting where ADUs may be permitted.",
+      "city_quote": "On lots that are located in the area between Old Topanga Canyon Road, the Coastal Zone boundary, the City of Calabasas, and the City of Los Angeles",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "However, any limits on where ADUs are allowed may only be based on the adequacy of water and sewer service and on the impacts on traffic flow and public safety.",
+      "support": [],
+      "quote_checks": {
+        "city_quote": true,
+        "law_quote": true,
+        "support_quotes": []
+      },
+      "verified": true
+    }
+  ]
+}

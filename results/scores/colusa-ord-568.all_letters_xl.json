@@ -1,0 +1,95 @@
+{
+  "city": "colusa-ord-568",
+  "setup": "all_letters_xl",
+  "run": 1,
+  "key_findings": 17,
+  "caught": 8,
+  "recall": 0.471,
+  "shown_predictions": 14,
+  "unmatched_predictions": 6,
+  "dropped_by_quote_check": 3,
+  "section_number_hits": 7,
+  "by_topic": {
+    "definitions_and_other": {
+      "key": 1,
+      "caught": 1
+    },
+    "zones_and_lot_eligibility": {
+      "key": 1,
+      "caught": 0
+    },
+    "review_process_and_timelines": {
+      "key": 3,
+      "caught": 0
+    },
+    "conversions_and_nonconforming": {
+      "key": 1,
+      "caught": 1
+    },
+    "setbacks": {
+      "key": 3,
+      "caught": 2
+    },
+    "unit_size_and_count": {
+      "key": 3,
+      "caught": 1
+    },
+    "fire_safety_and_building_code": {
+      "key": 1,
+      "caught": 0
+    },
+    "design_and_objective_standards": {
+      "key": 1,
+      "caught": 1
+    },
+    "parking": {
+      "key": 1,
+      "caught": 1
+    },
+    "jadu": {
+      "key": 1,
+      "caught": 0
+    },
+    "owner_occupancy_and_deed_restrictions": {
+      "key": 1,
+      "caught": 1
+    }
+  },
+  "pairs": [
+    [
+      1,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      13,
+      9
+    ],
+    [
+      16,
+      13
+    ]
+  ],
+  "prompt_tokens": 2162256,
+  "cost_usd": 0.0,
+  "ttft_s": 50.98
+}

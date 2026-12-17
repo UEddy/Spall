@@ -1,7 +1,7 @@
 """Command line: python -m spall <command>.
 
   probe                 check network access to sources and one tiny Savant call (cache test)
-  fetch [law|letters|cities|distract|all]
+  fetch [samples|law|letters|cities|distract|all]
   measure               one Savant call over the whole library to count tokens
   quote-match CITY      how much HCD-quoted ordinance text is still in CITY's code today
   answer-key CITY       extract HCD's findings for CITY from its letter (separate call)
@@ -131,6 +131,8 @@ def main(argv: list[str] | None = None) -> None:
             fetch.fetch_letters()
         if what in ("cities", "all"):
             fetch.fetch_cities(only=args[1:] or None)
+        if what == "samples":  # real inputs for builder mode; not part of "all"
+            fetch.fetch_samples()
         if what == "distract":  # filler for the 2M-token test; not part of "all"
             fetch.fetch_distract(int(args[1]) if len(args) > 1 else fetch.DISTRACT_TARGET)
         return

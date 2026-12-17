@@ -259,6 +259,35 @@ def fetch_cities(force: bool = False, only: list[str] | None = None) -> list[str
     return done
 
 
+def fetch_samples(force: bool = False) -> list[str]:
+    """Public documents used as real inputs for builder mode (data/manifests/samples.csv)."""
+    done = []
+    for row in read_manifest("samples.csv"):
+        out = config.TEXT / "samples" / f"{row['id']}.txt"
+        if out.exists() and not force:
+            done.append(row["id"])
+            continue
+        try:
+            r = _get(row["url"])
+            r.raise_for_status()
+        except Exception as e:
+            print(f"  FAIL sample {row['id']}: {type(e).__name__}: {e}")
+            continue
+        if r.content[:5] == b"%PDF-":
+            pdf = config.RAW / "samples" / f"{row['id']}.pdf"
+            pdf.parent.mkdir(parents=True, exist_ok=True)
+            pdf.write_bytes(r.content)
+            text = pdf_to_text(pdf)
+        else:
+            text = html_to_text(r.text)
+        _write("samples", row["id"], text, {"title": row["title"], "source": row["url"], "note": row["note"],
+                                             "content_type": r.headers.get("content-type", "")})
+        done.append(row["id"])
+        print(f"  sample {row['id']}: {len(text):,} chars")
+        time.sleep(PAUSE)
+    return done
+
+
 # ---------------------------------------------------------------- long-context filler (2M+ tokens)
 # For the "past 2M tokens" test we pad the window with real, mostly unrelated California law:
 # Government Code Title 7 (Planning and Land Use), from the same public.law mirror, in code order,

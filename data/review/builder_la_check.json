@@ -1,0 +1,119 @@
+{
+ "what": "Check of builder mode on a real public form: the Los Angeles Department of Building and Safety ADU, JADU and Movable Tiny House correction sheet (PC/STR/Corr.Lst.20A, Rev. 1/1/2023), data/text/samples/la-adu-correction-sheet-2023.txt, output in results/builder/la-adu-correction-sheet-2023.json. Two separate Claude reviewers (not Savant, not lawyers) each read every verdict against the sheet, the statute, the handbook and the HCD letters, with the same written rubric (data/review/builder_rubric.md).",
+ "checked": "2026-12-17",
+ "summary": "Reviewer 1: 8 hold, 5 weak, 1 wrong. Reviewer 2: 9 hold, 4 weak, 1 wrong. Both say holds for 8 of 14; both say wrong for item 3.",
+ "items": [
+  {
+   "item": 1,
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "Under A.1 (conversion of an existing accessory structure per old 65852.2(e)(1)(A), now 66323(a)(1)), the statute covers a lot with a proposed or existing single-family dwelling, so requiring an existing house blocks a conversion on a lot where the house is only proposed. That wording was already in the law in January 2023, and HCD's Nov 2024 LA letter (finding 8) also faults LA's handling of accessory-structure conversions.",
+   "check_2": "holds",
+   "note_2": "Read as A.1.1 (conversion of an existing accessory structure under the state path), requiring an existing house is stricter than 66323(a)(1), which covers a lot with a proposed or existing single-family dwelling; the 2023 wording of 65852.2(e)(1)(A) already said \"proposed or existing.\" The same line also appears as B.1.1, where the heading itself limits that section to converting part of an existing house. There the line just describes the section and would be allowed, so the verdict depends on reading the item as A.1."
+  },
+  {
+   "item": 2,
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "The quote is the A.2 version (local-ordinance detached ADU), and 66314(a) does let a city designate areas based on public safety, while HCD's Nov 2024 LA letter (finding 4) says LA must either drop the ban or adopt specific evidence by resolution, so unclear is fair. The sheet's other versions note exceptions in 12.22 A.33(c)(4), and a ban applied to 66323 units (A.3 version) would be on weaker footing.",
+   "check_2": "holds",
+   "note_2": "This is A.2.3, the local-ordinance path (up to 1,200 sf), so a 66314(a) area designation can apply, and HCD's Nov 2024 finding #4 says the city must remove the ban or adopt specific public-safety evidence. Unclear is fair here. The same ban on state-path units (A.3.2, A.4.3) would face 66323's \"notwithstanding 66314-66322\" and would be harder to defend."
+  },
+  {
+   "item": 3,
+   "verdict_given": "not_allowed",
+   "check_1": "wrong",
+   "note_1": "Under A.3 (detached new construction on a single-family lot) the item comes with sub-items a (16 ft) and b (18 ft within half a mile of transit plus 2 ft for roof pitch), which tracks 66321(b)(4)(A)-(B) as 66323(a)(2)(B) allows, so a 16-ft correction where no transit applies is lawful. The 25-ft attached and multifamily multistory rules the verdict cites do not apply under this heading; the only gap is that the sheet says the extra 2 ft 'may' be allowed where the statute says 'shall'. The 65852.2 cites were renumbered in 2024.",
+   "check_2": "wrong",
+   "note_2": "This is A.3.6, a detached new-construction ADU on a single-family lot under the state path. 66323(a)(2)(B) lets the city impose the 66321(b)(4) height limits: 16 ft, or 18 ft (+2 ft for roof pitch) near transit. The item's sub-items a and b set out exactly that 16 ft / 18 ft + 2 ft scheme. The 18 ft multifamily-multistory and 25 ft attached limits the verdict relies on do not apply under this heading, so the correction is allowed. Sub-item b says the extra 2 ft \"may be allowed\" where the statute says \"shall,\" but that is a minor wording point."
+  },
+  {
+   "item": 4,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The quote (with no ***) matches the A.2 local-ordinance version, where ADUs can be up to 1,200 sf; 66321(b)(3) bars front-setback rules only when they prevent an 800-sf ADU with 4-ft side and rear setbacks, so the rule is not barred outright (HCD's LA letter, finding 2, says 'should amend' to that effect). The rule does fail for 66323 units, and the A.3/A.4 versions carry a note that it may be waived if it would prevent the ADU.",
+   "check_2": "holds",
+   "note_2": "The trailing period matches A.3.8, the state-path detached item marked ***. 66323(b) bars any standard not listed there, and HCD finding #7 says front setbacks cannot be imposed on 66323 units at all. The reasoning ignores the *** note (\"may potentially be waived if it would prevent the ADU from being approved,\" with a signed waiver form). That note does not save the rule, because the waiver covers only cases where the rule would block approval, while 66323 bars it outright."
+  },
+  {
+   "item": 5,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "HCD's Nov 2024 LA letter (finding 7) does tell LA to remove 12.22 A.33(d)(3) and says front setbacks cannot apply to 66323 units at all. But the quote matches the A.2 local-path version, where under 66321(b)(3) such a siting rule is only barred if it prevents an 800-sf ADU with 4-ft setbacks. The *** waiver note on the A.3/A.4 versions also softens it, and the verdict doesn't address either point.",
+   "check_2": "weak",
+   "note_2": "The quote carries no *** marker, which fits A.2.8 (local path, no waiver note), but the same text also appears as A.3.9 with ***. Under A.2, 66321(b)(3) bars front-location limits only where they would prevent an 800 sf ADU with 4 ft side/rear setbacks. HCD (Nov 2024, finding #2) says a front-setback prohibition is allowed for ADUs over 800 sf, so the 66323 reason does not fit this heading and the rule is conditionally allowed: unclear would be fairer. Under A.3 the verdict would hold, as in item 4."
+  },
+  {
+   "item": 6,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under A.3 (detached new construction per old 65852.2(e)(1)(B)), 66323(a)(2)(A) lets the city cap floor area at 800 sf of livable space. Only the citation is out of date (renumbered in 2024).",
+   "check_2": "holds",
+   "note_2": "This is A.3.5 (state-path detached new construction), where 66323(a)(2)(A) allows an 800 sf cap, and the sheet offers A.2 (1,200 sf) for larger units. One small gap: the sheet caps \"total area\" while the statute caps \"livable space,\" so counting non-livable area would be stricter than the law."
+  },
+  {
+   "item": 7,
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "The cited two-story sentence in 66321(b)(4)(D) is about attached ADUs, while this item sits under A.2 (detached). HCD's Nov 2024 LA letter (finding 6) found this exact provision, 12.22 A.33(d)(2), noncompliant and said LA must remove it, for example because it can block ADUs above garages that meet the height rules. The statute alone doesn't clearly bar a two-story cap, so unclear would be fairer than allowed.",
+   "check_2": "weak",
+   "note_2": "This is A.2.9, a detached ADU, but the cited sentence in 66321(b)(4)(D) belongs to the attached-ADU subparagraph. HCD's Nov 2024 finding #6 targets this exact LAMC 12.22 A.33(d)(2) two-story limit and says the city must remove it (and must not bar ADUs over detached garages that meet the height limits). The statute does not clearly forbid a two-story cap on detached units, but with HCD directly against it, unclear would be fairer than allowed."
+  },
+  {
+   "item": 8,
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "Under A.4 (detached ADUs on an existing or proposed multifamily lot), current 66323(a)(4)(A)(ii) allows up to eight on a lot with an existing multifamily dwelling (not more than the number of existing units), so a flat cap of two is too low there; two is correct only for a proposed multifamily dwelling. The item matched the law in January 2023; SB 1211 changed the limit effective 1 Jan 2025, as HCD's LA letter notes.",
+   "check_2": "holds",
+   "note_2": "This is A.4.2 (detached ADUs on an existing or proposed multifamily lot). SB 1211, effective 1/1/2025, raised the limit to eight on existing multifamily lots (capped at the number of existing units), so a flat two-unit cap is not allowed there now. It is still right for proposed multifamily lots. The item matched the law as of the sheet's January 2023 date, when 65852.2(e)(1)(D) allowed two."
+  },
+  {
+   "item": 9,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66333 (the opening clause and subdivision (a)) limits JADUs to lots zoned for single-family residences, and the HCD handbook says a JADU cannot be built on a multifamily site and is allowed only in an area zoned for single-family residences. There is some tension with 66323(a)(1)'s 'residential or mixed-use zone' wording, but HCD's reading supports the verdict.",
+   "check_2": "holds",
+   "note_2": "In section C (JADU), 66333 ties JADU ordinances to single-family residential zones, and HCD's handbook says a JADU may only be built where an existing or proposed single-family dwelling sits in an area zoned for single-family residences. The Fort Bragg letter likewise rejects JADUs on multifamily properties. There is some tension with 66323(a)(1)'s \"residential or mixed-use zone\" wording, but HCD's reading supports the verdict."
+  },
+  {
+   "item": 10,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66313(d) defines a JADU as no more than 500 sf of interior livable space, so the 500-sf cap restates the statute.",
+   "check_2": "holds",
+   "note_2": "66313(d) defines a JADU as no more than 500 sf of interior livable space, so the cap simply restates the statute."
+  },
+  {
+   "item": 11,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66333(e)(2) requires an interior entry to the main living area, plus a separate entrance, when the JADU has no separate bathroom, and the HCD handbook and HCD's LA letter (finding 17) say the same.",
+   "check_2": "holds",
+   "note_2": "66333(e)(2) requires an interior entry to the main living area, plus a separate entrance, when the JADU has no separate bathroom, and HCD's Nov 2024 finding #17 to Los Angeles confirms this."
+  },
+  {
+   "item": 12,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "66333(f)(1) says 'a cooking facility with appliances', and the plural arguably already means at least two, so 'at least two appliances' may just restate the statute. The Needles letter and the handbook bar rules on appliance types, voltages and connections, not on how many appliances there are, so unclear would be fairer.",
+   "check_2": "weak",
+   "note_2": "66333(f)(1) requires \"a cooking facility with appliances.\" The plural already implies more than one, so \"at least two\" arguably just restates the statute. The Needles letter and the handbook bar rules on appliance types, voltages and gas, not on counting appliances. Unclear would be fairer than not_allowed."
+  },
+  {
+   "item": 13,
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "One space per ADU is the 66314(d)(10) maximum, but the sheet's exemption list (E.4 a-d) leaves out two 66322(a) exemptions: on-street parking permits required but not offered (a)(4), and an application filed with one for a new dwelling (a)(6). Its item c is also narrower than 'part of the proposed or existing primary residence or an accessory structure'. As written, the item would require parking that state law forbids requiring; the verdict names (a)(6) but misses (a)(4).",
+   "check_2": "holds",
+   "note_2": "E.4's exemption list omits 66322(a)(4) (on-street permits required but not offered) as well as (a)(6) (ADU filed together with a new primary dwelling), and the handbook adds that no parking may be required for 66323 units. Both exemptions came from the 2022 laws effective 1/1/2023, so the list was already out of date when the sheet was issued. A one-space requirement is allowed in principle, but as written the item applies it where state law forbids parking standards."
+  },
+  {
+   "item": 14,
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "66314(d)(12) and 66323(d) only allow sprinklers in an ADU when they are required for the primary residence, and the handbook says the same. The sheet ties the requirement to whether the existing dwelling has sprinklers, which goes too far where the house has voluntary, not required, sprinklers. The verdict also misstates the statute as requiring sprinklers in the ADU whenever the primary must have them.",
+   "check_2": "weak",
+   "note_2": "The sheet requires sprinklers when the existing dwelling has them, while 66314(d)(12) and 66323(d) tie the trigger to whether sprinklers are required for the primary residence. The handbook says ADU sprinklers can be required \"only when sprinklers are required\" by building standards for the primary residence. A house with voluntarily installed sprinklers would wrongly trigger the requirement, and the reasoning treats \"has\" and \"required\" as the same."
+  }
+ ]
+}

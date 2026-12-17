@@ -72,15 +72,19 @@ class Library:
             title = f"HCD {meta.get('type', 'letter')} letter to {meta.get('jurisdiction', '?')}, {meta.get('date', '')}"
             self.letters.append(Doc(f"HCD:{sid}", "hcd_letter", title, text, meta))
         self.letters.sort(key=lambda d: (d.meta.get("date", ""), d.id))
+        # Held-out blind-test texts (role "holdout") load for the blind test only: they stay out of
+        # self.cities, so the whole-library sweep and token counts are the same as before they were added.
+        self.holdout: list[Doc] = []
         for sid, text, meta in _load_dir("cities"):
-            self.cities.append(Doc(f"CITY:{sid}", "city_code", f"{meta.get('city', sid)} ADU regulations (current online code)", text, meta))
+            d = Doc(f"CITY:{sid}", "city_code", f"{meta.get('city', sid)} ADU regulations (current online code)", text, meta)
+            (self.holdout if meta.get("role") == "holdout" else self.cities).append(d)
         self.cities.sort(key=lambda d: d.id)
         # Filler law for the 2M-token test only (Gov. Code Title 7 outside the ADU chapter).
         self.filler: list[Doc] = []
         for sid, text, meta in _load_dir("distract"):
             self.filler.append(Doc(f"LAW:{sid}", "state_law", meta.get("title", sid), text, meta))
         self.filler.sort(key=lambda d: _sec_key(d.id))
-        self.by_id = {d.id: d for d in self.filler + self.law + self.letters + self.cities}
+        self.by_id = {d.id: d for d in self.filler + self.law + self.letters + self.cities + self.holdout}
 
     # ------------------------------------------------------------------
     def letters_excluding(self, jurisdiction: str) -> list[Doc]:

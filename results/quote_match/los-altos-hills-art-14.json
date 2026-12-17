@@ -1,0 +1,18 @@
+{
+  "city": "los-altos-hills-art-14",
+  "quoted_spans": 2,
+  "still_present": 0,
+  "rate": 0.0,
+  "spans": [
+    {
+      "letter": "HCD:los-altos-hills-adu-findings-071426",
+      "quote": "One (1) accessory dwelling unit that is attached or connected to\nan existing or proposed single-family dwelling unit through sharing a wall or a\nstructural building feature. or that is entirely within the existing space of an\nexisting accessory structure: (ii) One (I) accessory dwelling unit that is",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:los-altos-hills-adu-findings-071426",
+      "quote": "…either attached to, or located\nwithin, the proposed or existing primary dwelling, including attached garages,\nstorage areas or similar uses, or an accessory structure or detached from\nthe proposed or existing primary dwelling and located on the same lot as the\n1\n\nGov. Code, § 66326, subd. (b)(2)(B)",
+      "in_current_code": false
+    }
+  ]
+}

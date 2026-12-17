@@ -1,0 +1,665 @@
+Larkspur Municipal Code
+Title 1 — GENERAL PROVISIONS
+Title 2 — ADMINISTRATION AND PERSONNEL1
+Title 9 — Political Reform Act (Section 81000 et seq.), as may…
+Title 3 — REVENUE AND FINANCE
+Title 5 — BUSINESS LICENSES AND REGULATIONS1
+Title 6 — HEALTH AND SANITATION
+Title 7 — ANIMALS AND FOWL
+Title 8 — RESERVED
+Title 9 — PUBLIC PEACE, MORALS AND SAFETY1
+Title 10 — VEHICLES AND TRAFFIC1
+Title 12 — TREES AND VEGETATION
+Title 14 — FIRE PREVENTION1
+Title 15 — BUILDING REGULATIONS1
+Title 17 — SUBDIVISIONS
+▸
+Title 18 — ZONING1
+Overview
+Chapter 18.04 — GENERAL PROVISIONS
+Chapter 18.06 — ZONING ADMINISTRATOR
+Chapter 18.08 — DEFINITIONS
+Chapter 18.12 — DESIGNATION AND ESTABLISHMENT OF DISTRICTS
+Chapter 18.13 — TRIP REDUCTION
+Chapter 18.14 — CIRCULATION ASSESSMENT PERMIT
+Chapter 18.15 — TRAFFIC IMPACT FEE
+Chapter 18.16 — REGULATIONS FOR ALL DISTRICTS
+Chapter 18.17 — GREEN BUILDING
+Chapter 18.19 — HERITAGE PRESERVATION
+Chapter 18.23 — ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY …
+Chapter 18.25 — AFFORDABLE HOUSING FUND AND INCLUSIONARY/IN-LI…
+Chapter 18.26 — RESIDENTIAL DENSITY BONUS, CONCESSIONS, AND IN…
+Chapter 18.30 — MHP MOBILE HOME PARK DISTRICT REGULATIONS
+Chapter 18.34 — SLOPE AND HILLSIDE DEVELOPMENT REGULATIONS
+Chapter 18.35 — RESIDENTIAL FLOOR AREA RATIOS
+Chapter 18.36 — RMP RESIDENTIAL MASTER PLAN
+Chapter 18.38 — RESIDENTIAL CONDOMINIUMS AND CONVERSIONS TO RE…
+Chapter 18.41 — SD STOREFRONT DOWNTOWN REGULATIONS1
+Chapter 18.43 — GD GARDEN DOWNTOWN REGULATIONS
+Chapter 18.45 — TD TRANSITIONAL DOWNTOWN REGULATIONS
+Chapter 18.46 — RESERVED
+Chapter 18.49 — OS OPEN SPACE DISTRICT REGULATIONS
+Chapter 18.51 — WIRELESS COMMUNICATION FACILITIES
+Chapter 18.54 — PLANNED UNIT DEVELOPMENT
+Chapter 18.55 — PLANNED DEVELOPMENT DISTRICT
+Chapter 18.56 — OFF-STREET PARKING AND LOADING
+Chapter 18.60 — SIGNS
+Chapter 18.64 — DESIGN REVIEW
+Chapter 18.68 — NONCONFORMING USES AND STRUCTURES
+Chapter 18.72 — VARIANCES
+Chapter 18.76 — USE PERMITS
+Chapter 18.80 — AMENDMENTS AND RECLASSIFICATIONS
+Chapter 18.82 — REASONABLE ACCOMMODATION FOR PERSONS WITH DISA…
+Chapter 18.90 — PROHIBITING A MEDICAL MARIJUANA DISPENSARY AS …
+Chapter 18.100 — TWO (2) UNIT RESIDENTIAL DEVELOPMENTS AND URB…
+Chapter 18.101 — HOUSING PRIORITY OVERLAY ZONE
+Title 19 — POLICE DEPARTMENT MATTERS
+Title 20 — OBJECTIVE DESIGN AND DEVELOPMENT STANDARDS
+What § 18.23.030 requires
+ADUs shall be permitted in all zoning districts that allow residential use by right or by conditional use: the R-1, R-2, R-3, RMP, SD, GD, TD, MHP, T-R, C-1, C-2, O, A-P and Planned Development Districts.
+Cite as:
+ 
+Larkspur Municipal Code Chapter 18.23
+ · Text as of 2026-10-18
+UNITS
+
+Sections:
+
+ 18.23.020 Definitions.
+ 18.23.030 Permitted Districts.
+ 18.23.040 Permit Procedure and Timeline for Review.
+ 18.23.050 By-Right ADUs and JADUs.
+ 18.23.060 Development Standards for ADUs Not Qualifying as By-Right ADUs.
+ 18.23.070 JADU Development Standards.
+ 18.23.080 Certificate of Occupancy.
+ 18.23.090 Legalization of Unpermitted ADUs and JADUs Constructed Before January 1, 2020.
+ 18.23.100 Sale of Accessory Dwelling Units for Low- and Moderate-Income Housing.
+ 18.23.110 Compliance With State Law.
+
+18.23.010 Purpose.
+¶
+The purpose of these regulations is to provide opportunities for new accessory dwelling units (ADUs) and junior
+ADUs (JADUs) to widen the range of housing types available in the City of Larkspur, particularly for couples, small
+families, young people, seniors, and in-home health and childcare providers. The purpose of these regulations is
+also to comply with California Government Code Sections 66310 et seq. which provide for local jurisdictions to set
+standards for the development of ADUs and JADUs so as to increase the supply of smaller and affordable housing
+while ensuring they remain compatible with the existing neighborhood architectural character. (Ord. 1090 § 5 (Exh.
+A), 2025; Ord. 1066 § 6 (Exh. A), 2023; Ord. 1045 § 2, 2020; Ord. 1044 § 3, 2020; Ord. 1038 § 1 (part), 2019; Ord.
+1030 § 2(12), 2018; Ord. 1012 § 5, 2016; Ord. 921 § 4, 2003. Formerly 18.21.010)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.020 Definitions.
+¶
+For the purposes of this chapter, the following words and phrases are defined as follows:
+
+“Accessory dwelling unit” or “ADU” means, pursuant to California Government Code Section 66313(a), as amended
+from time to time, an attached or a detached residential dwelling unit which provides complete independent living
+facilities for one (1) or more persons and is located on a lot with a proposed or existing primary residence. It shall
+include permanent provisions for living, sleeping, eating, cooking, and sanitation on the same parcel as the single-
+family or multifamily dwelling is or will be situated. An ADU also includes an efficiency unit, as defined in California
+Health and Safety Code Section 17958.1 and a manufactured home, as defined in California Health and Safety
+Code Section 18007. An ADU is not an “accessory structure” as defined by Larkspur Municipal Code Section
+18.08.030.
+
+“Attached” means, for purposes of this chapter only, sharing a common wall, having abutting walls, or being
+connected by an enclosed corridor of not more than five (5) feet in length for horizontal attachments. For vertical
+attachments, “attached” means sharing floor or ceiling assemblies. The following devices or ones similar in function shall not be considered as providing attachment: breezeways, lanais, covered porches, arbors, fences,
+screens, decks, walkways, or structures meeting only at their corners.
+
+“By-right ADUs” and “by-right JADUs” mean one (1) of the four (4) delineated types of ADUs or JADUs that the City
+must permit pursuant to California Government Code Section 66323.
+
+“Building Division” means the Building Division of the City of Larkspur.
+
+“Certificate of occupancy” means a document issued by the Chief Building Official that certifies that a commercial
+space or newly constructed residential building has been inspected for compliance with the California Building
+Standards Code and local ordinances that govern construction and occupancy, pursuant to California Residential
+Code Section 11, as amended from time to time.
+
+“City” means the City of Larkspur or the applicable department or division within the City of Larkspur.
+
+“Efficiency kitchen” shall mean an area in a JADU that includes a cooking facility with appliances, a food
+preparation counter, a sink, and storage cabinets that are of a reasonable size in relation to the size of the JADU.
+
+“High-quality transit corridor” means a corridor with fixed route bus service with service intervals no longer than
+fifteen (15) minutes during peak commute hours pursuant to California Public Resources Code Section 21155, as
+amended from time to time.
+
+“Junior accessory dwelling unit” or “JADU” means, pursuant to California Government Code Section 66313(d), as
+amended from time to time, a unit that is no more than five hundred (500) square feet in size and is contained
+entirely within a single-family residence. A JADU may include a separate bathroom or may share a bathroom with
+the primary residence.
+
+“Livable space” means a space in a dwelling intended for human habitation, including living, sleeping, eating,
+cooking, or sanitation.
+
+“Living area” means, pursuant to California Government Code Section 66313(e) as amended from time to time, the
+interior habitable area of a dwelling unit, including basements and attics, but does not include a garage or any
+accessory structure.
+
+“Major transit stop” means, pursuant to California Public Resources Code Section 21155, as amended from time to
+time, a site containing an existing rail or bus rapid transit station, a ferry terminal served by either a bus or rail
+transit service, the intersection of two (2) or more major bus routes with a frequency of service interval of twenty
+(20) minutes or less during the morning and afternoon peak commute periods, or major transit stops included in
+the Metropolitan Transportation Commission regional transportation plan.
+
+“Ministerial” or “ministerially” means considered and approved without discretionary review or a hearing, pursuant
+to California Government Code Section 66317(a), as amended from time to time.
+
+“Multifamily dwelling” is a structure with two (2) or more attached dwelling units, other than ADUs or JADUs, on a
+single lot. Multiple detached single-unit dwellings on the same lot are not considered multifamily dwellings for the
+purposes of this chapter.
+
+“Nonconforming zoning condition” means a physical improvement on a property that does not conform with
+current zoning standards, pursuant to Government Code Section 66313(h), as amended from time to time.
+
+“Owner” means the individual or entity that owns a majority (i.e., greater than fifty (50) percent) interest in the
+property. The owner of property owned in joint tenancy shall be any party named. The owner of property owned
+as a tenancy in common shall be any party named, unless ownership shares are specified, in which case the owner
+shall be the individual(s) with a majority interest.
+
+“Passageway” means a pathway that is unobstructed clear to the sky and extends from a street to one (1) entrance
+of the ADU, pursuant to California Government Code Section 66313(j), as amended from time to time.
+
+“Permitting agency” means any entity that is involved in the review of a permit for an ADU or JADU, and for which
+there is no substitute, including, but not limited to, the Larkspur Planning Division, Building Division, the fire
+permitting agency, and water, sewer, electric and gas utilities.
+
+“Public transit” means a location, including, but not limited to, a bus stop or train station, where the public may
+access buses, trains, subways, and other forms of transportation that charge set fares, run on fixed routes, and
+are available to the public, pursuant to California Government Code Section 66313(m), as amended from time to
+time.
+
+“Qualified buyer” means, pursuant to California Government Code Section 66340, as amended from time to time,
+persons and families of low or moderate income as defined in California Health and Safety Code Section 50093, as
+amended from time to time.
+
+“Qualified nonprofit corporation” means a nonprofit corporation organized pursuant to Internal Revenue Code
+Section 501(c)(3) that has received a welfare exemption under California Revenue and Taxation Code Section
+214.15 for properties intended to be sold to low-income families who participate in a special no-interest loan
+program, pursuant to California Government Code Section 66340(b), as amended from time to time.
+
+“Single-family dwelling” means, for the purposes of this chapter, a single unit providing complete, independent
+living facilities for one (1) family, including permanent provisions for living, sleeping, eating, cooking, and
+sanitation, and existing as a separate interest of real property, such as a detached single-family dwelling or a
+townhouse.
+
+“Substandard building” means any building, portion of a building, or premises where there are conditions that
+endanger the life, limb, health, property, safety, or welfare of the public or occupants pursuant to California Health
+and Safety Code Section 17920.3, as amended from time to time.
+
+“Tandem parking” means parking spaces for two (2) or more automobiles on a driveway or in any other location
+on the lot, lined up behind one another, pursuant to California Government Code Section 66313(n), as amended
+from time to time. (Ord. 1090 § 5 (Exh. A), 2025; Ord. 1077 § 17, 2024; Ord. 1066 § 6 (Exh. A), 2023; Ord. 1045 § 2,
+2020; Ord. 1044 § 3, 2020; Ord. 1038 § 1 (part), 2019)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.030 Permitted Districts.
+¶
+ADUs shall be permitted in all zoning districts that allow residential use by right or by conditional use: the R-1, R-2,
+R-3, RMP, SD, GD, TD, MHP, T-R, C-1, C-2, O, A-P and Planned Development Districts. A JADU shall be permitted on
+a lot zoned for single-family residences with one (1) existing or proposed single-family dwelling: R-1, R-2, R-3, T-R,
+RMP, O and Planned Development. An ADU or JADU that conforms to this chapter shall not be considered to
+exceed the allowable density for the lot upon which it is located, and shall be deemed to be a residential use that
+is consistent with the existing general plan and zoning designations for the lot. (Ord. 1090 § 5 (Exh. A), 2025; Ord.
+1079 § 10, 2024; Ord. 1078 § 9, 2024; Ord. 1066 § 6 (Exh. A), 2023; Ord. 1045 § 2, 2020; Ord. 1044 § 3, 2020; Ord.
+1038 § 1 (part), 2019; Ord. 1030 § 2(12), 2018; Ord. 1012 § 5, 2016; Ord. 992 § 5, 2013; Ord. 921 § 4, 2003. Formerly
+18.21.020, 18.23.020)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.040 Permit Procedure and Timeline for Review.
+¶
+A. An application for an ADU or JADU that complies with this chapter shall be submitted to the Building Division
+and shall be considered ministerially. Any associated demolition permit shall be reviewed concurrently.
+
+B. Within thirty (30) calendar days of submittal, the City shall determine application completeness. If incomplete,
+the City shall issue a comprehensive written list of missing items, limited to those on the official submittal
+checklist.
+
+C. If the application is complete and an existing dwelling is on the lot, the City shall approve or deny the
+application ministerially within sixty (60) days from the date the City received the complete application.
+
+D. If the ADU or JADU application is submitted with a new single-family or multifamily dwelling application, the
+Building Division may delay approving or denying the ADU or JADU application until the permit application to
+create the new single-family or multifamily dwelling is approved or denied. However, the ADU or JADU application
+review remains ministerial.
+
+E. An applicant may request a delay on their application for any reason. The sixty (60) day period to approve or
+deny the permit shall be tolled for the period of the delay.
+
+F. A complete application is deemed approved if the City fails to approve or deny the application within sixty (60)
+days of receiving the complete application, unless delayed at the applicant’s request.
+
+G. If the Building Division denies the ADU or JADU application, the Building Division shall provide the applicant
+written comments within the time periods described in this section with a complete list of items that are defective
+or deficient and a description of how the application can be remedied. A full set of comments includes all
+comments from all reviewers, from every permitting agency. Following a denial, a corrected application resets the
+sixty (60) day review period.
+
+H. Applicants may submit corrected applications to the Building Division. The Building Division may charge a fee
+to process a resubmitted application.
+
+I. The City shall not require the correction of primary dwelling unit building code violations, nonconforming
+zoning conditions, or unpermitted structures as a condition of ministerial ADU or JADU approval, unless necessary
+to protect health and safety.
+
+J. Notwithstanding anything to the contrary in this Code, the issuance of a ministerial ADU permit is not
+appealable. (Ord. 1090 § 5 (Exh. A), 2025; Ord. 1077 § 18, 2024; Ord. 1066 § 6 (Exh. A), 2023; Ord. 1062 § 14, 2022;
+Ord. 1045 § 2, 2020; Ord. 1044 § 3, 2020; Ord. 1038 § 1 (part), 2019; Ord. 1030 § 2(12), 2018; Ord. 1012 § 5, 2016;
+Ord. 992 § 6, 2013; Ord. 921 § 4, 2003. Formerly 18.21.030, 18.23.030, 18.23.050)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.050 By-Right ADUs and JADUs.
+¶
+Pursuant to California Government Code Section 66323, the City shall ministerially approve the following four
+categories of ADUs and JADUs. These categories may be combined where site and lot conditions permit. For
+example, a single-family lot may include one (1) ADU from converted space, one (1) JADU, and one (1) detached
+ADU. Multifamily lots may include at least one (1) ADU constructed from existing nonlivable space (or up to
+twenty-five (25) percent of the number of multifamily units), and two (2) detached ADUs.
+
+A. ADUs and JADUs in Converted Space (Single-Family Lots).
+
+One (1) ADU is allowed per lot within converted space of a proposed or existing single-family dwelling or
+accessory structure. ADUs converted from accessory structures may expand up to one hundred fifty (150)
+square feet for ingress and egress. The ADU must include separate exterior access and meet setbacks for fire
+and safety but is not subject to a four (4) foot side and rear yard setback.
+
+One (1) JADU is allowed per lot within a proposed or existing space of a single-family dwelling, including
+an attached garage, subject to Larkspur Municipal Code Section 
+18.23.070
+.
+
+B. Detached ADUs (Single-Family Lots). One (1) detached, new construction, ADU is allowed per lot, up to eight
+hundred (800) square feet, with four (4) foot side and rear yard setbacks for a lot with a proposed or existing
+single-family dwelling that does not already have a detached ADU. Height limits are sixteen (16), eighteen (18), or
+twenty (20) feet depending on conditions specified in Larkspur Municipal Code Section 
+18.23.060(F)
+.
+
+C. Converted ADUs (Multifamily Lots). ADUs may be created within the portions of existing multifamily
+structures that are not used as livable space, including, but not limited to, storage rooms, boiler rooms,
+passageways, attics, basements, or garages, if each unit complies with State building standards for dwellings. The
+City shall allow at least one (1) ADU within an existing multifamily dwelling and shall allow up to twenty-five (25)
+percent of the existing multifamily dwelling units.
+
+D. Detached ADUs (Multifamily Lots). Up to two (2) detached ADUs are allowed on a lot that has a proposed
+multifamily dwelling, or up to eight (8) detached ADUs are allowed on a lot with an existing multifamily dwelling,
+not to exceed the number of existing units on the lot. These ADUs are subject to four (4) foot rear and side yard
+setbacks and height limits of sixteen (16), eighteen (18), or twenty (20) feet, depending on conditions specified in
+
+Larkspur Municipal Code Section 18.23.060(F). No modification of nonconforming setbacks shall be required as a
+condition of ADU application approval.
+
+E. Standards for By-Right ADUs.
+
+No parking required.
+
+No development or design standards, including floor area, lot coverage, front or other setbacks, parking,
+ height, or other zoning provisions.
+
+ADUs shall comply with building code and health and safety requirements for dwellings.
+
+Fire sprinklers are not required if not required for the primary residence. The construction of an ADU
+ may not trigger the requirement for fire sprinklers in an existing multifamily dwelling.
+
+Rentals shall be for terms of more than thirty (30) days. (Ord. 1090 § 5 (Exh. A), 2025)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.060 Development Standards for ADUs Not Qualifying as By-Right
+¶
+ADUs.
+
+All ADUs that do not qualify as by-right ADUs shall comply with the following standards, except where it would
+preclude the development of one (1) eight hundred (800) square foot ADU with four (4) foot rear and side setbacks
+and allowable height under subsection (G) of this section.
+
+A. Number of Units.
+
+A parcel with a single-family residential use that has an existing attached ADU may apply for the by-right
+
+ ADUs and JADUs allowed under Larkspur Municipal Code Section 
+18.23.050
+. The City shall not permit more
+ than two (2) total ADUs and one (1) JADU, in addition to the primary residence (no more than four (4)
+ dwellings on a lot).
+
+No new attached ADU shall be allowed for a parcel with a single-family residential use and an existing
+detached ADU or existing ADU converted from existing space.
+
+No new detached ADU shall be allowed for a parcel with a single-family residence and existing detached
+ADU.
+
+A parcel with a multifamily use may have units as permitted by Larkspur Municipal Code Section
+ 18.23.050.
+
+B. Location. ADUs may be within, attached to, or detached from the primary dwelling and may be created by
+converting a garage, carport, covered parking structure, storage area or accessory structure.
+
+C. Access. ADUs shall have separate, independent exterior access. Attached units shall meet building code fire
+separation requirements and may not have internal openings to the primary residence.
+
+D. Kitchen Facility and Bathroom. ADUs shall have permanent provisions for cooking and sanitation separate from
+the primary dwelling unit that meet minimum requirements of the building code (Larkspur Municipal Code Title
+15).
+
+E. Setbacks.
+
+1. Front Yard. As required in the zoning district, unless it would preclude development of an eight hundred
+(800) square foot ADU with at least four (4) foot side and rear setbacks.
+
+2. Side Yards (Including Street Side). Minimum four (4) feet.
+
+3. Rear Yards. Minimum four (4) feet.
+
+4. No setback is required for an ADU created in an existing living area or accessory structure or in a
+structure constructed in the same location and to the same dimensions as an existing structure.
+
+F. Size Limits.
+
+1. Minimum one hundred fifty (150) square feet.
+
+2. Maximum:
+
+a. Eight hundred fifty (850) square feet for a studio or one (1) bedroom ADU.
+
+b. One thousand (1,000) square feet for a two (2) bedroom ADU.
+
+c. The lesser of (i) one thousand two hundred (1,200) square feet or (ii) fifty (50) percent of the floor
+area of the primary dwelling (but not less than eight hundred (800) square feet) for an ADU that provides
+three (3) or more bedrooms.
+
+G. Height Limits.
+
+Sixteen (16) feet for a detached ADU on a lot with an existing or proposed single-family or multifamily
+dwelling unit.
+
+Eighteen (18) feet for a detached ADU on a lot with an existing or proposed single-family or multifamily
+dwelling unit, when the lot is within one-half (1/2) mile walking distance of a major transit stop of high-quality
+transit corridor. Detached units within one-half (1/2) mile walking distance of a major transit stop of high-
+quality transit corridor are permitted an additional two (2) feet in height to accommodate a roof pitch that
+aligns with the primary dwelling.
+
+Eighteen (18) feet for a detached ADU on a lot with an existing or proposed multifamily, multistory
+dwelling.
+
+Twenty-five (25) feet for an ADU attached to a primary dwelling.
+
+H. Number of Stories. Maximum two (2) stories.
+
+I. Parking Requirements.
+
+1. One (1) off-street parking space is required per ADU (except exemptions below).
+
+2. Parking Space Dimensions. Minimum of nine (9) feet wide by eighteen (18) feet long for nonconfined stall,
+and a minimum twelve (12) feet wide by eighteen (18) feet long for confined stall.
+
+3. Parking Exemptions. No parking is required for:
+
+a. JADUs.
+
+b. ADUs that are:
+
+i. Within one-half (1/2) mile walking distance of public transit;
+
+ii. In an historic district;
+
+iii. In an area requiring on-street parking where permits are not available to ADU occupants;
+
+iv. Within one (1) block of a car share pick-up/drop-off location;
+
+v. Where ADU is part of the proposed or existing primary residence or accessory structure;
+
+vi. When an ADU is proposed with a new primary dwelling if the ADU or the parcel satisfies any
+other criteria contained in this chapter.
+
+4. Location of Required Parking. Parking may be located in setbacks, a garage, carport, uncovered or tandem
+space so long as the proposed accessory dwelling unit parking area does not eliminate parking required
+under Larkspur Municipal Code Chapter 
+18.56
+ for the primary structure, guests, or other existing uses. Any
+
+ new parking structure shall comply with required setbacks for the zoning district.
+
+5. Replacement Parking. No replacement parking is required when an existing garage, carport, or covered
+parking structure is demolished or converted in conjunction with the construction of an ADU or JADU.
+
+6. Substantial Remodels of Primary Dwelling. Parking may be required for substantial remodels to an existing
+primary dwelling, unless such remodel is solely for the construction of an ADU or JADU, subject to Larkspur
+Municipal Code Section 18.56.030(B).
+
+J. Architectural Standards. ADUs shall be designed to comply with the following standards:
+
+Materials and Colors. All external construction shall be constructed of the same or similar exterior
+materials, finishes, and family of colors as the primary dwelling unit on site.
+
+Exterior Lighting. Exterior lighting shall be shielded and/or directed so that it does not glare off site or
+illuminate adjacent and nearby property.
+
+Privacy. Windows shall be located offset from neighbors’ windows to maximize privacy and to avoid line
+of sight to windows of abutting properties. Clerestory windows, obscured glass, and other techniques may be used to avoid line of sight. All second story windows facing adjacent properties and located thirty (30) feet or
+less from the property line shall have a sill height of at least six (6) feet above finished floor or composed of
+obscured glass unless this requirement makes it infeasible to meet building code regulations for egress.
+
+K. Minimum Lot Size. No minimum lot size required.
+
+L. Building Code. ADUs shall comply with all applicable requirements of the adopted California building codes
+and Larkspur Municipal Code Title 15.
+
+M. Permanent Foundation. A permanent foundation shall be required for an ADU and JADU.
+
+N. Short-Term Rental Prohibited. Any rental of an ADU shall exceed thirty (30) days. JADU rentals shall exceed
+thirty (30) days when permitted by State law.
+
+O. Separate Sale Prohibited. Except as provided in Larkspur Municipal Code Section 
+18.23.100
+, an ADU or JADU
+shall not be sold or otherwise conveyed separate from the primary residence (including creation of a stock
+cooperative or similar common interest ownership arrangement), but may be rented.
+
+P. Fire Sprinklers. Fire sprinklers and other fire safety measures are not required in the ADU or JADU if they are
+not required in the primary dwelling unit. The construction of an ADU shall not trigger a requirement for fire
+sprinklers to be installed in an existing primary or multifamily dwelling.
+
+Q. Street Address Required. Street addresses shall be assigned to all ADUs to assist in emergency response.
+
+R. Business License Required. If the ADU or JADU is rented, the property owner shall comply with Larkspur
+Municipal Code Chapter 
+5.04
+, General Provisions.
+
+S. Deed Restriction. Prior to the first City inspection of construction performed under an issued JADU permit, a
+deed restriction, approved by the Community Development Director, or their designee, shall be recorded with the
+Marin County Recorder’s office. The deed restriction shall run with the land and shall be binding upon any
+successor in ownership of the property. The deed restriction shall include the prohibition on the sale of the JADU
+separate from the sale of the single-family residence, the requirement for owner occupancy of the JADU or
+primary residence, and restrictions that ensure continued compliance with a restriction on the size and attributes
+of the JADU.
+
+T. Fire and Life Protection. For purposes of any fire or life protection ordinance or regulation, a JADU shall not be
+considered a separate or new dwelling unit. The City shall apply any ordinance or regulation relating to fire and life
+protection requirements that applies uniformly to all single-family residences within the zone regardless of
+whether the single-family residence includes a JADU or not.
+
+U. Termination of Use. To encourage the retention of affordable housing and rental housing units in the City, any
+modification of the ADU or JADU or termination of use shall require the issuance of a building permit and be
+subject to the then-applicable zoning and building codes. For example, if the kitchen, bathroom, and/or sleeping
+facilities of the ADU are removed and the structure no longer qualifies as an ADU or JADU, the structure may be
+required to provide additional off-street parking or comply with floor area, lot coverage or other development
+requirements.
+
+V. Historic Preservation. An application for a new detached ADU or ADU that will be created by a building addition
+on property zoned H, any site within the Downtown Historic District, and any site that contains a historic resource
+listed on the Larkspur Historic Resources Inventory or eligible for listing on the Larkspur Historic Resources
+Inventory shall be accompanied by a report prepared by a professional that meets the minimum qualifications of
+a professional in the disciplines of Architectural History or Historical Architecture, as defined in the Secretary of
+the Interior’s Standards (36 CFR 61) that the ADU design complies with the Secretary of the Interior’s Standards for
+the Treatment of Historic Properties with Guidelines for Preserving, Rehabilitating, Restoring, and Reconstructing
+Historic Buildings or the Secretary of the Interior’s Standards for Rehabilitation and Guidelines for Rehabilitating
+Historic Buildings (1995), Weeks and Grimmer.
+
+W. Passageways. No passageway shall be required in conjunction with the construction of an ADU. (Ord. 1090 § 5
+(Exh. A), 2025; Ord. 1077 §§ 19 - 22, 2024; Ord. 1066 § 6 (Exh. A), 2023; Ord. 1062 § 14, 2022; Ord. 1045 § 2, 2020;
+Ord. 1044 § 3, 2020; Ord. 1038 § 1 (part), 2019; Ord. 1030 § 2(12), 2018; Ord. 1012 § 5, 2016; Ord. 953 § 1(28), 2007;
+Ord. 921 § 4, 2003. Formerly 18.21.040, 18.23.040)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.070 JADU Development Standards.
+¶
+JADUs shall comply with the following:
+
+A. Owner Occupancy. The owner shall reside in either the remaining portion of the primary residence or in the
+newly created JADU. Owner-occupancy shall not be required if the owner is another governmental agency, land
+trust, or housing organization.
+
+B. JADU Development Standards.
+
+Minimum one hundred fifty (150) square feet and maximum five hundred (500) square feet in size.
+
+The JADU shall be constructed on a lot zoned for single-family residential use with an existing or
+proposed single-family dwelling unit.
+
+The JADU is contained entirely within the walls of the existing or proposed single-family dwelling unit. A
+JADU may be located within an enclosed use within the residence, such as an attached garage, but shall not
+be located within a detached garage or accessory structure.
+
+The JADU shall include a dedicated efficiency kitchen with all of the following:
+
+ a. A cooking facility with appliances.
+
+ b. A food preparation counter and storage cabinets that are of reasonable size in relation to the size of
+the junior accessory dwelling unit.
+
+ c. A kitchen sink.
+
+A separate exterior entrance from the main entrance to the proposed or existing single-family residence.
+
+A JADU may have a bathroom or may share bathroom facilities with the primary single-family dwelling. If
+a JADU does not include a separate bathroom, the JADU shall include an interior entry to the main living area
+ of the primary single-family dwelling to access a bathroom, separate from the main entrance to the structure.
+
+No parking is required for a JADU. (Ord. 1090 § 5 (Exh. A), 2025; Ord. 1077 §§ 19 - 22, 2024; Ord. 1066 § 6
+ (Exh. A), 2023; Ord. 1062 § 14, 2022; Ord. 1045 § 2, 2020; Ord. 1044 § 3, 2020; Ord. 1038 § 1 (part), 2019; Ord.
+1030 § 2(12), 2018; Ord. 1012 § 5, 2016; Ord. 953 § 1(28), 2007; Ord. 921 § 4, 2003. Formerly 18.21.040,
+ 18.23.040)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.080 Certificate of Occupancy.
+¶
+Property owners must obtain a certificate of occupancy from the Chief Building Official prior to any residential
+occupancy of an ADU or JADU. (Ord. 1090 § 5 (Exh. A), 2025)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.090 Legalization of Unpermitted ADUs and JADUs Constructed Before
+¶
+January 1, 2020.
+
+A. Permit Required. A building permit is required to legalize any ADU or JADU constructed without permit prior to
+January 1, 2020. Applicants may first obtain a confidential third-party code inspection from a licensed contractor to
+determine the unit’s existing condition or potential scope of building improvements. Permit applications shall
+include the applicable fee and may be subject to a City inspection with tenant consent for compliance with health
+and safety standards.
+
+Pursuant to California Government Code Section 66332, the City shall not deny a permit based on violations of
+building standards, State ADU Law, or local ordinances regulating ADUs and JADUs. A checklist of substandard
+building conditions shall be available on the City’s website.
+
+If health and safety violations are found, the City shall issue permits necessary to correct them without penalizing
+the applicant, unless the Chief Building Official finds the violation poses a health or safety risk to the public or
+occupants of the structure, or if the building is deemed substandard under California Health and Safety Code
+Section 17920.3.
+
+Nothing in this section limits the City’s authority to pursue enforcement or require corrective action.
+
+B. Application to Delay Enforcement. Pursuant to California Health and Safety Code Section 17980.12, owners of
+ADUs built before January 1, 2020, who receive a notice to correct a building standard violation may request a
+delay of enforcement for up to five (5) years if the correction is not necessary for health and safety. Requests must
+be in writing to the Chief Building Official, who shall consult with the Central Marin Fire Department Chief. No
+delays shall be granted on or after January 1, 2030, but delays approved before that date remain valid through
+their full term. This subsection is repealed as of January 1, 2035. (Ord. 1090 § 5 (Exh. A), 2025)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.100 Sale of Accessory Dwelling Units for Low- and Moderate-Income
+¶
+Housing.
+
+A. Notwithstanding Larkspur Municipal Code Section 18.23.060(N), an ADU may be sold or conveyed separately
+from the primary residence to a qualified buyer upon receipt of a conditional use permit from the Community
+Development Director pursuant to California Government Code Section 66341. The City Council may establish a
+fee for the permit. The Community Development Director shall issue the permit upon receipt of evidence
+demonstrating the following requirements have been met:
+
+1. The ADU or the primary dwelling was built or developed by a qualified nonprofit corporation.
+
+2. There is an enforceable restriction on the use of the land pursuant to a recorded contract between the
+qualified buyer and the qualified nonprofit corporation that satisfies all the requirements specified in
+California Revenue and Tax Code Section 402.1(a)(10).
+
+3. The property will be held pursuant to a recorded tenancy in common agreement that includes all the
+following:
+
+a. The agreement allocates to each qualified buyer an undivided, unequal interest in the property
+based on the size of the dwelling that each qualified buyer occupies.
+
+b. A repurchase option that requires the qualified buyer to first offer the qualified nonprofit
+corporation to buy the ADU or primary dwelling if the buyer desires to sell or convey the property.
+
+c. A requirement that the qualified buyer occupy the ADU or primary dwelling as the buyer’s principal
+residence.
+
+d. Affordability restrictions on the sale and conveyance of the ADU or primary dwelling that ensure the
+ADU and primary dwelling will be preserved for low-income housing for forty-five (45) years for owner-
+occupied housing units and will be sold or resold to a qualified buyer.
+
+e. Separate water, sewer, or electrical connection to a utility providing service to the primary
+residence, if required by that utility.
+
+f. Delineation of all areas of the property that are for the exclusive use of a co-tenant. Each co-tenant
+shall agree not to claim a right of occupancy to an area delineated for the exclusive use of another co-
+tenant; provided, that the latter co-tenant’s obligations to each of the other co-tenants have been
+satisfied.
+
+g. Delineation of each co-tenant’s responsibility for the costs of taxes, insurance, utilities, general
+maintenance and repair, improvements, and any other costs, obligations, or liabilities associated with the
+property. This delineation shall only be binding on the parties to the agreement, and shall not supersede
+or obviate the liability, whether joint and several or otherwise, of the parties for any cost, obligation, or
+liability associated with the property where such liability is otherwise established by law or by agreement
+with a third party.
+
+h. Procedures for dispute resolution among the parties before resorting to legal action.
+
+4. A condition of approval shall require a grant deed naming the grantor, grantee, and describing the
+property interests being transferred to be recorded with the Marin County Clerk and a preliminary change of
+ownership report to be filed concurrently with the grant deed pursuant to California Revenue and Tax Code
+Section 480.3. (Ord. 1090 § 5 (Exh. A), 2025; Ord. 1066 § 6 (Exh. A), 2023. Formerly 18.23.080)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+18.23.110 Compliance With State Law.
+¶
+To the extent that this chapter is inconsistent with the requirements of California law regarding ADUs or JADUs, as
+such laws exist now or in the future, the provisions of State law shall control. (Ord. 1090 § 5 (Exh. A), 2025; Ord.
+1066 § 6 (Exh. A), 2023. Formerly 18.23.090)
+
+Related rules in Larkspur →
+Exceptions & meaning →
+Explained in plain English
+Larkspur guides that cite this page.
+Larkspur — Nonconforming Uses
+Get a plain-English answer with a citation back to this text.
+Ask AI about this code
+Share
+Export this section
+▸
+Contents — Larkspur Municipal Code
+Larkspur Municipal Code
+Save
+GoCodebook provides public access, search, citation, multilingual explanation, and practical interpretation of legally adopted building regulations. It is not a substitute for the official ICC or California code publications.

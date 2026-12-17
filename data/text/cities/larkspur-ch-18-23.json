@@ -1,0 +1,10 @@
+{
+  "city": "Larkspur",
+  "kind": "html",
+  "source": "https://gocodebook.com/library/us/ca/larkspur-zoning/title-18/chapter-18.23",
+  "role": "holdout",
+  "id": "larkspur-ch-18-23",
+  "chars": 38087,
+  "sha256": "ed6eeeb612ac7645",
+  "fetched": "2026-12-17"
+}

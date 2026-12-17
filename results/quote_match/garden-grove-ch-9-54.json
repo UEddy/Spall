@@ -1,0 +1,78 @@
+{
+  "city": "garden-grove-ch-9-54",
+  "quoted_spans": 14,
+  "still_present": 9,
+  "rate": 0.6428571428571429,
+  "spans": [
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "The term\n‘converted ADU’ means an ADU that is constructed within all or a portion of the\npermitted existing interior space of an accessory structure or within all or a\nportion of the permitted existing interior space of a dwelling structure, including\nbedrooms, attached garages, storage areas, or si",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "An ADU shall be\nat least the following minimum sizes based on the number of bedrooms\nprovided: a. Efficiency units: 150 square feet; b. Studio: 220 square feet; c. One\nbedroom: 500 square feet; d. Two or more bedrooms: 700 square feet.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "…a portion of an ADU\nmay be constructed within the required front setback area if, and only to the\nextent that, application of the minimum front setback requirement would not\npermit an ADU of up to 800 square feet to be constructed on the lot in\ncompliance with all other applicable development stand",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "Any new ADU\ngarage that opens directly to any street or alley shall observe a setback of not\nless than 20 feet. When a new ADU garage abuts an alley and the access to the\ngarage is perpendicular to the alley, the garage shall not be constructed closer\nthan 20 feet to the centerline of the alley and ",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "One off-street parking\nspace must be provided for a new attached or detached ADU,",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "An existing\naccessory dwelling unit ordinance governing the creation of an accessory\ndwelling unit by a local agency or an accessory dwelling ordinance adopted by a\nlocal agency shall provide an approval process that includes only ministerial\nprovisions for the approval of accessory dwelling units a",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "screened from view from either on or off the property.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "screened from view from either on or off\nthe property,",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "screened from view from either on or off the\nproperty.\n10. 9.54.040.L. – Mechanical Equipment Requirements Unobstructed Path – The\nOrdinance states, “If mechanical equipment or metering devices are to be\nlocated between a structure and the property line, an unobstructed path at least\nthree feet wide",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "No setback shall be\nrequired for an existing living area or accessory structure or a structure\nconstructed in the same location and to the same dimensions as an existing\nstructure that is converted to an accessory dwelling unit or to a portion of an\naccessory dwelling unit...",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "No additional off-street parking is required for a JADU beyond that\nrequired at the time the existing primary dwelling was constructed.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "A junior accessory\ndwelling unit ordinance adopted pursuant to Section 66333 shall not require\nadditional parking as a condition to grant a permit.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "Unless otherwise mandated by applicable law or the utility provider or determined\nby the City's Public Works Director to be necessary, an ADU may be served by\nthe same water, sewer, and other utility connections serving the primary dwelling\non the property, and the installation of a new or separate ",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:garden-grove-adu-findings-03302026",
+      "quote": "…to install a new or separate utility connection\ndirectly between the accessory dwelling unit and the utility or impose a related\nconnection fee or capacity charge, unless the accessory dwelling unit was\nconstructed with a new single-family dwelling, or upon separate conveyance of\nthe accessory dwel",
+      "in_current_code": false
+    }
+  ]
+}

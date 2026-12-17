@@ -1,0 +1,73 @@
+{
+  "city": "covina-ch-17-69",
+  "quoted_spans": 13,
+  "still_present": 4,
+  "rate": 0.3076923076923077,
+  "spans": [
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "The lot shall\ncontain an existing primary unit at the time an application for the ADU or JADU\n1 Gov. Code, § 66326, subd. (b)(2)(B).\n\n\fBrian Lee, Director of Community Development\nPage 2\nshall be submitted, concurrently for the development of the primary unit.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "…an\nADU allowed under this subparagraph may be combined with a JADU per CMC\n17.69.050,",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "An ADU\nallowed under this subparagraph may be combined with a JADU per CMC\n17.69.050.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "Notwithstanding Sections 66314 to 66322,\ninclusive, a local agency shall ministerially approve an application for a building\npermit within a residential or mixed-use zone to create any of the following units,\nor any combination of the following units [emphasis added]:",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "...no more than one ADU and one JADU shall be permitted on any one lot.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "A\nparcel with an existing guest house may not also have an ADU; however, a guest\nhouse may be converted to an ADU subject to the provisions of this chapter.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "Means living\nquarters within a detached accessory building located on the same premises with\nthe main building, for use by temporary guests of the occupant of the premises,\nsuch quarters having no kitchen facilities and not rented or otherwise used as a\nseparate dwelling unit. A guest house shall be",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "Side yard and rear yard setbacks of no more than 4 feet from the side and rear\nlot lines shall be required for an attached or detached ADU, with the exception of\ntwo-story ADUs, for which the underlying development standards shall apply.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "…a\nsetback of no more than four feet from the side and rear lot lines shall be required\nfor an accessory dwelling unit that is not converted from an existing structure or a\nnew structure constructed in the same location and to the same dimensions as an\nexisting structure.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "The colors,\nexterior finishes, and roof pitch of the ADU shall be the same or be similar to the\nprimary dwelling.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "involve no personal or subjective judgment by a\npublic official and are uniformly verifiable by reference to an external and uniform\nbenchmark or criterion available and knowable by both the development applicant\nor proponent and the public official prior to submittal.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "A JADU\nshall be constructed within the walls of the proposed or existing single-family\nresidence.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:covina-adu-findings-060226",
+      "quote": "For purposes of this subdivision, enclosed uses within\nthe residence, such as attached garages, are considered a part of the proposed\nor existing single-family residence.",
+      "in_current_code": false
+    }
+  ]
+}

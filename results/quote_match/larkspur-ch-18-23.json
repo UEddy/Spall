@@ -1,0 +1,93 @@
+{
+  "city": "larkspur-ch-18-23",
+  "quoted_spans": 17,
+  "still_present": 5,
+  "rate": 0.29411764705882354,
+  "spans": [
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "A JADU shall be permitted on a lot\nzoned for single-family residences with one (1) existing or proposed single-family\ndwelling….",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "A local agency shall not require, as a condition for ministerial approval of a\npermit application for the creation of an accessory dwelling unit or a junior\naccessory dwelling unit, the correction of nonconforming zoning conditions.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "If the application\nis complete and an existing dwelling is on the lot, the City shall approve or deny\nthe application ministerially within sixty (60) days from the date the City received\nthe complete application.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "The City shall\nnot permit more than two (2) total ADUs and one (1) JADU, in addition to the\nprimary residence (no more than four dwellings on a lot).",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "No\nnew attached ADU shall be allowed for a parcel with a single-family residential\nuse and an existing detached ADU or existing ADU converted from existing\nspace….No new detached ADU shall be allowed for a parcel with a single-family\nresidence and existing detached ADU.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "shall either approve or deny the\napplication to create or serve",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "either attached to, or located within, the\nproposed or existing primary dwelling, including attached garages, storage areas\nor similar uses, or an accessory structure or detached from the proposed or\nexisting primary dwelling and located on the same lot as the proposed or existing\nprimary dwelling, ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "a local agency shall ministerially\napprove an application for a building permit within a residential or mixed-use\nzone to create any of the following",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "All external\nconstruction shall be constructed of the same or similar exterior materials,\nfinishes, or family of colors as the primary dwelling….",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "objective standards on\n\n\fAlex Othon, Senior Planner\nPage 3\n\naccessory dwelling units,",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "‘Objective\nstandards’ means standards that involve no personal or subjective judgment by a\npublic official and are uniformly verifiable by reference to an external and uniform\nbenchmark or criterion available and knowable by both the development\napplicant or proponent and the public official prior t",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "JADU rentals shall\nexceed thirty (30) days when permitted by State law.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "[r]equire that a rental of a junior accessory dwelling unit be for\na term longer than 30 days.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "that contains a historic\nresource listed on the Larkspur Historic Resources Inventory or eligible for listing\non the Larkspur Historic Resources inventory.",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "prevent adverse impacts on any real property that is listed in the California\n[emphasis added] Register of Historical Resources,",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "The Owner\nshall reside in either the remaining portion of the primary residence or the newly\ncreated JADU.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:larkspur-adu-findings-070726",
+      "quote": "[i]f the junior accessory dwelling unit has shared\nsanitation facilities with the existing structure.",
+      "in_current_code": false
+    }
+  ]
+}

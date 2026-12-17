@@ -1,0 +1,10 @@
+{
+  "city": "Los Angeles County",
+  "kind": "pdf",
+  "source": "https://file.lacounty.gov/SDSInter/bos/supdocs/205125.pdf",
+  "role": "holdout",
+  "id": "la-county-ord-2025",
+  "chars": 40112,
+  "sha256": "c24c5e469ce04392",
+  "fetched": "2026-12-17"
+}

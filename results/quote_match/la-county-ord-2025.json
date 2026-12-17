@@ -1,0 +1,48 @@
+{
+  "city": "la-county-ord-2025",
+  "quoted_spans": 8,
+  "still_present": 2,
+  "rate": 0.25,
+  "spans": [
+    {
+      "letter": "HCD:los-angeles-county-adu-findings-120125",
+      "quote": "1 [ADU]\nattached to or within a single family residence or accessory structure, and 1\ndetached from residences",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:los-angeles-county-adu-findings-120125",
+      "quote": "25 percent of principal dwelling units attached\n\n\fAmy J. Bodek, Director of Regional Planning\nPage 2\nto or within residential buildings and 2 detached from [the primary multifamily\nunits].",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:los-angeles-county-adu-findings-120125",
+      "quote": "[o]n a lot with an\nexisting multifamily dwelling, not more than eight detached accessory dwelling\nunits. However, the number of accessory dwelling units allowable pursuant to\nthis clause shall not exceed the number of existing units on the lot.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:los-angeles-county-adu-findings-120125",
+      "quote": "[any] new\naccessory dwelling unit, or expanded portion of an existing structure that is part\nof a proposed accessory dwelling unit, shall not exceed the maximum height\nspecified in a Planning Area Standards District, Community Standards District,\nor Specific Plan, heights are limited to 16, 18, or 2",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:los-angeles-county-adu-findings-120125",
+      "quote": "25 feet or the height limitation in the local zoning ordinance that\napplies to the primary dwelling, whichever is lower, for an accessory dwelling\nunit that is attached to a primary dwelling. This subparagraph shall not require\na local agency to allow an accessory dwelling unit to exceed two stories",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:los-angeles-county-adu-findings-120125",
+      "quote": "…if there is no other\nlocation on the property where the accessory dwelling unit could be constructed\nat the ground level.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:los-angeles-county-adu-findings-120125",
+      "quote": "To the extent feasible, the accessory dwelling\nunit shall be located in the rear yard and shall not be visible from the public\nright-of-way. If locating the accessory dwelling unit in the rear yard is infeasible,\nthen the accessory dwelling unit may be located in the side yard. If locating the\nacces",
+      "in_current_code": true
+    },
+    {
+      "letter": "HCD:los-angeles-county-adu-findings-120125",
+      "quote": "Character-defining features of an existing accessory dwelling unit or an\nexisting contributing space or accessory structure that is converted to an\naccessory dwelling unit shall be preserved in place.",
+      "in_current_code": true
+    }
+  ]
+}

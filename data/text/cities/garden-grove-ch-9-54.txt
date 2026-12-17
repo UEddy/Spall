@@ -1,0 +1,338 @@
+Garden Grove Municipal Code
+Title 1 — Code Adoption
+Title 2 — Administration and Personnel
+Title 3 — Revenue and Finance
+Title 5 — Business Operation Taxes, Permits and Regulations
+Title 6 — Health and Sanitation
+Title 8 — Peace, Safety and Morals
+▸
+Title 9 — Land Use
+Overview
+Chapter 9.04 — GENERAL PROVISIONS
+Chapter 9.08 — SINGLE-FAMILY RESIDENTIAL DEVELOPMENT STANDARDS
+Chapter 9.12 — MULTIFAMILY RESIDENTIAL DEVELOPMENT STANDARDS
+Chapter 9.16 — COMMERCIAL, OFFICE PROFESSIONAL, INDUSTRIAL, AN…
+Chapter 9.18 — MIXED USE REGULATIONS AND DEVELOPMENT STANDARDS
+Chapter 9.20 — SIGN STANDARDS
+Chapter 9.24 — WIRELESS COMMUNICATIONS FACILITIES
+Chapter 9.28 — SPECIFIC PLANS
+Chapter 9.32 — PROCEDURES AND HEARINGS
+Chapter 9.36 — NONCONFORMITIES
+Chapter 9.40 — SUBDIVISIONS
+Chapter 9.44 — MITIGATION FEES
+Chapter 9.48 — UNDERGROUNDING OF UTILITIES
+Chapter 9.50 — DONATION COLLECTION BINS
+Chapter 9.52 — CANNABIS ACTIVITIES
+Chapter 9.54 — ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY D…
+Chapter 9.56 — SB 9 TWO-UNIT RESIDENTIAL DEVELOPMENTS AND URBA…
+Chapter 9.60 — SPECIAL HOUSING REGULATIONS
+Title 10 — Vehicles and Traffic
+Title 11 — Public Property
+Title 14 — Water
+Title 18 — Building Codes and Regulations
+Title SR — Statutory References for California Cities
+Title OL — Ordinance List
+What § 9.54.030 requires
+The number of ADUs permitted under this subsection shall not exceed 25% of the existing multiple-family dwelling units on the lot.
+Cite as:
+ 
+Garden Grove Municipal Code Chapter 9.54
+ · Text as of 2026-10-04
+§ 9.54.010. Purpose, Applicability, Definitions, Effect of Conforming, Interpretation.
+¶
+A. Purpose. The purpose of this chapter is to provide for and regulate the development of accessory dwelling units (ADUs) and junior accessory dwelling units (JADUs) in a manner consistent with state law.
+
+B. Applicability. Except as otherwise provided by state law, the standards and limitations set forth in this chapter apply to the development of new ADUs and JADUs in the City.
+
+C. Definitions. As used in this chapter, the following terms shall have the following meanings:
+
+The terms "accessory dwelling unit," "accessory structure," "efficiency unit," "living area," "livable space," "nonconforming zoning condition," "passageway," "proposed dwelling," "public transit," and "tandem parking" all have the same meaning as that stated in Government Code Section 66313 as that section may be amended from time to time. The terms "accessory dwelling unit" and "ADU" shall have the same meaning.
+
+The term "junior accessory dwelling unit" shall have the same meaning as that stated in Government Code Section 66313 as that section may be amended from time to time. The terms "junior accessory dwelling unit" and "JADU" shall have the same meaning.
+
+The term "attached ADU" means an ADU, other than a converted ADU, that is physically attached to a primary dwelling structure or physically attached to an accessory structure that is attached to a primary dwelling structure.
+
+The term "detached ADU" means an ADU, other than a converted ADU, that is physically separated from, but located on the same lot as, a primary dwelling structure.
+
+The term "converted ADU" means an ADU that is constructed within all or a portion of the permitted existing interior space of an accessory structure or within all or a portion of the permitted existing interior space of a dwelling structure, including bedrooms, attached garages, storage areas, or similar uses. A converted ADU also includes an ADU that is constructed in the same location and to the same dimensions as a permitted existing structure or portion of a permitted existing structure.
+
+The term "Director" means the City of Garden Grove Director of Community Development, or designee.
+
+D. Effect of Conforming. An ADU and/or JADU that conforms to the provisions of this chapter shall:
+
+Be deemed an accessory use or an accessory building and shall not be considered to exceed the allowable density for the lot upon which it is located;
+
+Be deemed a residential use that is consistent with the existing General Plan and zoning designation for the lot upon which it is located; and
+
+Not be considered in the application of any local ordinance, policy, or program to limit residential growth.
+
+E. Interpretation. The provisions of this chapter shall be interpreted to be consistent with the provisions of Chapter 13 of Division 1 of Title 7 of the Government Code (Section 66310 et seq.) and shall be applied in a manner that is consistent with state law.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+§ 9.54.020. Locations Permitted.
+¶
+A. Permitted ADU Locations. ADUs conforming to the provisions in this chapter may be located on any lot in the City that is zoned to allow single-family or multiple-family residential uses and that includes a proposed or existing legally developed single-family or multiple-family dwelling.
+
+B. Permitted JADU Locations. JADUs conforming to the provisions in this chapter may be located within a proposed or existing legally developed single-family dwelling on any lot in the City that is zoned to allow single-family residential uses.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+§ 9.54.030. Number of ADUs and JADUs Permitted.
+¶
+A. Single-Family Lots. Except as otherwise provided in Government Code Section 66323, no more than one ADU and/or one JADU is permitted on a lot developed or proposed to be developed with a single-family dwelling.
+
+B. Multiple-Family Lots. Multiple-family lots may have multiple detached ADUs, not to exceed the numbers pursuant to subsections B.1 and B.2 and one or more converted ADUs pursuant to subsection B.3.
+
+No more than a total of eight detached ADUs may be constructed on a lot developed with an existing multiple-family dwelling structure. However, the number of detached ADUs shall not exceed the number of existing multiple-family units on the lot. If two, or more, detached ADUs are constructed, they do not need to be detached from each other or other accessory structures on the lot.
+
+No more than a total of two detached ADUs may be constructed on a lot proposed to be developed with one or more multiple-family dwelling structures. If two detached ADUs are constructed, they do not need to be detached from each other or other accessory structures on the lot. New detached ADUs may be converted from existing detached structures on site.
+
+One or more converted ADUs may be constructed within portions of existing multiple-family dwelling structures that are not used as livable space. No converted ADUs may be constructed within the existing livable space of a multiple-family structure. The number of ADUs permitted under this subsection shall not exceed 25% of the existing multiple-family dwelling units on the lot. For the purpose of calculating the number of allowable accessory dwelling units: (a) previously approved ADUs shall not count towards the existing number of multiple-family dwelling units; and (b) fractions shall be rounded down to the next lower number of dwelling unit, except that at least one converted ADU shall be allowed.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+§ 9.54.040. ADU Requirements.
+¶
+A. Development Standards. Except as modified by this section or as otherwise provided by state law, an ADU shall conform to the development standards applicable to the lot on which it is located as set forth in this title and/or in an applicable specific plan or planned unit development ordinance or resolution. Pursuant to Sections 9.12.040.030 and 9.18.110.040, lots located in multiple-family residential and mixed-use zoning districts that are improved with single-family residential uses are subject to certain single-family residential development standards. Notwithstanding the foregoing, when the application of a development standard related to floor area ratio, front setbacks, building separation, lot coverage, open-space, or minimum lot size would prohibit the construction of an attached or detached ADU of at least 800 square feet, such standard shall be waived to the extent necessary to allow construction of an ADU of up to 800 square feet.
+
+B. Unit Size.
+
+Minimum Size. An ADU shall be at least the following minimum sizes based on the number of bedrooms provided:
+
+a. Efficiency units: 150 square feet.
+
+b. Studio: 220 square feet.
+
+c. One bedroom: 500 square feet.
+
+d. Two or more bedrooms: 700 square feet.
+
+Maximum Size.
+
+a. Attached ADUs. The total floor area of an attached ADU shall not exceed the following:
+
+i. Studio or one bedroom: 850 square feet or 50% of the floor area of the primary dwelling unit, whichever is less; provided, however, that if the size of the primary dwelling unit is less than 1,600 square feet, an attached ADU may have a total floor area of up to 800 square feet.
+
+ii. Two or more bedrooms: 1,200 square feet or 50% of the floor area of the primary dwelling unit, whichever is less; provided, however, that if the size of the primary dwelling unit is less than 1,600 square feet, an attached ADU may have a total floor area of up to 800 square feet.
+
+b. Detached ADUs. The total floor area of a detached ADU shall not exceed the following:
+
+i. Studio or one bedroom: 850 square feet.
+
+ii. Two or more bedrooms: 1,200 square feet.
+
+c. Converted ADUs. The maximum size limitations set forth in this subsection do not apply to converted ADUs that do not increase the existing floor area of a structure. In addition, a converted ADU created within an existing accessory structure may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing attached or detached accessory structure to the extent necessary to accommodate ingress and egress.
+
+Porches, Patios, and Garages.
+
+a. An attached or detached ADU, including converted ADUs, may include an attached covered patio and/or porch, which, if provided, shall be integrated into the design of the ADU and shall not exceed 80 square feet in size.
+
+b. An attached or detached ADU may include an attached one-car garage, which, if provided, shall not exceed 250 square feet in size inside dimension. The enclosed one-car garage shall maintain a minimum interior parking area of 10 feet by 20 feet. No storage cabinets or mechanical equipment, including, but not limited to, water heaters, utility sinks, or washers and dryers, shall encroach into the required parking area.
+
+c. In no event shall the total combined area of an ADU and attached porch, patio, and/or garage exceed 1,530 square feet.
+
+C. Setbacks.
+
+Front Yard Setbacks. New attached and detached ADUs are subject to the same minimum front yard setback requirements applicable to other structures on the lot on which the ADU is located. Notwithstanding the foregoing, a portion of an ADU may be constructed within the required front setback area if, and only to the extent that, application of the minimum front setback requirement would not permit an ADU of up to 800 square feet to be constructed on the lot in compliance with all other applicable development standards.
+
+Side and Rear Yard Setbacks. Minimum setbacks of no less than four feet from the side and rear lot lines are required for new attached and detached ADUs, new expansions to converted ADUs allowed pursuant to subsection B.2.c, and any new one-car garage, porch, and/or patio, allowed for a new ADU pursuant to subsection B.3.
+
+Converted ADUs. No setbacks are required for converted ADUs, provided the side and rear yard setbacks of the existing converted structure are sufficient for fire and safety, as dictated by current applicable uniform building and fire codes.
+
+Any new ADU garage that opens directly to any street or alley shall observe a setback of not less than 20 feet. When a new ADU garage abuts an alley and the access to the garage is perpendicular to the alley, the garage shall not be constructed closer than 20 feet to the centerline of the alley and shall maintain a minimum setback of five feet from the property line.
+
+D. Building Separation.
+
+A minimum separation of six feet is required between a detached ADU and the primary dwelling unit.
+
+A minimum separation of six feet is required between attached or detached ADU and all other structures not attached to the ADU, including garages, on the property.
+
+Building separation requirements do not apply to converted ADUs that do not include an expansion of the floor area of the existing structure.
+
+E. Height.
+
+Detached ADUs.
+
+a. Except as provided below, the height of a detached ADU on a lot with an existing or proposed single-family or multiple-family dwelling unit shall not be more than 16 feet in height.
+
+b. The height of a detached ADU located on a lot with an existing or proposed multiple-family, multistory dwelling unit shall not exceed 18 feet.
+
+c. The height of a detached ADU located on a lot with an existing or proposed single-family or multiple-family dwelling unit that is within one-half of one mile walking distance of a major transit stop or a high-quality transit corridor, as those terms are defined in Section 21155 of the Public Resources Code, shall not exceed 18 feet; provided, however, that up to an additional two feet in height is allowed if necessary to accommodate a roof pitch on the ADU that is aligned with the roof pitch of the primary dwelling unit.
+
+Attached ADUs.
+
+a. The height of an attached ADU shall not exceed 25 feet or the height limitation that applies to the primary dwelling, whichever is lower. In no event shall an attached ADU exceed two stories.
+
+Converted ADUs are not subject to a height limitation.
+
+Measurement. The height of an ADU shall be as measured from ground level to the highest point on the roof.
+
+F. Design.
+
+Except as otherwise provided in Government Code Section 66323, and except to the extent necessary to meet current fire and building codes, an attached or detached ADU shall match the architectural details of the primary unit as provided below:
+
+a. The type, pitch, color, material, and texture of the roof and eave details of an attached or detached ADU shall be the same as the primary unit.
+
+b. The color, material, and texture of all building walls, windows, and doors of an attached or detached ADU shall be the same as the primary unit.
+
+In order to facilitate the development of ADUs in a manner that ensures reasonable consistency and compatibility of design, the Director is authorized to develop standard design plans and criteria for ADUs. Notwithstanding the foregoing, ADUs developed in conformance with plans pre-approved by the City, pursuant to Government Code Section 65852.27, shall be deemed to comply with this subsection.
+
+G. Off-Street Parking.
+
+One off-street parking space must be provided for a new attached or detached ADU. The required parking space may be permitted in setback areas, or through tandem parking on a driveway, unless specific findings are made by the Director that parking in setback areas or tandem parking is not feasible based upon specific site or regional topographical or fire and life safety concerns.
+
+Parking for a new attached or detached ADU is in addition to the required parking for the primary unit. However, when a garage, carport, covered parking structure, or uncovered parking space is demolished in conjunction with the construction of an ADU or converted to an ADU, those off-street parking spaces are not required to be replaced.
+
+Off-street parking is not required in the following instances:
+
+a. The ADU is located within one-half mile walking distance of public transit, including transit stations and bus stations;
+
+b. The ADU is located within an architecturally and historically significant historic district;
+
+c. The ADU is part of the proposed or existing primary residence or accessory structure (i.e., a converted ADU);
+
+d. When on-street parking permits are required, but not offered to the occupant of the ADU; and/or
+
+e. When there is a car-share vehicle located within one block of the ADU.
+
+H. Exterior Access Required. An attached or converted ADU must have independent exterior access that is separate from the access to the proposed or existing primary dwelling.
+
+I. Passageway. No passageway shall be required in conjunction with the construction of an ADU.
+
+J. Laundry Facilities. An attached or detached ADU, including a converted ADU, shall have a laundry space located within the unit or within a garage accessible from the unit that is equipped with washer and dryer hook-ups.
+
+K. Water Heaters. An attached or detached ADU, including a converted ADU, shall have a separate hot water heater. The location of the water heater shall be incorporated into the design of the unit. No exterior water heater enclosures shall be permitted. Water heaters may be substituted with tankless water heaters provided all building codes are complied with.
+
+L. Mechanical Equipment, Metering Devices. All roof and ground mounted mechanical equipment and metering devices shall be completely screened from view from either on or off the property. All ground mounted equipment and above-ground utility meters, including, but not limited to, heating, cooling, or ventilating equipment, water meters, gas meters, and irrigation equipment, shall be shown on the site plan, and, to the extent possible, be placed outside of the required front setback area. If mechanical equipment or metering devices are to be located between a structure and the property line, an unobstructed path at least three feet wide shall be provided between the equipment and the property line.
+
+M. Refuse Storage Areas. All properties shall provide each unit with the appropriate number of containers for recyclables, organics, and non-recyclable solid waste ("trash containers") as required by the Garden Grove Sanitary District, and shall comply with the following:
+
+Trash containers shall be stored within designated storage areas only and not within the garage parking area.
+
+The placement of trash containers for pick-up, and the duration of time prior to and after trash collection of those trash containers, is subject to the Garden Grove Sanitary District requirements.
+
+The area required for each container shall be a minimum of 38 inches by 38 inches.
+
+The trash areas shall be paved and accessed by gates and a walkway for ease of taking trash containers to and from the street.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+§ 9.54.050. JADU Requirements.
+¶
+A. Footprint. A JADU may only be constructed within the walls of a proposed or existing single-family dwelling, including an existing attached garage.
+
+B. Unit Size. A JADU shall not exceed 500 square feet in size.
+
+C. Separate Entrance. A JADU must include a separate entrance from the main entrance of the proposed or existing single-family residence in which it is located.
+
+D. Kitchen Requirements. A JADU must include an efficiency kitchen, including a cooking facility with appliances, and a food preparation counter and storage cabinets that are of reasonable size in relation to the size of the JADU.
+
+E. Bathroom Facilities. A JADU may include separate sanitation facilities or may share sanitation facilities with the proposed or existing single-family dwelling in which it is located. If a JADU does not include separate sanitation facilities, the JADU must include an interior entrance to the primary dwelling's main living area, or direct access to a shared sanitation facility.
+
+F. Parking. No additional off-street parking is required for a JADU beyond that required at the time the existing primary dwelling was constructed.
+
+G. Fire Protection. For purposes of any fire or life protection ordinance or regulation, a JADU shall not be considered a separate or new dwelling unit.
+
+H. Utility Service. For purposes of providing service for water, sewer, or power, including a connection fee, a JADU shall not be considered a separate or new dwelling unit.
+
+I. Deed Restriction. Prior to the issuance of a building permit for a JADU, the owner of record of the property shall record a deed restriction against the title of the property in the County Recorder's office with a copy filed with the Director. The deed restriction shall run with the land and shall bind all future owners, heirs, successors, or assigns. The form of the deed restriction shall be provided by the City and shall provide that:
+
+The property shall include no more than one JADU and/or ADU.
+
+The JADU may not be sold, mortgaged, or transferred separately from the primary residence.
+
+An owner of record of the lot upon which a JADU is located shall occupy either the JADU or the remaining portion of the primary single-family dwelling as his/her/their principal residence. In the event owner occupancy of the property ceases, the JADU shall automatically become unhabitable space, shall not be used as a separate dwelling unit, and shall not be separately rented or leased for any purpose. Owner occupancy is not required if the owner is another governmental agency, a land trust, or a housing organization.
+
+A restriction on the size and attributes of the junior accessory dwelling unit that conforms with this section.
+
+The deed restriction may not be modified or terminated without the prior written consent of the Director.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+§ 9.54.060. Other Requirements.
+¶
+A. No Separate Conveyance. Except as otherwise provided in Government Code Section 66341 or by other applicable law, an ADU or JADU may be rented separate from the primary residence, but may not be sold or otherwise conveyed separate from the primary residence, and a lot shall not be subdivided in any manner which would authorize such separate sale or ownership.
+
+B. No Short-Term Rental Permitted. An ADU or JADU that is rented shall be rented for a term that is 30 days or longer. Short-term rental (i.e., less than 30 days) of an ADU or a JADU is prohibited.
+
+C. Owner Occupancy Requirements.
+
+ADUs. Owner occupancy of a primary dwelling or ADU is not required.
+
+JADUs. An owner of record of the lot upon which a JADU is located must occupy either the JADU or the remaining portion of the primary single-family dwelling as his/her/their principal residence. Notwithstanding the foregoing, owner-occupancy is not required if the owner is another governmental agency, land trust, or housing organization.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+§ 9.54.070. Permit Application and Review Procedures.
+¶
+A. Building Permit Required. A building permit is required prior to construction of an ADU or JADU. Except as otherwise provided in this chapter or by state law, all building, fire, and related code requirements applicable to habitable dwellings apply to ADUs and JADUs. However, fire sprinklers shall not be required if they are not required for the primary dwelling, and the construction of an ADU shall not trigger a requirement for fire sprinklers to be installed in an existing primary dwelling.
+
+B. Application. Prior to the issuance of a building permit for an ADU or JADU, the applicant shall submit an application on a form prepared by the City, along with all information and materials prescribed by such form. No application shall be accepted unless it is completed as prescribed and is accompanied by payment for all applicable fees.
+
+C. Review.
+
+The Director shall consider and approve or disapprove a complete application for an ADU or JADU ministerially without discretionary review or public hearing within 60 days from the date the City receives a complete application. The Director shall consider and approve or disapprove an application for a detached ADU within 30 days that utilizes either an ADU plan pre-approved by the City within the current triennial California Building Standards Code rule-making cycle, or a plan that is identical to a plan used in an application for a detached ADU approved by the City within the current triennial California Building Standards Code rule-making cycle.
+
+Review is limited to whether the proposed ADU or JADU complies with the requirements of this chapter.
+
+If an applicant requests a delay, the time period for the City to review of an application shall be tolled for the period of the requested delay.
+
+If the application to create an ADU or a JADU unit is submitted with an application to create or serve a new single-family or multiple-family dwelling on the lot, the Director may delay approving or disapproving the application for the ADU or the JADU until the City approves or disapproves the application to create or serve the new single-family or multiple-family dwelling, but the application to create the ADU or JADU will still be considered ministerially without discretionary review or a hearing.
+
+D. Zoning Conformity. The City shall not require the correction of nonconforming zoning conditions, building code violations, or unpermitted structures that do not present a threat to public health and safety and are not affected by the construction of the ADU or JADU as a condition of approval of a permit application for the creation of an ADU or JADU.
+
+E. Conformity with State Law. The City shall not apply any requirement or development standard provided for in this chapter to an ADU or a JADU to the extent prohibited by any provision of state law, including, but not limited to, Government Code Section 66323.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+§ 9.54.080. Utilities.
+¶
+A. ADUs. Unless otherwise mandated by applicable law or the utility provider or determined by the City's Public Works Director to be necessary, an ADU may be served by the same water, sewer, and other utility connections serving the primary dwelling on the property, and the installation of a new or separate utility connection directly between an ADU and a utility is not required. However, separate utility connections and meters for ADUs may be installed at the property owner's option, when permitted by the utility provider, and subject to the payment of all applicable fees.
+
+B. JADUs. A JADU shall be served by the same water, sewer, and other utility connections serving the primary single-family dwelling in which it is located, and no separate utility meters shall be permitted for a JADU.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+§ 9.54.090. Impact Fees.
+¶
+A. Construction of an ADU is subject to applicable development impact fees adopted by the City pursuant to California Government Code, Title 7, Division 1, Chapter 5 (commencing with Section 66000) and Chapter 7 (commencing with Section 66012).
+
+B. No impact fee as required by this Code is required for an ADU that is less than 750 square feet in size.
+
+C. Any impact fee that is required for an ADU that is 750 square feet or more shall be charged proportionately in relation to the square footage of the primary dwelling.
+
+D. For purposes of this section, "impact fee" does not include any connection fee, capacity charge for water or sewer service, planning application fee, plan check fee, or building permit fee.
+
+(2919 § 8, 2021; 2966, 8/12/2025)
+
+Related rules in Garden Grove →
+Exceptions & meaning →
+Explained in plain English
+Garden Grove guides that cite this page.
+Garden Grove — Zoning
+Get a plain-English answer with a citation back to this text.
+Ask AI about this code
+Share
+Export this section
+▸
+Contents — Garden Grove Municipal Code
+Garden Grove Municipal Code
+Save
+GoCodebook provides public access, search, citation, multilingual explanation, and practical interpretation of legally adopted building regulations. It is not a substitute for the official ICC or California code publications.

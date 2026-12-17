@@ -1,0 +1,38 @@
+{
+  "city": "martinez-ch-22-43",
+  "quoted_spans": 6,
+  "still_present": 0,
+  "rate": 0.0,
+  "spans": [
+    {
+      "letter": "HCD:martinez-adu-findings-071426",
+      "quote": "one detached ADU,\none attached ADU, and one JADU.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:martinez-adu-findings-071426",
+      "quote": "shall either\n1\n\nGov. Code, § 66326, subd. (b)(2)(B).\n\n\fBrandon Northart, City of Martinez\nPage 2\napprove or deny the application to create or serve",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:martinez-adu-findings-071426",
+      "quote": "either attached to, or located within, the proposed or existing primary dwelling,\nincluding attached garages, storage areas or similar uses, or an accessory\nstructure or detached from the proposed or existing primary dwelling and\nlocated on the same lot as the proposed or existing primary dwelling, ",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:martinez-adu-findings-071426",
+      "quote": "The total floor area\nof an attached or detached ADU shall not exceed 1,200 square feet, excluding\nany garage area.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:martinez-adu-findings-071426",
+      "quote": "Front. Both attached and detached Non-State Exempt ADUs shall be\nsubject to the same front setback requirements as the primary dwelling.",
+      "in_current_code": false
+    },
+    {
+      "letter": "HCD:martinez-adu-findings-071426",
+      "quote": "Both attached and detached ADUs shall not encroach within the sight\ndistance area, as established by the California Department of Transportation\nHighway Design Manual, Chapter 400, Section 405, to protect the health and\nsafety of the public.",
+      "in_current_code": false
+    }
+  ]
+}

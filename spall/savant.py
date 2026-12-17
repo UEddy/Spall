@@ -69,8 +69,9 @@ def _mock(name: str, question: str) -> CallResult:
 
 def ask(name: str, corpus: str, question: str, *, instructions: str,
         effort: str = "high", max_tokens: int = 64000, cache: bool = True,
-        retries: int = 10) -> CallResult:
-    cache_key = "spall-" + hashlib.sha256(corpus.encode()).hexdigest()[:40]
+        retries: int = 10, cache_prefix: str | None = None) -> CallResult:
+    # cache_prefix: when many calls share only the start of their corpus, route them by that start
+    cache_key = "spall-" + hashlib.sha256((cache_prefix if cache_prefix is not None else corpus).encode()).hexdigest()[:40]
     summary = {"name": name, "model": config.MODEL, "effort": effort,
                "corpus_chars": len(corpus), "corpus_sha": cache_key,
                "question": question[:4000], "instructions": instructions[:4000]}

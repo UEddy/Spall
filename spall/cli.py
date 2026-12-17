@@ -18,6 +18,8 @@
   judge CITY [SETUP..]  score blind-test runs against the answer key
   judge-lenient CITY [SETUP..]  same, also counting predictions whose only fault is citing real law
                         text to the wrong document (saved under results/scores_lenient/)
+  sweep-pairs [WORKERS] [rN] [CITY..]
+                        per-pair baseline: one small call per city and HCD letter (resumable)
   sweep [full|retrieval] [BATCH] [WORKERS] [rN]
                         cross-city sweep; "retrieval" is the retrieval baseline (one city per call)
   builder FILE [CITY]   builder mode on a corrections letter text file
@@ -235,6 +237,14 @@ def main(argv: list[str] | None = None) -> None:
         assert not run or re.fullmatch(r"r[0-9]+", run), "run tag must look like r2"
         r = tasks.sweep(lib, batch=batch, mode=mode, workers=workers, run=run)
         print(len(r["kept"]), "kept,", len(r["dropped"]), "dropped;", len(r["patterns"]), "patterns")
+    elif cmd == "sweep-pairs":
+        workers = int(args[0]) if args and args[0].isdigit() else 10
+        rest = args[1:] if args and args[0].isdigit() else args
+        run = rest[0] if rest and re.fullmatch(r"r[0-9]+", rest[0]) else ""
+        only = rest[1:] if run else rest
+        r = tasks.sweep_pairs(lib, workers=workers, run=run, only=only or None)
+        if r:
+            print(len(r["kept"]), "kept,", len(r["dropped"]), "dropped,", len(r["calls"]), "calls")
     elif cmd == "builder":
         from pathlib import Path
         text = Path(args[0]).read_text()

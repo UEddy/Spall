@@ -111,3 +111,44 @@ checked by script.
   search setups we also report the ceiling: the share of true letters the search loaded at all.
 - **Fixed in advance.** The 12 rules, the setups and the two runs are set here. No rule is dropped
   after scoring. A failed call is retried once.
+
+## Third test: one call per city against one call per city and letter
+
+Written and pushed on 17 Dec 2026, before any per-pair call was made. It changes neither test above.
+
+The census showed that a top-k search misses letters it never loads, and that reading each letter
+in its own small call does better still. The sweep is the question that needs more than one
+document at a time: for each of the 16 city texts, which of its rules has HCD rejected in a letter
+to another jurisdiction, with the city's words, HCD's words and the statute? The strongest
+short-context way to answer it is to read every city against every letter, one pair per call.
+
+- **Whole library (`full`):** one call per city with the law, the handbook, all 99 letters and all
+  16 city texts as one cached prefix. Runs 1 and 2 already exist; run 3 is made with the same code.
+- **Per pair (`pairs`):** one call per city and letter: the law, the handbook, that city's text and
+  that one letter, with letters to the city's own jurisdiction left out (1,579 calls per run).
+  Runs 1 and 2. Same question, same model and effort, same quote check, and the same rule that drops
+  a match to a letter sent to the same jurisdiction.
+
+**Unit.** A flagged city provision: the city text plus its section number, normalised. A match
+with no section number counts by its city quote.
+
+**Measures, fixed here.**
+
+1. **Precision.** A random 40 kept matches from per-pair run 1, at most one per city provision,
+   and a fresh random 40 from whole-library run 1, picked the same way, mixed and shuffled. Claude
+   reviewers who are not told which mode a match came from check them with
+   `data/review/handcheck_rubric.md`, as before. Reported as holds up, weak and wrong per mode, with
+   a two-sided Fisher exact test on holds up against the rest.
+2. **Reach.** Distinct city provisions flagged per run, and that count times the sampled hold-up
+   rate as an estimate of provisions that hold up.
+3. **One known rule.** Of the nine city texts with the "less than 750 square feet" impact-fee
+   cutoff, how many each run flags.
+4. **Repeatability.** The share of one run's flagged provisions that the other runs of the same
+   mode flag again; for the whole library, the provisions flagged in at least two of three runs.
+5. **Cost.** Calls, prompt and cached tokens, estimated dollars at the prices used elsewhere,
+   summed call time and wall time.
+
+There is no ground truth list for the sweep, so this test is descriptive apart from the precision
+test. If the per-pair map flags more provisions that hold up, that is reported plainly, and the
+whole library's case rests on cost and call count alone. Calls refused by the API's concurrency
+limit (HTTP 429) before answering are sent again until they run; an answered call is not rerun.

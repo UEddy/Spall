@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from pathlib import Path
 
 from . import config, prompts, savant
@@ -375,6 +376,87 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
            "patterns": {k: sorted(v) for k, v in sorted(patterns.items(), key=lambda kv: -len(kv[1]))}}
     stem = "sweep" if mode == "full" else f"sweep_{mode}"
     _save(f"{stem}.{run}.json" if run else f"{stem}.json", out)
+    return out
+
+
+def _sweep_items_check(lib: Library, items: list[dict]) -> tuple[list[dict], list[dict]]:
+    kept, dropped = [], []
+    for it in items:
+        city = lib.get(it.get("city_doc", ""))
+        letter = lib.get(it.get("letter_doc", ""))
+        law = lib.get(it.get("law_doc", ""))
+        c = {
+            "city_quote": bool(city) and check(it.get("city_quote", ""), city.index).ok,
+            "letter_quote": bool(letter) and check(it.get("letter_quote", ""), letter.index).ok,
+            "law_quote": bool(law) and check(it.get("law_quote", ""), law.index).ok,
+        }
+        same_place = bool(city and letter) and (
+            city.meta.get("city", "").lower() == letter.meta.get("jurisdiction", "").lower())
+        if city:
+            it["city_doc"] = city.id
+        it["quote_checks"] = c
+        it["same_jurisdiction"] = same_place
+        (kept if all(c.values()) and not same_place else dropped).append(it)
+    return kept, dropped
+
+
+def sweep_pairs(lib: Library, workers: int = 10, run: str = "", only: list[str] | None = None) -> dict:
+    """The per-pair baseline: one small call per (city, HCD letter to another jurisdiction).
+
+    Each call holds the law, the handbook, one city's text and ONE letter, and asks the sweep's
+    question. Parts are saved per city under results/sweep_pairs_parts/<run>/ so an interrupted run
+    resumes; when every city is done the parts are merged into results/sweep_pairs[.rN].json.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    tag_run = run or "r1"
+    cities = [c for c in lib.cities if not only or c.id.split(":", 1)[1] in only]
+    for c in cities:
+        part = f"sweep_pairs_parts/{tag_run}/{c.id.split(':', 1)[1]}.json"
+        if _load(part):
+            print("done already:", part)
+            continue
+        prefix = render(lib.law + [c])
+        names = f"{c.meta.get('city', c.id)} ({c.id})"
+        q = prompts.SWEEP.format(n_cities=1, cities=names)
+        letters = lib.letters_excluding(c.meta.get("city", ""))
+
+        def one(letter, c=c, prefix=prefix, q=q):
+            tag = f"pairs.{c.id.split(':', 1)[1]}.{letter.id.split(':', 1)[1]}.{tag_run}"
+            res = savant.ask(tag, prefix + render([letter]), q, instructions=prompts.INSTRUCTIONS,
+                             cache_prefix=prefix)
+            try:
+                got = savant.as_list(savant.parse_json(res.text))
+            except ValueError:
+                got = []
+            call = {k: getattr(res, k) for k in ("name", "prompt_tokens", "cached_tokens",
+                                                 "completion_tokens", "ttft_s", "total_s", "cost_usd")}
+            call["letter"] = letter.id
+            return call, [x for x in got if isinstance(x, dict)]
+
+        t0 = time.time()
+        with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+            results = list(ex.map(one, letters))
+        calls = [r[0] for r in results]
+        items = [x for r in results for x in r[1]]
+        kept, dropped = _sweep_items_check(lib, items)
+        _save(part, {"city": c.id, "letters": len(letters), "wall_s": round(time.time() - t0, 1),
+                     "calls": calls, "kept": kept, "dropped": dropped})
+        print(c.id, len(letters), "calls,", len(kept), "kept,", len(dropped), "dropped,",
+              round(time.time() - t0), "s")
+    parts = [_load(f"sweep_pairs_parts/{tag_run}/{c.id.split(':', 1)[1]}.json") for c in lib.cities]
+    if not all(parts):
+        print("not every city is done yet; no merge")
+        return {}
+    kept = [x for p in parts for x in p["kept"]]
+    patterns: dict[str, set] = {}
+    for it in kept:
+        patterns.setdefault(it.get("pattern", "?"), set()).add(it.get("city_doc"))
+    out = {"mode": "pairs", "batch": 1, "cities": [c.id for c in lib.cities],
+           "calls": [x for p in parts for x in p["calls"]], "kept": kept,
+           "dropped": [x for p in parts for x in p["dropped"]],
+           "wall_s_by_city": {p["city"]: p["wall_s"] for p in parts},
+           "patterns": {k: sorted(v) for k, v in sorted(patterns.items(), key=lambda kv: -len(kv[1]))}}
+    _save(f"sweep_pairs.{run}.json" if run and run != "r1" else "sweep_pairs.json", out)
     return out
 
 

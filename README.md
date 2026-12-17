@@ -20,12 +20,14 @@ impact fees on an ADU with exactly 750 square feet of interior livable space, bu
 does not authorize this limitation."* The law exempts an ADU of 750 square feet **or less**
 (Gov. Code 66311.5(c)(1)).
 
-Spall's whole-library sweep made that match in both of its runs. The retrieval version of the
-same sweep could not have: its search ranked the San Bernardino letter outside the 20 letters
-closest to Alameda County's text, so the prompt for Alameda County never contained it. That is
-the case for one long window: the evidence for a city's rule is often in a letter to a
-different city that shares few words with it. In the latest whole-library run, 45 of the 98
-kept matches cite a letter retrieval never showed that city.
+Spall's whole-library sweep flagged that cutoff in all three of its runs. The retrieval version
+of the same sweep ranked the San Bernardino letter outside the 20 letters closest to Alameda
+County's text, so its prompt never contained it; it caught the cutoff in one of its two runs,
+through HCD's letter to San Carlos. This is one example, not proof; the comparison with
+retrieval is below. What it shows is the
+shape of the problem: the evidence for a city's rule is often in a letter to a different city
+that shares few words with it. In the latest whole-library run, 45 of the 98 kept matches cite
+a letter retrieval never showed that city.
 
 Every quote above passed Spall's word-for-word check. These are the rules as written in the
 loaded texts; a city may have changed them since.
@@ -212,15 +214,19 @@ What this shows:
 * **Different reach.** The two modes agree on only 22 of their matches. 43 of the whole
   library's 81 city-letter matches cite a letter that retrieval's search did not put in front
   of that city, and the sampled ones of those hold up about as often (11 of 18) as the rest
-  (15 of 22). Retrieval cannot make those matches without a better search; the whole library
-  doesn't need one.
+  (15 of 22). Retrieval can still reach the same finding through a different letter, and on
+  the 750 cutoff it often did; but it can never cite a letter its search didn't pick.
 * **Cheaper per run.** The whole-library prompt is larger but costs less in total, because after
   the first call it is read from the cache at a tenth of the input price. Each retrieval prompt is
   different, so none of it is cached.
 * **Each run is a sample.** Nine city texts contain HCD's rejected "less than 750 square feet" fee
-  cutoff. This whole-library run flagged 4 of them, the first whole-library run (17 city texts,
-  kept in `results/archive/`) flagged 7, and the two runs together flagged all 9. Retrieval flagged
-  7 in its one run. At about $0.32 a run, running the sweep more than once is the cheap fix.
+  cutoff. Three whole-library runs flagged 7, 4 and 5 of them (all 9 together); two retrieval runs
+  flagged 7 and 6 (all 9 together). A second run of either sweep finds only a third to a half of
+  the first run's verified matches again.
+* **Close to even at the same cost.** Three whole-library runs ($1.09) found 22 of the 30 matches
+  reviewers verified from retrieval; two retrieval runs ($0.98) found 15 of the whole library's 26,
+  and flagged more city sections overall. The samples are small. Details in `results/SUMMARY.md`
+  under "Repeat runs".
 
 The report also lists, for each kept match, the other city texts that share at least 70% of the
 city quote word for word, and whether the sweep flagged them too. Same words are a lead, not a
@@ -228,8 +234,8 @@ finding.
 
 ## Cost and speed
 
-Totals over all 133 Savant calls in this repo: 48,979,814 prompt tokens (21,717,888 of them
-served from cache) and 2,521,106 output tokens, about **$4.20** at Savant's launch prices as
+Totals over all 165 Savant calls in this repo: 61,075,665 prompt tokens (29,650,176 of them
+served from cache) and 3,282,752 output tokens, about **$5.08** at Savant's launch prices as
 reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's
 own docs list no price, so dollar figures are estimates; token counts come from the API's usage
 field, and `SPALL_PRICE_*` in `.env` changes the prices.

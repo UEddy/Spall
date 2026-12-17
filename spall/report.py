@@ -305,6 +305,55 @@ def build() -> Path:
                 md += [f"* {r['city_doc'].split(':')[-1]} {r['city_section']}: HCD's letter to {r.get('letter_jurisdiction', '')}"
                        for r in held_alone] + [""]
 
+    w2 = (_load("sweep.r2.json") or [None])[0]
+    r2 = (_load("sweep_retrieval.r2.json") or [None])[0]
+    if sweep and retr and w2 and r2:
+        def secs(s_):
+            return {(x.get("city_doc", "").split(":")[-1], analysis._sec(x.get("city_section", "")))
+                    for x in s_.get("kept", []) if x.get("city_doc") in both_c}
+        def cost(*ss):
+            return sum(savant.cost(c.get("prompt_tokens") or 0, c.get("cached_tokens") or 0, c.get("completion_tokens") or 0)
+                       for s_ in ss for c in s_.get("calls", [])
+                       if c.get("name", "").split(".")[1] in {x.split(":")[-1] for x in both_c})
+        W1, W2, R1, R2 = secs(sweep_cmp), secs(w2), secs(retr), secs(r2)
+        w0 = (_load("archive/sweep_17cities.json") or [None])[0]  # the earlier whole-library run, same 16 texts plus one
+        W0 = secs(w0) if w0 else set()
+        hc = _handcheck()
+        def verified(mode):
+            return {(v["city_doc"].split(":")[-1], analysis._sec(v["city_section"])) for v in hc.values()
+                    if mode in v.get("sampled_from", []) and v["verdict"] == "holds"}
+        Hw, Hr = verified("full"), verified("retrieval")
+        f750 = {x.get("city_doc") for s_ in (sweep_cmp, w2) for x in s_.get("kept", []) if is750(x)}
+        r750 = {x.get("city_doc") for s_ in (retr, r2) for x in s_.get("kept", []) if is750(x)}
+        f750_3 = f750 | ({x.get("city_doc") for x in w0.get("kept", []) if is750(x)} if w0 else set())
+        head = ["", "Whole library, 2 runs", "Retrieval, 2 runs"] + (["Whole library, 3 runs"] if w0 else [])
+        def row(label, a, b, c):
+            return [label, a, b] + ([c] if w0 else [])
+        md += ["### Repeat runs", "",
+               "Runs of the same sweep don't flag the same rules, so each sweep was run a second time on the same",
+               "city texts (`results/sweep.r2.json`, `results/sweep_retrieval.r2.json`). The first runs are the ones",
+               "the sample check drew from. A verified match is one the reviewers marked as holding; another run counts",
+               "as finding it if it flagged the same city section, with any letter. The last column adds the earlier",
+               "whole-library run (`results/archive/sweep_17cities.json`, which also read one extra city text later",
+               "dropped as junk), so it costs about what two retrieval runs do.", "",
+               _md_table(head,
+                         [row("City sections flagged", str(len(W1 | W2)), str(len(R1 | R2)), str(len(W0 | W1 | W2))),
+                          row("The other sweep's verified matches found",
+                              f"{len(Hr & (W1 | W2))} of {len(Hr)}", f"{len(Hw & (R1 | R2))} of {len(Hw)}",
+                              f"{len(Hr & (W0 | W1 | W2))} of {len(Hr)}"),
+                          row("Its own verified matches found again by its second run",
+                              f"{len(Hw & W2)} of {len(Hw)}", f"{len(Hr & R2)} of {len(Hr)}", ""),
+                          row("City texts flagged for the \"less than 750\" cutoff",
+                              f"{sum(c in f750 for c in has)} of {len(has)}", f"{sum(c in r750 for c in has)} of {len(has)}",
+                              f"{sum(c in f750_3 for c in has)} of {len(has)}"),
+                          row("Estimated cost", f"${cost(sweep_cmp, w2):.2f}", f"${cost(retr, r2):.2f}",
+                              f"${cost(sweep_cmp, w2, w0) if w0 else 0:.2f}")]), "",
+               "A repeat run finds only a third to a half of its own sweep's verified matches again, so one run of"] + ([
+               "either sweep is a sample, not a list. At about the same cost, the three whole-library runs found",
+               f"{len(Hr & (W0 | W1 | W2))} of retrieval's {len(Hr)} verified matches and the two retrieval runs found",
+               f"{len(Hw & (R1 | R2))} of the whole library's {len(Hw)}, while retrieval flagged more city sections overall.",
+               "The samples are small, so read this as close to even.", ""] if w0 else ["either sweep is a sample, not a list.", ""])
+
     if sweep:
         rows = analysis.copies(_lib(), sweep, _handcheck())
         if rows:

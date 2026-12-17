@@ -305,6 +305,29 @@ retrieval did not flag:
 * gardena-ord-1883 18.13.070.H.4: HCD's letter to La Quinta
 * pleasant-hill-ord-983 18.15.050 H.1.b: HCD's letter to Oceanside
 
+### Repeat runs
+
+Runs of the same sweep don't flag the same rules, so each sweep was run a second time on the same
+city texts (`results/sweep.r2.json`, `results/sweep_retrieval.r2.json`). The first runs are the ones
+the sample check drew from. A verified match is one the reviewers marked as holding; another run counts
+as finding it if it flagged the same city section, with any letter. The last column adds the earlier
+whole-library run (`results/archive/sweep_17cities.json`, which also read one extra city text later
+dropped as junk), so it costs about what two retrieval runs do.
+
+|  | Whole library, 2 runs | Retrieval, 2 runs | Whole library, 3 runs |
+|---|---|---|---|
+| City sections flagged | 159 | 225 | 210 |
+| The other sweep's verified matches found | 15 of 30 | 15 of 26 | 22 of 30 |
+| Its own verified matches found again by its second run | 9 of 26 | 13 of 30 |  |
+| City texts flagged for the "less than 750" cutoff | 8 of 9 | 9 of 9 | 9 of 9 |
+| Estimated cost | $0.69 | $0.98 | $1.09 |
+
+A repeat run finds only a third to a half of its own sweep's verified matches again, so one run of
+either sweep is a sample, not a list. At about the same cost, the three whole-library runs found
+22 of retrieval's 30 verified matches and the two retrieval runs found
+15 of the whole library's 26, while retrieval flagged more city sections overall.
+The samples are small, so read this as close to even.
+
 ### The same wording in other cities
 
 For each whole-library sweep match not marked weak or wrong in the check, the other loaded city texts that share at least 70% of the
@@ -351,7 +374,7 @@ allowed: 3, not_allowed: 6
 
 ## Cost and speed
 
-* Savant calls logged: 133
-* Prompt tokens: 48,979,814 (of which cached: 21,717,888); output tokens: 2,521,106
+* Savant calls logged: 165
+* Prompt tokens: 61,075,665 (of which cached: 29,650,176); output tokens: 3,282,752
 * Largest single prompt: 2,165,767 tokens
-* Estimated cost of every call above: $4.20, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.
+* Estimated cost of every call above: $5.08, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.

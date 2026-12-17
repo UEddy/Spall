@@ -135,7 +135,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
       <p class="src"><b>Alameda County, ADU ordinance</b>, final reading January 2026</p>
       <p class="text">“No Park Dedication impact fees are required for Accessory Dwelling Units measuring <span class="hl">less than 750 square feet</span> in interior livable space …”</p>
     </div>
-    <p class="verdict r4">HCD told San Bernardino that this cutoff breaks state law, because the law also exempts an ADU of exactly 750 square feet. Alameda County's ordinance, written to bring it into line with the state, has the same cutoff. Spall's whole-library sweep made the match in both of its runs. The retrieval version never showed Alameda County the San Bernardino letter, so it couldn't. All three quotes passed the word-for-word check.</p>
+    <p class="verdict r4">HCD told San Bernardino that this cutoff breaks state law, because the law also exempts an ADU of exactly 750 square feet. Alameda County's ordinance, written to bring it into line with the state, has the same cutoff. Spall's whole-library sweep flagged the cutoff in all three of its runs. The retrieval version never saw the San Bernardino letter for Alameda County, and caught the cutoff in one of its two runs through a different letter. All three quotes passed the word-for-word check.</p>
   </div>
   <div class="notes">
     <div class="r2">
@@ -189,7 +189,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
   </div>
   <div class="aside">
     <p>The checks were done by Claude reviewers against the full city text, the letter and the statute, not by a lawyer. Weak matches, the rest of each sample, are a related rule that something else in the city's text softens. Every verdict and its reason is on the results page.</p>
-    <p>Two runs of the same sweep don't flag exactly the same rules. Of nine city texts with the “less than 750” cutoff, one whole-library run flagged 7 and the next 4; together, all 9.</p>
+    <p>Runs of the same sweep don't flag exactly the same rules. Of nine city texts with the “less than 750” cutoff, three whole-library runs flagged 7, 4 and 5, and two retrieval runs 7 and 6; each mode found all 9 across its runs. At about the same cost, three whole-library runs found 22 of retrieval's 30 verified matches, and two retrieval runs found 15 of the whole library's 26.</p>
   </div>
 </section>
 
@@ -218,7 +218,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
   </div>
   <div class="aside">
     <p>Each bar counts HCD findings caught across Colusa and Gardena. The first three setups ran three times per city, the shuffled one twice, the rest once.</p>
-    <p>Run for run, every letter caught 20 findings law-only missed and missed 3 it caught (sign test p &lt; 0.001). Against the 10 closest letters the split was 11 to 5, which two cities can't settle. At about 2 million tokens with the ADU documents shuffled in, recall was 54% against 58% with no filler: no measurable loss.</p>
+    <p>Run for run, every letter caught 20 findings law-only missed and missed 3 it caught (sign test p &lt; 0.001). Against the 10 closest letters the split was 11 to 5, which two cities can't settle. At about 2 million tokens with the ADU documents shuffled in, recall was 54% against 58% with no filler, a gap within noise. With the filler placed before the ADU documents instead, single runs scored 46% to 50%.</p>
   </div>
 </section>
 

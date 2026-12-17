@@ -296,7 +296,7 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
             tag += f".{run}"
         jobs.append((tag, corpus, prompts.SWEEP.format(n_cities=n, cities=names), picked))
 
-    def run(job):
+    def ask_one(job):
         tag, corpus, q, picked = job
         res = savant.ask(tag, corpus, q, instructions=prompts.INSTRUCTIONS)
         try:
@@ -311,10 +311,10 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
 
     results = []
     if jobs and workers > 1 and mode == "full":
-        results.append(run(jobs[0]))  # warm the shared cache before running the rest in parallel
+        results.append(ask_one(jobs[0]))  # warm the shared cache before running the rest in parallel
         jobs = jobs[1:]
     with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
-        results += list(ex.map(run, jobs))
+        results += list(ex.map(ask_one, jobs))
     calls = [r[0] for r in results]
     items = [x for r in results for x in r[1]]
     kept, dropped = [], []

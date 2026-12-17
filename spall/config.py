@@ -20,12 +20,14 @@ BASE_URL = os.environ.get("SUBQ_BASE_URL", "https://api.subq.ai/v1")
 MODEL = os.environ.get("SPALL_MODEL", "subq-savant-1.4")
 WINDOW_TOKENS = 4_000_000
 
-# Prices in USD per million tokens. SubQ's public docs did not list per-token
-# prices when this was written, so these are read from the environment and the
-# README reports raw token counts alongside any dollar figure.
-PRICE_INPUT = float(os.environ.get("SPALL_PRICE_INPUT_PER_M", "0") or 0)
-PRICE_CACHED = float(os.environ.get("SPALL_PRICE_CACHED_PER_M", "0") or 0)
-PRICE_OUTPUT = float(os.environ.get("SPALL_PRICE_OUTPUT_PER_M", "0") or 0)
+# Prices in USD per million tokens: Savant's launch prices as reported by SiliconANGLE on
+# 2 Dec 2026 (10 cents input, 1 cent cached input, 50 cents output). SubQ's own docs list no
+# price, so the README calls every dollar figure an estimate; override with SPALL_PRICE_*.
+PRICE_SOURCE = ("https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-"
+                "low-cost-ultra-long-context-reasoning-to-agents/")
+PRICE_INPUT = float(os.environ.get("SPALL_PRICE_INPUT_PER_M", "0.10") or 0)
+PRICE_CACHED = float(os.environ.get("SPALL_PRICE_CACHED_PER_M", "0.01") or 0)
+PRICE_OUTPUT = float(os.environ.get("SPALL_PRICE_OUTPUT_PER_M", "0.50") or 0)
 
 USER_AGENT = "Spall/0.1 (research tool; contest entry; polite crawler)"
 

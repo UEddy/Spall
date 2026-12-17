@@ -13,7 +13,7 @@ Spall is a research tool. It reports what the documents show. It is not legal ad
 On 22 April 2026, HCD wrote to San Bernardino that its rule *"No impact fee is required for a
 JADU or for an ADU that has less than 750 square feet of interior livable space"* does not
 follow state law, because the law exempts an ADU of 750 square feet **or less**
-(Gov. Code 66311.5(c)(1)). On 5 May 2026, Winters adopted Ordinance 2026-03, which says:
+(Gov. Code 66311.5(c)(1)). In May 2026, Winters adopted Ordinance 2026-03, which says:
 *"No impact fee is required for a JADU or for an ADU that has less than 750 feet of interior
 livable space."* The same "less than 750" threshold is in the texts Spall loaded for Arcadia,
 Colton and Alameda County (Alameda's covers park dedication fees).
@@ -35,7 +35,36 @@ texts; a city may have changed them since.
 | Blind test | Can Savant find what HCD found in a city's ordinance, without seeing that city's own letter? Scored against HCD's real findings | `python -m spall blind <city>` then `judge <city>` |
 | Quote-match filter | Every quote Spall shows is checked against the loaded source. Quotes that don't match are dropped and counted, never shown | built into every command |
 
-Results: [`results/SUMMARY.md`](results/SUMMARY.md) and the results page in [`docs/index.html`](docs/index.html).
+Results: [`results/SUMMARY.md`](results/SUMMARY.md) and the results page in [`docs/results.html`](docs/results.html).
+
+## Who it's for
+
+* **Housing advocates, HCD reviewers and city attorneys** use the city sweep. It turns a pile of
+  ordinances and letters into a short list of rules worth a second look, each with the three
+  quotes needed to judge it.
+* **Builders and homeowners** use builder mode. A city's corrections letter comes back item by
+  item, sorted into what state law allows the city to ask for and what it doesn't.
+
+## Where else this works
+
+California ADUs are the demo, because every part of the evidence is public: the law, HCD's
+handbook and HCD's letters. The same setup fits any place where a higher authority writes the
+rules, reviews how local governments apply them, and publishes what it finds:
+
+* **More California housing law.** HCD also reviews housing elements, lot-split rules (SB 9)
+  and density bonus rules, and publishes letters on them. The same law-plus-letters library
+  works there.
+* **Other states.** Oregon, Washington and Montana have state laws that limit what cities can
+  require for housing, so a city's code can be read against the state law and any review
+  letters the state publishes.
+* **Rules beyond housing.** Short-term rental rules, permit fees, or how EU countries write EU
+  directives into their own national law, where the Commission's infringement letters play
+  the part of HCD's letters.
+
+Moving Spall to one of these means new documents in `data/` (the law, the reviewer's letters,
+the local texts) and rewording the prompts in `spall/prompts.py`, which name ADUs and HCD. The
+loading, caching, quote check and scoring stay as they are. We have only built and tested the
+California ADU case.
 
 ## How Spall uses Savant
 

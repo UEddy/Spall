@@ -1,0 +1,16 @@
+{
+  "what": "Hand check of builder mode on data/samples/sample-corrections-letter.txt (a made-up letter written for the demo). Each verdict was read against the statute text in data/text/law/.",
+  "checked": "2026-12-17",
+  "items": [
+    {"item": 1, "verdict_given": "not_allowed", "check": "holds", "note": "Gov. Code 66322(a)(1): no parking standard within one-half mile walking distance of public transit; the letter itself says the site is within that distance."},
+    {"item": 2, "verdict_given": "not_allowed", "check": "holds", "note": "Gov. Code 66315 bars an owner-occupant requirement for ADUs; the deed restriction in 66333 is for JADUs only."},
+    {"item": 3, "verdict_given": "not_allowed", "check": "holds", "note": "Gov. Code 66314(d)(12): no sprinklers if the primary residence does not need them; the letter says it has none."},
+    {"item": 4, "verdict_given": "allowed", "check": "holds", "note": "Gov. Code 66314(d)(7) caps side and rear setbacks at four feet for new construction, so four feet is allowed."},
+    {"item": 5, "verdict_given": "not_allowed", "check": "holds", "note": "Gov. Code 66311.5(c)(1): no impact fee at 750 sq ft or less (the unit is 600 sq ft); (c)(2) says impact fee includes park fees under 66477."},
+    {"item": 6, "verdict_given": "not_allowed", "check": "holds", "note": "Gov. Code 66317(a)(1): ministerial approval without discretionary review or a hearing."},
+    {"item": 7, "verdict_given": "allowed", "check": "holds", "note": "Building standards still apply to a new ADU; asking for Energy Code documentation is a building-code check, not a zoning standard."},
+    {"item": 8, "verdict_given": "not_allowed", "check": "holds", "note": "Gov. Code 66321(b)(4)(A): a height limit must allow at least 16 feet for a detached ADU."},
+    {"item": 9, "verdict_given": "allowed", "check": "holds", "note": "Gov. Code 66311.5(e): for a new detached ADU (not a conversion under 66323(a)(1)) a separate connection and a proportionate capacity charge may be required."}
+  ],
+  "summary": "9 of 9 hold. The letter is a made-up sample with clear-cut items, so this shows builder mode reads and cites correctly, not that it needs the whole library."
+}

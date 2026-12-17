@@ -69,3 +69,20 @@ def test_parse_json_prefers_outer_object_and_sections_normalise():
     assert savant.parse_json('```json\n{"matches":[{"key":1,"pred":0}]}\n```') == {"matches": [{"key": 1, "pred": 0}]}
     assert savant.parse_json('[1, 2]') == [1, 2]
     assert tasks._norm_section("Section 18.13.070 H.4.") == tasks._norm_section("18.13.070(H)(4)")
+
+
+def test_copies_finds_same_wording_in_another_city():
+    from types import SimpleNamespace
+    from spall import analysis
+    from spall.quotes import words
+    rule = "No impact fee is required for an ADU that is less than 750 square feet in size."
+    other = "Some other text. " + rule + " More text about parking spaces and setbacks here."
+    unrelated = "This ordinance only covers sign permits and has nothing in common with the fee rule at all."
+    def city(cid, text):
+        return SimpleNamespace(id=cid, index=SimpleNamespace(words=words(text)))
+    lib = SimpleNamespace(cities=[city("CITY:a", rule), city("CITY:b", other), city("CITY:c", unrelated)])
+    sweep = {"kept": [{"city_doc": "CITY:a", "city_section": "1", "pattern": "fee-750",
+                       "letter_doc": "LETTER:x", "city_quote": rule}]}
+    rows = analysis.copies(lib, sweep)
+    assert [r["city_doc"] for r in rows] == ["CITY:b"]
+    assert rows[0]["sweep_flagged_same_rule"] is False

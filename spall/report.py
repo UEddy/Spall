@@ -1,4 +1,4 @@
-"""Turn results/*.json into results/SUMMARY.md and docs/index.html.
+"""Turn results/*.json into results/SUMMARY.md and docs/results.html.
 
 Nothing here calls the API: it only reads what the other commands saved, so anyone can
 rebuild the tables from the committed results.
@@ -11,7 +11,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
-from . import config
+from . import analysis, config, savant
 from .tasks import EXTRA_SETUPS, SETUPS as _CORE
 
 SETUPS = _CORE + EXTRA_SETUPS
@@ -50,7 +50,9 @@ def calls_summary() -> dict:
         "cached": sum(c.get("cached_tokens") or 0 for c in calls),
         "completion": sum(c.get("completion_tokens") or 0 for c in calls),
         "max_prompt": max((c.get("prompt_tokens") or 0 for c in calls), default=0),
-        "cost": sum(c.get("cost_usd") or 0 for c in calls),
+        # recomputed from the logged token counts, so older logs written before prices were set count too
+        "cost": sum(savant.cost(c.get("prompt_tokens") or 0, c.get("cached_tokens") or 0,
+                                c.get("completion_tokens") or 0) for c in calls),
         "ttft": [(c.get("prompt_tokens"), c.get("cached_tokens"), c.get("ttft_s")) for c in calls],
     }
 
@@ -135,6 +137,72 @@ def build() -> Path:
             md += [f"* {v['city_doc']} {v['city_section']} ({v['verdict']}): {v.get('note', '')}"
                    for v in hc.values() if v["verdict"] != "holds"] + [""]
 
+    if scores:
+        # why predictions were dropped, and recall when predictions whose only fault is citing a real
+        # law passage to the wrong document are also counted
+        reasons = defaultdict(int)
+        for sc in scores:
+            for r, k in (sc.get("drop_reasons") or {}).items():
+                reasons[r] += k
+        if reasons:
+            label = {"law_quote_elsewhere": "law quote is real text, but from another statute or the handbook",
+                     "law_quote_nowhere": "law quote not found anywhere in the library",
+                     "city_quote": "city quote not found in the city's text", "other": "other"}
+            md += ["### Why predictions were dropped", "",
+                   _md_table(["Reason", "Predictions"], [[label.get(r, r), str(k)] for r, k in
+                                                         sorted(reasons.items(), key=lambda kv: -kv[1])]), ""]
+        lenient = {(d["city"], d["setup"], d.get("run", 1)): d for d in _load("scores_lenient/*.json")}
+        if lenient:
+            agg = defaultdict(lambda: [0, 0, 0])
+            for sc in scores:
+                k = (sc["city"], sc["setup"], sc.get("run", 1))
+                if k in lenient:
+                    a = agg[sc["setup"]]
+                    a[0] += sc["caught"]; a[1] += lenient[k]["caught"]; a[2] += sc["key_findings"]
+            md += ["### Recall if misplaced law quotes were kept", "",
+                   "The same answers scored again, keeping predictions whose only fault was quoting real statute or",
+                   "handbook text but naming the wrong document for it. The city quote still has to match.", "",
+                   _md_table(["Setup", "Recall as scored", "Recall with those kept"],
+                             [[SETUP_LABEL[s], _pct(a[0], a[2]) + f" ({a[0]}/{a[2]})", _pct(a[1], a[2]) + f" ({a[1]}/{a[2]})"]
+                              for s, a in sorted(agg.items(), key=lambda kv: SETUPS.index(kv[0]) if kv[0] in SETUPS else 99)]), ""]
+
+    retr = (_load("sweep_retrieval.json") or [None])[0]
+    if sweep and retr:
+        cmp_ = analysis.compare(sweep, retr)
+        hc = _handcheck()
+        def held(s):
+            return sum(1 for it in s.get("kept", [])
+                       if hc.get((it.get("city_doc", "").split(":")[-1], it.get("city_section", "")), {}).get("verdict") == "holds")
+        md += ["## Sweep: whole library against retrieval", "",
+               "The same sweep question asked two ways. Whole library: every letter and every city text in one cached",
+               "prompt. Retrieval: one prompt per city with the law, the handbook, that city's text and the 20 letters a",
+               "section-level BM25 search ranks closest to it.", "",
+               _md_table(["", "Whole library", "Retrieval"],
+                         [["Matches kept", str(cmp_["full_n"]), str(cmp_["retrieval_n"])],
+                          ["Held up in the hand check", str(held(sweep)), str(held(retr))],
+                          ["Found only by this mode", str(len(cmp_["full_only"])), str(len(cmp_["retrieval_only"]))],
+                          ["Found by both", str(len(cmp_["both"])), str(len(cmp_["both"]))]]), ""]
+
+    if sweep:
+        rows = analysis.copies(_lib(), sweep, _handcheck())
+        if rows:
+            md += ["### The same wording in other cities", "",
+                   "For each sweep match that held up, the other loaded city texts that share at least 70% of the",
+                   "city quote word for word. Same words are a lead, not a finding: the text around them can change",
+                   "what the rule does.", "",
+                   _md_table(["City text", "Same wording as", "Rule", "Words in common", "Sweep flagged it too"],
+                             [[r["city_doc"].split(":")[-1], r["copied_from"].split(":")[-1] + " " + (r["copied_section"] or ""),
+                               r["pattern"] or "", f"{r['words_in_common']} of {r['quote_words']}",
+                               "yes" if r["sweep_flagged_same_rule"] else "no"] for r in rows]), ""]
+
+    bh = config.ROOT / "data" / "review" / "builder_handcheck.json"
+    if bh.exists():
+        items = json.loads(bh.read_text()).get("items", [])
+        ok = sum(1 for i in items if i.get("check") == "holds")
+        md += ["## Builder mode hand check", "",
+               f"Each builder verdict on the sample letter was read against the statute text: {ok} of {len(items)} hold "
+               "(`data/review/builder_handcheck.json`). The letter is made up and its items are clear-cut.", ""]
+
     for b in builders:
         n = defaultdict(int)
         for it in b.get("items", []):
@@ -146,13 +214,19 @@ def build() -> Path:
            f"* Savant calls logged: {calls['n']}",
            f"* Prompt tokens: {calls['prompt']:,} (of which cached: {calls['cached']:,}); output tokens: {calls['completion']:,}",
            f"* Largest single prompt: {calls['max_prompt']:,} tokens",
-           (f"* Cost at the prices set in SPALL_PRICE_*: ${calls['cost']:.2f}" if calls["cost"]
-            else "* Cost: SubQ publishes no per-token price we could find; see the billing console. Token counts above are from the API's own usage field."),
+           f"* Estimated cost of every call above: ${calls['cost']:.2f}, at Savant's launch prices as reported by "
+           f"SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no "
+           f"price, so treat dollar figures as estimates; token counts are from the API's own usage field.",
            ""]
     out = config.RESULTS / "SUMMARY.md"
     out.write_text("\n".join(md))
     _html(md, sweep)
     return out
+
+
+def _lib():
+    from .corpus import Library
+    return Library.load() if hasattr(Library, "load") else Library()
 
 
 def _handcheck() -> dict:
@@ -210,12 +284,16 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
                 f"<p class=s>{html.escape(it.get('why_same', ''))}</p>"
                 + (f"<p class=s><b>Hand check: {html.escape(v['verdict'])}.</b> {html.escape(v.get('note', ''))}</p>" if v else "")
                 + "</div>")
-    css = ("body{font:15px/1.5 system-ui,sans-serif;max-width:980px;margin:2em auto;padding:0 1em;color:#222}"
-           "table{border-collapse:collapse;margin:1em 0;font-size:13px}td,th{border:1px solid #ccc;padding:4px 8px;text-align:left}"
-           "th{background:#f3f3f3}blockquote{margin:.3em 0 .3em 1em;padding-left:.8em;border-left:3px solid #aaa}"
-           ".m{border-top:1px solid #ddd;padding:.6em 0}.s{color:#555}.b{margin:.2em 0}")
-    page = ("<!doctype html><html><head><meta charset=utf-8><title>Spall results</title>"
-            f"<style>{css}</style></head><body>{''.join(body)}"
+    css = ("body{font:400 16px/1.55 'Public Sans',system-ui,sans-serif;max-width:1000px;margin:2em auto;padding:0 20px;color:#1F2B44;"
+           "font-variant-numeric:tabular-nums}a{color:#1F2B44;text-underline-offset:3px}h1,h2{font-weight:800;letter-spacing:-.02em}"
+           "table{border-collapse:collapse;margin:1em 0;font-size:13px;display:block;overflow-x:auto}"
+           "td,th{border-bottom:1px solid #D8DDE5;padding:6px 12px 6px 0;text-align:left;vertical-align:top}th{font-weight:600}"
+           "blockquote{margin:.3em 0;padding-left:14px;border-left:3px solid #C9372C;font-family:'Source Serif 4',Georgia,serif}"
+           ".m{border-top:1px solid #D8DDE5;padding:.8em 0}.s{color:#5B6577}.b{margin:.2em 0}")
+    fonts = ("<link rel=stylesheet href=\"https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800"
+             "&family=Source+Serif+4:opsz,wght@8..60,400&display=swap\">")
+    page = ("<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><title>Spall results</title>" + fonts +
+            f"<style>{css}</style></head><body><p><a href=\"./\">Spall</a></p>{''.join(body)}"
             "<p class=s>Spall reports what the documents show. It is not legal advice.</p></body></html>")
     config.DOCS.mkdir(parents=True, exist_ok=True)
-    (config.DOCS / "index.html").write_text(page)
+    (config.DOCS / "results.html").write_text(page)  # docs/index.html is the hand-made landing page

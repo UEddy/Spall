@@ -38,4 +38,4 @@ Attach the demo video. The text is under X's 280-character limit (links count as
 
 Short description (449 characters):
 
-> Spall puts California's whole ADU rulebook in one Savant request: state law, HCD's handbook, 99 HCD review letters and 17 city ordinances. It finds city rules HCD has already rejected elsewhere (Winters adopted a fee rule HCD had rejected in San Bernardino two weeks earlier), checks every quote word for word, and sorts a builder's corrections letter. Blind test: 33% of HCD's findings from the law alone, 54% with every letter, 46% past 2M tokens.
+> Spall puts California's whole ADU rulebook in one Savant request: state law, HCD's handbook, 99 HCD review letters and 17 city ordinances. It finds city rules HCD has already rejected elsewhere (Winters adopted a fee rule HCD had rejected in San Bernardino the month before), checks every quote word for word, and sorts a builder's corrections letter. Blind test: 33% of HCD's findings from the law alone, 54% with every letter, 46% past 2M tokens.

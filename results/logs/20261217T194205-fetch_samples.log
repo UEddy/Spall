@@ -1,0 +1,4 @@
+  sample la-adu-correction-sheet-2023: 44,502 chars
+  FAIL sample burbank-plan-check-corrections-2026: HTTPError: 403 Client Error: Forbidden for url: https://www.burbankca.gov/documents/d/community-development/2025-bpap-plan-check-correction-list
+  sample roseville-adu-checklist: 2,522 chars
+  sample stockton-preapproved-adu-checklist: 2,921 chars

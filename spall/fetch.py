@@ -61,6 +61,21 @@ def pdf_to_text(pdf: Path) -> str:
     return clean_text(text)
 
 
+def pdf_columns_to_text(pdf: Path) -> str:
+    """Text of a two-column PDF form, read down the left column of each page, then the right."""
+    info = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True, check=True).stdout
+    pages = int(re.search(r"^Pages:\s+(\d+)", info, re.M).group(1))
+    w, h = (float(x) for x in re.search(r"^Page size:\s+([\d.]+) x ([\d.]+)", info, re.M).groups())
+    parts = []
+    for p in range(1, pages + 1):
+        for x in (0, w / 2):
+            out = subprocess.run(["pdftotext", "-enc", "UTF-8", "-f", str(p), "-l", str(p), "-x", str(int(x)),
+                                  "-y", "0", "-W", str(int(w / 2) + 1), "-H", str(int(h) + 1), str(pdf), "-"],
+                                 capture_output=True, text=True, check=True)
+            parts.append(out.stdout)
+    return clean_text("\n".join(parts))
+
+
 def html_to_text(html: str, selector: str | None = None) -> str:
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "nav", "header", "footer", "noscript"]):
@@ -277,11 +292,11 @@ def fetch_samples(force: bool = False) -> list[str]:
             pdf = config.RAW / "samples" / f"{row['id']}.pdf"
             pdf.parent.mkdir(parents=True, exist_ok=True)
             pdf.write_bytes(r.content)
-            text = pdf_to_text(pdf)
+            text = pdf_columns_to_text(pdf) if row.get("columns") == "2" else pdf_to_text(pdf)
         else:
             text = html_to_text(r.text)
         _write("samples", row["id"], text, {"title": row["title"], "source": row["url"], "note": row["note"],
-                                             "content_type": r.headers.get("content-type", "")})
+                                             "columns": row.get("columns", ""), "content_type": r.headers.get("content-type", "")})
         done.append(row["id"])
         print(f"  sample {row['id']}: {len(text):,} chars")
         time.sleep(PAUSE)

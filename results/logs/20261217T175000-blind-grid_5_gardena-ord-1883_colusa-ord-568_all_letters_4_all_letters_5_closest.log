@@ -1,0 +1,41 @@
+  [blind.gardena-ord-1883.all_letters.r5] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [blind.gardena-ord-1883.closest20s] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [blind.gardena-ord-1883.closest20s] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [blind.gardena-ord-1883.all_letters.r5] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [blind.gardena-ord-1883.all_letters.r5] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Concurrent requests limit exceeded for model 'subq-savant-1.4' (Start tier): the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.","type":"rate_limit_error","code":"rate_limit_exceeded"}}
+  [blind.gardena-ord-1883.closest10.r5] prompt=151,376 cached=0 out=23,619 ttft=5.48s ttfa=216.28s total=249.45s
+  [blind.gardena-ord-1883.closest10.r4] prompt=151,376 cached=40,960 out=25,974 ttft=5.34s ttfa=253.11s total=276.32s
+  [blind.gardena-ord-1883.all_letters.r4] prompt=422,417 cached=0 out=31,838 ttft=13.31s ttfa=262.02s total=293.62s
+gardena-ord-1883 all_letters@4: {"prompt_tokens": 422417, "total_s": 293.62}
+  [blind.gardena-ord-1883.closest20s] prompt=199,401 cached=0 out=30,714 ttft=4.25s ttfa=234.55s total=263.01s
+  [blind.gardena-ord-1883.all_letters.r5] prompt=422,417 cached=422,400 out=24,770 ttft=2.67s ttfa=191.87s total=219.35s
+gardena-ord-1883 all_letters@5: {"prompt_tokens": 422417, "total_s": 219.35}
+gardena-ord-1883 closest10@4: {"prompt_tokens": 151376, "total_s": 276.32}
+gardena-ord-1883 closest10@5: {"prompt_tokens": 151376, "total_s": 249.45}
+gardena-ord-1883 closest20s@1: {"prompt_tokens": 199401, "total_s": 263.01}
+  [blind.gardena-ord-1883.closest20s.r2] prompt=199,401 cached=199,296 out=30,321 ttft=2.37s ttfa=224.39s total=251.73s
+gardena-ord-1883 closest20s@2: {"prompt_tokens": 199401, "total_s": 251.73}
+  [blind.gardena-ord-1883.closest20s.r4] prompt=199,401 cached=199,296 out=35,684 ttft=1.15s ttfa=287.66s total=307.72s
+  [blind.gardena-ord-1883.closest20s.r3] prompt=199,401 cached=199,296 out=39,506 ttft=0.94s ttfa=323.44s total=343.75s
+gardena-ord-1883 closest20s@3: {"prompt_tokens": 199401, "total_s": 343.75}
+gardena-ord-1883 closest20s@4: {"prompt_tokens": 199401, "total_s": 307.72}
+  [blind.gardena-ord-1883.closest20s.r5] prompt=199,401 cached=199,296 out=32,599 ttft=0.93s ttfa=266.61s total=287.99s
+gardena-ord-1883 closest20s@5: {"prompt_tokens": 199401, "total_s": 287.99}
+  [blind.colusa-ord-568.all_letters.r4] prompt=418,906 cached=0 out=37,190 ttft=9.86s ttfa=317.67s total=349.14s
+colusa-ord-568 all_letters@4: {"prompt_tokens": 418906, "total_s": 349.14}
+  [blind.colusa-ord-568.all_letters.r5] prompt=418,906 cached=418,816 out=44,271 ttft=1.8s ttfa=358.14s total=409.72s
+colusa-ord-568 all_letters@5: {"prompt_tokens": 418906, "total_s": 409.72}
+  [blind.colusa-ord-568.closest10.r5] prompt=141,206 cached=141,184 out=31,663 ttft=2.08s ttfa=354.4s total=396.07s
+  [blind.colusa-ord-568.closest10.r4] prompt=141,206 cached=0 out=36,368 ttft=4.66s ttfa=442.9s total=470.82s
+colusa-ord-568 closest10@4: {"prompt_tokens": 141206, "total_s": 470.82}
+colusa-ord-568 closest10@5: {"prompt_tokens": 141206, "total_s": 396.07}
+  [blind.colusa-ord-568.closest20s] prompt=199,719 cached=50,944 out=31,533 ttft=8.03s ttfa=492.94s total=537.66s
+colusa-ord-568 closest20s@1: {"prompt_tokens": 199719, "total_s": 537.66}
+  [blind.colusa-ord-568.closest20s.r3] prompt=199,719 cached=199,680 out=23,329 ttft=4.38s ttfa=336.27s total=389.6s
+  [blind.colusa-ord-568.closest20s.r2] prompt=199,719 cached=199,680 out=33,537 ttft=3.51s ttfa=536.92s total=577.5s
+colusa-ord-568 closest20s@2: {"prompt_tokens": 199719, "total_s": 577.5}
+colusa-ord-568 closest20s@3: {"prompt_tokens": 199719, "total_s": 389.6}
+  [blind.colusa-ord-568.closest20s.r5] prompt=199,719 cached=199,680 out=25,360 ttft=2.21s ttfa=395.29s total=428.63s
+  [blind.colusa-ord-568.closest20s.r4] prompt=199,719 cached=199,680 out=29,438 ttft=2.98s ttfa=427.52s total=493.54s
+colusa-ord-568 closest20s@4: {"prompt_tokens": 199719, "total_s": 493.54}
+colusa-ord-568 closest20s@5: {"prompt_tokens": 199719, "total_s": 428.63}

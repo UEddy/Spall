@@ -1,0 +1,52 @@
+{
+  "city": "la-quinta-ch-9-60",
+  "setup": "closest20s",
+  "run": 5,
+  "key_findings": 5,
+  "caught": 4,
+  "recall": 0.8,
+  "shown_predictions": 15,
+  "unmatched_predictions": 11,
+  "dropped_by_quote_check": 0,
+  "section_number_hits": 0,
+  "by_topic": {
+    "definitions_and_other": {
+      "key": 1,
+      "caught": 1
+    },
+    "unit_size_and_count": {
+      "key": 2,
+      "caught": 2
+    },
+    "owner_occupancy_and_deed_restrictions": {
+      "key": 1,
+      "caught": 1
+    },
+    "review_process_and_timelines": {
+      "key": 1,
+      "caught": 0
+    }
+  },
+  "pairs": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      13
+    ]
+  ],
+  "prompt_tokens": 226385,
+  "cost_usd": 0.0176,
+  "ttft_s": 2.57,
+  "drop_reasons": {}
+}

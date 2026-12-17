@@ -1,0 +1,2 @@
+  [blind.la-county-ord-2025.law_only] prompt=60,362 cached=60,288 out=21,956 ttft=0.8s ttfa=286.87s total=304.03s
+la-county-ord-2025 law_only@1: {"prompt_tokens": 60362, "total_s": 304.03}

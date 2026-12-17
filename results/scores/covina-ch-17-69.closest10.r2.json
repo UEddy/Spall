@@ -1,0 +1,56 @@
+{
+  "city": "covina-ch-17-69",
+  "setup": "closest10",
+  "run": 2,
+  "key_findings": 7,
+  "caught": 4,
+  "recall": 0.571,
+  "shown_predictions": 12,
+  "unmatched_predictions": 8,
+  "dropped_by_quote_check": 0,
+  "section_number_hits": 2,
+  "by_topic": {
+    "zones_and_lot_eligibility": {
+      "key": 2,
+      "caught": 1
+    },
+    "unit_size_and_count": {
+      "key": 2,
+      "caught": 1
+    },
+    "setbacks": {
+      "key": 1,
+      "caught": 1
+    },
+    "design_and_objective_standards": {
+      "key": 1,
+      "caught": 1
+    },
+    "jadu": {
+      "key": 1,
+      "caught": 0
+    }
+  },
+  "pairs": [
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "prompt_tokens": 140473,
+  "cost_usd": 0.0096,
+  "ttft_s": 1.64,
+  "drop_reasons": {}
+}

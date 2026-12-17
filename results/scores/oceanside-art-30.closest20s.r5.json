@@ -1,0 +1,122 @@
+{
+  "city": "oceanside-art-30",
+  "setup": "closest20s",
+  "run": 5,
+  "key_findings": 22,
+  "caught": 15,
+  "recall": 0.682,
+  "shown_predictions": 29,
+  "unmatched_predictions": 14,
+  "dropped_by_quote_check": 1,
+  "section_number_hits": 15,
+  "by_topic": {
+    "owner_occupancy_and_deed_restrictions": {
+      "key": 2,
+      "caught": 2
+    },
+    "jadu": {
+      "key": 3,
+      "caught": 3
+    },
+    "conversions_and_nonconforming": {
+      "key": 1,
+      "caught": 1
+    },
+    "height": {
+      "key": 2,
+      "caught": 1
+    },
+    "fire_safety_and_building_code": {
+      "key": 3,
+      "caught": 1
+    },
+    "design_and_objective_standards": {
+      "key": 1,
+      "caught": 0
+    },
+    "unit_size_and_count": {
+      "key": 2,
+      "caught": 1
+    },
+    "setbacks": {
+      "key": 5,
+      "caught": 4
+    },
+    "parking": {
+      "key": 2,
+      "caught": 2
+    },
+    "review_process_and_timelines": {
+      "key": 1,
+      "caught": 0
+    }
+  },
+  "pairs": [
+    [
+      1,
+      27
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      21,
+      20
+    ],
+    [
+      22,
+      21
+    ],
+    [
+      23,
+      22
+    ],
+    [
+      25,
+      28
+    ]
+  ],
+  "prompt_tokens": 247309,
+  "cost_usd": 0.0225,
+  "ttft_s": 2.74,
+  "drop_reasons": {
+    "city_quote": 1
+  }
+}

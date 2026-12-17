@@ -1,0 +1,62 @@
+{
+  "city": "larkspur-ch-18-23",
+  "setup": "all_letters",
+  "run": 5,
+  "key_findings": 7,
+  "caught": 4,
+  "recall": 0.571,
+  "shown_predictions": 19,
+  "unmatched_predictions": 15,
+  "dropped_by_quote_check": 2,
+  "section_number_hits": 5,
+  "by_topic": {
+    "jadu": {
+      "key": 1,
+      "caught": 0
+    },
+    "review_process_and_timelines": {
+      "key": 1,
+      "caught": 0
+    },
+    "unit_size_and_count": {
+      "key": 1,
+      "caught": 1
+    },
+    "design_and_objective_standards": {
+      "key": 2,
+      "caught": 2
+    },
+    "rental_terms_and_sale": {
+      "key": 1,
+      "caught": 0
+    },
+    "owner_occupancy_and_deed_restrictions": {
+      "key": 1,
+      "caught": 1
+    }
+  },
+  "pairs": [
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      7,
+      14
+    ]
+  ],
+  "prompt_tokens": 426607,
+  "cost_usd": 0.022,
+  "ttft_s": 1.69,
+  "drop_reasons": {
+    "law_quote_elsewhere": 2
+  }
+}

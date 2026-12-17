@@ -1,0 +1,60 @@
+{
+  "city": "gardena-ord-1883",
+  "setup": "closest20s",
+  "run": 4,
+  "key_findings": 9,
+  "caught": 2,
+  "recall": 0.222,
+  "shown_predictions": 12,
+  "unmatched_predictions": 10,
+  "dropped_by_quote_check": 0,
+  "section_number_hits": 3,
+  "by_topic": {
+    "definitions_and_other": {
+      "key": 1,
+      "caught": 0
+    },
+    "review_process_and_timelines": {
+      "key": 1,
+      "caught": 0
+    },
+    "fees_and_utility_connections": {
+      "key": 1,
+      "caught": 0
+    },
+    "unit_size_and_count": {
+      "key": 1,
+      "caught": 0
+    },
+    "setbacks": {
+      "key": 2,
+      "caught": 1
+    },
+    "design_and_objective_standards": {
+      "key": 1,
+      "caught": 0
+    },
+    "jadu": {
+      "key": 1,
+      "caught": 0
+    },
+    "owner_occupancy_and_deed_restrictions": {
+      "key": 1,
+      "caught": 1
+    }
+  },
+  "pairs": [
+    [
+      5,
+      6
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "prompt_tokens": 199401,
+  "cost_usd": 0.0198,
+  "ttft_s": 1.15,
+  "drop_reasons": {}
+}

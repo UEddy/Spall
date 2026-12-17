@@ -1,0 +1,66 @@
+{
+  "city": "garden-grove-ch-9-54",
+  "setup": "all_letters",
+  "run": 4,
+  "key_findings": 11,
+  "caught": 4,
+  "recall": 0.364,
+  "shown_predictions": 16,
+  "unmatched_predictions": 12,
+  "dropped_by_quote_check": 1,
+  "section_number_hits": 2,
+  "by_topic": {
+    "conversions_and_nonconforming": {
+      "key": 2,
+      "caught": 0
+    },
+    "fire_safety_and_building_code": {
+      "key": 1,
+      "caught": 0
+    },
+    "unit_size_and_count": {
+      "key": 1,
+      "caught": 0
+    },
+    "setbacks": {
+      "key": 3,
+      "caught": 3
+    },
+    "design_and_objective_standards": {
+      "key": 2,
+      "caught": 0
+    },
+    "parking": {
+      "key": 1,
+      "caught": 1
+    },
+    "fees_and_utility_connections": {
+      "key": 1,
+      "caught": 0
+    }
+  },
+  "pairs": [
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      10,
+      11
+    ]
+  ],
+  "prompt_tokens": 422069,
+  "cost_usd": 0.0604,
+  "ttft_s": 30.4,
+  "drop_reasons": {
+    "law_quote_elsewhere": 1
+  }
+}

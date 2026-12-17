@@ -1,0 +1,98 @@
+{
+  "city": "oceanside-art-30",
+  "setup": "closest20s",
+  "run": 4,
+  "key_findings": 22,
+  "caught": 9,
+  "recall": 0.409,
+  "shown_predictions": 17,
+  "unmatched_predictions": 8,
+  "dropped_by_quote_check": 2,
+  "section_number_hits": 10,
+  "by_topic": {
+    "owner_occupancy_and_deed_restrictions": {
+      "key": 2,
+      "caught": 1
+    },
+    "jadu": {
+      "key": 3,
+      "caught": 3
+    },
+    "conversions_and_nonconforming": {
+      "key": 1,
+      "caught": 1
+    },
+    "height": {
+      "key": 2,
+      "caught": 0
+    },
+    "fire_safety_and_building_code": {
+      "key": 3,
+      "caught": 0
+    },
+    "design_and_objective_standards": {
+      "key": 1,
+      "caught": 0
+    },
+    "unit_size_and_count": {
+      "key": 2,
+      "caught": 0
+    },
+    "setbacks": {
+      "key": 5,
+      "caught": 3
+    },
+    "parking": {
+      "key": 2,
+      "caught": 1
+    },
+    "review_process_and_timelines": {
+      "key": 1,
+      "caught": 0
+    }
+  },
+  "pairs": [
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      15,
+      9
+    ],
+    [
+      17,
+      10
+    ],
+    [
+      19,
+      11
+    ],
+    [
+      22,
+      12
+    ],
+    [
+      25,
+      15
+    ],
+    [
+      14,
+      16
+    ]
+  ],
+  "prompt_tokens": 247309,
+  "cost_usd": 0.0159,
+  "ttft_s": 1.18,
+  "drop_reasons": {
+    "law_quote_elsewhere": 2
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "city": "la-county-ord-2025",
+  "setup": "closest10",
+  "run": 1,
+  "key_findings": 5,
+  "caught": 0,
+  "recall": 0.0,
+  "shown_predictions": 7,
+  "unmatched_predictions": 7,
+  "dropped_by_quote_check": 5,
+  "section_number_hits": 0,
+  "by_topic": {
+    "unit_size_and_count": {
+      "key": 2,
+      "caught": 0
+    },
+    "height": {
+      "key": 1,
+      "caught": 0
+    },
+    "setbacks": {
+      "key": 1,
+      "caught": 0
+    },
+    "design_and_objective_standards": {
+      "key": 1,
+      "caught": 0
+    }
+  },
+  "pairs": [],
+  "prompt_tokens": 146973,
+  "cost_usd": 0.0313,
+  "ttft_s": 11.0,
+  "drop_reasons": {
+    "law_quote_nowhere": 1,
+    "city_quote": 4
+  }
+}

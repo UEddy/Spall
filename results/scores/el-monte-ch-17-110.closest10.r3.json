@@ -1,0 +1,92 @@
+{
+  "city": "el-monte-ch-17-110",
+  "setup": "closest10",
+  "run": 3,
+  "key_findings": 18,
+  "caught": 6,
+  "recall": 0.333,
+  "shown_predictions": 15,
+  "unmatched_predictions": 9,
+  "dropped_by_quote_check": 0,
+  "section_number_hits": 7,
+  "by_topic": {
+    "definitions_and_other": {
+      "key": 1,
+      "caught": 0
+    },
+    "review_process_and_timelines": {
+      "key": 3,
+      "caught": 1
+    },
+    "design_and_objective_standards": {
+      "key": 4,
+      "caught": 1
+    },
+    "zones_and_lot_eligibility": {
+      "key": 1,
+      "caught": 0
+    },
+    "height": {
+      "key": 1,
+      "caught": 0
+    },
+    "parking": {
+      "key": 1,
+      "caught": 0
+    },
+    "rental_terms_and_sale": {
+      "key": 1,
+      "caught": 1
+    },
+    "jadu": {
+      "key": 2,
+      "caught": 1
+    },
+    "fire_safety_and_building_code": {
+      "key": 1,
+      "caught": 0
+    },
+    "conversions_and_nonconforming": {
+      "key": 1,
+      "caught": 0
+    },
+    "owner_occupancy_and_deed_restrictions": {
+      "key": 1,
+      "caught": 1
+    },
+    "unit_size_and_count": {
+      "key": 1,
+      "caught": 1
+    }
+  },
+  "pairs": [
+    [
+      3,
+      12
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      16,
+      5
+    ],
+    [
+      18,
+      0
+    ]
+  ],
+  "prompt_tokens": 158425,
+  "cost_usd": 0.0119,
+  "ttft_s": 3.37,
+  "drop_reasons": {}
+}

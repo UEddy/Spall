@@ -23,7 +23,7 @@
   sweep [full|retrieval|topics] [BATCH] [WORKERS] [rN]
                         cross-city sweep; "retrieval" is the retrieval baseline (one city per call);
                         "topics" holds the whole library but asks one city and one topic group per call
-  builder FILE [CITY]   builder mode on a corrections letter text file
+  builder FILE [CITY] [@TAG]  builder mode on a corrections letter text file (@TAG adds -TAG to the output name)
   report                write results/*.md and docs/results.html from saved results
 """
 from __future__ import annotations
@@ -251,8 +251,10 @@ def main(argv: list[str] | None = None) -> None:
     elif cmd == "builder":
         from pathlib import Path
         text = Path(args[0]).read_text()
-        r = tasks.builder(lib, text, city=" ".join(args[1:]).title() if len(args) > 1 else None,
-                          name=Path(args[0]).stem)
+        rest = args[1:]
+        tag = rest.pop()[1:] if rest and rest[-1].startswith("@") else ""  # "@v2" keeps an earlier run's file
+        r = tasks.builder(lib, text, city=" ".join(rest).title() if rest else None,
+                          name=Path(args[0]).stem + (f"-{tag}" if tag else ""))
         print(json.dumps({k: v for k, v in r.items() if k != "items"}, indent=2))
     elif cmd == "report":
         from . import report

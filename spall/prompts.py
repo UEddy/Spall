@@ -147,9 +147,18 @@ handbook and HCD's letters read it) allows the city to require it.
 
 Verdicts: "allowed", "not_allowed", or "unclear" (the documents do not settle it).
 
+Many forms group items under headings for one kind of ADU or one approval path (for example
+conversion of existing space, detached new construction, attached, multifamily, JADU). Read the
+heading each item sits under, and any nearby note on the form, before you judge the item. An item
+that only describes what its own path covers does not bar what the form allows under another
+heading; judge it against the law for that path. Say "unclear" when the documents leave the answer
+open, and do not stretch an HCD letter about a different rule to cover the item. When the reason
+says HCD told a city something, put that letter in "support".
+
 Return a JSON array, one object per item in the letter's order:
 {{
   "item": 1,
+  "heading": "verbatim words of the heading the item sits under, or null",
   "item_quote": "verbatim words of the correction item from the letter below",
   "verdict": "allowed | not_allowed | unclear",
   "reason": "one or two sentences in plain words",

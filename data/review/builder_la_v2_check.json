@@ -1,0 +1,240 @@
+{
+ "what": "Check of builder mode on the Los Angeles ADU, JADU and Movable Tiny House correction sheet (Rev. 1/1/2023), second run, after the builder prompt was changed to read each item under its heading. Output in results/builder/la-adu-correction-sheet-2023-v2.json. This run covered 29 of the sheet's items and skipped the rest, mostly items that repeat under later headings. Two reviewers checked every verdict separately, without seeing each other's notes.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_la_columns.md",
+ "summary": "Reviewer 1: 20 hold, 9 weak, 0 wrong. Reviewer 2: 20 hold, 9 weak, 0 wrong. Both say holds for 20 of 29; both say wrong for none.",
+ "items": [
+  {
+   "item": 1,
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "Under A.1 (conversion of an accessory structure on the state-standard path), Gov. Code 66323(a)(1) covers lots with a proposed or existing single-family dwelling, so requiring an existing one is narrower than the statute. The same wording was in 65852.2(e)(1)(A) in January 2023.",
+   "check_2": "holds",
+   "note_2": "Under A.1 (conversion of an existing accessory structure), 66323(a)(1) covers lots with a proposed or existing single-family dwelling, so demanding an existing one is narrower than the statute; the same wording was in 65852.2(e)(1) in 2023."
+  },
+  {
+   "item": 2,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under the A.1 conversion heading, the item just restates the 66323(a)(1)(A) path for existing accessory-structure space. Items 3 and 4 cover the 150 sf expansion allowance.",
+   "check_2": "holds",
+   "note_2": "A.1 is the accessory-structure conversion path, so the item just describes 66323(a)(1)(A); read with item 3, the 150 sf expansion is still available."
+  },
+  {
+   "item": 3,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66323(a)(1)(A) caps expansion of a converted accessory structure at 150 square feet, matching the item under A.1.",
+   "check_2": "holds",
+   "note_2": "Matches the 150 sf expansion cap in 66323(a)(1)(A) for a converted accessory structure, which is the A.1 heading."
+  },
+  {
+   "item": 4,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66323(a)(1)(A) limits any expansion beyond the existing accessory structure to ingress and egress, matching the item.",
+   "check_2": "holds",
+   "note_2": "Repeats the statute's ingress/egress limit in 66323(a)(1)(A)."
+  },
+  {
+   "item": 5,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under A.2, the local-ordinance path for detached ADUs, 66314(d)(5) sets the same 1,200 sf cap, which is above the 850/1,000 sf floor in 66321(b)(2).",
+   "check_2": "holds",
+   "note_2": "A.2 is the local-ordinance path, and 66314(d)(5) itself sets the 1,200 sf detached cap."
+  },
+  {
+   "item": 6,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The item tracks 66314(d)(2), which requires a lot zoned for single-family or multifamily use with a proposed or existing dwelling.",
+   "check_2": "holds",
+   "note_2": "Tracks 66314(d)(2)."
+  },
+  {
+   "item": 7,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "This sits under A.2 (local path). There, 66314(a) lets a city designate areas based on public safety if evidence supports it, so the point about units the statute requires be approved does not fit this heading. The tool also missed the on-point HCD letter to Los Angeles (11/19/2024, finding 4), which told the City to remove this exact VHFHSZ/Hillside ban or adopt specific evidence by resolution. 'Unclear' would be fairer for a 2023 sheet, since HCD's finding came later.",
+   "check_2": "weak",
+   "note_2": "66314(a) expressly lets a city designate areas on public-safety grounds. HCD's 2024 LA findings (item 4) say the City must remove this exact VHFHSZ/Hillside ban or back it with evidence, so it is conditional ('unclear' fits better). That LA letter, not the Oakland one, is the on-point support, and the reason's appeal to statute-mandated units doesn't fit the A.2 local path."
+  },
+  {
+   "item": 8,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "For a non-converted ADU (new construction or addition), 66314(d)(7) allows side and rear setbacks of up to four feet, so a 4-ft requirement is the permitted maximum.",
+   "check_2": "holds",
+   "note_2": "A 4-ft side/rear setback for new construction or an addition is the 66314(d)(7) maximum."
+  },
+  {
+   "item": 9,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "Under A.2 (66314 local path, units up to 1,200 sf), the front-half siting rule is barred only where it would prevent an 800 sf ADU with 4-ft side and rear setbacks (66321(b)(3)). Larger units can still be held to it. The claim that 'no alternatives test is allowed' is wrong for this path: HCD's handbook says a city may require a 66314 unit to be built in the backyard, and the cited Sacramento letter itself uses a 'not feasible to avoid the front yard' test. The on-point source is HCD's 2024 letter to Los Angeles, finding 2.",
+   "check_2": "weak",
+   "note_2": "A.2 covers local-path units up to 1,200 sf. Under 66321(b)(3), and as HCD's 2024 LA findings put it, a front-yard rule can still bar an ADU larger than 800 sf; it only can't preclude an 800 sf unit with 4-ft setbacks. The verdict should be 'allowed only with that exception', not a flat prohibition. Unlike A.3/A.4, the sheet shows no waiver note under A.2."
+  },
+  {
+   "item": 10,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "Same problem as item 9. Under A.2 this restriction is unlawful only where it would block an 800 sf unit with 4-ft side and rear setbacks, not across the board. HCD's 2024 Los Angeles letter (finding 7) addresses LAMC 12.22 A.33(d)(3) directly and says it cannot apply at all to 66323 units, but A.2 is the local path. The A.3/A.4 copies of this item carry the waiver note; the A.2 copy does not.",
+   "check_2": "weak",
+   "note_2": "HCD's 2024 LA findings (item 7) do target this 12.22 A.33(d)(3) front-yard rule, but they also say a front-setback prohibition may still apply to ADUs over 800 sf. On the A.2 local path (up to 1,200 sf), a flat not_allowed overstates it."
+  },
+  {
+   "item": 11,
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "The cited sentence in 66321(b)(4)(D) is about attached ADUs, but this item sits under the detached heading. HCD's 2024 Los Angeles letter (finding 6) told the City to remove this very provision, LAMC 12.22 A.33(d)(2). The handbook also says state law sets no story limit and a city must allow two stories where the height allows. 'Unclear' would be fairer.",
+   "check_2": "weak",
+   "note_2": "The cited sentence in 66321(b)(4)(D) belongs to the attached-ADU height clause, not detached. HCD's 2024 LA findings (item 6) told the City to remove this very two-story limit on detached ADUs (12.22 A.33(d)(2)), and the handbook says state law sets no story limit. 'Unclear' at best."
+  },
+  {
+   "item": 12,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66323(a)(2)(A) allows an 800 sf livable-space cap on the detached new-construction unit under A.3. One small point: the sheet says 'total area' while the statute measures livable space.",
+   "check_2": "holds",
+   "note_2": "66323(a)(2)(A) allows an 800 sf cap. The statute counts livable space while the sheet says total area, which could be slightly stricter in practice."
+  },
+  {
+   "item": 13,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under A.3 (single-family lot), the sub-items list 16 ft and 18 ft near transit plus 2 ft for roof pitch, which matches 66321(b)(4)(A)-(B) as applied through 66323(a)(2)(B). The tool's mention of the multistory multifamily allowance does not apply under this heading, but it does no harm.",
+   "check_2": "holds",
+   "note_2": "Under A.3 (single-family lot), the sheet lists 16 ft plus the 18 ft transit and 2 ft roof-pitch allowances, matching 66321(b)(4)(A)-(B) and 66323(a)(2)(B)."
+  },
+  {
+   "item": 14,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66323(a)(2) lets a city require side and rear setbacks of up to four feet for the detached new-construction unit.",
+   "check_2": "holds",
+   "note_2": "4-ft side/rear setbacks are the 66323(a)(2) maximum for this path."
+  },
+  {
+   "item": 15,
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "Under A.4 (detached ADUs on multifamily lots), the sheet's sub-items list only 16 ft and 18 ft near transit. They leave out the 18-ft allowance for a lot with a multistory multifamily dwelling (66321(b)(4)(C)), which was already law on 1/1/2023. The tool cites that allowance as if the item included it. Read as the sheet writes it, a 16-ft limit on such a lot would not be allowed.",
+   "check_2": "weak",
+   "note_2": "Under A.4 (multifamily), the sheet's sub-items list only 16 ft and the 18 ft transit allowance. They omit the 18 ft for a multistory multifamily dwelling in 66321(b)(4)(C), already law as of 1/1/2023. The reason cites an allowance the sheet doesn't give, so the item as written can understate the required height."
+  },
+  {
+   "item": 16,
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "The item demands 4-ft setbacks for conversions too. 66314(d)(7) bars any setback for an existing structure converted to an ADU, so the item as written is not allowed.",
+   "check_2": "holds",
+   "note_2": "66314(d)(7) bars setbacks for conversions, and 66323(a)(4)(B) bars requiring changes to an existing multifamily building's sub-4-ft setbacks. Requiring 4 ft 'for conversions' is not allowed."
+  },
+  {
+   "item": 17,
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "The statute's 150 sf allowance is worded for an existing accessory structure, which supports the verdict. But HCD's handbook example applies it to an ADU converted from a single-family dwelling: a stairwell of up to 150 sf for a converted second story. The flat 'no additional floor area' rule under B.1 may therefore be too strict for ingress and egress, and 'unclear' would be fairer.",
+   "check_2": "weak",
+   "note_2": "The statute's 150 sf language refers to an accessory structure, but the HCD handbook's 66323 discussion gives the example of a stairwell of up to 150 sf added when a second story of a single-family dwelling is converted. That makes a flat no-added-floor-area rule under B.1 doubtful; 'unclear' is fairer."
+  },
+  {
+   "item": 18,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66314(d)(4) contains the 50% cap. The reason correctly adds that, per the handbook and 66321(b)(2)-(3), it may not reduce a unit below 850 sf (1,000 sf with more than one bedroom). The sheet's wording leaves that floor out.",
+   "check_2": "holds",
+   "note_2": "The 50% cap is in 66314(d)(4), and the handbook confirms it can't reduce a unit below 850/1,000 sf. The sheet item doesn't state that floor, but the reason does."
+  },
+  {
+   "item": 19,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66323(a)(3)(B) requires at least one and up to 25% of existing units. The sheet counts existing units, not permitted units, so HCD's later objection to LA's memo does not reach this wording.",
+   "check_2": "holds",
+   "note_2": "Tracks 66323(a)(3)(B). The sheet counts existing units, consistent with HCD's 2024 LA finding 15."
+  },
+  {
+   "item": 20,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66323(a)(3)(A) limits these conversion units to non-livable portions of existing multifamily structures.",
+   "check_2": "holds",
+   "note_2": "Tracks 66323(a)(3)(A)."
+  },
+  {
+   "item": 21,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66333(a) and the HCD handbook limit JADUs to lots zoned for single-family residences, and 66323(a)(1)(D) requires a JADU to comply with Article 3.",
+   "check_2": "holds",
+   "note_2": "66333(a) limits JADUs to lots zoned for single-family residences, and the handbook says JADUs may be built only in areas zoned single-family. There is some tension with 66323(a)(1) ('residential or mixed-use zone'), but (a)(1)(D) folds in Article 3."
+  },
+  {
+   "item": 22,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66313(d) defines a JADU as no more than 500 sf of interior livable space.",
+   "check_2": "holds",
+   "note_2": "500 sf is the statutory definition in 66313(d)."
+  },
+  {
+   "item": 23,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66333(e)(1) requires a JADU to have a separate entrance from the main entrance.",
+   "check_2": "holds",
+   "note_2": "Required by 66333(e)(1)."
+  },
+  {
+   "item": 24,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66333(e)(2) requires an interior entry to the main living area when the JADU has no separate bathroom. This rule took effect 1/1/2023 (SB 897/AB 2221), so the sheet is current.",
+   "check_2": "holds",
+   "note_2": "Required by 66333(e)(2), and consistent with HCD's 2024 LA finding 17."
+  },
+  {
+   "item": 25,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The statute's plural 'appliances' reasonably implies at least two. HCD's objections (handbook; Coronado, Piedmont and Needles letters) target required appliance types and connections, not a count, and leave the choice of appliances to the applicant. 'Unclear' would be fairer than not_allowed.",
+   "check_2": "weak",
+   "note_2": "The handbook bars cities from being stricter than 'a cooking facility with appliances', but the statute's own plural 'appliances' arguably already means at least two. So 'at least two' may just restate it; 'unclear' is fairer than not_allowed."
+  },
+  {
+   "item": 26,
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "Movable tiny houses are a local option that may not meet the 66313(a) definition of an ADU. HCD's 2024 Los Angeles letter says they may be closer to RVs, and the handbook answers 'possibly' on tiny homes. So 'unclear' is fair for the size range.",
+   "check_2": "holds",
+   "note_2": "HCD's 2024 LA findings say MTHs may be more like RVs than ADUs, so whether ADU size rules (e.g. the 850 sf maximum floor in 66321(b)(2)) reach a 430 sf MTH cap is genuinely unsettled. The 150 sf minimum matches the efficiency-unit floor."
+  },
+  {
+   "item": 27,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The item caps a locally optional unit type, not the number of ADUs. An owner can still build the detached ADUs the statute requires as conventional units, and HCD says MTHs may not be ADUs at all, which is the tool's own view in item 26. The cited eight-detached-ADU allowance came from SB 1211, effective 1/1/2025; in January 2023 the limit was two detached ADUs on a multifamily lot. 'Unclear' would be fairer.",
+   "check_2": "weak",
+   "note_2": "The reason assumes each MTH is a statute-protected ADU, which HCD's LA letter doubts, and a cap on MTHs doesn't cap other detached ADUs on the lot. It also relies on the eight-detached-ADU rule added by SB 1211 (effective 2025); the 2023 law allowed two. 'Unclear' fits better, consistent with item 26."
+  },
+  {
+   "item": 28,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A 4-ft side and rear setback is the most 66314(d)(7) allows for a new detached unit, so it is permissible whether or not an MTH counts as an ADU. The mention of conversions does not apply here, but it does no harm.",
+   "check_2": "holds",
+   "note_2": "4-ft side/rear setbacks are within the 66314(d)(7) maximum whether or not an MTH counts as an ADU. The reason's mention of conversions is irrelevant to an MTH but harmless."
+  },
+  {
+   "item": 29,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The reasoning carries the 800 sf front-setback rule over to a 150-430 sf MTH, a local option that HCD says may not be an ADU. It also ignores that, for the 66314 path, the handbook allows a city to require a backyard location unless an 800 sf unit cannot fit there. 'Unclear' would be fairer.",
+   "check_2": "weak",
+   "note_2": "The 800 sf front-setback protection in 66321(b)(3) is about permitting some 800 sf ADU, and a siting rule for MTHs (capped at 430 sf) doesn't stop an 800 sf ADU of another type. HCD also questions whether MTHs are ADUs at all. 'Unclear' is fairer."
+  }
+ ]
+}

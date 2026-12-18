@@ -81,8 +81,10 @@ California ADU case.
 
 ## How Spall uses Savant
 
-Every question Spall asks is put to **the whole library in one request**: no chunking and no vector
-store. The topic sweep asks one topic at a time, but each of its calls still reads everything. The short-context methods they are measured against are in the repo too and run on
+Every question Spall's own commands ask is put to **the whole library in one request**: no chunking
+and no vector store. The topic sweep asks one topic at a time, but each of its calls still reads
+everything. The answer keys and the census truth read one letter per call on purpose, because they
+are what the whole library is scored against. The short-context methods they are measured against are in the repo too and run on
 the same documents: a BM25 search, one call per HCD letter, and one call per city and letter.
 
 * The library is rendered as `<document id kind title>` blocks in a fixed order (law, handbook,
@@ -311,10 +313,10 @@ question, model, effort and quote check. A provision is a city text plus its sec
 | Sampled matches that are wrong | 4 of 40 | 9 of 40, then 6 of 40 | 0 of 40 | 2 of 40 |
 | Provisions that hold up (flagged times hold-up rate) | about 53 | about 333 | about 152 | about 144 |
 | Estimated cost per provision that holds up | about $0.006 | about $0.04 | about $0.008 | about $0.008 |
+| Texts with the 750 sq ft cutoff flagged | 4 of 9 | 9 of 9 | 5 of 9 | 9 of 9 |
 
 The per-pair column counts each pair once. In all, 1,670 per-pair calls were sent, because 91 pairs
 were sent again after errors, for about $14.38.
-| Texts with the 750 sq ft cutoff flagged | 4 of 9 | 9 of 9 | 5 of 9 | 9 of 9 |
 
 Each sample was shuffled together and checked by Claude reviewers who were not told which run a
 match came from: 120 matches by eight reviewers in the first round
@@ -361,7 +363,9 @@ different positions on the same kind of rule, with a checked quote from each. Th
 we did it the short-context way: one call per letter to list every position it takes, then the same
 compare question over those lists instead of the letters. Both were planned in
 `BLIND_TEST_PLAN.md` before the runs, and each compare ran three times. The same two Claude
-reviewers checked every distinct pair from both, without being told which method found it.
+reviewers checked every distinct pair from both, without being told which method found it. The
+plan for the whole library had them check run 1 only (3 pairs, 2 hold for both); checking runs 2
+and 3 was added after the runs, so the 9 below include unplanned checks.
 
 | | Whole library | Map-reduce baseline |
 |---|---|---|

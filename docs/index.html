@@ -113,6 +113,10 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
   .c-track{margin-right:44px}
   .cmp{font-size:14px}.cmp td,.cmp th{padding-right:10px}.cmp td:first-child{min-width:9em}
 }
+.costfig{margin:8px 0 20px;overflow-x:auto}.costfig svg{width:100%;min-width:560px;height:auto;display:block;font:400 13px var(--sans);overflow:visible}
+.costfig .grid line{stroke:var(--rule);stroke-width:1}.costfig .tick text{fill:var(--muted)}
+.costfig .pt circle{fill:var(--ink);stroke:var(--paper);stroke-width:2}.costfig .pt circle:hover{fill:var(--law)}
+.costfig .lab text{fill:var(--ink);font-weight:500}.costfig figcaption{font-size:14px;color:var(--muted);margin-top:6px}
 </style>
 </head>
 <body>
@@ -252,6 +256,36 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
       <tr><td>Sampled matches that are wrong</td><td>4 of 40</td><td>9 of 40, then 6 of 40</td><td>0 of 40, then 2 of 40</td></tr>
       <tr><td>Provisions that hold up, estimated</td><td>about 53</td><td>about 333</td><td>about 152</td></tr>
     </table>
+    <figure class="costfig">
+      <svg viewBox="0 0 640 300" role="img" aria-labelledby="cost-t cost-d">
+        <title id="cost-t">Estimated city provisions that hold up, against the cost of one run</title>
+        <desc id="cost-d">One question per city over the whole library: $0.32, about 53. By topic over the whole library: $1.27 and $1.22, about 152 and 144. One call per city and letter: $13.26, about 333. The table above has the same figures.</desc>
+        <g class="grid">
+          <line x1="56" x2="616" y1="256" y2="256"/><line x1="56" x2="616" y1="187.4" y2="187.4"/>
+          <line x1="56" x2="616" y1="118.9" y2="118.9"/><line x1="56" x2="616" y1="50.3" y2="50.3"/>
+        </g>
+        <g class="tick">
+          <text x="48" y="260" text-anchor="end">0</text><text x="48" y="191.4" text-anchor="end">100</text>
+          <text x="48" y="122.9" text-anchor="end">200</text><text x="48" y="54.3" text-anchor="end">300</text>
+          <text x="56" y="278" text-anchor="middle">$0.10</text><text x="299.4" y="278" text-anchor="middle">$1</text>
+          <text x="542.8" y="278" text-anchor="middle">$10</text>
+          <text x="616" y="296" text-anchor="end">Cost of one run, log scale</text>
+        </g>
+        <g class="pt">
+          <circle cx="179" cy="219.7" r="6"><title>One question per city, whole library: $0.32, about 53 hold up</title></circle>
+          <circle cx="325" cy="151.8" r="6"><title>By topic, run 1: $1.27, about 152 hold up</title></circle>
+          <circle cx="320" cy="157.3" r="6"><title>By topic, run 2: $1.22, about 144 hold up</title></circle>
+          <circle cx="573" cy="27.7" r="6"><title>One call per city and letter: $13.26, about 333 hold up</title></circle>
+        </g>
+        <g class="lab">
+          <text x="191" y="224">One question per city: $0.006 each</text>
+          <text x="337" y="150">By topic, two runs: $0.008 each</text>
+          <text x="561" y="32" text-anchor="end">One call per city and letter: $0.04 each</text>
+          <text x="56" y="10">Provisions that hold up, estimated</text>
+        </g>
+      </svg>
+      <figcaption>Each dot is one run. The figure after each name is the cost per provision that holds up.</figcaption>
+    </figure>
     <p>Reading every pair reached furthest: about six times as many provisions that hold up as one whole-library question per city, for 41 times the cost. Asking the whole library about one topic at a time closed much of that gap for a tenth of the per-pair cost, and in both rounds more of its matches held up.</p>
   </div>
   <div class="aside">

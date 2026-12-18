@@ -478,6 +478,8 @@ def builder(lib: Library, letter_text: str, city: str | None = None, name: str =
                                city_line=f"in {city}" if city else "")
     res = savant.ask(name, corpus, q, instructions=prompts.INSTRUCTIONS)
     items = savant.parse_json(res.text)
+    if isinstance(items, dict):  # sometimes wrapped as {"items": [...]}
+        items = next((v for v in items.values() if isinstance(v, list)), [])
     from .quotes import SourceIndex
     letter_idx = SourceIndex(letter_text)
     for it in items:

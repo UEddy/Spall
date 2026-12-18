@@ -515,12 +515,60 @@ def builder(lib: Library, letter_text: str, city: str | None = None, name: str =
 
 # ---------------------------------------------------------------- HCD's letters compared with each other
 
-def letter_diffs(lib: Library, run: str = "1") -> dict:
-    """One call over the law and all 99 letters: pairs of letters in which HCD's positions differ.
-    Planned in BLIND_TEST_PLAN.md. Both quotes are checked word for word; failed pairs are dropped and counted."""
-    corpus = render(lib.law + lib.letters)
-    q = prompts.LETTER_DIFFS.format()
-    name = f"letterdiffs-r{run}"
+def letter_positions_map(lib: Library, workers: int = 10) -> dict:
+    """Map step of the map-reduce baseline: one call per HCD letter, each reading only that letter."""
+    from concurrent.futures import ThreadPoolExecutor
+    done = _load("letterdiffs/map.json") or {"letters": {}}
+    todo = [d for d in lib.letters if d.id not in done["letters"]]
+    q = prompts.LETTER_POSITIONS.format()
+
+    def one(d: Doc):
+        name = f"letterpos-{d.id}"
+        try:
+            res = savant.logged(name, render([d]), q) or savant.ask(name, render([d]), q, instructions=prompts.INSTRUCTIONS,
+                                                                     max_tokens=16000)
+            got = savant.as_list(savant.parse_json(res.text))
+        except Exception as e:  # keep going; a rerun retries only the missing letters
+            print(f"FAILED {d.id}: {e}")
+            return d.id, None
+        items = [dict(it, quote_ok=check(it.get("quote", ""), d.index).ok) for it in got if isinstance(it, dict)]
+        return d.id, {"items": items, "prompt_tokens": res.prompt_tokens, "cached_tokens": res.cached_tokens,
+                      "completion_tokens": res.completion_tokens, "total_s": res.total_s, "cost_usd": res.cost_usd}
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        for lid, r in ex.map(one, todo):
+            if r is not None:
+                done["letters"][lid] = r
+                print(f"map {lid}: {sum(i['quote_ok'] for i in r['items'])} of {len(r['items'])} positions kept")
+    _save("letterdiffs/map.json", done)
+    return done
+
+
+def _positions_doc(lib: Library) -> str:
+    m = _load("letterdiffs/map.json") or {"letters": {}}
+    lines = []
+    for d in lib.letters:
+        for it in (m["letters"].get(d.id) or {}).get("items", []):
+            if it.get("quote_ok"):
+                lines.append(f'{d.id} | {d.meta.get("jurisdiction", "")} | {d.meta.get("date", "")} | {it.get("topic", "")} | '
+                             f'{it.get("rule", "")} | {it.get("position", "")} | "{it.get("quote", "")}"')
+    head = "letter id | place | date | topic | rule | position | quote\n"
+    return ('<document id="POSITIONS" kind="extracted_positions" title="Positions extracted one HCD letter at a time">\n'
+            + head + "\n".join(lines) + "\n</document>\n")
+
+
+def letter_diffs(lib: Library, run: str = "1", mode: str = "whole") -> dict:
+    """Pairs of letters in which HCD's positions differ. mode "whole": one call over the law and all 99 letters.
+    mode "mapreduce": one call over the law and the positions from letter_positions_map. Planned in
+    BLIND_TEST_PLAN.md. Both quotes are checked word for word against the letters; failed pairs are dropped and counted."""
+    if mode == "mapreduce":
+        corpus = render(lib.law) + _positions_doc(lib)
+        q = prompts.LETTER_DIFFS_REDUCED.format()
+        name = f"letterdiffs-mr-r{run}"
+    else:
+        corpus = render(lib.law + lib.letters)
+        q = prompts.LETTER_DIFFS.format()
+        name = f"letterdiffs-r{run}"
     res = savant.logged(name, corpus, q) or savant.ask(name, corpus, q, instructions=prompts.INSTRUCTIONS)
     got = savant.as_list(savant.parse_json(res.text))
     kept, dropped = [], []
@@ -549,7 +597,8 @@ def letter_diffs(lib: Library, run: str = "1") -> dict:
            "prompt_tokens": res.prompt_tokens, "cached_tokens": res.cached_tokens,
            "completion_tokens": res.completion_tokens, "ttft_s": res.ttft_s, "total_s": res.total_s,
            "cost_usd": res.cost_usd, "finish_reason": res.finish_reason}
-    _save(f"letterdiffs/run{run}.json", out)
+    out["mode"] = mode
+    _save(f"letterdiffs/{'mr-' if mode == 'mapreduce' else ''}run{run}.json", out)
     return out
 
 

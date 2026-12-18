@@ -224,3 +224,23 @@ sit in any two of the 99 letters, so no retrieval step or single pair knows in a
   counts, cost and time, as they come out. Findings are reported as what the letters say, not as a
   claim that HCD erred. The same question asked pair by pair would take 4,851 calls (99 letters,
   two at a time); we did not run that and give only an estimate of its cost.
+
+### Letter compare against a map-reduce baseline, planned 18 Dec 2026 before the runs
+
+Reviewers pointed out that "where HCD's own letters differ" does have a short-context version
+that needs no advance guess: read each letter on its own, then compare what came out. We test that.
+
+- **Map:** one call per HCD letter (99 calls), each reading only that letter, listing every
+  position it takes on a kind of local ADU rule with a word-for-word quote (`prompts.LETTER_POSITIONS`).
+  Run once. Quotes are checked against the letter; failed ones are dropped before the next step.
+- **Reduce:** one call over state law, the handbook and the extracted positions (the letters
+  themselves not loaded), with the same question as the whole-library runs
+  (`prompts.LETTER_DIFFS`, preceded by one paragraph that says what the positions document is).
+  Three runs, like the whole-library test. Pairs are quote-checked against the letters and dropped
+  by the same rules.
+- **Check:** the same two Claude reviewers' rubric (`data/review/letterdiffs_rubric.md`), on every
+  distinct kept pair from the three reduce runs, without being told which method found it.
+- **Reported:** pairs kept, pairs that hold for both reviewers, pairs either calls wrong, kinds of
+  rule found, overlap with the whole-library runs, calls, cost and time, side by side with the
+  whole-library runs, however it comes out. If map-reduce finds as many pairs that hold or more,
+  we say so, and the whole library's case on this question rests on cost and call count.

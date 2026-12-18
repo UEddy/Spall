@@ -268,3 +268,22 @@ Return a JSON array, most clear-cut first, at most 25 pairs:
   "why": "one or two sentences on why the positions differ, or why the documents don't say"
 }}"""
 
+# Map-reduce baseline for LETTER_DIFFS: one small call per letter, then a compare call.
+LETTER_POSITIONS = """The loaded document is one HCD letter. List every position it takes on a kind of local ADU
+rule: a rule HCD accepts, a rule it rejects or asks the city to change, or a way it reads a statute
+or handbook passage. Skip greetings, boilerplate and the history of the review.
+
+Return a JSON array:
+{{
+  "topic": "one of the topic names above",
+  "rule": "the kind of local rule, in a few plain words",
+  "position": "one sentence: what this letter says about it",
+  "quote": "verbatim words from the letter showing the position"
+}}"""
+
+LETTER_DIFFS_REDUCED = """The last document (kind="extracted_positions") lists positions taken from each HCD letter
+by a separate call that read only that letter; the letters themselves are not loaded. Use it in
+place of the letters: cite letters by the ids it gives, and copy quote_a and quote_b from it.
+
+""" + LETTER_DIFFS
+

@@ -24,6 +24,8 @@
                         cross-city sweep; "retrieval" is the retrieval baseline (one city per call);
                         "topics" holds the whole library but asks one city and one topic group per call
   letter-diffs [RUN]    pairs of HCD letters that take different positions on the same kind of rule (one call, whole library)
+  letter-positions [N]  map step of the letter-compare baseline: one call per HCD letter
+  letter-diffs-mr [RUN] compare step of that baseline, over the extracted positions
   builder FILE [CITY] [@TAG] [relog]  builder mode on a corrections letter text file (@TAG adds -TAG to the output name; relog re-reads the newest logged answer)
   report                write results/*.md and docs/results.html from saved results
 """
@@ -249,8 +251,11 @@ def main(argv: list[str] | None = None) -> None:
         r = tasks.sweep_pairs(lib, workers=workers, run=run, only=only or None)
         if r:
             print(len(r["kept"]), "kept,", len(r["dropped"]), "dropped,", len(r["calls"]), "calls")
-    elif cmd == "letter-diffs":
-        r = tasks.letter_diffs(lib, run=args[0] if args else "1")
+    elif cmd == "letter-positions":
+        r = tasks.letter_positions_map(lib, workers=int(args[0]) if args else 10)
+        print(f"{len(r['letters'])} letters mapped")
+    elif cmd in ("letter-diffs", "letter-diffs-mr"):
+        r = tasks.letter_diffs(lib, run=args[0] if args else "1", mode="mapreduce" if cmd.endswith("-mr") else "whole")
         print(json.dumps({k: v for k, v in r.items() if k not in ("kept", "dropped")} | {"kept": len(r["kept"]), "dropped": len(r["dropped"])}, indent=2))
     elif cmd == "builder":
         from pathlib import Path

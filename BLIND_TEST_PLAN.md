@@ -195,3 +195,8 @@ tuning-set results. To test it on forms it has never seen:
   and Burbank checks. Not checked by a lawyer.
 - **Reported:** per form, the same rows as the Los Angeles and Burbank table, as they come out,
   including any form where builder mode gets the law wrong.
+
+Result, 18 Dec 2026: San Diego County's PDF timed out on three downloads and was dropped. On the
+other four forms, two reviewers checked 98 verdicts and neither called any wrong; 81 of 89 "allowed"
+and 4 of 9 "not allowed" or "unclear" held up for both. Per form in the README and in
+`data/review/builder_<form>_check.json`.

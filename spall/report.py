@@ -729,22 +729,23 @@ def _builder_md() -> list[str]:
         chk = checks.get(f.name)
         summ = chk[1].get("summary", "") if chk else ""
         if isinstance(summ, dict):
-            label = {"flagged": "Every item marked not allowed or unclear", "allowed_sample": "30 items marked allowed, drawn at random"}
+            label = {"flagged": "Every item marked not allowed or unclear", "allowed_sample": "Up to 30 items marked allowed, drawn at random"}
             summ = " ".join(f"{label.get(k, k)}: {v}" for k, v in summ.items())
-        rows.append([b.get("city") or "", run, str(sum(n.values())),
+        unseen = bool(chk) and "never tuned on" in (chk[1].get("what") or "")
+        rows.append([b.get("city") or "", run, "no, a planned test" if unseen else "yes", str(sum(n.values())),
                      f"{n['allowed']} / {n['not_allowed']} / {n['unclear']}",
                      f"${b.get('cost_usd', 0):.3f}", f"`{chk[0].name}`" if chk else "not checked"])
         notes_by_row.append(f"* {b.get('city')} {run}: {summ}" if chk else "")
     if not rows:
         return []
-    order = lambda r: (r[0], {"first text": 0}.get(r[1], int(r[1][1:]) if r[1][1:].isdigit() else 99))
+    order = lambda r: (r[2] != "yes", r[0], {"first text": 0}.get(r[1], int(r[1][1:]) if r[1][1:].isdigit() else 99))
     keyed = sorted(zip(rows, notes_by_row), key=lambda x: order(x[0]))
     rows = [r for r, _ in keyed]
     notes = [n for _, n in keyed if n]
     return ["## Builder mode on real correction forms", "",
             "Each run reads one city form against the whole library in one call. A form is a blank list of standard items; "
             "the run says, item by item, whether State ADU Law lets the city require it. Reviewer checks are blind and not by a lawyer.", "",
-            _md_table(["City", "Run", "Items", "Allowed / not allowed / unclear", "Cost", "Check"], rows), ""] + notes + [""]
+            _md_table(["City", "Run", "Prompt tuned on this form", "Items", "Allowed / not allowed / unclear", "Cost", "Check"], rows), ""] + notes + [""]
 
 
 def _forms_html() -> None:
@@ -808,9 +809,12 @@ def _forms_html() -> None:
         lines = []
         if isinstance(summ, dict):
             if summ.get("allowed_sample"):
-                lines.append("“Allowed”, 30 drawn at random: " + summ["allowed_sample"])
+                lines.append("“Allowed”, up to 30 drawn at random: " + summ["allowed_sample"])
             if summ.get("flagged"):
                 lines.append("“Not allowed” or “unclear”, every one: " + summ["flagged"])
+        unseen = "never tuned on" in (chk.get("what") or "")
+        lines.insert(0, "A form the prompt was never tuned on, tested as planned in BLIND_TEST_PLAN.md." if unseen
+                     else "A form the prompt was tuned on, so these results flatter it.")
         nav.append(f'<option value="{esc(base)}">{esc(city)}</option>')
         secs.append(
             f'<section id="{esc(base)}"><h2>{esc(city)}</h2>'
@@ -835,9 +839,9 @@ def _forms_html() -> None:
             "<h1>Builder mode on real city forms</h1>"
             "<p class=lede>Each form was read item by item in one call, against the state law, HCD's handbook and all 99 HCD letters. "
             "For each item, Spall says whether State ADU Law lets the city require it. Two Claude reviewers then checked the verdicts "
-            "separately. When Spall says a city may ask for something, it is almost always right; when it says a city may not, "
+            "separately. The prompt was tuned on the Los Angeles and Burbank forms; the others are forms it had never seen. When Spall says a city may ask for something, it is almost always right; when it says a city may not, "
             "treat it as a question to raise, not an answer. Every quote shown passed a word-for-word check.</p>"
-            '<div class="pick filters"><div><label for=form>Form</label><select id=form><option value="">Both</option>'
+            '<div class="pick filters"><div><label for=form>Form</label><select id=form><option value="">All forms</option>'
             + "".join(nav) + "</select></div><div><label for=kind>Verdicts</label><select id=kind>"
             '<option value="flagged">Not allowed or unclear</option><option value="">All</option>'
             '<option value="not_allowed">Not allowed</option><option value="unclear">Unclear</option>'

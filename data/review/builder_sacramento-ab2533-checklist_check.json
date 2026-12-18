@@ -1,0 +1,309 @@
+{
+ "what": "Check of builder mode on a form it was never tuned on: City of Sacramento, Previously Unpermitted ADU or JADU checklist (CDD-0459, rev. 01-01-2026). It lists what an owner must show to get an ADU or JADU built without a permit permitted under the state's AB 2533 rules (Gov. Code 66332). Planned in BLIND_TEST_PLAN.md before the run. Output in results/builder/sacramento-ab2533-checklist.json (41 items). Checked: every item the run marked not_allowed or unclear (3), plus 30 items marked allowed drawn at random (seed 20261223). Two reviewers checked each one separately, without seeing each other's notes or which items were drawn at random. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_sacramento-ab2533-checklist.md",
+ "result_file": "results/builder/sacramento-ab2533-checklist.json",
+ "summary": {
+  "flagged": "3 items. Reviewer 1: 0 hold, 3 weak, 0 wrong. Reviewer 2: 0 hold, 3 weak, 0 wrong. Both say holds for 0; both say wrong for 0.",
+  "allowed_sample": "30 items. Reviewer 1: 28 hold, 2 weak, 0 wrong. Reviewer 2: 27 hold, 3 weak, 0 wrong. Both say holds for 27; both say wrong for 0."
+ },
+ "items": [
+  {
+   "item": 1,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Unclear is defensible, since the handbook leaves building and safety corrections to local discretion and no HCD letter addresses fire access for unpermitted ADUs. But the reason misses that the city's own 17920.3 checklist has no fire-access-road condition and 66311.7(a)(1) bars denial for building-standard violations, so requiring full CFC 503 compliance under the 17920.3 path leans toward not_allowed.",
+   "check_2": "weak",
+   "note_2": "Unclear is defensible because HCD's handbook leaves building-code corrections to local discretion, but the reason says the documents are silent when 66311.7(a)(1) bars denying a pre-2020 unit for building-standard violations \"notwithstanding any other law\". Fire Code 503 access is not a 17920.3 condition, so not_allowed as a ground for denial has strong support that the reason does not weigh."
+  },
+  {
+   "item": 2,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Sanitation fixtures in a dwelling unit are a 17920.3 condition the city may require be corrected under 66311.7(b), and showing them on plans is a reasonable way to document it.",
+   "check_2": "holds",
+   "note_2": "Lack of required toilet, lavatory and bath fixtures is a 17920.3 condition, and correction may be required on a finding under 66311.7(b). Showing fixtures on plans is a reasonable way to show compliance."
+  },
+  {
+   "item": 3,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "The reason misses 66311.7(d)(1), which requires the city to publish a checklist of the 17920.3 conditions, so reproducing this hotel line is allowed and simply cannot bite on an ADU. Allowed (or not applicable) fits better than unclear.",
+   "check_2": "weak",
+   "note_2": "66311.7(d)(1) requires the city's checklist to list the 17920.3 conditions, so reproducing the hotel entry is mandated. It puts no burden on an ADU, so allowed fits better than unclear, and the reason misses (d)(1)."
+  },
+  {
+   "item": 4,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "Allowed is right because a kitchen sink is a 17920.3 sanitation condition, but the cited 66311.7(a)(1) is the provision that bars denial for building-standard violations; the authority for requiring the fix is 66311.7(b).",
+   "check_2": "weak",
+   "note_2": "Allowed is right because kitchen sink is a 17920.3 condition and showing it on plans documents the correction. But the cite, 66311.7(a)(1), is the provision that bars denial for building-standard violations, not the authority; it should be (b)."
+  },
+  {
+   "item": 5,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "As with item 3, 66311.7(d)(1) requires the city to list all 17920.3 conditions, so including this hotel line is allowed and imposes nothing on an ADU; the reason misses that and unclear is overly cautious.",
+   "check_2": "weak",
+   "note_2": "Like item 3, this hotel entry is part of the 17920.3 list that 66311.7(d)(1) requires the checklist to carry. It imposes nothing on an ADU, so allowed fits better, and the reason misses (d)(1)."
+  },
+  {
+   "item": 6,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Lack of hot and cold running water in a dwelling unit is a 17920.3 condition the city may require be corrected under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Hot and cold running water in a dwelling unit is a 17920.3 condition. Correction may be required on a finding under 66311.7(b)."
+  },
+  {
+   "item": 8,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Required ventilating equipment is a 17920.3 sanitation condition, so 66311.7(b) supports requiring its correction.",
+   "check_2": "holds",
+   "note_2": "Improper or missing ventilating equipment is a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 9,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Minimum natural light and ventilation is a 17920.3 condition the city may require be corrected under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Insufficient natural light and ventilation is a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 10,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Undersized rooms are a 17920.3 condition and showing room uses and dimensions on plans documents compliance; 66311.7(b) supports it.",
+   "check_2": "holds",
+   "note_2": "Undersized room and space dimensions are a 17920.3 condition. Room uses and dimensions on plans are the documentation needed to judge it."
+  },
+  {
+   "item": 11,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Lack of required electrical lighting is a 17920.3 condition, so 66311.7(b) supports requiring correction.",
+   "check_2": "holds",
+   "note_2": "Lack of required electrical lighting is a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 12,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Dampness of habitable rooms is a 17920.3 condition the city may require be corrected under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Dampness of habitable rooms is a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 13,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Infestation, with the statute's own health-officer or code-officer determination, is a 17920.3 condition, so 66311.7(b) supports it.",
+   "check_2": "holds",
+   "note_2": "Infestation is a 17920.3 condition, and the item reproduces the statutory determination process. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 14,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Visible mold, with the statutory exclusion for minor mold on moisture surfaces, is a 17920.3 condition the city may require be corrected under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Visible mold growth, with the statute's exclusion for minor mold, is a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 17,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Inadequate garbage storage and removal is a 17920.3 condition, so the city may require correction under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Inadequate garbage and rubbish facilities are a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 19,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Defective or deteriorated flooring or floor supports is a 17920.3 structural-hazard condition supported by 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Defective or deteriorated flooring or floor supports are a 17920.3 structural condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 20,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Undersized floor supports are a 17920.3 structural hazard, and asking for framing sizes and spans on plans documents the correction.",
+   "check_2": "holds",
+   "note_2": "Undersized floor supports are a 17920.3 condition. Framing size, spacing and span on plans are the information needed to judge it."
+  },
+  {
+   "item": 21,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Split, leaning or buckled vertical supports are a 17920.3 structural hazard the city may require be corrected under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Split, leaning or buckled vertical supports are a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 22,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Undersized vertical supports are a 17920.3 structural hazard, so 66311.7(b) supports requiring correction.",
+   "check_2": "holds",
+   "note_2": "Undersized vertical supports are a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 23,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Sagging or split horizontal members are a 17920.3 structural hazard the city may require be corrected under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Sagging or split horizontal members are a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 24,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Undersized roof and ceiling members are a 17920.3 structural hazard, and the plan-detail bullet documents the correction.",
+   "check_2": "holds",
+   "note_2": "Undersized ceiling and roof members are a 17920.3 condition. Framing details on plans are the information needed to judge it."
+  },
+  {
+   "item": 26,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Fireplaces or chimneys of insufficient strength are a 17920.3 structural hazard, so 66311.7(b) supports it.",
+   "check_2": "holds",
+   "note_2": "Fireplaces or chimneys of insufficient strength are a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 27,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Any nuisance is a 17920.3 condition (the form labels it (a) though the statute lists it under a later subdivision), so allowed under 66311.7(b) holds.",
+   "check_2": "holds",
+   "note_2": "Any nuisance is a listed 17920.3 condition. The checklist reproduces it as 66311.7(d)(1) requires."
+  },
+  {
+   "item": 28,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Hazardous wiring is a 17920.3 condition and the form keeps the statute's exception for wiring that was lawful when installed and is still safe.",
+   "check_2": "holds",
+   "note_2": "Wiring is a 17920.3 condition, and the item keeps the statute's exception for wiring that was legal when installed and is still safe."
+  },
+  {
+   "item": 29,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Hazardous plumbing is a 17920.3 condition and the form keeps the statute's exceptions for plumbing that is currently safe and working.",
+   "check_2": "holds",
+   "note_2": "Plumbing is a 17920.3 condition, and the item keeps the statute's exceptions for plumbing that is currently safe and working."
+  },
+  {
+   "item": 31,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Deteriorated plaster is a 17920.3 faulty-weather-protection condition the city may require be corrected under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Deteriorated plaster is a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 33,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Missing weather protection for exterior walls is a 17920.3 condition, so 66311.7(b) supports it.",
+   "check_2": "holds",
+   "note_2": "Defective weather protection of exterior wall coverings is a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 34,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Broken or rotted wall or roof coverings are a 17920.3 condition the city may require be corrected under 66311.7(b).",
+   "check_2": "holds",
+   "note_2": "Broken or rotted exterior wall or roof coverings are a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 35,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The fire or explosion hazard judged by the fire chief is a 17920.3 condition, so 66311.7(b) supports it.",
+   "check_2": "holds",
+   "note_2": "The fire or explosion hazard judged by the fire chief is a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 36,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Unapproved or poorly maintained construction materials are a 17920.3 condition the city may require be corrected.",
+   "check_2": "holds",
+   "note_2": "Unapproved or poorly maintained construction materials are a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 37,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Accumulations creating fire, health or safety hazards are a 17920.3 condition, so 66311.7(b) supports it.",
+   "check_2": "holds",
+   "note_2": "Hazardous accumulations on the premises are a 17920.3 condition. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 38,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A building unsafe from inadequate maintenance is substandard under 17920.3, and 66311.7(c) removes the section's protections for such a building, so allowed holds.",
+   "check_2": "weak",
+   "note_2": "Allowed is right because (k) is a 17920.3 condition. But the reason misreads 66311.7(c), which takes buildings deemed substandard out of the section's protections. It does not authorize enforcement through this permit path; (b) is the fitting cite."
+  },
+  {
+   "item": 39,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Inadequate exits are a 17920.3 condition, and the form keeps the statutory exception for exits that were lawful and maintained.",
+   "check_2": "holds",
+   "note_2": "Inadequate exits are a 17920.3 condition, with the statutory exception for exits that were legal and kept up. Correction may be required under 66311.7(b)."
+  },
+  {
+   "item": 41,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "Inadequate resistance to horizontal forces is a 17920.3 condition, but the bullet demands an engineered lateral design or a braced-wall plan showing current CRC R602.10 compliance, which goes beyond the 17920.3 minimum that 66311.7(a)(1) and (b) allow. The cited 66311.7(f) only obliges the city to approve correction permits and does not authorize that plan requirement.",
+   "check_2": "weak",
+   "note_2": "The condition itself is 17920.3 and may be required. But the item demands an engineered lateral design or a brace-wall plan under current CRC R301.1.3/R602.10. That is a current-code showing that 66311.7(a)(1) bars as a denial ground unless correcting is necessary under 17920.3. The reason, citing (f), does not address this."
+  }
+ ]
+}

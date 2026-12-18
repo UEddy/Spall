@@ -297,7 +297,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 <section id="forms" class="grid">
   <div class="main">
     <h2>Builder mode on real city forms</h2>
-    <p>Los Angeles's ADU correction sheet and Burbank's residential plan check list, each read item by item in one call against the whole library. Two reviewers checked each run separately.</p>
+    <p>Los Angeles's ADU correction sheet and Burbank's residential plan check list, each read item by item in one call against the whole library. Two reviewers checked each run separately. The prompt was tuned on these two forms.</p>
     <table class="cmp">
       <tr><th></th><th>Los Angeles</th><th>Burbank</th></tr>
       <tr><td>Items read</td><td>197</td><td>237</td></tr>
@@ -305,7 +305,15 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
       <tr><td>“Allowed”, 30 at random, both reviewers agree</td><td>26 of 30</td><td>27 of 30</td></tr>
       <tr><td>“Not allowed” or “unclear”, both reviewers agree</td><td>18 of 45</td><td>2 of 4</td></tr>
     </table>
-    <p>When builder mode says a city may ask for something, it is almost always right. When it says a city may not, treat it as a question to raise, not an answer. <a href="forms">Read every verdict on both forms</a>.</p>
+    <p>When builder mode says a city may ask for something, it is almost always right. When it says a city may not, treat it as a question to raise, not an answer. <a href="forms">Read every verdict on every form</a>.</p>
+    <p>The prompt was tuned on those two forms, so we also ran it, unchanged and as planned in advance, on four city forms it had never seen: Sacramento, Dublin, Roseville and Stockton. Two reviewers checked 98 of the verdicts.</p>
+    <table class="cmp">
+      <tr><th></th><th>Four unseen forms</th></tr>
+      <tr><td>Items read</td><td>127, for about $0.10</td></tr>
+      <tr><td>“Allowed”, checked, both reviewers agree</td><td>81 of 89</td></tr>
+      <tr><td>“Not allowed” or “unclear”, both reviewers agree</td><td>4 of 9</td></tr>
+      <tr><td>Called wrong by either reviewer</td><td>0 of 98</td></tr>
+    </table>
   </div>
   <div class="aside">
     <p>Runs vary. Burbank's list says ADUs of “750 Square Feet and over” may be charged an impact fee, though the law exempts 750 or less. The first run flagged it; the next three did not.</p>

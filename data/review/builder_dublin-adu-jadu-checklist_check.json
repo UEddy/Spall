@@ -1,0 +1,300 @@
+{
+ "what": "Check of builder mode on a form it was never tuned on: City of Dublin, ADU and JADU checklist (2026). A submittal checklist of documents and plan content for ADU and JADU permits. Planned in BLIND_TEST_PLAN.md before the run. Output in results/builder/dublin-adu-jadu-checklist.json (53 items). Checked: every item the run marked not_allowed or unclear (2), plus 30 items marked allowed drawn at random (seed 20261223). Two reviewers checked each one separately, without seeing each other's notes or which items were drawn at random. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_dublin-adu-jadu-checklist.md",
+ "result_file": "results/builder/dublin-adu-jadu-checklist.json",
+ "summary": {
+  "flagged": "2 items. Reviewer 1: 1 hold, 1 weak, 0 wrong. Reviewer 2: 1 hold, 1 weak, 0 wrong. Both say holds for 1; both say wrong for 0.",
+  "allowed_sample": "30 items. Reviewer 1: 27 hold, 3 weak, 0 wrong. Reviewer 2: 29 hold, 1 weak, 0 wrong. Both say holds for 27; both say wrong for 0."
+ },
+ "items": [
+  {
+   "item": 2,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "Sequencing DSRSD review before the building permit is defensible because Gov. Code 66313 defines a permitting agency to include utilities and special districts. But the cited 66311.5(e) only covers when a separate connection may be required. The reasoning also misses that DSRSD is bound by the 15-business-day completeness and 60-day approval deadlines in 66317, and that under 66311.5(d) it cannot require a new connection for conversion ADUs and JADUs.",
+   "check_2": "weak",
+   "note_2": "Allowed is right because a special district such as DSRSD is a 'permitting agency' under Gov. Code 66313 and may review ADU permits, subject to the 66317 timelines. But the cited 66311.5(e) only covers requiring a separate connection and its fee, not review or approval, and the reason misreads the conversion exception: conversion units still go through review, they just cannot be made to take a separate connection."
+  },
+  {
+   "item": 3,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Fire review for projects in a Fire Hazard Severity Zone is building and fire code enforcement that 66314(d)(8) lets apply to ADUs, subject to the sprinkler limit in 66314(d)(12).",
+   "check_2": "holds",
+   "note_2": "Fire review of construction in a Fire Hazard Severity Zone is building-code enforcement, which 66314(d)(8) keeps for ADUs. HCD's handbook says FHSZ maps govern building materials. The item reviews for conformance and does not restrict where ADUs can go."
+  },
+  {
+   "item": 5,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A permit application form is ordinary submittal material, and the completeness process in 66317(a)(2) presumes one.",
+   "check_2": "holds",
+   "note_2": "A permit application form is basic submittal material. The cited 66317(a)(2)(A) assumes there is an application to check for completeness."
+  },
+  {
+   "item": 7,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A form to claim a fee waiver is procedural and burdens no one. The reason ties it to the statutory impact-fee exemption, but the form waives the city's own permit and plan check fees. That does not change the result.",
+   "check_2": "holds",
+   "note_2": "The form charges nothing and records the fee exemption in 66311.5(c)(1). Requiring it for every ADU regardless of size is a paperwork step, not a fee or a standard."
+  },
+  {
+   "item": 8,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Architectural and structural plans are needed to show compliance with the building codes that 66314(d)(8) applies to ADUs.",
+   "check_2": "holds",
+   "note_2": "Architectural and structural plans are needed to check compliance with the building code that 66314(d)(8) applies to ADUs."
+  },
+  {
+   "item": 10,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A special inspection agreement, where the building code calls for special inspection, is ordinary building-code administration under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "A special inspection agreement, required only 'as applicable', is ordinary building-code administration that applies to dwellings generally."
+  },
+  {
+   "item": 11,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Title 24 energy compliance reports are part of the state building standards that apply to dwellings, and so to ADUs, under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Title 24 energy compliance documents are a state building standard for new dwellings, ADUs included. The item is limited to 'as applicable'."
+  },
+  {
+   "item": 14,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "The rule requires separate gas and electric meters for every non-JADU unit, attached or detached, with no exception for ADUs in existing space. Gov. Code 66311.5(d) bars requiring a new or separate utility connection for those ADUs. The cited San Marino HCD letter exists and contains that statement.",
+   "check_2": "holds",
+   "note_2": "As written, the item requires separate meters for all ADUs, attached and detached, including conversion ADUs under 66323(a)(1). Under 66311.5(d), a city cannot require a new or separate utility connection for those units unless they are built with a new single-family dwelling. The cited HCD San Marino letter exists and says this about a separate-utilities rule, and the Garden Grove letter says the same."
+  },
+  {
+   "item": 17,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A site plan showing building location, setbacks, easements and utilities is standard documentation for checking objective standards and building code.",
+   "check_2": "holds",
+   "note_2": "A site plan showing setbacks, easements and utilities is standard material for checking objective setbacks and building-code separation. It sets no new standard."
+  },
+  {
+   "item": 18,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A floor plan with room uses and a door and window schedule is ordinary building-code documentation.",
+   "check_2": "holds",
+   "note_2": "A floor plan with room uses and a door and window schedule is ordinary building-code submittal material."
+  },
+  {
+   "item": 19,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Stair, guard, occupancy separation and fire rating details are life-safety building-code items covered by 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Stair, guard and fire-separation details are building-code life-safety items. Showing dwelling-unit separation details is different from the Group R occupancy change that 66314(d)(8) bars."
+  },
+  {
+   "item": 21,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Elevations showing materials, fire rating where applicable, and height are documentation. Showing the height does not impose a height limit beyond 66321.",
+   "check_2": "holds",
+   "note_2": "Elevations showing materials, fire rating in hazard areas, and height are documentation for checking the building code and objective height limits. They impose nothing beyond those standards."
+  },
+  {
+   "item": 22,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Framing and shear-wall details are structural building-code documentation under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Framing and shear-wall information is needed for structural building-code review."
+  },
+  {
+   "item": 23,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Foundation and reinforcement details are structural building-code documentation under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Foundation plans and footing details are building-code structural requirements."
+  },
+  {
+   "item": 29,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Plumbing plans with pipe sizing and gas calculations are plumbing-code documentation under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Plumbing and gas piping plans are needed for building-code compliance."
+  },
+  {
+   "item": 30,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "The rule requires separate meters for all detached units with no exception. A detached ADU made from an existing accessory structure, such as a garage, falls under 66323(a)(1)(A), so 66311.5(d) bars the requirement for those units. As written, the rule is overbroad in the same way as item 14, which was found not_allowed, so 'unclear' understates the problem and is inconsistent with item 14.",
+   "check_2": "weak",
+   "note_2": "The reason correctly finds the conversion problem. But the item applies to every detached unit, including conversions of existing detached accessory structures under 66323(a)(1), which 66311.5(d) shields. By the same logic as item 14, it is not_allowed as written, so 'unclear' is inconsistent with item 14."
+  },
+  {
+   "item": 31,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Signed special inspection agreements before issuance, where applicable, are ordinary building-code administration.",
+   "check_2": "holds",
+   "note_2": "This repeats item 10: a special inspection agreement before issuance, required only 'as applicable', is ordinary building-code administration."
+  },
+  {
+   "item": 33,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Energy Code forms are state building standards. The nearby note limits the PV requirement to new detached units under CEC 150.1(c)14 and exempts attached units and garage conversions.",
+   "check_2": "holds",
+   "note_2": "Energy Code forms and solar where the Energy Code requires it are state building standards. The next note on the form limits PV to new detached units, which matches HCD's handbook on solar."
+  },
+  {
+   "item": 35,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The all-electric rule applies to all newly constructed buildings, detached dwellings included, so it is a local building-code requirement that 66314(d)(8) lets apply to ADUs. Any federal preemption question is outside State ADU Law.",
+   "check_2": "holds",
+   "note_2": "The all-electric rule is a local building-code requirement for all newly built buildings, new detached houses included. It therefore fits 66314(d)(8), and HCD's handbook says all ADUs must meet building codes."
+  },
+  {
+   "item": 38,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "This is an informational building-code note about CRC fire-resistance ratings.",
+   "check_2": "holds",
+   "note_2": "The note is a building-code reference on fire-resistance ratings. It requires no sprinklers, so 66314(d)(12) is not engaged."
+  },
+  {
+   "item": 40,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Wildland-Urban Interface Code construction standards are state building standards that apply to dwellings and so to ADUs.",
+   "check_2": "holds",
+   "note_2": "Wildland-urban interface construction rules are building standards. HCD's handbook says FHSZ maps govern building materials rather than whether ADUs may be built."
+  },
+  {
+   "item": 41,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Listing the adopted California building codes is informational. Those codes apply to ADUs under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "This is an informational list of the state building codes the city has adopted, which apply to ADUs as dwellings."
+  },
+  {
+   "item": 42,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Wind, seismic and climate design parameters are engineering inputs under the adopted codes, not ADU restrictions.",
+   "check_2": "holds",
+   "note_2": "Wind design speed is an engineering parameter of the adopted building code, not an ADU restriction."
+  },
+  {
+   "item": 43,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A 10-business-day review estimate fits within the 15-business-day completeness and 60-day decision deadlines in 66317, which still bind across all review cycles.",
+   "check_2": "holds",
+   "note_2": "This is an advisory review-time estimate. It does not extend the 15-business-day completeness deadline or the 60-day approval deadline in 66317, which still bind the city."
+  },
+  {
+   "item": 44,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "Proof of a contractor's license and workers' comp rests on generally applicable state law, so 'allowed' is defensible. But the only citation is the intent clause in 66311. The reasoning also misses that 66317(c) bars any local ordinance other than a consistent ADU ordinance from delaying a building permit, which puts a city business license as a condition of issuance in doubt.",
+   "check_2": "holds",
+   "note_2": "Contractor license, business license and workers' compensation proof apply to all permitted construction by contractors, and owner-builders are exempt. The cited 66311 is only a statement of intent, but the reason given is the right one."
+  },
+  {
+   "item": 45,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "A construction waste management plan is defensible as a CALGreen building standard under 66314(d)(8). But the verdict cites only the intent clause in 66311 and relies on 'general requirement' reasoning, and it does not address the 66317(c) limit on local rules that delay permit issuance.",
+   "check_2": "holds",
+   "note_2": "A construction waste plan triggered by valuation is a general, objective requirement that is not specific to ADUs and does not restrict ADU creation."
+  },
+  {
+   "item": 47,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Building permit fees are processing fees, not impact fees, and 66311.5(a) lets them be charged under the Mitigation Fee Act chapters.",
+   "check_2": "holds",
+   "note_2": "Paying building permit fees is allowed. These are processing fees, not impact fees, and 66311.5(a) and 66317(a)(3) let the city recover them."
+  },
+  {
+   "item": 48,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Printing permit documents is an administrative instruction that imposes no standard on the ADU. The cite is beside the point but harmless.",
+   "check_2": "holds",
+   "note_2": "This is an administrative instruction to print the permit documents and imposes no standard."
+  },
+  {
+   "item": 49,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Keeping approved plans on site until final inspection is a standard building-code inspection requirement.",
+   "check_2": "holds",
+   "note_2": "Keeping approved plans on site is a standard building-code inspection practice that applies to all permitted work."
+  },
+  {
+   "item": 51,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Inspection scheduling and presenting the record card are ordinary procedures. The cite to 66328, about certificate of occupancy order, is off-point but does not change the result.",
+   "check_2": "holds",
+   "note_2": "Inspection scheduling and showing the record card are ordinary building-department procedure. The cited 66328, on certificate-of-occupancy timing, is off point, but the verdict and reason are right."
+  },
+  {
+   "item": 52,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "This is an administrative note about inspection windows and imposes no requirement. The 66328 cite is off-point.",
+   "check_2": "holds",
+   "note_2": "This is an administrative note about inspection windows. As with item 51, the 66328 cite is off point, but the verdict and reason are right."
+  },
+  {
+   "item": 53,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Contact information imposes no requirement on the applicant.",
+   "check_2": "holds",
+   "note_2": "This is contact information only and imposes no requirement."
+  }
+ ]
+}

@@ -43,7 +43,7 @@ loaded texts; a city may have changed them since.
 |---|---|---|
 | City sweep | Rules in force in one city that HCD has rejected in another, each with the city's text, HCD's words and the statute, all quote-checked | `python -m spall sweep` |
 | Check a city | Pick one of the 16 cities and read each rule the whole-library sweep flagged there, how many runs flagged it, HCD's words, the statute and the sample-check verdict where there is one | [`docs/cities.html`](docs/cities.html), built by `python -m spall report` |
-| Builder mode | Give it a city's corrections letter or form as a text file; each item comes back allowed, not allowed or unclear under state law, with checked quotes and the cost of the call. Every verdict on two real city forms, with the reviewer checks, is on [`docs/forms.html`](docs/forms.html) | `python -m spall builder letter.txt` |
+| Builder mode | Give it a city's corrections letter or form as a text file; each item comes back allowed, not allowed or unclear under state law, with checked quotes and the cost of the call. Every verdict on six real city forms, with the reviewer checks, is on [`docs/forms.html`](docs/forms.html) | `python -m spall builder letter.txt` |
 | Blind test | Can Savant find what HCD found in a city's ordinance, without seeing that city's own letter? Scored against HCD's real findings | `python -m spall blind <city>` then `judge <city>` |
 | Quote-match filter | Every quote Spall shows is checked against the loaded source. Quotes that don't match are dropped and counted, never shown | built into every command |
 
@@ -350,8 +350,8 @@ We ran builder mode on two real blank forms: the Los Angeles ADU, JADU and Movab
 correction sheet (Rev. 1/1/2023) and Burbank's general residential plan check list (01/2026). Each
 run is one call that reads the whole form against the whole library. We changed the prompt between
 runs as reviewers found mistakes, and two Claude reviewers checked every run separately. Because
-the prompt was tuned on these two forms, the figures below are tuning-set results, not a test on
-unseen forms. The fourth run, with the current prompt:
+the prompt was tuned on these two forms, the figures below are tuning-set results; the test on
+unseen forms follows. The fourth run, with the current prompt:
 
 | | Los Angeles | Burbank |
 |---|---|---|
@@ -375,6 +375,34 @@ What this shows:
   fee, while the law exempts an ADU of 750 square feet or less (Gov. Code 66311.5(c)(1)). The first
   run flagged that line as not allowed; the next three marked it allowed, one of them while noting
   the problem at exactly 750 square feet in its reason.
+
+### On forms it had never seen
+
+To test the prompt away from its tuning forms, we wrote a plan into `BLIND_TEST_PLAN.md` before the
+runs: five real city forms the prompt had never seen, one run each, prompt unchanged, and two Claude
+reviewers checking every "not allowed" or "unclear" item and up to 30 "allowed" items drawn at
+random. San Diego County's checklist was dropped as the plan says: its PDF timed out on three
+downloads. The other four:
+
+| | Sacramento | Dublin | Roseville | Stockton |
+|---|---|---|---|---|
+| Form | Previously unpermitted ADU checklist | ADU and JADU checklist | New ADU submittal checklist | Pre-approved ADU checklist |
+| Items read | 41 | 53 | 11 | 22 |
+| Allowed / not allowed / unclear | 38 / 0 / 3 | 51 / 1 / 1 | 10 / 0 / 1 | 19 / 0 / 3 |
+| Estimated cost | $0.05 | $0.02 | $0.01 | $0.02 |
+| "Allowed", checked: both reviewers say it holds | 27 of 30 | 27 of 30 | 10 of 10 | 17 of 19 |
+| "Not allowed" or "unclear": both reviewers say it holds | 0 of 3 | 1 of 2 | 1 of 1 | 2 of 3 |
+
+Neither reviewer called any of the 98 checked verdicts wrong. Of 89 "allowed" verdicts, 81 held up
+for both. Of the 9 flags, 4 held up for both and the other 5 were weak: two were "unclear" on
+hotel-only lines that can't apply to an ADU, one read Stockton's "ADU Survey" as a land survey when
+the form doesn't say so, and two were "unclear" where the reviewers lean to "not allowed". The one
+"not allowed" is Dublin's: its form requires separate gas and electric meters for every attached and
+detached ADU, which Spall marked not allowed because the law bars a separate utility connection for
+an ADU made from existing space (Gov. Code 66311.5(d)); both reviewers agree. The same rule for
+detached units alone came back "unclear", and both reviewers say it should have matched. These four
+are submittal checklists, which ask for less that is open to challenge than a correction sheet, so
+the test says more about "allowed" than about flags.
 
 Every verdict is on the forms page ([`docs/forms.html`](docs/forms.html)); both reviewers' notes are in `data/review/builder_*_check.json`; every run is in
 `results/builder/` and summed up in `results/SUMMARY.md`.

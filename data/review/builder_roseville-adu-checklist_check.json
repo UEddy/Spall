@@ -1,0 +1,111 @@
+{
+ "what": "Check of builder mode on a form it was never tuned on: City of Roseville, residential new ADU electronic submittal checklist. A list of documents and plans to attach to an online ADU permit application. Planned in BLIND_TEST_PLAN.md before the run. Output in results/builder/roseville-adu-checklist.json (11 items). Checked: every item the run marked not_allowed or unclear (1), plus 10 items marked allowed drawn at random (seed 20261223). Two reviewers checked each one separately, without seeing each other's notes or which items were drawn at random. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_roseville-adu-checklist.md",
+ "result_file": "results/builder/roseville-adu-checklist.json",
+ "summary": {
+  "flagged": "1 item. Reviewer 1: 1 hold, 0 weak, 0 wrong. Reviewer 2: 1 hold, 0 weak, 0 wrong. Both say holds for 1; both say wrong for 0.",
+  "allowed_sample": "10 items. Reviewer 1: 10 hold, 0 weak, 0 wrong. Reviewer 2: 10 hold, 0 weak, 0 wrong. Both say holds for 10; both say wrong for 0."
+ },
+ "items": [
+  {
+   "item": 1,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "No law text, handbook passage or HCD letter mentions air-quality certificates, and the item is only 'if applicable', so 'unclear' is fair. 66317(c) is the right worry if the certificate comes from a city ordinance other than the ADU ordinance; it would not apply if it is a regional air-district rule.",
+   "check_2": "holds",
+   "note_2": "Neither the statutes nor the handbook nor any HCD letter mentions an air-quality certificate, so 'unclear' is a fair call. The item only applies 'if applicable', and the handbook says ADUs must still meet health and safety requirements for dwellings, which leans toward allowed without settling it."
+  },
+  {
+   "item": 2,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66311.5(a) lets cities charge fees on ADUs under the Mitigation Fee Act, and 66311.5(c)(1) limits impact fees, so a fee certification is allowed. The cited subsection is a limit rather than the authority, and school fees (exempt at 500 sq ft or less per the handbook) are the likely subject, but the reasoning holds.",
+   "check_2": "holds",
+   "note_2": "Asking for a fee certification is an administrative step, and 66311.5 allows ADU fees within its limits. The reasoning could also have named the school-fee rule in 66311.5(c)(3) and the handbook's 500-square-foot cutoff. Either way, the certificate has to show the exemptions for small units."
+  },
+  {
+   "item": 3,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A plan set showing building-code compliance falls under 66314(d)(8), and the handbook confirms that new detached ADUs must meet the Energy Code's solar requirement, so the PV and energy sheets are proper. Sprinkler sheets are only 'if applicable'.",
+   "check_2": "holds",
+   "note_2": "Under 66314(d)(8), the building code for detached dwellings applies, and the handbook says even 66323 units must meet the building code. The sprinkler sheet is 'if applicable', which fits 66314(d)(12), and the handbook confirms that new detached ADUs are subject to the Energy Code solar requirement."
+  },
+  {
+   "item": 4,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66311.5(e) lets a connection fee for a new ADU not covered by 66323(a)(1) be based on drainage fixture units, so fixture counts for existing and proposed units are relevant. This checklist is for new ADUs, so the 66311.5(d) bar for conversions does not undercut it.",
+   "check_2": "holds",
+   "note_2": "Fixture counts are plumbing-code information, and 66311.5(e) expressly lets connection fees be based on DFU values. One limit applies: under 66311.5(d), converted 66323(a)(1) units cannot be charged a new connection fee, but that does not stop the city from collecting the count."
+  },
+  {
+   "item": 5,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Structural calculations are ordinary building-code submittals that apply to detached dwellings under 66314(d)(8), and they are only asked for when applicable.",
+   "check_2": "holds",
+   "note_2": "Structural calculations, only 'if applicable', are ordinary building-code compliance that 66314(d)(8) allows."
+  },
+  {
+   "item": 6,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Truss calculations are a standard building-code submittal under 66314(d)(8) and are only required when applicable. Nothing in the law or letters limits them for ADUs.",
+   "check_2": "holds",
+   "note_2": "Truss calculations, only 'if applicable', are a standard building-code submittal and are not an ADU-specific standard."
+  },
+  {
+   "item": 7,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "An engineer's truss acceptance letter is part of building-code structural review under 66314(d)(8). It is not an ADU development standard, and it is only required when applicable.",
+   "check_2": "holds",
+   "note_2": "The engineer of record's truss acceptance letter, only 'if applicable', is a routine structural building-code document that 66314(d)(8) allows."
+  },
+  {
+   "item": 8,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "An electrical load calculation is ordinary electrical-code compliance that applies to any dwelling under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "The electric load calculation is an electrical-code requirement that applies to any dwelling. Nothing in the ADU law or the handbook limits it."
+  },
+  {
+   "item": 9,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The handbook confirms that newly built ADUs are subject to the California Energy Code, so Title 24 calculations are allowed under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Title 24 energy compliance, only 'if applicable', is part of the state building standards. The handbook confirms that new detached ADUs are subject to the Energy Code."
+  },
+  {
+   "item": 10,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The cited Roseville letter (HCD, Jan 6, 2026) exists and contains the quoted sentence, and the item applies only when sprinklers are proposed, so 'allowed' is right. One caveat: the reason overstates the law. Under 66314(d)(12) and the handbook, an ADU can be required to have sprinklers when the primary residence must have them.",
+   "check_2": "holds",
+   "note_2": "HCD's letter to Roseville of January 6, 2026 exists, and the quoted sentence about ADUs not triggering sprinkler requirements is accurate. The item applies only when sprinklers are proposed, so it is a building-code submittal and cannot be used to require sprinklers or fire-flow upgrades."
+  },
+  {
+   "item": 11,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A special inspection agreement enforces building-code inspection requirements that apply to detached dwellings under 66314(d)(8). It is only required when applicable, and nothing in the documents limits it for ADUs.",
+   "check_2": "holds",
+   "note_2": "A special inspection agreement, only 'if applicable', enforces the building code. No statute or HCD letter limits it for ADUs."
+  }
+ ]
+}

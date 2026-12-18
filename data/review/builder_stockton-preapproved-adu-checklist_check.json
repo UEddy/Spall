@@ -1,0 +1,210 @@
+{
+ "what": "Check of builder mode on a form it was never tuned on: City of Stockton, permit checklist for pre-approved ADUs (BLDG-0079). A list of what to submit to build one of the city's pre-approved ADU plans. Planned in BLIND_TEST_PLAN.md before the run. Output in results/builder/stockton-preapproved-adu-checklist.json (22 items). Checked: every item the run marked not_allowed or unclear (3), plus 19 items marked allowed drawn at random (seed 20261223). Two reviewers checked each one separately, without seeing each other's notes or which items were drawn at random. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_stockton-preapproved-adu-checklist.md",
+ "result_file": "results/builder/stockton-preapproved-adu-checklist.json",
+ "summary": {
+  "flagged": "3 items. Reviewer 1: 2 hold, 1 weak, 0 wrong. Reviewer 2: 2 hold, 1 weak, 0 wrong. Both say holds for 2; both say wrong for 0.",
+  "allowed_sample": "19 items. Reviewer 1: 19 hold, 0 weak, 0 wrong. Reviewer 2: 17 hold, 2 weak, 0 wrong. Both say holds for 17; both say wrong for 0."
+ },
+ "items": [
+  {
+   "item": 1,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A building permit application is the vehicle 66317(a)(1) itself contemplates, and the quote matches the statute.",
+   "check_2": "holds",
+   "note_2": "A building permit application is the ordinary way to apply for an ADU, and Gov. Code 66317(a)(1) says such an application is approved ministerially. The quote matches the statute."
+  },
+  {
+   "item": 2,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The form applies only when the owner pulls the permit and adds no standard to the ADU; the building-code cite (66314(d)(8)) is loose, since the form's basis is outside the ADU statutes, but allowed is right.",
+   "check_2": "holds",
+   "note_2": "The form applies only when the owner is the permit holder. It is standard permit paperwork, not an owner-occupancy rule or a limit on the ADU. The building-code cite in 66314(d)(8) gives loose support, but the verdict is right."
+  },
+  {
+   "item": 3,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A site plan is ordinary application content and the USB format is a filing detail. The cited 66317(a)(2)(B) only governs incompleteness notices; the handbook's line that staff review 'the submitted application, site plan, and building plans' (citing 66316, 66317) is better support.",
+   "check_2": "holds",
+   "note_2": "A site plan is basic application material, and asking for a USB copy only sets the filing format. The 66317(a)(2)(B) quote is accurate, though it only shows that cities may require complete applications."
+  },
+  {
+   "item": 4,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "No law text or HCD letter in the corpus mentions hold harmless or indemnity agreements (grep found none), so unclear is fair. The Dana Point letter exists and says the quoted line, but it concerns a 60-day tolling waiver and deed restriction, which the reason fairly presents only as an analogy; the form's warning that a missing item may get the submittal rejected also brings in 66317(c).",
+   "check_2": "holds",
+   "note_2": "No law or letter in the set mentions hold harmless or indemnity agreements, so unclear is fair. The Dana Point letter (dana-point-adu-nov-121024) exists and has the quoted line, but the waiver it criticises is an agreement to toll the 60-day review clock, not an indemnity, so it is only a loose analogy."
+  },
+  {
+   "item": 5,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Unclear is fair because the form never says what the 'ADU Survey' is, but the reason assumes a land survey and leans on the Coronado letter (which exists and objects to pre- and post-construction surveys for same-footprint rebuilds). It misses that this is more likely a data questionnaire, which the handbook treats as acceptable when it notes that local governments request and track anticipated affordability as part of the building permit.",
+   "check_2": "weak",
+   "note_2": "The Coronado letter exists and objects to pre- and post-construction land surveys that verify existing structures, but the form does not say this item is a land survey. 'ADU Survey' may be an applicant questionnaire, and HCD's handbook says cities may collect anticipated-affordability information with building permits. Unclear is still fair, but the reasoning reads the item one way only."
+  },
+  {
+   "item": 6,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The handbook passage exists and confirms newly built detached ADUs must meet the Energy Code solar requirement; the item says 'may require', which fits the exceptions (conversions, additions) and the CEC note that panels can go on the primary home.",
+   "check_2": "holds",
+   "note_2": "HCD's handbook confirms that new detached ADUs fall under the Energy Code solar requirement, and the form says solar 'may' be required. Tying the solar final to the ADU final is ordinary sequencing. The handbook also says the solar can go on the primary dwelling, which the form does not rule out."
+  },
+  {
+   "item": 7,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66311.5(c)(3) and the handbook say school districts may levy fees on ADUs over 500 sq ft and not below, and the item only asks for the compliance form and receipt for fees that apply.",
+   "check_2": "holds",
+   "note_2": "Under 66311.5(c)(3) and the handbook, school districts may charge fees on ADUs of 500 sq ft or more, and smaller units are exempt. The form says the fees 'may be applicable', so asking for the compliance form and receipt is consistent with that."
+  },
+  {
+   "item": 8,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "The signed permit, jobsite card and smoke/carbon form are ordinary code paperwork, and the hold harmless agreement carries the same open question as item 4, so unclear is consistent; the Dana Point support is again only an analogy.",
+   "check_2": "holds",
+   "note_2": "The signed permit, jobsite card and smoke/CO declaration are routine building-code documents. The hold harmless agreement is not covered by any document, so unclear for the item as a whole matches item 4. As with item 4, the Dana Point waiver is a tolling agreement, so the analogy is loose."
+  },
+  {
+   "item": 9,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Stamped approved plans are the output of the ministerial approval 66316 requires and add nothing to the ADU.",
+   "check_2": "holds",
+   "note_2": "The City hands over stamped approved plans at issuance as the result of a ministerial approval. This adds no standard. The 66316 quote is accurate."
+  },
+  {
+   "item": 10,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The Energy Code applies to ADUs through the building code and the City supplies the calculations itself, so nothing extra is asked of the applicant.",
+   "check_2": "holds",
+   "note_2": "The City supplies the energy calculations at issuance, and Energy Code compliance applies to ADUs. Nothing extra is asked of the applicant."
+  },
+  {
+   "item": 11,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A to-scale site plan is ordinary documentation. The cited 66317(a)(2)(B) only governs incompleteness notices; the handbook's line that staff review 'the submitted application, site plan, and building plans' (citing 66316, 66317) is better support.",
+   "check_2": "holds",
+   "note_2": "A site plan drawn to scale is ordinary documentation that lets the City check setbacks. It sets no standard."
+  },
+  {
+   "item": 12,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A north arrow is a drafting convention with no effect on the ADU. The cited 66317(a)(2)(B) only governs incompleteness notices; the handbook's line that staff review 'the submitted application, site plan, and building plans' (citing 66316, 66317) is better support.",
+   "check_2": "holds",
+   "note_2": "A north arrow is a drafting convention and puts no limit on the ADU."
+  },
+  {
+   "item": 13,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Showing existing structures documents the lot so setbacks and separations can be checked, and sets no standard of its own.",
+   "check_2": "holds",
+   "note_2": "Showing the house footprint and other structures is factual documentation of the lot and adds no standard."
+  },
+  {
+   "item": 14,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Showing distances is documentation that lets staff check the 66314 setback limits; it sets no separation standard itself.",
+   "check_2": "holds",
+   "note_2": "Distances to property lines and between structures are needed to check the setbacks allowed under 66314. Showing them does not set a new separation rule."
+  },
+  {
+   "item": 15,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The address and nearby streets are basic identification on the site plan.",
+   "check_2": "holds",
+   "note_2": "The address and nearby main streets only identify the site."
+  },
+  {
+   "item": 16,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Property lines, sidewalks and driveways are factual existing conditions on the site plan.",
+   "check_2": "holds",
+   "note_2": "Property lines, sidewalks and driveways are existing conditions, and showing them is ordinary documentation."
+  },
+  {
+   "item": 17,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Gas line size and material is plumbing-code documentation under the building code that 66314(d)(8) lets cities apply.",
+   "check_2": "holds",
+   "note_2": "Gas line routing, size and material are what plumbing code review needs. Building code applies through 66314(d)(8)."
+  },
+  {
+   "item": 18,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Showing the sewer line and connection is documentation. The 66311.5(d) caveat is accurate, but a pre-approved detached new ADU usually falls under 66311.5(e), where a separate connection may be required, so the caveat rarely applies.",
+   "check_2": "weak",
+   "note_2": "Asking to see the sewer line is allowed, but the reasoning relies on 66311.5(d), which covers only conversion-type units under 66323(a)(1). Pre-approved plans are normally new detached ADUs, and for those 66311.5(e) lets the City require a separate connection with a proportionate fee. The reasoning cites a limit that likely does not apply."
+  },
+  {
+   "item": 19,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Showing the panel and its connection is documentation. As with item 18, 66311.5(e) rather than (d) usually governs a new detached pre-approved ADU, but the verdict is right.",
+   "check_2": "weak",
+   "note_2": "Showing the electrical panel and the connection to the ADU is allowed documentation. As with item 18, the reasoning relies on 66311.5(d) for conversion units and misses that 66311.5(e) governs new detached ADUs."
+  },
+  {
+   "item": 20,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Showing hydrants, utilities and power poles documents existing conditions and imposes nothing on the ADU.",
+   "check_2": "holds",
+   "note_2": "Showing utilities, hydrants and power poles documents existing conditions and adds no standard."
+  },
+  {
+   "item": 21,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Showing recorded easements documents existing conditions on the lot.",
+   "check_2": "holds",
+   "note_2": "Recorded easements are existing conditions the City needs to see when placing the ADU. Showing them is documentation."
+  },
+  {
+   "item": 22,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Listing existing and proposed structures is documentation needed to place the ADU and check standards, with no new standard of its own.",
+   "check_2": "holds",
+   "note_2": "Listing existing and proposed accessory structures is documentation of the lot and sets no standard of its own."
+  }
+ ]
+}

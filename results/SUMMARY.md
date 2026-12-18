@@ -680,30 +680,38 @@ Each builder verdict on the sample letter was read against the statute text: 9 o
 
 Each run reads one city form against the whole library in one call. A form is a blank list of standard items; the run says, item by item, whether State ADU Law lets the city require it. Reviewer checks are blind and not by a lawyer.
 
-| City | Run | Items | Allowed / not allowed / unclear | Cost | Check |
-|---|---|---|---|---|---|
-| Burbank | v1 | 13 | 6 / 2 / 5 | $0.013 | `builder_burbank_check.json` |
-| Burbank | v2 | 30 | 26 / 0 / 4 | $0.013 | not checked |
-| Burbank | v3 | 209 | 204 / 2 / 3 | $0.030 | `builder_burbank_v3_check.json` |
-| Burbank | v4 | 237 | 233 / 0 / 4 | $0.028 | `builder_burbank_v4_check.json` |
-| Los Angeles | first text | 14 | 6 / 7 / 1 | $0.012 | `builder_la_check.json` |
-| Los Angeles | v1 | 92 | 41 / 22 / 29 | $0.062 | `builder_la_columns_check.json` |
-| Los Angeles | v2 | 29 | 20 / 8 / 1 | $0.053 | `builder_la_v2_check.json` |
-| Los Angeles | v3 | 198 | 159 / 25 / 14 | $0.024 | `builder_la_v3_check.json` |
-| Los Angeles | v4 | 197 | 152 / 21 / 24 | $0.069 | `builder_la_v4_check.json` |
+| City | Run | Prompt tuned on this form | Items | Allowed / not allowed / unclear | Cost | Check |
+|---|---|---|---|---|---|---|
+| Burbank | v1 | yes | 13 | 6 / 2 / 5 | $0.013 | `builder_burbank_check.json` |
+| Burbank | v2 | yes | 30 | 26 / 0 / 4 | $0.013 | not checked |
+| Burbank | v3 | yes | 209 | 204 / 2 / 3 | $0.030 | `builder_burbank_v3_check.json` |
+| Burbank | v4 | yes | 237 | 233 / 0 / 4 | $0.028 | `builder_burbank_v4_check.json` |
+| Los Angeles | first text | yes | 14 | 6 / 7 / 1 | $0.012 | `builder_la_check.json` |
+| Los Angeles | v1 | yes | 92 | 41 / 22 / 29 | $0.062 | `builder_la_columns_check.json` |
+| Los Angeles | v2 | yes | 29 | 20 / 8 / 1 | $0.053 | `builder_la_v2_check.json` |
+| Los Angeles | v3 | yes | 198 | 159 / 25 / 14 | $0.024 | `builder_la_v3_check.json` |
+| Los Angeles | v4 | yes | 197 | 152 / 21 / 24 | $0.069 | `builder_la_v4_check.json` |
+| Dublin | v1 | no, a planned test | 53 | 51 / 1 / 1 | $0.019 | `builder_dublin-adu-jadu-checklist_check.json` |
+| Roseville | v1 | no, a planned test | 11 | 10 / 0 / 1 | $0.011 | `builder_roseville-adu-checklist_check.json` |
+| Sacramento | v1 | no, a planned test | 41 | 38 / 0 / 3 | $0.053 | `builder_sacramento-ab2533-checklist_check.json` |
+| Stockton | v1 | no, a planned test | 22 | 19 / 0 / 3 | $0.015 | `builder_stockton-preapproved-adu-checklist_check.json` |
 
 * Burbank v1: Reviewer 1: 8 hold, 5 weak, 0 wrong. Reviewer 2: 8 hold, 4 weak, 1 wrong. Both say holds for 7 of 13; both say wrong for none.
-* Burbank v3: Every item marked not allowed or unclear: 5 items. Reviewer 1: 2 hold, 3 weak, 0 wrong. Reviewer 2: 3 hold, 2 weak, 0 wrong. Both say holds for 2; both say wrong for 0. 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 30 hold, 0 weak, 0 wrong. Reviewer 2: 30 hold, 0 weak, 0 wrong. Both say holds for 30; both say wrong for 0.
-* Burbank v4: Every item marked not allowed or unclear: 4 items. Reviewer 1: 2 hold, 1 weak, 1 wrong. Reviewer 2: 2 hold, 2 weak, 0 wrong. Both say holds for 2; both say wrong for 0. 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 27 hold, 3 weak, 0 wrong. Reviewer 2: 28 hold, 2 weak, 0 wrong. Both say holds for 27; both say wrong for 0.
+* Burbank v3: Every item marked not allowed or unclear: 5 items. Reviewer 1: 2 hold, 3 weak, 0 wrong. Reviewer 2: 3 hold, 2 weak, 0 wrong. Both say holds for 2; both say wrong for 0. Up to 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 30 hold, 0 weak, 0 wrong. Reviewer 2: 30 hold, 0 weak, 0 wrong. Both say holds for 30; both say wrong for 0.
+* Burbank v4: Every item marked not allowed or unclear: 4 items. Reviewer 1: 2 hold, 1 weak, 1 wrong. Reviewer 2: 2 hold, 2 weak, 0 wrong. Both say holds for 2; both say wrong for 0. Up to 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 27 hold, 3 weak, 0 wrong. Reviewer 2: 28 hold, 2 weak, 0 wrong. Both say holds for 27; both say wrong for 0.
 * Los Angeles first text: Reviewer 1: 8 hold, 5 weak, 1 wrong. Reviewer 2: 9 hold, 4 weak, 1 wrong. Both say holds for 8 of 14; both say wrong for item 3.
 * Los Angeles v1: Reviewer 1: 57 hold, 31 weak, 4 wrong. Reviewer 2: 57 hold, 29 weak, 6 wrong. Both say holds for 51 of 92; both say wrong for item 2, item 17, item 30, item 92.
 * Los Angeles v2: Reviewer 1: 20 hold, 9 weak, 0 wrong. Reviewer 2: 20 hold, 9 weak, 0 wrong. Both say holds for 20 of 29; both say wrong for none.
-* Los Angeles v3: Every item marked not allowed or unclear: 39 items. Reviewer 1: 20 hold, 16 weak, 3 wrong. Reviewer 2: 17 hold, 11 weak, 11 wrong. Both say holds for 14; both say wrong for 3. 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 28 hold, 2 weak, 0 wrong. Reviewer 2: 26 hold, 4 weak, 0 wrong. Both say holds for 26; both say wrong for 0.
-* Los Angeles v4: Every item marked not allowed or unclear: 45 items. Reviewer 1: 22 hold, 19 weak, 4 wrong. Reviewer 2: 23 hold, 19 weak, 3 wrong. Both say holds for 18; both say wrong for 3. 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 26 hold, 4 weak, 0 wrong. Reviewer 2: 26 hold, 4 weak, 0 wrong. Both say holds for 26; both say wrong for 0.
+* Los Angeles v3: Every item marked not allowed or unclear: 39 items. Reviewer 1: 20 hold, 16 weak, 3 wrong. Reviewer 2: 17 hold, 11 weak, 11 wrong. Both say holds for 14; both say wrong for 3. Up to 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 28 hold, 2 weak, 0 wrong. Reviewer 2: 26 hold, 4 weak, 0 wrong. Both say holds for 26; both say wrong for 0.
+* Los Angeles v4: Every item marked not allowed or unclear: 45 items. Reviewer 1: 22 hold, 19 weak, 4 wrong. Reviewer 2: 23 hold, 19 weak, 3 wrong. Both say holds for 18; both say wrong for 3. Up to 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 26 hold, 4 weak, 0 wrong. Reviewer 2: 26 hold, 4 weak, 0 wrong. Both say holds for 26; both say wrong for 0.
+* Dublin v1: Every item marked not allowed or unclear: 2 items. Reviewer 1: 1 hold, 1 weak, 0 wrong. Reviewer 2: 1 hold, 1 weak, 0 wrong. Both say holds for 1; both say wrong for 0. Up to 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 27 hold, 3 weak, 0 wrong. Reviewer 2: 29 hold, 1 weak, 0 wrong. Both say holds for 27; both say wrong for 0.
+* Roseville v1: Every item marked not allowed or unclear: 1 item. Reviewer 1: 1 hold, 0 weak, 0 wrong. Reviewer 2: 1 hold, 0 weak, 0 wrong. Both say holds for 1; both say wrong for 0. Up to 30 items marked allowed, drawn at random: 10 items. Reviewer 1: 10 hold, 0 weak, 0 wrong. Reviewer 2: 10 hold, 0 weak, 0 wrong. Both say holds for 10; both say wrong for 0.
+* Sacramento v1: Every item marked not allowed or unclear: 3 items. Reviewer 1: 0 hold, 3 weak, 0 wrong. Reviewer 2: 0 hold, 3 weak, 0 wrong. Both say holds for 0; both say wrong for 0. Up to 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 28 hold, 2 weak, 0 wrong. Reviewer 2: 27 hold, 3 weak, 0 wrong. Both say holds for 27; both say wrong for 0.
+* Stockton v1: Every item marked not allowed or unclear: 3 items. Reviewer 1: 2 hold, 1 weak, 0 wrong. Reviewer 2: 2 hold, 1 weak, 0 wrong. Both say holds for 2; both say wrong for 0. Up to 30 items marked allowed, drawn at random: 19 items. Reviewer 1: 19 hold, 0 weak, 0 wrong. Reviewer 2: 17 hold, 2 weak, 0 wrong. Both say holds for 17; both say wrong for 0.
 
 ## Cost and speed
 
-* Savant calls logged: 2612
-* Prompt tokens: 368,940,108 (of which cached: 302,506,368); output tokens: 39,925,463
+* Savant calls logged: 2616
+* Prompt tokens: 370,624,979 (of which cached: 303,763,584); output tokens: 40,011,178
 * Largest single prompt: 2,165,767 tokens
-* Estimated cost of every call above: $29.63, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.
+* Estimated cost of every call above: $29.73, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.

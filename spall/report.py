@@ -237,7 +237,8 @@ def third_md() -> list[str]:
     """The third planned test: the whole library in one call per city against one call per city and letter."""
     runs = [(f"Whole library, run {i}", f) for i, f in enumerate(("sweep.json", "sweep.r2.json", "sweep.r3.json"), 1)]
     runs += [(f"Per pair, run {i}", f) for i, f in enumerate(("sweep_pairs.json", "sweep_pairs.r2.json"), 1)]
-    runs += [("Whole library by topic, run 1", "sweep_topics.json")]
+    runs += [(f"Whole library by topic, run {i}", f)
+             for i, f in enumerate(("sweep_topics.json", "sweep_topics.r2.json", "sweep_topics.r3.json"), 1)]
     data = {lab: (_load(f) or [None])[0] for lab, f in runs}
     data = {k: v for k, v in data.items() if v}
     if not any(v.get("mode") == "pairs" for v in data.values()):
@@ -295,6 +296,24 @@ def third_md() -> list[str]:
                meta.get("what", ""), "",
                _md_table(["Run", "Checked", "Holds up", "Weak", "Wrong"], prow), "",
                "Two-sided Fisher exact tests, holds up against the rest:", ""] + lines + [""]
+    p2 = config.ROOT / "data" / "review" / "topics_repeat_handcheck.json"
+    if p2.exists():
+        meta2 = json.loads(p2.read_text())
+        c2 = {m: defaultdict(int) for m in ("pairs", "topics")}
+        for r in meta2["items"]:
+            for m in r.get("sampled_from", []):
+                c2[m][r["verdict"]] += 1
+        prow2 = []
+        for m, lab in (("pairs", "Per pair, run 1 (fresh sample)"), ("topics", "Whole library by topic, run 2")):
+            n = sum(c2[m].values())
+            if n:
+                prow2.append([lab, str(n), f"{c2[m]['holds']} ({_pct(c2[m]['holds'], n)})", str(c2[m]["weak"]), str(c2[m]["wrong"])])
+        hr2 = lambda m: (c2[m]["holds"], sum(c2[m].values()) - c2[m]["holds"])
+        md += ["### Precision of the topic run, repeated (planned before the repeat runs)", "",
+               meta2.get("what", ""), "",
+               _md_table(["Run", "Checked", "Holds up", "Weak", "Wrong"], prow2), ""]
+        if c2["pairs"] and c2["topics"]:
+            md += [f"Two-sided Fisher exact test, holds up against the rest: p = {_fmt_p(_fisher_p(*hr2('topics'), *hr2('pairs')))}.", ""]
     # reach
     if rate:
         mk = {"Per pair, run 1": "pairs", "Whole library, run 1": "full", "Whole library by topic, run 1": "topics"}
@@ -304,7 +323,7 @@ def third_md() -> list[str]:
                          [[k, str(n), _pct(round(r * 100), 100), f"about {n * r:.0f}"] for k, n, r in r1]), ""]
     # repeatability
     rep = []
-    for mode in ("Whole library", "Per pair"):
+    for mode in ("Whole library", "Per pair", "Whole library by topic"):
         ks = [k for k in provs if k.startswith(mode + ",")]
         for k in ks:
             others = set().union(*[provs[o] for o in ks if o != k]) if len(ks) > 1 else set()
@@ -315,13 +334,15 @@ def third_md() -> list[str]:
     md += ["### Repeatability", "",
            "For each run, how many of its flagged provisions another run of the same mode flags again:", "",
            _md_table(["Run", "Provisions flagged", "Flagged again by another run of the same mode"], rep), ""]
-    if len(full_ks) >= 3:
-        votes = defaultdict(int)
-        for k in full_ks:
-            for x in provs[k]:
-                votes[x] += 1
-        md += [f"Provisions flagged in at least two of the three whole-library runs: "
-               f"{sum(1 for v in votes.values() if v >= 2)} (of {len(votes)} flagged by any).", ""]
+    topic_ks = [k for k in provs if k.startswith("Whole library by topic, run")]
+    for ks, name in ((full_ks, "whole-library runs"), (topic_ks, "topic runs")):
+        if len(ks) >= 3:
+            votes = defaultdict(int)
+            for k in ks:
+                for x in provs[k]:
+                    votes[x] += 1
+            md += [f"Provisions flagged in at least two of the three {name}: "
+                   f"{sum(1 for v in votes.values() if v >= 2)} (of {len(votes)} flagged by any).", ""]
     pk = [k for k in provs if k.startswith("Per pair")]
     if "Whole library, run 1" in provs and pk:
         u_full = set().union(*[provs[k] for k in full_ks])

@@ -200,3 +200,27 @@ Result, 18 Dec 2026: San Diego County's PDF timed out on three downloads and was
 other four forms, two reviewers checked 98 verdicts and neither called any wrong; 81 of 89 "allowed"
 and 4 of 9 "not allowed" or "unclear" held up for both. Per form in the README and in
 `data/review/builder_<form>_check.json`.
+
+### Where HCD's own letters differ, planned 18 Dec 2026 before the runs
+
+A question that needs every letter at once: across all 99 HCD letters, where does HCD take
+different positions on the same kind of local rule in letters to different places? The answer can
+sit in any two of the 99 letters, so no retrieval step or single pair knows in advance which to load.
+
+- **Call:** one Savant request over state law, the handbook and all 99 letters (no city texts,
+  about 433,000 tokens). The prompt is `prompts.LETTER_DIFFS`, as committed with this plan. It asks
+  for pairs of letters to different places with a word-for-word quote from each, what each letter
+  says, and whether the documents explain the difference: a change in the law between the two
+  letters' dates, different facts in the rules reviewed, or not explained.
+- **Runs:** three runs, same prompt, no change between them.
+- **Quote check:** a script checks both quotes against their letters. A pair with a failed quote, the
+  same letter twice, or two letters to the same place is dropped and counted.
+- **Check:** two Claude reviewers, each on their own, check every kept pair from run 1 (up to 40,
+  drawn at random with seed 20261224 if there are more). Holds: the two letters really do take
+  different positions on the same kind of rule, and the label (law change, different facts, not
+  explained) fits. Weak: a real difference, but the description or label is off. Wrong: no real
+  difference, or the quotes are about different rules. Not checked by a lawyer.
+- **Reported:** kept pairs per run, quote pass rate, pairs that recur in two or more runs, reviewer
+  counts, cost and time, as they come out. Findings are reported as what the letters say, not as a
+  claim that HCD erred. The same question asked pair by pair would take 4,851 calls (99 letters,
+  two at a time); we did not run that and give only an estimate of its cost.

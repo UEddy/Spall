@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 
 from . import config, prompts, savant
-from .corpus import Doc, Library, approx_tokens, render
+from .corpus import Doc, Library, approx_tokens, norm_place, render
 from .quotes import check, words
 from .retrieve import BM25, closest_by_section
 
@@ -510,6 +510,46 @@ def builder(lib: Library, letter_text: str, city: str | None = None, name: str =
            "completion_tokens": res.completion_tokens, "ttft_s": res.ttft_s, "total_s": res.total_s,
            "cost_usd": res.cost_usd}
     _save(f"builder/{name}.json", out)
+    return out
+
+
+# ---------------------------------------------------------------- HCD's letters compared with each other
+
+def letter_diffs(lib: Library, run: str = "1") -> dict:
+    """One call over the law and all 99 letters: pairs of letters in which HCD's positions differ.
+    Planned in BLIND_TEST_PLAN.md. Both quotes are checked word for word; failed pairs are dropped and counted."""
+    corpus = render(lib.law + lib.letters)
+    q = prompts.LETTER_DIFFS.format()
+    name = f"letterdiffs-r{run}"
+    res = savant.logged(name, corpus, q) or savant.ask(name, corpus, q, instructions=prompts.INSTRUCTIONS)
+    got = savant.as_list(savant.parse_json(res.text))
+    kept, dropped = [], []
+    for it in got:
+        if not isinstance(it, dict):
+            continue
+        a, b = lib.get(it.get("letter_a") or ""), lib.get(it.get("letter_b") or "")
+        why = None
+        if not a or not b or a.kind != "hcd_letter" or b.kind != "hcd_letter":
+            why = "unknown letter id"
+        elif a.id == b.id:
+            why = "same letter twice"
+        elif norm_place(a.meta.get("jurisdiction", "")) == norm_place(b.meta.get("jurisdiction", "")):
+            why = "two letters to the same place"
+        elif not check(it.get("quote_a", ""), a.index).ok:
+            why = "quote_a failed the word-for-word check"
+        elif not check(it.get("quote_b", ""), b.index).ok:
+            why = "quote_b failed the word-for-word check"
+        if why:
+            dropped.append({**it, "dropped_because": why})
+            continue
+        it["date_a"], it["date_b"] = a.meta.get("date"), b.meta.get("date")
+        it["place_a"], it["place_b"] = a.meta.get("jurisdiction"), b.meta.get("jurisdiction")
+        kept.append(it)
+    out = {"run": run, "pairs_returned": len(got), "kept": kept, "dropped": dropped,
+           "prompt_tokens": res.prompt_tokens, "cached_tokens": res.cached_tokens,
+           "completion_tokens": res.completion_tokens, "ttft_s": res.ttft_s, "total_s": res.total_s,
+           "cost_usd": res.cost_usd, "finish_reason": res.finish_reason}
+    _save(f"letterdiffs/run{run}.json", out)
     return out
 
 

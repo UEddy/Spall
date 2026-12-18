@@ -237,3 +237,34 @@ State ADU Law (asking for it to be removed or changed)?
 
 A description of the law, or a city rule HCD accepts, does not count.
 Return JSON: {{"answer": "yes" or "no", "quote": "verbatim words from the letter that decide it, or \"\""}}"""
+
+# ---------------------------------------------------------------- HCD's letters compared with each other
+# Needs every letter at once: the two letters that differ can be any two of the 99.
+LETTER_DIFFS = """Read all of HCD's letters. Find pairs of letters, sent to two different cities or counties,
+in which HCD takes different positions on the same kind of local ADU rule: for example, HCD accepts
+a rule in one letter and rejects the same kind of rule in another, or reads the same statute or
+handbook passage two different ways.
+
+For each pair, say whether the documents explain the difference:
+  "law_change": the law changed between the two letters' dates (name the change),
+  "different_facts": the two rules reviewed differ in a way that matters (say how),
+  "not_explained": the documents give no reason for the difference.
+
+Only report a real difference in HCD's position on the same kind of rule. Two letters that make
+the same point in different words are not a difference. Do not count a letter that simply does not
+mention a rule. Report what the letters say; do not say HCD was wrong.
+
+Return a JSON array, most clear-cut first, at most 25 pairs:
+{{
+  "topic": "one of the topic names above",
+  "rule": "the kind of local rule, in a few plain words",
+  "letter_a": "id of the first HCD letter",
+  "quote_a": "verbatim words from letter_a showing its position",
+  "position_a": "one sentence: what letter_a says about the rule",
+  "letter_b": "id of the second HCD letter",
+  "quote_b": "verbatim words from letter_b showing its position",
+  "position_b": "one sentence: what letter_b says about the rule",
+  "explained": "law_change | different_facts | not_explained",
+  "why": "one or two sentences on why the positions differ, or why the documents don't say"
+}}"""
+

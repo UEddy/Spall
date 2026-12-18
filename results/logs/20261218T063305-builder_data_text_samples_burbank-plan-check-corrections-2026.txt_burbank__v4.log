@@ -1,0 +1,10 @@
+  [burbank-plan-check-corrections-2026-v4] prompt=438,072 cached=419,072 out=44,307 ttft=2.88s ttfa=117.94s total=466.79s
+{
+  "city": "Burbank",
+  "prompt_tokens": 438072,
+  "cached_tokens": 419072,
+  "completion_tokens": 44307,
+  "ttft_s": 2.88,
+  "total_s": 466.79,
+  "cost_usd": 0.0282
+}

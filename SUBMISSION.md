@@ -39,6 +39,6 @@ Attach the demo video. The text is under X's 280-character limit (links count as
 | X post link | the link to the post above |
 | Eligibility checkbox | yours to tick |
 
-Short description (490 characters):
+Short description (491 characters):
 
 > Spall puts California's ADU rulebook in each Savant prompt: state law, HCD's handbook, 99 HCD letters and 16 city ordinances. It finds city rules HCD has already rejected elsewhere, checks every quote word for word, and sorts a builder's corrections form. Planned tests, all published: on 7 unseen cities it tied a tuned search; one call per letter beat it on recall; one call per city and letter found the most, at five times the cost per sound finding of asking the whole library by topic.

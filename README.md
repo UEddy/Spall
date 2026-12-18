@@ -44,6 +44,7 @@ loaded texts; a city may have changed them since.
 | City sweep | Rules in force in one city that HCD has rejected in another, each with the city's text, HCD's words and the statute, all quote-checked | `python -m spall sweep` |
 | Check a city | Pick one of the 16 cities and read each rule the whole-library sweep flagged there, how many runs flagged it, HCD's words, the statute and the sample-check verdict where there is one | [`docs/cities.html`](docs/cities.html), built by `python -m spall report` |
 | Builder mode | Give it a city's corrections letter or form as a text file; each item comes back allowed, not allowed or unclear under state law, with checked quotes and the cost of the call. Every verdict on six real city forms, with the reviewer checks, is on [`docs/forms.html`](docs/forms.html) | `python -m spall builder letter.txt` |
+| Letter compare | Pairs of HCD letters to different places that take different positions on the same kind of rule, each with a checked quote from both letters and whether a change in the law explains it | `python -m spall letter-diffs` |
 | Blind test | Can Savant find what HCD found in a city's ordinance, without seeing that city's own letter? Scored against HCD's real findings | `python -m spall blind <city>` then `judge <city>` |
 | Quote-match filter | Every quote Spall shows is checked against the loaded source. Quotes that don't match are dropped and counted, never shown | built into every command |
 
@@ -80,9 +81,9 @@ California ADU case.
 
 ## How Spall uses Savant
 
-Every analysis is **one Savant request over the whole library**: no chunking and no vector
-store. The only retrieval in the repo is the BM25 baseline the whole-library runs are measured
-against.
+Spall's own analyses are each **one Savant request over the whole library**: no chunking and no
+vector store. The short-context methods they are measured against are in the repo too and run on
+the same documents: a BM25 search, one call per HCD letter, and one call per city and letter.
 
 * The library is rendered as `<document id kind title>` blocks in a fixed order (law, handbook,
   letters, cities), so the same prefix is reused across calls. Spall sends a `prompt_cache_key`
@@ -99,8 +100,10 @@ against.
 HCD's findings are spread across about a hundred letters, each written to one city. The rule
 that decides a question in your city is often in a letter to a different city, and the
 statute it rests on is in a third document. Retrieval has to guess which few documents matter
-before reading any of them. Savant reads all of them at once, so it can line up a clause in
-city A with a finding HCD wrote to city B and the code section both depend on.
+before reading any of them. Savant reads all of them at once, so one question can be put to every
+letter, and the answer can rest on a clause in city A, a finding HCD wrote to city B and the code
+section both depend on. Whether that beats many small calls is what the tests below measure, and
+the answer is not always yes.
 
 The planned tests below measure this against short-context methods on the same documents. On the
 census, which asks which letters reject a kind of rule, one call over the whole library found more
@@ -109,7 +112,9 @@ call did better still. On the blind test, it came out even with a tuned search a
 one. On the sweep, reading every city against every letter in its own call flagged the most rules
 that hold up, at about 40 times the cost. Asking the whole library one topic at a time got about
 half that reach for a tenth of the cost, and in two blind samples more of its matches held up
-(29 and 30 of 40, against 20 and 21 of 40 per pair).
+(29 and 30 of 40, against 20 and 21 of 40 per pair). One question has no short-context version that knows what
+to load: where HCD's own letters differ from each other. One call over all 99 letters answered it
+for about two cents a run, though narrowly (below).
 
 ## Census: which letters reject each kind of rule
 
@@ -272,7 +277,7 @@ What this shows:
   the 750 cutoff it often did; but it can never cite a letter its search didn't pick.
 * **Cheaper per run.** The whole-library prompt is larger but costs less in total, because after
   the first call it is read from the cache at a tenth of the input price. Retrieval prompts share
-  only the law and handbook at the front, so 4% to 12% of their tokens came from the cache, against
+  only the law and handbook at the front, so 4% to 13% of their tokens came from the cache, against
   94% for the whole library.
 * **Each run is a sample.** Nine city texts contain HCD's rejected "less than 750 square feet" fee
   cutoff. The three whole-library runs used here (an earlier run, run 1 and run 2) flagged 7, 4 and 5
@@ -344,6 +349,44 @@ the second round had also been drawn in the first, and the reviewers agreed on t
 
 Full tables are in `results/SUMMARY.md` under "Third test".
 
+## Where HCD's own letters differ
+
+Some questions need every letter at once. We asked one call over the law, the handbook and all 99
+letters (about 420,000 tokens) for pairs of letters to different places in which HCD takes
+different positions on the same kind of rule, with a checked quote from each. The pair can be any
+two of the 99 letters, so neither a search nor one call per letter knows which to load. Asking pair
+by pair would take 4,851 calls; we estimate about $9 for that at the same prices, but did not run
+it. The test was planned in `BLIND_TEST_PLAN.md` before the runs, and run three times.
+
+| | Run 1 | Run 2 | Run 3 |
+|---|---|---|---|
+| Pairs returned | 7 | 6 | 4 |
+| Kept after the quote check | 3 | 5 | 2 |
+| Estimated cost | $0.02 | $0.04 | $0.01 |
+| Time | 10 min | 17 min | 5 min |
+
+The plan was for two Claude reviewers to check run 1's 3 pairs; we had them check all 9 distinct
+pairs from the three runs. Neither called any wrong; both say 6 hold, and the other 3 are weak.
+What the runs found is a record of how HCD's reading moved as the law changed: owner occupancy
+for JADUs (AB 1154, from 2026), a certificate of occupancy for an ADU before the main house after a
+disaster (AB 462, 2025), detached ADUs on multifamily lots (SB 1211, 2025) and the cutoff date for
+legalizing unpermitted ADUs (AB 2533, 2025). The one pair a run called "not explained", two letters
+that state the 750 square foot fee exemption differently, is explained too, both reviewers say:
+SB 543 changed that line for 2026, and the older letter states the earlier rule.
+
+What this shows:
+
+* **It answers a question that needs the whole library.** Someone relying on an HCD letter can see
+  which of its positions newer law has overtaken, with the later letter that says so.
+* **It is narrow.** Each run kept 2 to 5 pairs, and 7 of the 17 pairs returned failed the quote
+  check. Only one pair came back in two runs, though three of the six kinds of rule came back in
+  two or more runs with a different second letter. It found no unexplained contradiction between
+  HCD's letters; that may mean there are few, or that it missed them. Because we did not run the
+  pair-by-pair version, we can't say whether it would find more.
+
+The runs are in `results/letterdiffs/`, the reviewer notes in
+`data/review/letterdiffs_check.json`, and both are summed up in `results/SUMMARY.md`.
+
 ## Builder mode on real city forms
 
 We ran builder mode on two real blank forms: the Los Angeles ADU, JADU and Movable Tiny House
@@ -409,8 +452,8 @@ Every verdict is on the forms page ([`docs/forms.html`](docs/forms.html)); both 
 
 ## Cost and speed
 
-Totals over all 2,612 Savant calls in this repo: 368,940,108 prompt tokens (302,506,368 of them
-served from cache) and 39,925,463 output tokens, about **$29.63** at Savant's launch prices as
+Totals over all 2,619 Savant calls in this repo: 371,883,482 prompt tokens (305,021,568 of them
+served from cache) and 40,126,110 output tokens, about **$29.80** at Savant's launch prices as
 reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's
 own docs list no price, so dollar figures are estimates; token counts come from the API's usage
 field, and `SPALL_PRICE_*` in `.env` changes the prices.
@@ -437,6 +480,7 @@ python -m spall report      # rebuild the tables from the committed results, no 
 python -m spall blind gardena-ord-1883 && python -m spall judge gardena-ord-1883
 python -m spall sweep
 python -m spall builder data/samples/sample-corrections-letter.txt
+python -m spall letter-diffs
 ```
 
 Every source text Spall used is committed under `data/text/` with its URL and fetch date, so

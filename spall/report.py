@@ -690,6 +690,7 @@ def build() -> Path:
                "(`data/review/builder_handcheck.json`). The letter is made up and its items are clear-cut.", ""]
 
     md += _builder_md()
+    md += _letterdiffs_md()
 
     md += ["## Cost and speed", "",
            f"* Savant calls logged: {calls['n']}",
@@ -705,6 +706,32 @@ def build() -> Path:
     _cities_html()
     _forms_html()
     return out
+
+
+def _letterdiffs_md() -> list[str]:
+    """Where HCD's own letters differ: three planned whole-library runs and the reviewer check."""
+    runs = []
+    for f in sorted((config.RESULTS / "letterdiffs").glob("run*.json")):
+        d = json.loads(f.read_text())
+        runs.append([d.get("run", f.stem), str(d.get("pairs_returned", 0)), str(len(d.get("kept", []))),
+                     str(len(d.get("dropped", []))), f"{d.get('prompt_tokens', 0):,}", f"${d.get('cost_usd', 0):.3f}",
+                     f"{(d.get('total_s') or 0) / 60:.0f} min"])
+    if not runs:
+        return []
+    md = ["## Where HCD's own letters differ", "",
+          "One call over state law, the handbook and all 99 HCD letters asks for pairs of letters to different places "
+          "in which HCD takes different positions on the same kind of rule, with a checked quote from each. Planned in "
+          "`BLIND_TEST_PLAN.md`; three runs with the same prompt.", "",
+          _md_table(["Run", "Pairs returned", "Kept", "Dropped (failed quote)", "Prompt tokens", "Cost", "Time"], runs), ""]
+    chk = config.ROOT / "data" / "review" / "letterdiffs_check.json"
+    if chk.exists():
+        c = json.loads(chk.read_text())
+        rows = [[str(i["pair"]), ", ".join(map(str, i["runs"])), i["letter_a"].split(":")[-1], i["letter_b"].split(":")[-1],
+                 i["rule"], i["explained_given"], f'{i["check_1"]} / {i["check_2"]}'] for i in c.get("items", [])]
+        md += [f"* {k.replace('_', ' ')}: {v}" for k, v in (c.get("summary") or {}).items()] + ["",
+               _md_table(["Pair", "Runs", "Letter A", "Letter B", "Rule", "Run's label", "Reviewers"], rows), "",
+               "Reviewer notes are in `data/review/letterdiffs_check.json`. Reviewers are Claude, not lawyers.", ""]
+    return md
 
 
 def _builder_md() -> list[str]:
@@ -839,7 +866,7 @@ def _forms_html() -> None:
             "<h1>Builder mode on real city forms</h1>"
             "<p class=lede>Each form was read item by item in one call, against the state law, HCD's handbook and all 99 HCD letters. "
             "For each item, Spall says whether State ADU Law lets the city require it. Two Claude reviewers then checked the verdicts "
-            "separately. The prompt was tuned on the Los Angeles and Burbank forms; the others are forms it had never seen. When Spall says a city may ask for something, it is almost always right; when it says a city may not, "
+            "separately. The prompt was tuned on the Los Angeles and Burbank forms; the others are forms it had never seen. When Spall says a city may ask for something, it is usually right; when it says a city may not, "
             "treat it as a question to raise, not an answer. Every quote shown passed a word-for-word check.</p>"
             '<div class="pick filters"><div><label for=form>Form</label><select id=form><option value="">All forms</option>'
             + "".join(nav) + "</select></div><div><label for=kind>Verdicts</label><select id=kind>"

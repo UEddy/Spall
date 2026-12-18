@@ -709,9 +709,36 @@ Each run reads one city form against the whole library in one call. A form is a 
 * Sacramento v1: Every item marked not allowed or unclear: 3 items. Reviewer 1: 0 hold, 3 weak, 0 wrong. Reviewer 2: 0 hold, 3 weak, 0 wrong. Both say holds for 0; both say wrong for 0. Up to 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 28 hold, 2 weak, 0 wrong. Reviewer 2: 27 hold, 3 weak, 0 wrong. Both say holds for 27; both say wrong for 0.
 * Stockton v1: Every item marked not allowed or unclear: 3 items. Reviewer 1: 2 hold, 1 weak, 0 wrong. Reviewer 2: 2 hold, 1 weak, 0 wrong. Both say holds for 2; both say wrong for 0. Up to 30 items marked allowed, drawn at random: 19 items. Reviewer 1: 19 hold, 0 weak, 0 wrong. Reviewer 2: 17 hold, 2 weak, 0 wrong. Both say holds for 17; both say wrong for 0.
 
+## Where HCD's own letters differ
+
+One call over state law, the handbook and all 99 HCD letters asks for pairs of letters to different places in which HCD takes different positions on the same kind of rule, with a checked quote from each. Planned in `BLIND_TEST_PLAN.md`; three runs with the same prompt.
+
+| Run | Pairs returned | Kept | Dropped (failed quote) | Prompt tokens | Cost | Time |
+|---|---|---|---|---|---|---|
+| 1 | 7 | 3 | 4 | 419,501 | $0.021 | 10 min |
+| 2 | 6 | 5 | 1 | 419,501 | $0.036 | 17 min |
+| 3 | 4 | 2 | 2 | 419,501 | $0.013 | 5 min |
+
+* Run 1, as planned: 3 pairs. Reviewer 1: 2 hold, 1 weak, 0 wrong. Reviewer 2: 3 hold, 0 weak, 0 wrong. Both say holds for 2.
+* All three runs (runs 2 and 3 checked after the runs, not planned): 9 distinct pairs. Reviewer 1: 6 hold, 3 weak, 0 wrong. Reviewer 2: 7 hold, 2 weak, 0 wrong. Both say holds for 6; both say wrong for 0. Both reviewers say all 9 are explained by a change in the law, including the one the run called not explained.
+
+| Pair | Runs | Letter A | Letter B | Rule | Run's label | Reviewers |
+|---|---|---|---|---|---|---|
+| 1 | 1 | ross-adu-findings-053124 | hermosa-beach-adu-findings-122925 | owner-occupancy requirement for JADUs | law_change | holds / holds |
+| 2 | 1, 2 | fort-bragg-adu-findings-090524 | calabasas-adu-findings-05042026 | certificate-of-occupancy sequencing between an ADU and the primary dwelling | law_change | holds / holds |
+| 3 | 1 | los-angeles-adu-findings-111924 | menifee-adu-findings-063025 | number of detached ADUs allowed on a multifamily lot | law_change | weak / holds |
+| 4 | 2 | burlingame-adu-findings-041124 | coronado-adu-findings-121025 | minimum rental term for a JADU | law_change | holds / holds |
+| 5 | 2 | ross-adu-findings-053124 | la-quinta-adu-findings-062426 | owner-occupancy requirement for JADUs | law_change | holds / holds |
+| 6 | 2 | ross-adu-findings-053124 | colusa-adu-findings-072426 | permitting unpermitted ADUs built before a cutoff date | law_change | holds / holds |
+| 7 | 2 | bradbury-adu-ta-100825 | coronado-adu-findings-121025 | impact-fee exemption at exactly 750 square feet of ADU space | not_explained | weak / weak |
+| 8 | 3 | los-angeles-adu-findings-111924 | cupertino-adu-findings-04242025 | number of detached ADUs allowed on a multifamily lot | law_change | weak / weak |
+| 9 | 3 | fort-bragg-adu-findings-090524 | coronado-adu-findings-121025 | certificate of occupancy sequencing between an ADU and the primary dwelling | law_change | holds / holds |
+
+Reviewer notes are in `data/review/letterdiffs_check.json`. Reviewers are Claude, not lawyers.
+
 ## Cost and speed
 
-* Savant calls logged: 2616
-* Prompt tokens: 370,624,979 (of which cached: 303,763,584); output tokens: 40,011,178
+* Savant calls logged: 2619
+* Prompt tokens: 371,883,482 (of which cached: 305,021,568); output tokens: 40,126,110
 * Largest single prompt: 2,165,767 tokens
-* Estimated cost of every call above: $29.73, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.
+* Estimated cost of every call above: $29.80, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.

@@ -1,0 +1,161 @@
+{
+ "what": "Check of the planned 'where HCD's own letters differ' test (BLIND_TEST_PLAN.md). The plan was to check every kept pair from run 1 (3 pairs); we also checked the kept pairs from runs 2 and 3, which adds 6 more distinct pairs (added after the runs, not planned). Two Claude reviewers checked each pair separately, without seeing each other's notes or which run it came from. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/letterdiffs_rubric.md",
+ "result_files": [
+  "results/letterdiffs/run1.json",
+  "results/letterdiffs/run2.json",
+  "results/letterdiffs/run3.json"
+ ],
+ "summary": {
+  "Run 1, as planned": "3 pairs. Reviewer 1: 2 hold, 1 weak, 0 wrong. Reviewer 2: 3 hold, 0 weak, 0 wrong. Both say holds for 2.",
+  "All three runs (runs 2 and 3 checked after the runs, not planned)": "9 distinct pairs. Reviewer 1: 6 hold, 3 weak, 0 wrong. Reviewer 2: 7 hold, 2 weak, 0 wrong. Both say holds for 6; both say wrong for 0. Both reviewers say all 9 are explained by a change in the law, including the one the run called not explained."
+ },
+ "items": [
+  {
+   "pair": 1,
+   "runs": [
+    1
+   ],
+   "rule": "owner-occupancy requirement for JADUs",
+   "letter_a": "HCD:ross-adu-findings-053124",
+   "letter_b": "HCD:hermosa-beach-adu-findings-122925",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Ross (May 2024) told the town to require owner occupancy for every JADU under old 66333(b); Hermosa Beach (29 Dec 2025) says the requirement now applies only to JADUs with shared sanitation, citing the 1 Jan 2026 change that the handbook attributes to AB 1154. Hermosa's letter predates the effective date by three days but applies the amendment expressly.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Ross (May 2024) told the Town to add the general JADU owner-occupancy requirement; Hermosa Beach (Dec 2025) told the City its blanket requirement must be limited to JADUs with shared sanitation, citing the change to 66333(b) as of 1 Jan 2026 (AB 1154, confirmed in the 2026 handbook, not by web search)."
+  },
+  {
+   "pair": 2,
+   "runs": [
+    1,
+    2
+   ],
+   "rule": "certificate-of-occupancy sequencing between an ADU and the primary dwelling",
+   "letter_a": "HCD:fort-bragg-adu-findings-090524",
+   "letter_b": "HCD:calabasas-adu-findings-05042026",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Fort Bragg (Sept 2024) states the no-exception rule that the primary dwelling's certificate of occupancy comes first; Calabasas (May 2026) faults an ordinance for omitting the new 66328(b) emergency exception, which AB 462 added effective 10 Oct 2025 per the handbook. Calabasas's LA County emergency is what makes the exception apply there, but the exception itself did not exist when Fort Bragg was written.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Fort Bragg (Sept 2024) applied the flat rule that the primary dwelling gets its certificate of occupancy first; Calabasas (May 2026) required the ordinance to carry the 66328(b) emergency exception, which AB 462 added effective 10 Oct 2025 (per the handbook). Calabasas's location in an LA County emergency also matters, but the exception did not exist when Fort Bragg was written."
+  },
+  {
+   "pair": 3,
+   "runs": [
+    1
+   ],
+   "rule": "number of detached ADUs allowed on a multifamily lot",
+   "letter_a": "HCD:los-angeles-adu-findings-111924",
+   "letter_b": "HCD:menifee-adu-findings-063025",
+   "explained_given": "law_change",
+   "check_1": "weak",
+   "label_1": "law_change",
+   "note_1": "The LA quote describes the then-current two-detached-ADU allowance in a finding about combining unit types, not a ruling on a cap, and the same LA letter's opening note already flags SB 1211's up-to-eight allowance from 1 Jan 2025. So the letters do not really disagree on the post-2025 rule; the gap only reflects the law as of each date, and the description of LA's position leaves this out.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Los Angeles (Nov 2024) described 66323(a)(4) as allowing two detached ADUs, in passing within a finding about unit combinations; Menifee (June 2025) found a two-detached cap on existing multifamily lots unlawful because SB 1211 (effective 1 Jan 2025, per the handbook) allows up to eight, capped by existing units."
+  },
+  {
+   "pair": 4,
+   "runs": [
+    2
+   ],
+   "rule": "minimum rental term for a JADU",
+   "letter_a": "HCD:burlingame-adu-findings-041124",
+   "letter_b": "HCD:coronado-adu-findings-121025",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Burlingame (April 2024) said Article 3 had no JADU rental-term limit and the 30-day restriction had to go; Coronado (Dec 2025) requires a longer-than-30-day term, citing AB 1154 and new 66333(g) effective 1 Jan 2026 (confirmed by the handbook). Coronado's letter predates the effective date but applies the amendment expressly.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Burlingame (Apr 2024) struck a 30-day JADU rental condition because JADU law then had no rental-term rule; Coronado (Dec 2025) told the City to require JADU rentals longer than 30 days under AB 1154's new 66333(g). Coronado predates the 1 Jan 2026 effective date but expressly applies the enacted amendment."
+  },
+  {
+   "pair": 5,
+   "runs": [
+    2
+   ],
+   "rule": "owner-occupancy requirement for JADUs",
+   "letter_a": "HCD:ross-adu-findings-053124",
+   "letter_b": "HCD:la-quinta-adu-findings-062426",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Ross (May 2024) required owner occupancy for all JADUs under old 66333(b); La Quinta (June 2026) limits it to JADUs with shared sanitation under the current 66333(b), which the handbook says AB 1154 changed effective 1 Jan 2026.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Ross (May 2024) required the general JADU owner-occupancy rule; La Quinta (June 2026) said owner occupancy may be required only where sanitation is shared, under 66333(b) as amended by AB 1154 effective 1 Jan 2026. Quote B matches except the extracted text reads \"owneroccupancy\" across a line break."
+  },
+  {
+   "pair": 6,
+   "runs": [
+    2
+   ],
+   "rule": "permitting unpermitted ADUs built before a cutoff date",
+   "letter_a": "HCD:ross-adu-findings-053124",
+   "letter_b": "HCD:colusa-adu-findings-072426",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Ross (May 2024) applied the 1 Jan 2018 cutoff for ADUs only under old 66332; Colusa (July 2026) applies 66311.7's 1 Jan 2020 cutoff, covering JADUs too. The handbook confirms AB 2533 (Ch. 834, 2024) made this change effective 1 Jan 2025.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Ross (May 2024) applied the 1 Jan 2018 cutoff for unpermitted ADUs; Colusa (July 2026) told the City its 2018 cutoff was outdated and 66311.7 now covers ADUs and JADUs built before 1 Jan 2020, a change the handbook attributes to AB 2533 (2024)."
+  },
+  {
+   "pair": 7,
+   "runs": [
+    2
+   ],
+   "rule": "impact-fee exemption at exactly 750 square feet of ADU space",
+   "letter_a": "HCD:bradbury-adu-ta-100825",
+   "letter_b": "HCD:coronado-adu-findings-121025",
+   "explained_given": "not_explained",
+   "check_1": "weak",
+   "label_1": "law_change",
+   "note_1": "The boundary difference is real, but it is explained: Bradbury's technical-assistance letter (Oct 2025) only summarizes the 2019 rule under old 66324(c)(1), while Coronado (Dec 2025) expressly cites SB 543 (Ch. 520, 2025), which per the handbook changed the exemption to '750 square feet or less' effective 1 Jan 2026. The not_explained label is wrong, and Bradbury was not reviewing an ordinance.",
+   "check_2": "weak",
+   "label_2": "law_change",
+   "note_2": "The boundary does differ, but the documents explain it: Bradbury's line sits under \"Changes to ADU Law in 2019\" and summarizes the older less-than-750 rule (it reviews no local ordinance), while Coronado cites SB 543 (2025, effective 1 Jan 2026), which rewrote the exemption to 750 sq ft of interior livable space or less; the handbook confirms the SB 543 revision."
+  },
+  {
+   "pair": 8,
+   "runs": [
+    3
+   ],
+   "rule": "number of detached ADUs allowed on a multifamily lot",
+   "letter_a": "HCD:los-angeles-adu-findings-111924",
+   "letter_b": "HCD:cupertino-adu-findings-04242025",
+   "explained_given": "law_change",
+   "check_1": "weak",
+   "label_1": "law_change",
+   "note_1": "LA (Nov 2024) described the pre-2025 two-detached-ADU allowance, but its own opening note flags SB 1211's eight-unit allowance from 1 Jan 2025, so the letters agree on the current rule. Cupertino's quoted sentence also overstates the law ('proposed or existing duplex ... up to eight'); the cap by number of existing units appears only in its finding 1, not in the quote.",
+   "check_2": "weak",
+   "label_2": "law_change",
+   "note_2": "The two-versus-eight difference is real and explained by SB 1211 (effective 1 Jan 2025), but position_b misstates Cupertino: the letter never mentions the existing-units cap and says a lot with a proposed or existing duplex may have up to eight detached ADUs, broader than the statute (eight only on existing lots, capped by existing units; two on proposed)."
+  },
+  {
+   "pair": 9,
+   "runs": [
+    3
+   ],
+   "rule": "certificate of occupancy sequencing between an ADU and the primary dwelling",
+   "letter_a": "HCD:fort-bragg-adu-findings-090524",
+   "letter_b": "HCD:coronado-adu-findings-121025",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Fort Bragg (Sept 2024) said an ADU may never get its certificate of occupancy before the primary dwelling; Coronado (Dec 2025) requires the ordinance to note the new emergency exception in 66328, and its footnote cites AB 462 (Ch. 491, 2025) effective 10 Oct 2025.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Fort Bragg (Sept 2024) said an ADU may not get its certificate of occupancy before the primary dwelling; Coronado (Dec 2025) said the rule was recently amended to add the 66328 emergency exception and the City must note it, matching AB 462's 10 Oct 2025 effective date in the handbook."
+  }
+ ]
+}

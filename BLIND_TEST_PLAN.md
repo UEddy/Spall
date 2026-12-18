@@ -178,3 +178,20 @@ result. Written and pushed before the repeat runs start:
   batch also holds 40 fresh matches from per-pair run 1 (same seed), so reviewers can't tell the
   modes apart. Reported per mode with a two-sided Fisher exact test on holds up against the rest.
 - Whatever these show is reported as it comes out, next to run 1's numbers.
+
+### Builder mode on unseen forms, planned 18 Dec 2026 before the runs
+
+Builder mode's prompt was tuned on the Los Angeles and Burbank forms, so their numbers are
+tuning-set results. To test it on forms it has never seen:
+
+- **Forms:** five public ADU forms never used in tuning: Sacramento's previously unpermitted ADU or
+  JADU checklist (CDD-0459), San Diego County's standard ADU checklist (PDS 607), Dublin's ADU and
+  JADU checklist, Roseville's ADU submittal checklist and Stockton's pre-approved ADU checklist
+  (`data/manifests/samples.csv`). Fetched once by `fetch samples`; any that fail to fetch are dropped
+  and named.
+- **Prompt:** the builder prompt as committed now, unchanged. One run per form.
+- **Check:** two Claude reviewers, each on their own, check every "not allowed" or "unclear" item and
+  up to 30 "allowed" items drawn at random (seed 20261223), with the same rubric as the Los Angeles
+  and Burbank checks. Not checked by a lawyer.
+- **Reported:** per form, the same rows as the Los Angeles and Burbank table, as they come out,
+  including any form where builder mode gets the law wrong.

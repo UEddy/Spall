@@ -23,7 +23,7 @@
   sweep [full|retrieval|topics] [BATCH] [WORKERS] [rN]
                         cross-city sweep; "retrieval" is the retrieval baseline (one city per call);
                         "topics" holds the whole library but asks one city and one topic group per call
-  builder FILE [log=CALLFILE] [CITY] [@TAG]  builder mode on a corrections letter text file (@TAG adds -TAG to the output name; log= re-reads a logged answer)
+  builder FILE [CITY] [@TAG] [relog]  builder mode on a corrections letter text file (@TAG adds -TAG to the output name; relog re-reads the newest logged answer)
   report                write results/*.md and docs/results.html from saved results
 """
 from __future__ import annotations
@@ -252,10 +252,17 @@ def main(argv: list[str] | None = None) -> None:
         from pathlib import Path
         text = Path(args[0]).read_text()
         rest = args[1:]
-        log = rest.pop(0)[4:] if rest and rest[0].startswith("log=") else None  # re-read a logged answer
+        relog = "relog" in rest  # re-read the newest logged answer for this name, with no new call
+        rest = [a for a in rest if a != "relog"]
         tag = rest.pop()[1:] if rest and rest[-1].startswith("@") else ""  # "@v2" keeps an earlier run's file
-        r = tasks.builder(lib, text, city=" ".join(rest).title() if rest else None,
-                          name=Path(args[0]).stem + (f"-{tag}" if tag else ""), from_log=log)
+        name = Path(args[0]).stem + (f"-{tag}" if tag else "")
+        log = None
+        if relog:
+            logs = sorted((config.RESULTS / "calls").glob(f"*-{name}.json"))
+            if not logs:
+                raise SystemExit(f"no logged answer for {name}")
+            log = str(logs[-1])
+        r = tasks.builder(lib, text, city=" ".join(rest).title() if rest else None, name=name, from_log=log)
         print(json.dumps({k: v for k, v in r.items() if k != "items"}, indent=2))
     elif cmd == "report":
         from . import report

@@ -27,11 +27,11 @@ County's text, so its prompt never contained it; it caught the cutoff in one of 
 through HCD's letter to San Carlos. This is one example, not proof; the comparison with
 retrieval is below. What it shows is the
 shape of the problem: the evidence for a city's rule is often in a letter to a different city
-that shares few words with it. In the first whole-library run, 45 of the 98 kept matches cite
+that shares few words with it. In whole-library run 1, 45 of the 98 kept matches cite
 a letter retrieval never showed that city.
 
 It is also a favourable pick. Across all nine city texts with the same "less than 750" cutoff,
-the first whole-library run flagged 4 and the first retrieval run 7; over all their runs each
+whole-library run 1 flagged 4 (an earlier run flagged 7) and retrieval run 1 flagged 7; over all their runs each
 mode found all nine (see "Sweep" below).
 
 Every quote above passed Spall's word-for-word check. These are the rules as written in the
@@ -81,8 +81,8 @@ California ADU case.
 
 ## How Spall uses Savant
 
-Spall's own analyses are each **one Savant request over the whole library**: no chunking and no
-vector store. The short-context methods they are measured against are in the repo too and run on
+Every question Spall asks is put to **the whole library in one request**: no chunking and no vector
+store. The topic sweep asks one topic at a time, but each of its calls still reads everything. The short-context methods they are measured against are in the repo too and run on
 the same documents: a BM25 search, one call per HCD letter, and one call per city and letter.
 
 * The library is rendered as `<document id kind title>` blocks in a fixed order (law, handbook,
@@ -112,9 +112,10 @@ call did better still. On the blind test, it came out even with a tuned search a
 one. On the sweep, reading every city against every letter in its own call flagged the most rules
 that hold up, at about 40 times the cost. Asking the whole library one topic at a time got about
 half that reach for a tenth of the cost, and in two blind samples more of its matches held up
-(29 and 30 of 40, against 20 and 21 of 40 per pair). One question has no short-context version that knows what
-to load: where HCD's own letters differ from each other. One call over all 99 letters answered it
-for about two cents a run, though narrowly (below).
+(29 and 30 of 40, against 20 and 21 of 40 per pair). We also asked a question that needs the letters side by side:
+where HCD's own letters differ from each other. One call over all 99 letters answered it for about
+two cents a run. Reading each letter alone first and then comparing found one more pair that
+holds, at twelve times the cost and with three wrong pairs (below).
 
 ## Census: which letters reject each kind of rule
 
@@ -310,6 +311,9 @@ question, model, effort and quote check. A provision is a city text plus its sec
 | Sampled matches that are wrong | 4 of 40 | 9 of 40, then 6 of 40 | 0 of 40 | 2 of 40 |
 | Provisions that hold up (flagged times hold-up rate) | about 53 | about 333 | about 152 | about 144 |
 | Estimated cost per provision that holds up | about $0.006 | about $0.04 | about $0.008 | about $0.008 |
+
+The per-pair column counts each pair once. In all, 1,670 per-pair calls were sent, because 91 pairs
+were sent again after errors, for about $14.38.
 | Texts with the 750 sq ft cutoff flagged | 4 of 9 | 9 of 9 | 5 of 9 | 9 of 9 |
 
 Each sample was shuffled together and checked by Claude reviewers who were not told which run a
@@ -351,41 +355,42 @@ Full tables are in `results/SUMMARY.md` under "Third test".
 
 ## Where HCD's own letters differ
 
-Some questions need every letter at once. We asked one call over the law, the handbook and all 99
-letters (about 420,000 tokens) for pairs of letters to different places in which HCD takes
-different positions on the same kind of rule, with a checked quote from each. The pair can be any
-two of the 99 letters, so neither a search nor one call per letter knows which to load. Asking pair
-by pair would take 4,851 calls; we estimate about $9 for that at the same prices, but did not run
-it. The test was planned in `BLIND_TEST_PLAN.md` before the runs, and run three times.
+This question needs the letters side by side. We asked one call over the law, the handbook and all
+99 letters (about 420,000 tokens) for pairs of letters to different places in which HCD takes
+different positions on the same kind of rule, with a checked quote from each. Then, as the baseline,
+we did it the short-context way: one call per letter to list every position it takes, then the same
+compare question over those lists instead of the letters. Both were planned in
+`BLIND_TEST_PLAN.md` before the runs, and each compare ran three times. The same two Claude
+reviewers checked every distinct pair from both, without being told which method found it.
 
-| | Run 1 | Run 2 | Run 3 |
-|---|---|---|---|
-| Pairs returned | 7 | 6 | 4 |
-| Kept after the quote check | 3 | 5 | 2 |
-| Estimated cost | $0.02 | $0.04 | $0.01 |
-| Time | 10 min | 17 min | 5 min |
+| | Whole library | Map-reduce baseline |
+|---|---|---|
+| Calls | 3 | 134 (131 per-letter calls with retries, then 3) |
+| Estimated cost | $0.07 | $0.89 |
+| Time, end to end | 32 min | 96 min |
+| Distinct pairs kept | 9 | 15 |
+| Both reviewers say holds | 6 | 7 |
+| Both reviewers say wrong | 0 | 3 (a fourth, one reviewer) |
 
-The plan was for two Claude reviewers to check run 1's 3 pairs; we had them check all 9 distinct
-pairs from the three runs. Neither called any wrong; both say 6 hold, and the other 3 are weak.
-What the runs found is a record of how HCD's reading moved as the law changed: owner occupancy
-for JADUs (AB 1154, from 2026), a certificate of occupancy for an ADU before the main house after a
-disaster (AB 462, 2025), detached ADUs on multifamily lots (SB 1211, 2025) and the cutoff date for
-legalizing unpermitted ADUs (AB 2533, 2025). The one pair a run called "not explained", two letters
-that state the 750 square foot fee exemption differently, is explained too, both reviewers say:
-SB 543 changed that line for 2026, and the older letter states the earlier rule.
+The baseline found one more pair that holds, and more kinds of rule: the ban on selling an ADU
+separately and the minimum height a city must allow came only from it, and the cutoff date for
+legalizing unpermitted ADUs came only from the whole library. No pair of letters came up in both.
+So the whole library did not find more here. What it did was get there in 3 calls for about a
+twelfth of the cost, and none of its pairs was wrong. Three of the baseline's pairs were letters
+that agree, which both reviewers caught by reading the letters; a list of positions loses the
+surrounding text that would have shown the two letters say the same thing. One letter (Dana Point,
+August 2025) never mapped: all ten tries ran out of output while reasoning.
 
-What this shows:
-
-* **It answers a question that needs the whole library.** Someone relying on an HCD letter can see
-  which of its positions newer law has overtaken, with the later letter that says so.
-* **It is narrow.** Each run kept 2 to 5 pairs, and 7 of the 17 pairs returned failed the quote
-  check. Only one pair came back in two runs, though three of the six kinds of rule came back in
-  two or more runs with a different second letter. It found no unexplained contradiction between
-  HCD's letters; that may mean there are few, or that it missed them. Because we did not run the
-  pair-by-pair version, we can't say whether it would find more.
+What the pairs show is how HCD's reading moved as the law changed: owner occupancy for JADUs
+(AB 1154, from 2026), a certificate of occupancy for an ADU before the main house after a disaster
+(AB 462, 2025), detached ADUs on multifamily lots (SB 1211, 2025), the cutoff for legalizing
+unpermitted ADUs (AB 2533, 2025) and the 750 square foot fee line (SB 543, from 2026). Neither
+method found an unexplained contradiction between HCD's letters; that may mean there are few, or
+that both missed them. Asking pair by pair would take 4,851 calls (about $9); we did not run it.
 
 The runs are in `results/letterdiffs/`, the reviewer notes in
-`data/review/letterdiffs_check.json`, and both are summed up in `results/SUMMARY.md`.
+`data/review/letterdiffs_check.json` and `data/review/letterdiffs_mr_check.json`, and both are
+summed up in `results/SUMMARY.md`.
 
 ## Builder mode on real city forms
 
@@ -452,8 +457,8 @@ Every verdict is on the forms page ([`docs/forms.html`](docs/forms.html)); both 
 
 ## Cost and speed
 
-Totals over all 2,619 Savant calls in this repo: 371,883,482 prompt tokens (305,021,568 of them
-served from cache) and 40,126,110 output tokens, about **$29.80** at Savant's launch prices as
+Totals over all 2,753 Savant calls in this repo: 373,203,496 prompt tokens (305,693,952 of them
+served from cache) and 41,772,004 output tokens, about **$30.69** at Savant's launch prices as
 reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's
 own docs list no price, so dollar figures are estimates; token counts come from the API's usage
 field, and `SPALL_PRICE_*` in `.env` changes the prices.
@@ -481,6 +486,7 @@ python -m spall blind gardena-ord-1883 && python -m spall judge gardena-ord-1883
 python -m spall sweep
 python -m spall builder data/samples/sample-corrections-letter.txt
 python -m spall letter-diffs
+python -m spall letter-positions && python -m spall letter-diffs-mr   # the baseline
 ```
 
 Every source text Spall used is committed under `data/text/` with its URL and fetch date, so

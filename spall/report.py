@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import glob
 import html
+import ast
 import json
 import re
 from collections import defaultdict
@@ -731,6 +732,48 @@ def _letterdiffs_md() -> list[str]:
         md += [f"* {k.replace('_', ' ')}: {v}" for k, v in (c.get("summary") or {}).items()] + ["",
                _md_table(["Pair", "Runs", "Letter A", "Letter B", "Rule", "Run's label", "Reviewers"], rows), "",
                "Reviewer notes are in `data/review/letterdiffs_check.json`. Reviewers are Claude, not lawyers.", ""]
+    md += _letterdiffs_mr_md(runs)
+    return md
+
+
+def _letterdiffs_mr_md(whole_runs: list) -> list[str]:
+    """The planned map-reduce baseline: one call per letter, then three compares over the extracted positions."""
+    mr = []
+    for f in sorted((config.RESULTS / "letterdiffs").glob("mr-run*.json")):
+        d = json.loads(f.read_text())
+        mr.append(d)
+    if not mr:
+        return []
+    n_map, map_cost = 0, 0.0
+    for f in (config.RESULTS / "calls").glob("*letterpos-*.json"):
+        r = json.loads(f.read_text()).get("result") or {}
+        if isinstance(r, str):
+            try:
+                r = ast.literal_eval(r)
+            except (ValueError, SyntaxError):
+                r = {}
+        n_map += 1
+        map_cost += r.get("cost_usd") or 0
+    mp = config.RESULTS / "letterdiffs" / "map.json"
+    mapped = len(json.loads(mp.read_text()).get("letters", {})) if mp.exists() else 0
+    rows = [[d.get("run", "?"), str(d.get("pairs_returned", 0)), str(len(d.get("kept", []))), str(len(d.get("dropped", []))),
+             f"{d.get('prompt_tokens', 0):,}", f"${d.get('cost_usd', 0):.3f}", f"{(d.get('total_s') or 0) / 60:.0f} min"] for d in mr]
+    reduce_cost = sum(d.get("cost_usd", 0) for d in mr)
+    md = ["### Against a map-reduce baseline", "",
+          "Planned in `BLIND_TEST_PLAN.md` before the runs. Map: one call per letter lists every position HCD takes, "
+          f"with a checked quote ({n_map} calls including retries, {mapped} of 99 letters mapped, ${map_cost:.2f}). "
+          "Reduce: the same compare question over state law plus the extracted positions instead of the letters, run three times.", "",
+          _md_table(["Reduce run", "Pairs returned", "Kept", "Dropped (failed quote)", "Prompt tokens", "Cost", "Time"], rows), "",
+          f"* Map-reduce total: {n_map + len(mr)} calls, about ${map_cost + reduce_cost:.2f}.", ""]
+    chk = config.ROOT / "data" / "review" / "letterdiffs_mr_check.json"
+    if chk.exists():
+        c = json.loads(chk.read_text())
+        items = c.get("items", [])
+        md += [f"* {k}: {v}" for k, v in (c.get("summary") or {}).items()] + ["",
+               _md_table(["Pair", "Reduce runs", "Letter A", "Letter B", "Rule", "Run's label", "Reviewers"],
+                         [[str(i["pair"]), ", ".join(map(str, i["runs"])), i["letter_a"].split(":")[-1], i["letter_b"].split(":")[-1],
+                           i["rule"], i["explained_given"], f'{i["check_1"]} / {i["check_2"]}'] for i in items]), "",
+               "Reviewer notes are in `data/review/letterdiffs_mr_check.json`.", ""]
     return md
 
 

@@ -29,7 +29,7 @@ a:hover{text-decoration-color:var(--ink)}
 .top nav a{margin-left:28px;font-size:15px;color:var(--muted);text-decoration:none}
 .top nav a:hover{color:var(--ink)}
 
-.hero{padding:40px 0 8px}
+.hero{padding:40px 0 8px}.figs{display:flex;flex-wrap:wrap;gap:12px 40px;margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--rule)}.figs div{max-width:220px}.figs dt{font-family:var(--serif);font-size:28px;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}.figs dd{margin:4px 0 0;font-size:14px;line-height:1.4;color:var(--muted)}
 h1{font-weight:800;font-size:clamp(38px,5vw,60px);line-height:1.04;letter-spacing:-.03em;margin:0 0 24px;max-width:21ch}
 .lede{font-size:21px;line-height:1.5;color:var(--muted);margin:0 0 32px;max-width:60ch}
 .actions a{display:inline-block;font-weight:600;font-size:16px;padding:12px 18px;margin:0 12px 12px 0;border-radius:6px;text-decoration:none}
@@ -131,6 +131,11 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
   <h1>Find city rules the state has already rejected somewhere else.</h1>
   <p class="lede">Spall asks Savant about California's ADU rules with the whole rulebook in each prompt: the state law, HCD's handbook, 99 HCD review letters and the ADU rules of 16 cities and counties. Then it shows where a city repeats a rule HCD has already told another city to remove, with every quote checked word for word.</p>
   <div class="actions"><a class="go" href="cities">Check a city</a><a class="quiet" href="results">See every result</a></div>
+  <dl class="figs">
+    <div><dt>$0.32</dt><dd>to check all 16 cities against the whole rulebook</dd></div>
+    <div><dt>$0.07</dt><dd>to read a 197-item city correction sheet, item by item</dd></div>
+    <div><dt>94%</dt><dd>of each whole-library prompt served from cache after the first call</dd></div>
+  </dl>
 </div>
 
 <div class="sheet play grid" aria-label="One example, Alameda County">
@@ -296,18 +301,19 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 
 <section id="differ" class="grid">
   <div class="main">
-    <h2>A question with no short version</h2>
-    <p>Where do HCD's own letters take different positions on the same kind of rule? The answer can sit in any two of 99 letters, so a search can't know what to load, and asking pair by pair would take 4,851 calls. One call over all 99 letters, about 420,000 tokens, answered it for about two cents a run. We planned the test in advance and ran it three times.</p>
+    <h2>Where HCD's own letters differ</h2>
+    <p>Which of HCD's letters take different positions on the same kind of rule? We asked it two ways, both planned in advance: one call over all 99 letters, and the short-context way, reading each letter alone and then comparing what came out. Two reviewers checked every pair without knowing which method found it.</p>
     <table class="cmp">
-      <tr><th></th><th>Three runs</th></tr>
-      <tr><td>Pairs kept after the quote check</td><td>3, 5 and 2 (9 different pairs)</td></tr>
-      <tr><td>Both reviewers say the pair holds</td><td>6 of 9</td></tr>
-      <tr><td>Called wrong by either reviewer</td><td>0 of 9</td></tr>
+      <tr><th></th><th>Whole library</th><th>One call per letter, then compare</th></tr>
+      <tr><td>Calls</td><td>3</td><td>134</td></tr>
+      <tr><td>Estimated cost</td><td>$0.07</td><td>$0.89</td></tr>
+      <tr><td>Both reviewers say the pair holds</td><td>6 of 9</td><td>7 of 15</td></tr>
+      <tr><td>Both reviewers say wrong</td><td>0 of 9</td><td>3 of 15</td></tr>
     </table>
-    <p>Every pair it found is HCD's reading moving with a new law: owner occupancy for JADUs, a certificate of occupancy after a disaster, detached ADUs on multifamily lots, the cutoff for legalizing old unpermitted ADUs and the 750 square foot fee line. That tells anyone relying on an older letter which positions have been overtaken.</p>
+    <p>The per-letter way found one more pair that holds. The whole library got there for a twelfth of the cost and made no wrong pairs; the per-letter way paired letters that agree, because a list of positions loses the text that shows it. Every pair that holds is HCD's reading moving with a new law.</p>
   </div>
   <div class="aside">
-    <p>It is narrow: 7 of the 17 pairs returned failed the quote check, and it found no difference the law doesn't explain. We did not run the 4,851-call version, so we can't say whether it would find more.</p>
+    <p>No pair of letters came up in both. Neither found a difference the law doesn't explain.</p>
   </div>
 </section>
 

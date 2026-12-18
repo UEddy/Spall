@@ -244,3 +244,12 @@ that needs no advance guess: read each letter on its own, then compare what came
   rule found, overlap with the whole-library runs, calls, cost and time, side by side with the
   whole-library runs, however it comes out. If map-reduce finds as many pairs that hold or more,
   we say so, and the whole library's case on this question rests on cost and call count.
+
+**Result, 18 Dec 2026.** The map read 98 of the 99 letters; the Dana Point letter of August 2025
+ran out of output while reasoning on all ten tries, so it is missing from the baseline (131 map
+calls with retries, about $0.80). The three reduce runs kept 8, 3 and 9 pairs (15 distinct, about
+$0.09). The two reviewers, not told which method found a pair, say 7 of the 15 hold and 3 are
+wrong (a fourth, one reviewer). The whole-library runs: 9 distinct pairs, 6 hold, none wrong, 3
+calls, $0.07. No pair of letters was found by both. As the plan said: map-reduce found more pairs
+that hold, so the whole library's case on this question rests on cost, call count and having no
+wrong pairs. Data: `data/review/letterdiffs_mr_check.json`.

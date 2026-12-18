@@ -1,0 +1,261 @@
+{
+ "what": "Check of the planned map-reduce baseline for the letter compare (BLIND_TEST_PLAN.md): every distinct kept pair from the three reduce runs. Two Claude reviewers checked each pair separately with the same rubric as the whole-library runs, without seeing each other's notes or being told which method found the pair. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/letterdiffs_rubric.md",
+ "result_files": [
+  "results/letterdiffs/map.json",
+  "results/letterdiffs/mr-run1.json",
+  "results/letterdiffs/mr-run2.json",
+  "results/letterdiffs/mr-run3.json"
+ ],
+ "summary": {
+  "All three reduce runs": "15 distinct pairs. Reviewer 1: 9 hold, 3 weak, 3 wrong. Reviewer 2: 9 hold, 2 weak, 4 wrong. Both say holds for 7; both say wrong for 3; at least one says wrong for 4. None of the 15 is the same pair of letters as any of the whole-library runs' 9 pairs."
+ },
+ "items": [
+  {
+   "pair": 1,
+   "runs": [
+    1,
+    3
+   ],
+   "rule": "Minimum rental term imposed on JADUs",
+   "letter_a": "HCD:glendale-adu-findings-120723",
+   "letter_b": "HCD:oceanside-adu-ta-02272026",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Glendale (Dec 2023) told the city to drop its 30-day minimum for JADUs because the JADU statute had none; Oceanside (Feb 2026) lists the new 66333(g) requirement that JADU rentals run longer than 30 days. The handbook dates AB 1154's change to January 1, 2026, so the law changed between the letters.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Glendale (Dec 2023) told the city to drop its 30-day minimum rental term for JADUs because the old JADU statute had none. Oceanside (Feb 2026) lists the new section 66333(g) requirement, which AB 1154 added effective 1 Jan 2026 per the handbook."
+  },
+  {
+   "pair": 2,
+   "runs": [
+    1,
+    3
+   ],
+   "rule": "Owner-occupancy requirement for JADUs",
+   "letter_a": "HCD:ross-adu-findings-053124",
+   "letter_b": "HCD:la-mesa-adu-ta-05112026",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Ross (May 2024) required owner occupancy for every JADU, with only the agency/land trust/housing organization exceptions; La Mesa (May 2026) summarizes the AB 1154 rule limiting owner occupancy to JADUs with shared sanitation. Current 66333(b) and the handbook confirm the change took effect January 1, 2026.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Ross (May 2024) required owner occupancy for every JADU, with only the agency, land trust or housing organization exceptions. La Mesa (May 2026) states the AB 1154 rule, in force from 1 Jan 2026, that owner occupancy applies only when the JADU shares sanitation facilities."
+  },
+  {
+   "pair": 3,
+   "runs": [
+    1
+   ],
+   "rule": "Number of detached ADUs allowed on a lot with an existing multifamily dwelling",
+   "letter_a": "HCD:port-hueneme-adu-ta-012424",
+   "letter_b": "HCD:cupertino-adu-findings-04242025",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Port Hueneme (Jan 2024) applied old 65852.2(e)(1)(D), allowing two detached ADUs alongside converted units on a multifamily lot (the passage is mainly about combining unit types); Cupertino (Apr 2025) applies SB 1211's limit of eight on existing multifamily lots. SB 1211 took effect January 1, 2025, between the two letters.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Port Hueneme (Jan 2024) applied the old subdivision (e) limit of two detached ADUs on a multifamily lot. Cupertino (Apr 2025) cites SB 1211, in force 1 Jan 2025, which allows up to eight on an existing multifamily lot, capped by the number of existing units."
+  },
+  {
+   "pair": 4,
+   "runs": [
+    1
+   ],
+   "rule": "Certificate of occupancy for an ADU when the primary dwelling has none",
+   "letter_a": "HCD:fort-bragg-adu-findings-090524",
+   "letter_b": "HCD:oceanside-adu-ta-02272026",
+   "explained_given": "law_change",
+   "check_1": "weak",
+   "label_1": "law_change",
+   "note_1": "AB 462 (effective Oct 10, 2025) did add the emergency exception after Fort Bragg's letter, but the general rule Fort Bragg applied is still current law at 66328(a). Oceanside only summarizes a narrow exception (detached ADUs where the primary was damaged in a proclaimed emergency), so calling these opposing positions overstates the conflict.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Fort Bragg (Sep 2024) required the ordinance to state that the primary dwelling always gets its certificate of occupancy first. Oceanside (Feb 2026) lists the AB 462 exception, in force 10 Oct 2025. The change is a narrow exception (an emergency county, a destroyed primary dwelling, detached ADUs only), not a reversal of the general rule."
+  },
+  {
+   "pair": 5,
+   "runs": [
+    1,
+    3
+   ],
+   "rule": "Minimum separation between ADUs and other structures",
+   "letter_a": "HCD:santa-clarita-adu-03242023",
+   "letter_b": "HCD:simi-valley-adu-findings-102925",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Santa Clarita (2023) accepted a six-foot separation standard as long as an 800 sq ft ADU with four-foot setbacks could still be built; Simi Valley (2025) bars any separation beyond fire and safety for 66323 units, citing 66323(b) as added by SB 1211. For 66314 units Simi Valley still applies the 800 sq ft protection, so the difference is specifically for by-right units and comes from the law change.",
+   "check_2": "weak",
+   "label_2": "law_change",
+   "note_2": "Simi Valley still allows a separation standard for section 66314 ADUs, as long as it does not block an 800-square-foot unit, which is what Santa Clarita said. The two letters differ only on 66323/(e) units: Santa Clarita did not address them separately, and SB 1211's 66323(b) now bars the standard for them. The item presents the difference as broader than it is."
+  },
+  {
+   "pair": 6,
+   "runs": [
+    1
+   ],
+   "rule": "Front setbacks applied to by-right ADUs",
+   "letter_a": "HCD:modesto-adu-11272023",
+   "letter_b": "HCD:anaheim-adu-sb9-findings-032425",
+   "explained_given": "not_explained",
+   "check_1": "wrong",
+   "label_1": "none",
+   "note_1": "Modesto also says front setbacks are allowed if they don't preclude an 800 sq ft ADU with four-foot side and rear setbacks, which is the same rule as Anaheim's statement under 66321(b)(3). Modesto's added line about subdivision (e) units deals with by-right units, which Anaheim does not address, so the letters do not conflict and Modesto is not 'categorical' as described.",
+   "check_2": "wrong",
+   "label_2": "none",
+   "note_2": "Modesto says the same thing as Anaheim, in the sentence just before the quoted one: front setbacks may not preclude an 800-square-foot ADU. Its outright bar covers only subdivision (e) units, which Anaheim's finding under 66321(b)(3) does not address, so the letters do not conflict."
+  },
+  {
+   "pair": 7,
+   "runs": [
+    1
+   ],
+   "rule": "Prohibiting separate sale or conveyance of an ADU",
+   "letter_a": "HCD:san-bernardino-adu-findings-042226",
+   "letter_b": "HCD:napa-county-adu-findings-060126",
+   "explained_given": "different_facts",
+   "check_1": "holds",
+   "label_1": "different_facts",
+   "note_1": "Both letters apply the same law, but the ordinances differed. San Bernardino's text already carved out the 66341 exception, so HCD found it consistent and only encouraged a 66342 condo option. Napa County's blanket 'may not be sold separately' acknowledgement had no exception, so HCD required an amendment.",
+   "check_2": "holds",
+   "label_2": "different_facts",
+   "note_2": "San Bernardino's ordinance already made an exception for section 66341 sales, so HCD found it compliant. Napa County's flat bar on separate sale had no such exception, so HCD required one. Both letters apply the same rule to different ordinance text; Napa's demand also folds in the optional 66342 condominium route."
+  },
+  {
+   "pair": 8,
+   "runs": [
+    1,
+    3
+   ],
+   "rule": "Converting existing multifamily space into an ADU",
+   "letter_a": "HCD:burlingame-adu-findings-041124",
+   "letter_b": "HCD:los-angeles-adu-ta-3242026",
+   "explained_given": "not_explained",
+   "check_1": "wrong",
+   "label_1": "none",
+   "note_1": "Burlingame itself says that barring ADUs in habitable multifamily space 'aligns with' 66323(a)(3)(A), and it bases the habitable-area allowance on the general 66314 'located within' language. Los Angeles only says habitable-space units don't qualify under 66323(a)(3), which agrees with Burlingame, and it does not address 66314.",
+   "check_2": "wrong",
+   "label_2": "none",
+   "note_2": "Burlingame itself says 66323(a)(3)(A) covers non-habitable space. It found habitable-area ADUs allowed through the 66314 'located within' pathway. Los Angeles says only that units in habitable space are not eligible under 66323(a)(3), which is the same reading, so the two letters agree."
+  },
+  {
+   "pair": 9,
+   "runs": [
+    2
+   ],
+   "rule": "minimum rental term for JADUs",
+   "letter_a": "HCD:glendale-adu-findings-120723",
+   "letter_b": "HCD:la-mesa-adu-ta-05112026",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "This is the same conflict as pair 1. Glendale (2023) rejected a JADU 30-day minimum because 65852.22 had none, and La Mesa (May 2026) lists AB 1154's new 66333(g) rule requiring JADU rentals longer than 30 days, effective January 1, 2026.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "This is the same comparison as pair 1, with La Mesa in place of Oceanside. Glendale rejected a JADU minimum rental term under the old statute, and La Mesa (May 2026) states the 66333(g) requirement, which AB 1154 added effective 1 Jan 2026."
+  },
+  {
+   "pair": 10,
+   "runs": [
+    2,
+    3
+   ],
+   "rule": "number of detached ADUs allowed on a lot with a multifamily dwelling",
+   "letter_a": "HCD:port-hueneme-adu-ta-012424",
+   "letter_b": "HCD:napa-county-adu-findings-02182025",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Port Hueneme (Jan 2024) applied old (e)(1)(D)'s two-detached-unit allowance, and Napa County (Feb 2025) cites SB 1211's eight-unit allowance for existing multifamily lots (still two for proposed ones). SB 1211 took effect January 1, 2025, between the two letters.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "Port Hueneme (Jan 2024) applied the two-detached-unit limit. Napa County (Feb 2025) cites SB 1211, in force 1 Jan 2025, which allows up to eight detached ADUs on an existing multifamily lot, capped by the unit count, and two on a proposed one."
+  },
+  {
+   "pair": 11,
+   "runs": [
+    2
+   ],
+   "rule": "maximum ADU size cap of 1,200 square feet",
+   "letter_a": "HCD:martinez-adu-findings-071426",
+   "letter_b": "HCD:ukiah-adu-findings-04242025",
+   "explained_given": "different_facts",
+   "check_1": "wrong",
+   "label_1": "none",
+   "note_1": "The letters agree: Martinez says the 1,200 sq ft cap is fine for 66314 units but must not apply to 66323 units, and Ukiah says it cannot apply to 66323(a)(4) multifamily detached units. Only the remedy differs (clarify the scope or remove the cap), and that is not a difference in legal position.",
+   "check_2": "wrong",
+   "label_2": "none",
+   "note_2": "Both letters treat the 1,200-square-foot cap as valid for 66314 ADUs and invalid for 66323 units. Martinez asked for a carve-out and Ukiah asked for removal, so the difference is in the remedy, not the legal position, as the item's own 'why' concedes."
+  },
+  {
+   "pair": 12,
+   "runs": [
+    3
+   ],
+   "rule": "sequencing of ADU and primary dwelling certificates of occupancy",
+   "letter_a": "HCD:fort-bragg-adu-findings-090524",
+   "letter_b": "HCD:la-mesa-adu-ta-05112026",
+   "explained_given": "law_change",
+   "check_1": "weak",
+   "label_1": "law_change",
+   "note_1": "AB 462 (Oct 10, 2025) added the emergency exception after Fort Bragg's letter, but Fort Bragg's general rule remains current law at 66328(a). La Mesa just lists a narrow exception for detached ADUs whose primary dwelling was damaged in a proclaimed emergency, so 'different positions' overstates the conflict.",
+   "check_2": "holds",
+   "label_2": "law_change",
+   "note_2": "The same comparison as pair 4, with La Mesa (May 2026) in place of Oceanside: Fort Bragg's rule that the primary always gets its certificate first, against the AB 462 emergency exception in force from 10 Oct 2025. Position_b leaves out that the exception requires a destroyed primary dwelling and applies only to detached ADUs."
+  },
+  {
+   "pair": 13,
+   "runs": [
+    3
+   ],
+   "rule": "replacement of parking demolished or converted for an ADU",
+   "letter_a": "HCD:santa-clarita-adu-03242023",
+   "letter_b": "HCD:menifee-adu-findings-063025",
+   "explained_given": "law_change",
+   "check_1": "holds",
+   "label_1": "law_change",
+   "note_1": "Santa Clarita (2023) set the no-replacement rule as covering garages, carports and covered structures only, and Menifee (2025) found that same wording deficient because it leaves out uncovered spaces. SB 1211 added uncovered spaces to 66314(d)(11) effective January 1, 2025.",
+   "check_2": "wrong",
+   "label_2": "none",
+   "note_2": "Santa Clarita quoted the then-current statute, which named covered parking, but it also told the city to remove the replacement requirements altogether. It never said uncovered parking could be required. Menifee applies SB 1211's added mention of uncovered spaces, so this is an extension of the rule, not a different position."
+  },
+  {
+   "pair": 14,
+   "runs": [
+    3
+   ],
+   "rule": "impact fees on an ADU of exactly 750 square feet",
+   "letter_a": "HCD:hayward-adu-ta-100825",
+   "letter_b": "HCD:san-bernardino-adu-findings-042226",
+   "explained_given": "not_explained",
+   "check_1": "weak",
+   "label_1": "law_change",
+   "note_1": "The difference is real, but the law explains it. Hayward's 'Changes to ADU Law in 2019' bullet restates the old 66324 rule (exempt below 750 sq ft, chargeable at 750 or more), while San Bernardino (Apr 2026) applies SB 543's new 66311.5(c)(1), which exempts '750 square feet ... or less' and took effect January 1, 2026, per the handbook.",
+   "check_2": "weak",
+   "label_2": "law_change",
+   "note_2": "Hayward's line is not a ruling on a local rule: it is the letter's summary of the 2019 changes, citing old section 66324. SB 543, effective 1 Jan 2026 and dated after the Hayward letter (Oct 2025), changed the exemption to 750 square feet 'or less', which the handbook and the Oceanside and La Mesa letters describe as a revision. So the dates explain the difference, and the label should be law_change, not not_explained."
+  },
+  {
+   "pair": 15,
+   "runs": [
+    3
+   ],
+   "rule": "minimum height a city must allow for detached ADUs",
+   "letter_a": "HCD:santa-clarita-adu-03242023",
+   "letter_b": "HCD:rancho-cordova-adu-findings-102324",
+   "explained_given": "not_explained",
+   "check_1": "holds",
+   "label_1": "not_explained",
+   "note_1": "Both letters came after SB 897 and reviewed similar 16-foot limits, yet Santa Clarita calls 18 feet the lot-wide minimum while Rancho Cordova applies the 16/18/20/25-foot tiers (16 feet being the base in 66321(b)(4)(A)). Neither the dates nor the ordinances explain the gap; Santa Clarita's 18-foot figure looks like a misstatement.",
+   "check_2": "holds",
+   "label_2": "not_explained",
+   "note_2": "Santa Clarita (Mar 2023) says that after SB 897 the lot-wide minimum height is 18 feet. Rancho Cordova (Oct 2024) and the statute, 66321(b)(4)(A), make 16 feet the baseline for detached ADUs. Both letters came after SB 897, and neither ordinance explains the difference."
+  }
+ ]
+}

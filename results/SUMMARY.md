@@ -736,9 +736,43 @@ One call over state law, the handbook and all 99 HCD letters asks for pairs of l
 
 Reviewer notes are in `data/review/letterdiffs_check.json`. Reviewers are Claude, not lawyers.
 
+### Against a map-reduce baseline
+
+Planned in `BLIND_TEST_PLAN.md` before the runs. Map: one call per letter lists every position HCD takes, with a checked quote (131 calls including retries, 98 of 99 letters mapped, $0.80). Reduce: the same compare question over state law plus the extracted positions instead of the letters, run three times.
+
+| Reduce run | Pairs returned | Kept | Dropped (failed quote) | Prompt tokens | Cost | Time |
+|---|---|---|---|---|---|---|
+| 1 | 8 | 8 | 0 | 206,050 | $0.039 | 10 min |
+| 2 | 4 | 3 | 1 | 206,050 | $0.021 | 10 min |
+| 3 | 9 | 9 | 0 | 206,050 | $0.030 | 15 min |
+
+* Map-reduce total: 134 calls, about $0.89.
+
+* All three reduce runs: 15 distinct pairs. Reviewer 1: 9 hold, 3 weak, 3 wrong. Reviewer 2: 9 hold, 2 weak, 4 wrong. Both say holds for 7; both say wrong for 3; at least one says wrong for 4. None of the 15 is the same pair of letters as any of the whole-library runs' 9 pairs.
+
+| Pair | Reduce runs | Letter A | Letter B | Rule | Run's label | Reviewers |
+|---|---|---|---|---|---|---|
+| 1 | 1, 3 | glendale-adu-findings-120723 | oceanside-adu-ta-02272026 | Minimum rental term imposed on JADUs | law_change | holds / holds |
+| 2 | 1, 3 | ross-adu-findings-053124 | la-mesa-adu-ta-05112026 | Owner-occupancy requirement for JADUs | law_change | holds / holds |
+| 3 | 1 | port-hueneme-adu-ta-012424 | cupertino-adu-findings-04242025 | Number of detached ADUs allowed on a lot with an existing multifamily dwelling | law_change | holds / holds |
+| 4 | 1 | fort-bragg-adu-findings-090524 | oceanside-adu-ta-02272026 | Certificate of occupancy for an ADU when the primary dwelling has none | law_change | weak / holds |
+| 5 | 1, 3 | santa-clarita-adu-03242023 | simi-valley-adu-findings-102925 | Minimum separation between ADUs and other structures | law_change | holds / weak |
+| 6 | 1 | modesto-adu-11272023 | anaheim-adu-sb9-findings-032425 | Front setbacks applied to by-right ADUs | not_explained | wrong / wrong |
+| 7 | 1 | san-bernardino-adu-findings-042226 | napa-county-adu-findings-060126 | Prohibiting separate sale or conveyance of an ADU | different_facts | holds / holds |
+| 8 | 1, 3 | burlingame-adu-findings-041124 | los-angeles-adu-ta-3242026 | Converting existing multifamily space into an ADU | not_explained | wrong / wrong |
+| 9 | 2 | glendale-adu-findings-120723 | la-mesa-adu-ta-05112026 | minimum rental term for JADUs | law_change | holds / holds |
+| 10 | 2, 3 | port-hueneme-adu-ta-012424 | napa-county-adu-findings-02182025 | number of detached ADUs allowed on a lot with a multifamily dwelling | law_change | holds / holds |
+| 11 | 2 | martinez-adu-findings-071426 | ukiah-adu-findings-04242025 | maximum ADU size cap of 1,200 square feet | different_facts | wrong / wrong |
+| 12 | 3 | fort-bragg-adu-findings-090524 | la-mesa-adu-ta-05112026 | sequencing of ADU and primary dwelling certificates of occupancy | law_change | weak / holds |
+| 13 | 3 | santa-clarita-adu-03242023 | menifee-adu-findings-063025 | replacement of parking demolished or converted for an ADU | law_change | holds / wrong |
+| 14 | 3 | hayward-adu-ta-100825 | san-bernardino-adu-findings-042226 | impact fees on an ADU of exactly 750 square feet | not_explained | weak / weak |
+| 15 | 3 | santa-clarita-adu-03242023 | rancho-cordova-adu-findings-102324 | minimum height a city must allow for detached ADUs | not_explained | holds / holds |
+
+Reviewer notes are in `data/review/letterdiffs_mr_check.json`.
+
 ## Cost and speed
 
-* Savant calls logged: 2619
-* Prompt tokens: 371,883,482 (of which cached: 305,021,568); output tokens: 40,126,110
+* Savant calls logged: 2753
+* Prompt tokens: 373,203,496 (of which cached: 305,693,952); output tokens: 41,772,004
 * Largest single prompt: 2,165,767 tokens
-* Estimated cost of every call above: $29.80, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.
+* Estimated cost of every call above: $30.69, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.

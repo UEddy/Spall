@@ -664,6 +664,7 @@ def build() -> Path:
     out.write_text("\n".join(md))
     _html(md, sweep)
     _cities_html()
+    _forms_html()
     return out
 
 
@@ -705,6 +706,108 @@ def _builder_md() -> list[str]:
             "Each run reads one city form against the whole library in one call. A form is a blank list of standard items; "
             "the run says, item by item, whether State ADU Law lets the city require it. Reviewer checks are blind and not by a lawyer.", "",
             _md_table(["City", "Run", "Items", "Allowed / not allowed / unclear", "Cost", "Check"], rows), ""] + notes + [""]
+
+
+def _forms_html() -> None:
+    """docs/forms.html: the latest builder run on each real city form, item by item, with the reviewer check."""
+    latest: dict = {}
+    for f in sorted((config.RESULTS / "builder").glob("*.json")):
+        m = re.fullmatch(r"(.+?)(?:-v(\d+)|-first-text)?", f.stem)
+        base, v = m.group(1), int(m.group(2) or 1) if not f.stem.endswith("first-text") else 0
+        if base.startswith("sample"):
+            continue
+        if base not in latest or v > latest[base][0]:
+            latest[base] = (v, f)
+    if not latest:
+        return
+    checks = {}
+    for f in (config.ROOT / "data" / "review").glob("builder_*check.json"):
+        meta = json.loads(f.read_text())
+        if meta.get("result_file"):
+            checks[Path(meta["result_file"]).name] = meta
+    samples = {}
+    man = config.ROOT / "data" / "manifests" / "samples.csv"
+    if man.exists():
+        import csv
+        for row in csv.DictReader(man.open()):
+            samples[row.get("id", "")] = row
+    esc = html.escape
+    label = {"allowed": "Allowed", "not_allowed": "Not allowed", "unclear": "Unclear"}
+    nav, secs = [], []
+    for base, (v, f) in sorted(latest.items(), key=lambda kv: kv[0]):
+        b = json.loads(f.read_text())
+        chk = checks.get(f.name, {})
+        byitem = {x["item"]: x for x in chk.get("items", [])}
+        city = b.get("city") or base
+        n = defaultdict(int)
+        for it in b["items"]:
+            n[it.get("verdict", "?")] += 1
+        rows = []
+        for it in b["items"]:
+            vd = it.get("verdict", "?")
+            qc = it.get("quote_checks") or {}
+            iq = it.get("item_quote") if qc.get("item_quote") else None
+            c = byitem.get(it.get("item"))
+            rev = ""
+            if c:
+                rev = ("<p class=chk><b>Reviewer check: " + esc(str(c.get("check_1"))) + " / " + esc(str(c.get("check_2"))) + ".</b> "
+                       + esc(c.get("note_1") or "") + "</p>")
+            sup = "".join(f'<p class=src>HCD letter <b>{esc(str(x.get("doc", "")).split(":")[-1])}</b></p>'
+                          f'<blockquote>{esc(x.get("quote", ""))}</blockquote>' for x in it.get("support") or [])
+            rows.append(
+                f'<article data-v="{esc(vd)}"><p class=sec><b>Item {esc(str(it.get("item", "")))}'
+                + (f' &middot; {esc(it["heading"])}' if it.get("heading") else "") + "</b>"
+                f'<span class="runs v-{esc(vd)}">{esc(label.get(vd, vd))}</span></p>'
+                + (f'<blockquote class=city>{esc(iq)}</blockquote>' if iq else
+                   "<p class=meta>The item's wording is not shown: it failed the word-for-word check.</p>")
+                + f'<p>{esc(it.get("reason", ""))}</p>'
+                + (f'<p class=law>{esc(it.get("law_cite", ""))}: <i>{esc(it["law_quote"])}</i></p>' if it.get("law_quote") else "")
+                + (f"<div class=l>{sup}</div>" if sup else "") + rev + "</article>")
+        smp = samples.get(base, {})
+        url = smp.get("url", "")
+        summ = chk.get("summary") or {}
+        lines = []
+        if isinstance(summ, dict):
+            if summ.get("allowed_sample"):
+                lines.append("“Allowed”, 30 drawn at random: " + summ["allowed_sample"])
+            if summ.get("flagged"):
+                lines.append("“Not allowed” or “unclear”, every one: " + summ["flagged"])
+        nav.append(f'<option value="{esc(base)}">{esc(city)}</option>')
+        secs.append(
+            f'<section id="{esc(base)}"><h2>{esc(city)}</h2>'
+            f'<p class=meta>{esc(smp.get("title", base))}'
+            + (f' &middot; <a href="{esc(url)}">blank form</a>' if url.startswith("https://") else "")
+            + f' &middot; run {v}, {sum(n.values())} items, about ${b.get("cost_usd", 0):.2f}</p>'
+            f'<p class=meta>{n["allowed"]} allowed, {n["not_allowed"]} not allowed, {n["unclear"]} unclear.</p>'
+            + "".join(f"<p class=chk>{esc(x)}</p>" for x in lines)
+            + "".join(rows) + "</section>")
+    css = _page_css() + (".v-not_allowed{color:var(--red);font-weight:600}.v-unclear{color:var(--law);font-weight:600}"
+                         ".filters{display:flex;gap:24px;flex-wrap:wrap}article[hidden]{display:none}")
+    js = ("<script>const s=document.getElementById('form'),k=document.getElementById('kind'),"
+          "secs=[...document.querySelectorAll('section')],arts=[...document.querySelectorAll('article')];"
+          "function show(){secs.forEach(x=>x.hidden=s.value&&x.id!==s.value);"
+          "arts.forEach(a=>a.hidden=k.value&&(k.value==='flagged'?a.dataset.v==='allowed':a.dataset.v!==k.value));"
+          "if(s.value)history.replaceState(null,'','#'+s.value)}"
+          "s.addEventListener('change',show);k.addEventListener('change',show);"
+          "const h=location.hash.slice(1);if(h&&document.getElementById(h))s.value=h;show()</script>")
+    page = ("<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\">"
+            "<title>Spall: builder mode on real city forms</title>" + _FONTS + f"<style>{css}</style></head><body><div class=page>"
+            '<header class=top><a class=word href="./">Spall</a><nav><a href="cities">Check a city</a><a href="results">All results</a></nav></header>'
+            "<h1>Builder mode on real city forms</h1>"
+            "<p class=lede>Each form was read item by item in one call, against the state law, HCD's handbook and all 99 HCD letters. "
+            "For each item, Spall says whether State ADU Law lets the city require it. Two Claude reviewers then checked the verdicts "
+            "separately. When Spall says a city may ask for something, it is almost always right; when it says a city may not, "
+            "treat it as a question to raise, not an answer. Every quote shown passed a word-for-word check.</p>"
+            '<div class="pick filters"><div><label for=form>Form</label><select id=form><option value="">Both</option>'
+            + "".join(nav) + "</select></div><div><label for=kind>Verdicts</label><select id=kind>"
+            '<option value="flagged">Not allowed or unclear</option><option value="">All</option>'
+            '<option value="not_allowed">Not allowed</option><option value="unclear">Unclear</option>'
+            '<option value="allowed">Allowed</option></select></div></div>' + "".join(secs) +
+            "<p class=foot>Built from <code>results/builder/</code> and <code>data/review/builder_*_check.json</code> by "
+            "<code>python -m spall report</code>. Reviewer checks read holds, weak or wrong, first reviewer / second reviewer, "
+            "with the first reviewer's note; both notes are in the check files. Reviewers are Claude, not lawyers. "
+            "Spall reports what the documents show. It is not legal advice.</p></div>" + js + "</body></html>")
+    (config.DOCS / "forms.html").write_text(page)
 
 
 def _lib():
@@ -837,6 +940,43 @@ def _html(md_lines: list[str], sweep: dict | None) -> None:
     (config.DOCS / "results.html").write_text(page)  # docs/index.html is the hand-made landing page
 
 
+def _page_css() -> str:
+    return (":root{--ink:#1F2B44;--muted:#5B6577;--rule:#D8DDE5;--red:#C9372C;--law:#3A5BA0;--mark:#FBE7A1;"
+           "--sans:'Public Sans',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif}"
+           "*{box-sizing:border-box}body{margin:0;color:var(--ink);font:400 17px/1.55 var(--sans);font-variant-numeric:tabular-nums}"
+           "a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:3px;text-decoration-thickness:2px}"
+           "a:hover{text-decoration-color:var(--ink)}:focus-visible{outline:3px solid var(--law);outline-offset:3px}"
+           ".page{max-width:880px;margin:0 auto;padding:0 28px 80px}"
+           ".top{display:flex;align-items:baseline;justify-content:space-between;padding:28px 0}"
+           ".word{font-weight:800;font-size:22px;letter-spacing:-.02em;text-decoration:none}"
+           ".top nav a{margin-left:24px;font-size:15px;color:var(--muted);text-decoration:none}"
+           "h1{font-weight:800;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em;margin:24px 0 16px}"
+           ".lede{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 24px}"
+           "label{font-weight:600;font-size:15px;display:block;margin:0 0 6px}"
+           "select{font:500 17px var(--sans);color:var(--ink);padding:10px 12px;border:2px solid var(--ink);border-radius:6px;"
+           "background:#fff;min-width:min(100%,360px)}"
+           ".pick{position:sticky;top:0;background:#fff;padding:14px 0;border-bottom:2px solid var(--ink);z-index:2}"
+           "section{padding:48px 0 0}section[hidden]{display:none}"
+           "h2{font-weight:800;font-size:30px;letter-spacing:-.02em;margin:0 0 4px}.meta{color:var(--muted);font-size:15px}"
+           "article{border-top:1px solid var(--rule);padding:22px 0 6px}"
+           ".sec{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin:0 0 8px;font-size:15px}"
+           ".runs{font-size:13px;color:var(--muted);white-space:nowrap}.runs.r3{color:var(--ink);font-weight:600}"
+           "blockquote{margin:0 0 10px;font-family:var(--serif);font-size:17px;line-height:1.5}"
+           "blockquote.city{font-size:20px;background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/4px 100%;padding-left:16px}"
+           ".l{margin:12px 0 0 16px;padding-left:14px;border-left:3px solid var(--red)}"
+           ".src{font-size:14px;color:var(--muted);margin:0 0 4px}.src b{color:var(--ink);font-weight:600}"
+           ".law{font-size:14px;color:var(--muted);border-left:3px solid var(--law);padding-left:10px;margin:0 0 8px}"
+           ".law i{font-family:var(--serif);font-style:normal;color:var(--ink)}"
+           ".chk{font-size:14px;background:#F4F6F9;padding:8px 10px;border-radius:4px}"
+           ".foot{color:var(--muted);font-size:14px;margin-top:56px}"
+           "@media(max-width:600px){.l{margin-left:0}.sec{flex-direction:column;gap:2px}}")
+
+
+_FONTS = ('<link rel=preconnect href="https://fonts.googleapis.com"><link rel=preconnect href="https://fonts.gstatic.com" crossorigin>'
+          '<link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;800'
+          '&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">')
+
+
 def _cities_html() -> None:
     """docs/cities.html: for each city text, the provisions the whole-library sweep flagged, most-repeated first."""
     runs = [r for r in (_load(f) for f in ("sweep.json", "sweep.r2.json", "sweep.r3.json")) if r]
@@ -893,38 +1033,7 @@ def _cities_html() -> None:
             + (f' &middot; <a href="{esc(src)}">source text</a>' if src.startswith("https://") else "")
             + (f' &middot; fetched {esc(c.meta.get("fetched", ""))}' if c.meta.get("fetched") else "") + "</p>"
             + ("".join(rows) or "<p>Nothing flagged.</p>") + "</section>")
-    css = (":root{--ink:#1F2B44;--muted:#5B6577;--rule:#D8DDE5;--red:#C9372C;--law:#3A5BA0;--mark:#FBE7A1;"
-           "--sans:'Public Sans',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif}"
-           "*{box-sizing:border-box}body{margin:0;color:var(--ink);font:400 17px/1.55 var(--sans);font-variant-numeric:tabular-nums}"
-           "a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:3px;text-decoration-thickness:2px}"
-           "a:hover{text-decoration-color:var(--ink)}:focus-visible{outline:3px solid var(--law);outline-offset:3px}"
-           ".page{max-width:880px;margin:0 auto;padding:0 28px 80px}"
-           ".top{display:flex;align-items:baseline;justify-content:space-between;padding:28px 0}"
-           ".word{font-weight:800;font-size:22px;letter-spacing:-.02em;text-decoration:none}"
-           ".top nav a{margin-left:24px;font-size:15px;color:var(--muted);text-decoration:none}"
-           "h1{font-weight:800;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em;margin:24px 0 16px}"
-           ".lede{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 24px}"
-           "label{font-weight:600;font-size:15px;display:block;margin:0 0 6px}"
-           "select{font:500 17px var(--sans);color:var(--ink);padding:10px 12px;border:2px solid var(--ink);border-radius:6px;"
-           "background:#fff;min-width:min(100%,360px)}"
-           ".pick{position:sticky;top:0;background:#fff;padding:14px 0;border-bottom:2px solid var(--ink);z-index:2}"
-           "section{padding:48px 0 0}section[hidden]{display:none}"
-           "h2{font-weight:800;font-size:30px;letter-spacing:-.02em;margin:0 0 4px}.meta{color:var(--muted);font-size:15px}"
-           "article{border-top:1px solid var(--rule);padding:22px 0 6px}"
-           ".sec{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin:0 0 8px;font-size:15px}"
-           ".runs{font-size:13px;color:var(--muted);white-space:nowrap}.runs.r3{color:var(--ink);font-weight:600}"
-           "blockquote{margin:0 0 10px;font-family:var(--serif);font-size:17px;line-height:1.5}"
-           "blockquote.city{font-size:20px;background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/4px 100%;padding-left:16px}"
-           ".l{margin:12px 0 0 16px;padding-left:14px;border-left:3px solid var(--red)}"
-           ".src{font-size:14px;color:var(--muted);margin:0 0 4px}.src b{color:var(--ink);font-weight:600}"
-           ".law{font-size:14px;color:var(--muted);border-left:3px solid var(--law);padding-left:10px;margin:0 0 8px}"
-           ".law i{font-family:var(--serif);font-style:normal;color:var(--ink)}"
-           ".chk{font-size:14px;background:#F4F6F9;padding:8px 10px;border-radius:4px}"
-           ".foot{color:var(--muted);font-size:14px;margin-top:56px}"
-           "@media(max-width:600px){.l{margin-left:0}.sec{flex-direction:column;gap:2px}}")
-    fonts = ('<link rel=preconnect href="https://fonts.googleapis.com"><link rel=preconnect href="https://fonts.gstatic.com" crossorigin>'
-             '<link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;800'
-             '&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">')
+    css, fonts = _page_css(), _FONTS
     js = ("<script>const s=document.getElementById('city'),all=[...document.querySelectorAll('section')];"
           "function show(id){all.forEach(x=>x.hidden=id&&x.id!==id);if(id)history.replaceState(null,'','#'+id)}"
           "s.addEventListener('change',()=>show(s.value));"

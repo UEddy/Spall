@@ -42,7 +42,7 @@ loaded texts; a city may have changed them since.
 |---|---|---|
 | City sweep | Rules in force in one city that HCD has rejected in another, each with the city's text, HCD's words and the statute, all quote-checked | `python -m spall sweep` |
 | Check a city | Pick one of the 16 cities and read each rule the whole-library sweep flagged there, how many runs flagged it, HCD's words, the statute and the sample-check verdict where there is one | [`docs/cities.html`](docs/cities.html), built by `python -m spall report` |
-| Builder mode | Give it a city's corrections letter or form as a text file; each item comes back allowed, not allowed or unclear under state law, with checked quotes and the cost of the call | `python -m spall builder letter.txt` |
+| Builder mode | Give it a city's corrections letter or form as a text file; each item comes back allowed, not allowed or unclear under state law, with checked quotes and the cost of the call. Every verdict on two real city forms, with the reviewer checks, is on [`docs/forms.html`](docs/forms.html) | `python -m spall builder letter.txt` |
 | Blind test | Can Savant find what HCD found in a city's ordinance, without seeing that city's own letter? Scored against HCD's real findings | `python -m spall blind <city>` then `judge <city>` |
 | Quote-match filter | Every quote Spall shows is checked against the loaded source. Quotes that don't match are dropped and counted, never shown | built into every command |
 
@@ -360,7 +360,7 @@ What this shows:
   run flagged that line as not allowed; the next three marked it allowed, one of them while noting
   the problem at exactly 750 square feet in its reason.
 
-Every verdict and both reviewers' notes are in `data/review/builder_*_check.json`; every run is in
+Every verdict is on the forms page ([`docs/forms.html`](docs/forms.html)); both reviewers' notes are in `data/review/builder_*_check.json`; every run is in
 `results/builder/` and summed up in `results/SUMMARY.md`.
 
 ## Cost and speed

@@ -1,0 +1,9 @@
+{
+  "city": "Burbank",
+  "prompt_tokens": 437968,
+  "cached_tokens": 419328,
+  "completion_tokens": 47822,
+  "ttft_s": 6.46,
+  "total_s": 457.62,
+  "cost_usd": 0.03
+}

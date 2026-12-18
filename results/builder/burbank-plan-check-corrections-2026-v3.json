@@ -1,0 +1,3156 @@
+{
+  "city": "Burbank",
+  "items": [
+    {
+      "item": 1,
+      "heading": "APPLICATION:",
+      "item_quote": "A separate permit is required for any of the following:",
+      "verdict": "allowed",
+      "reason": "Cities may require separate permits for distinct scopes of work, and for a detached garage replaced by an ADU the demolition permit must be reviewed with the ADU application and issued at the same time.",
+      "law_cite": "Gov. Code 66314(e)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Require that a demolition permit for a detached garage that is to be replaced with an accessory dwelling unit be reviewed with the application for the accessory dwelling unit and issued at the same time.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "heading": "APPLICATION:",
+      "item_quote": "A Geotechnical\\Soils report is required when any of the following conditions are met:",
+      "verdict": "allowed",
+      "reason": "This is a building-code submittal requirement triggered by site and structural conditions, and ADUs must comply with local building code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "heading": "APPLICATION:",
+      "item_quote": "New architect or engineer of record",
+      "verdict": "allowed",
+      "reason": "Identifying the licensed professional of record is part of building permit processing, not an ADU development standard.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "heading": "APPLICATION:",
+      "item_quote": "Provide an 8-1/2”x11” reduced copy of the Site Plan. (One copy required)",
+      "verdict": "allowed",
+      "reason": "A submittal format requirement does not restrict the creation of an ADU.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "heading": "APPLICATION:",
+      "item_quote": "Deferred Submittals for any element of a single-family dwelling, except fire sprinklers & roof truss, shall not be allowed.",
+      "verdict": "allowed",
+      "reason": "This governs how the building permit is processed, not whether the ADU may be built, and ADUs remain subject to the local building code.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "heading": "ADDITIONAL FEES:",
+      "item_quote": "Significant changes to the original scope of work will require a modification to the Construction Valuation.",
+      "verdict": "allowed",
+      "reason": "Valuation-based permit fees are ordinary permit fees, which ADU law leaves to the fee provisions it incorporates.",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A local agency may charge a fee to reimburse it for costs incurred to implement this section, including the costs of adopting or amending any ordinance that provides for the creation of an accessory dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "heading": "ADDITIONAL FEES:",
+      "item_quote": "Excessive number of resubmittals.",
+      "verdict": "allowed",
+      "reason": "A cost-recovery fee for repeated plan review is a permit-processing fee, not a standard limiting ADU creation.",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A local agency may charge a fee to reimburse it for costs incurred to implement this section, including the costs of adopting or amending any ordinance that provides for the creation of an accessory dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "heading": "ADDITIONAL FEES:",
+      "item_quote": "The permit application is nearing or has passed the expiration date.",
+      "verdict": "allowed",
+      "reason": "Permit application expiration and extension procedures are ordinary administrative rules.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "heading": "ADDITIONAL FEES:",
+      "item_quote": "A Community Development Fee of $ _______________ must be paid.",
+      "verdict": "unclear",
+      "reason": "The form does not say whether this is an impact fee, which would be barred for an ADU of 750 square feet or less, or a different fee.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 10,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "The following plans are required for plan review and shall be drawn to scale with sufficient clarity.",
+      "verdict": "allowed",
+      "reason": "Drawing standards for plan review are ordinary submittal requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "SITE PLAN:",
+      "verdict": "allowed",
+      "reason": "A properly drawn site plan is needed to check setbacks and lot conditions under the building code.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 12,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "EXISTING FLOOR PLAN and/or DEMOLITION PLAN",
+      "verdict": "allowed",
+      "reason": "Documenting existing conditions and demolition is standard plan review practice.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 13,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "FLOOR PLAN:",
+      "verdict": "allowed",
+      "reason": "Floor plan content and scale requirements are ordinary plan review items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 14,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "ROOF PLAN",
+      "verdict": "allowed",
+      "reason": "A dimensioned roof plan supports structural and fire-resistance review.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 15,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "BUILDING ELEVATIONS & SECTIONS:",
+      "verdict": "allowed",
+      "reason": "Elevation and section drawings are standard building plan review material.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 16,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "BUILDING CROSS SECTIONS",
+      "verdict": "allowed",
+      "reason": "Cross sections showing dimensions, insulation and framing are building-code submittal items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 17,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "Details and dimensions must be specific to area of reference",
+      "verdict": "allowed",
+      "reason": "Requiring specific rather than generic details is a drafting standard.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 18,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "ARCHITECTURAL DETAILS",
+      "verdict": "allowed",
+      "reason": "Cross-referenced architectural details are standard submittal content.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 19,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "Identify all “Egress” windows/doors",
+      "verdict": "allowed",
+      "reason": "Egress identification is a life-safety requirement of the building code.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 20,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "FRAMING PLANS:",
+      "verdict": "allowed",
+      "reason": "Framing plans at a matching scale are standard structural review items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 21,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "FOUNDATION PLAN",
+      "verdict": "allowed",
+      "reason": "A dimensioned foundation plan is a standard structural submittal.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 22,
+      "heading": "PLAN REQUIREMENTS:",
+      "item_quote": "STRUCTURAL FOUNDATION, ROOF, and FLOOR FRAMING PLANS",
+      "verdict": "allowed",
+      "reason": "Structural plans with cross-referenced details and a grid system are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 23,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "Provide drawings and calculations, uploaded to ProjectDOX for electronic review.",
+      "verdict": "allowed",
+      "reason": "Electronic submittal and review format is an administrative requirement.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 24,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "Sets must be deemed complete.",
+      "verdict": "allowed",
+      "reason": "Completeness review of the application is expressly part of the state process.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 25,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "See the marked-up set of plans for additional corrections.",
+      "verdict": "allowed",
+      "reason": "Commenting on the checked set is a normal part of plan review.",
+      "law_cite": "Gov. Code 66317(b)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "return in writing a full set of comments to the applicant with a list of items that are defective or deficient and a description of how the application can be remedied by the applicant",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 26,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "Revised plans and calculations shall incorporate or address all comments marked on the original checked set of plans, calculations, and this plan review checklist",
+      "verdict": "allowed",
+      "reason": "Requiring a response to each comment is part of the review process.",
+      "law_cite": "Gov. Code 66317(b)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "return in writing a full set of comments to the applicant with a list of items that are defective or deficient and a description of how the application can be remedied by the applicant",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 27,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "A written response to each comment and show where and how it has been addressed is required.",
+      "verdict": "allowed",
+      "reason": "A written response to comments is a procedural requirement that does not limit ADU creation.",
+      "law_cite": "Gov. Code 66317(b)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "return in writing a full set of comments to the applicant with a list of items that are defective or deficient and a description of how the application can be remedied by the applicant",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 28,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "Identify the sheet number and detail or reference note on the revised plans where the corrections are made.",
+      "verdict": "allowed",
+      "reason": "Organizational requirements for resubmittals are administrative.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 29,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "Itemize any changes, revisions, or additions made to drawings that are not a direct answer to a correction on a separate sheet.",
+      "verdict": "allowed",
+      "reason": "Itemizing revisions is a procedural submittal rule.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 30,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "All plans and calculations shall be stamped and signed (wet or electronically) by the architect or engineer of record, licensed by the State of California. (BP 5537, 6735)",
+      "verdict": "allowed",
+      "reason": "Professional stamping requirements are part of the building permit process.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 31,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "Plans are illegible and/or prints are too light/dark.",
+      "verdict": "allowed",
+      "reason": "Legibility is a basic submittal requirement.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 32,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "Submitted plans and related documents are not complete.",
+      "verdict": "allowed",
+      "reason": "Incomplete submittals may be returned with a list of missing items, as state law provides.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 33,
+      "heading": "PLAN REVIEW:",
+      "item_quote": "Additional reviewing time may be necessary upon re-submittal.",
+      "verdict": "allowed",
+      "reason": "Review of a resubmitted application is contemplated by the state process, subject to its timelines.",
+      "law_cite": "Gov. Code 66317(a)(2)(E)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "This additional application is subject to the timelines and requirements specified in subparagraph (A).",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 34,
+      "heading": "DEPARTMENT CLEARANCES:",
+      "item_quote": "All City Clearance Sign-Offs Are To Be Provided Through ProjectDOX:",
+      "verdict": "allowed",
+      "reason": "Coordination among reviewing departments is contemplated by the permitting agency definition, provided approvals stay ministerial.",
+      "law_cite": "Gov. Code 66313(k)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Permitting agency” means any entity that is involved in the review of a permit for an accessory dwelling unit or junior accessory dwelling unit and for which there is no substitute",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 35,
+      "heading": "COVER SHEET:",
+      "item_quote": "Provide complete contact information for applicant, owner, designer, architect/engineer, contractor",
+      "verdict": "allowed",
+      "reason": "Contact information on the cover sheet is a routine submittal item.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 36,
+      "heading": "COVER SHEET:",
+      "item_quote": "Provide a complete detailed description of the Scope of Work.",
+      "verdict": "allowed",
+      "reason": "Describing the scope of work is a standard application requirement.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 37,
+      "heading": "COVER SHEET:",
+      "item_quote": "Provide a code analysis stating:",
+      "verdict": "allowed",
+      "reason": "A code analysis (occupancy, construction type, height, units, sprinklers, fire zone) is building-code information.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 38,
+      "heading": "COVER SHEET:",
+      "item_quote": "Provide a complete Index of drawings.",
+      "verdict": "allowed",
+      "reason": "An index is an organizational submittal item.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 39,
+      "heading": "COVER SHEET:",
+      "item_quote": "SCAQMD Rule 1403 requires the contractor to file a Demolition Notification with the SCAQMD 10 days prior to issuance of a Demolition Permit.",
+      "verdict": "allowed",
+      "reason": "This is an air-quality regulatory requirement tied to demolition permits, not an ADU development standard.",
+      "law_cite": "Gov. Code 66314(e)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Require that a demolition permit for a detached garage that is to be replaced with an accessory dwelling unit be reviewed with the application for the accessory dwelling unit and issued at the same time.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 40,
+      "heading": "COVER SHEET:",
+      "item_quote": "Per SENATE BILL 13 (SB 13) Accessory Dwelling Unit’s 750 Square Feet and over are allowed to be charged a proportional Development Impact Fee.",
+      "verdict": "allowed",
+      "reason": "This tracks the statutory rule that ADUs above 750 square feet may be charged fees proportionally to the primary dwelling.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "Any impact fees charged for an accessory dwelling unit that has more than 750 square feet of interior livable space shall be charged proportionately in relation to the square footage of the primary dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 41,
+      "heading": "COVER SHEET:",
+      "item_quote": "Provide Primary Residence’s existing square footage as shown on the Los Angeles Counter Assessor Portal",
+      "verdict": "allowed",
+      "reason": "The primary dwelling's square footage is the basis for calculating proportional impact fees.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "Any impact fees charged for an accessory dwelling unit that has more than 750 square feet of interior livable space shall be charged proportionately in relation to the square footage of the primary dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 42,
+      "heading": "COVER SHEET:",
+      "item_quote": "DEVELOPMENT IMPACT FEES (DIF) PROPORTIONAL TO SQUARE FOOTAGE:",
+      "verdict": "allowed",
+      "reason": "Charging impact fees proportionally by square footage is exactly what the statute requires for ADUs over 750 square feet.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "Any impact fees charged for an accessory dwelling unit that has more than 750 square feet of interior livable space shall be charged proportionately in relation to the square footage of the primary dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 43,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "A minimum 22”x30” attic access at 30” minimum clear headroom. (CRC R807.1; CMC 304.4)",
+      "verdict": "allowed",
+      "reason": "Attic access dimensions are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 44,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "A minimum 20”x30” attic access at 30” minimum clear headroom. (CBC 1209.2)",
+      "verdict": "allowed",
+      "reason": "Attic access dimensions are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 45,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Water closet or bidet shall be set no closer than 15” from its center to any side wall or obstruction",
+      "verdict": "allowed",
+      "reason": "Fixture clearances are plumbing-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 46,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Show a minimum shower area of 1024 S.I. with a 30” diameter, clear turning circle. (CPC 408.7)",
+      "verdict": "allowed",
+      "reason": "Shower size and clearance standards come from the plumbing code.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 47,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Shower floors and walls above bathtubs with installed shower head shall be finished with a nonabsorbent surface",
+      "verdict": "allowed",
+      "reason": "Waterproofing of shower surfaces is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 48,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "HVAC System Requirements: Provide Information on Floor Plan",
+      "verdict": "allowed",
+      "reason": "Showing mechanical equipment location and specifications is standard plan review.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 49,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Provide verification of HVAC system that unit meets South Coast Air Quality Management District’s (SCAQMD) Rule 1146.2",
+      "verdict": "allowed",
+      "reason": "Appliance emission requirements are building and air-quality code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 50,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Water Heater: Provide Information on Floor Plan",
+      "verdict": "allowed",
+      "reason": "Water heater location, type and code clearances are building-code items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 51,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Smoke Detectors: Provide Information on Floor Plan (CRC 310.3 / CBC 907.2.11.1)",
+      "verdict": "allowed",
+      "reason": "Smoke alarm requirements are life-safety building standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 52,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Carbon Monoxide Alarm: Provide Information on Floor Plan (CRC R311 / CBC 915)",
+      "verdict": "allowed",
+      "reason": "Carbon monoxide alarm requirements are life-safety building standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 53,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Clothes Dryer: Provide Information on Floor Plan",
+      "verdict": "allowed",
+      "reason": "Dryer exhaust requirements come from the mechanical code.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 54,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Fireplace: Provide Information on Floor Plan",
+      "verdict": "allowed",
+      "reason": "Fireplace construction and air-quality restrictions are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 55,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Roofing: Provide Information on Roof Plan",
+      "verdict": "allowed",
+      "reason": "Roof covering, cool-roof and product listing requirements are building and energy code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 56,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Ventilation Calculations: Provide Information on Roof Plan",
+      "verdict": "allowed",
+      "reason": "Attic and roof ventilation calculations are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 57,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Under-floor cross-ventilation of not less than 1/150 of under floor area.",
+      "verdict": "allowed",
+      "reason": "Under-floor ventilation is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 58,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Any addition or changes made to the approved Exterior elevation design either on the drawings or during construction will require Planning Division and Building & Safety Division review and approval",
+      "verdict": "unclear",
+      "reason": "The documents do not settle whether planning sign-off on changed elevations is a prohibited separate zoning review, and design standards cannot be applied to section 66323 units at all.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall not include any discretionary processes, provisions, or requirements for those units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 59,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Show new exterior elevations. Include exterior elevations of all walls removed and new openings cut into existing walls.",
+      "verdict": "allowed",
+      "reason": "Showing new and altered elevations is standard plan content.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 60,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "On the exterior elevations, dimension the distance from eave to property line.",
+      "verdict": "allowed",
+      "reason": "Eave-to-property-line dimensions are needed to check fire separation and setbacks.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 61,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Show detail of No. 26 galvanized sheet gage weep screed with a 3-1/2” flange at stucco siding placed a minimum of 4 inches above earth or 2 inches above paved areas.",
+      "verdict": "allowed",
+      "reason": "Weep screed detailing is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 62,
+      "heading": "DESIGN REQUIREMENTS:",
+      "item_quote": "Section: Provide full height cross-section showing framing, interior/exterior sheathing, plate height, insulation, foundation, finish grade, etc.",
+      "verdict": "allowed",
+      "reason": "A full-height section is standard plan review content.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 63,
+      "heading": "FIRE-RESISTANCE RATED CONSTRUCTION:",
+      "item_quote": "Sprinklered Construction: Provide assembly detail for exterior walls with < 3ft fire separation distance shall be 1-hour rated construction with exposure from outside and shall have no openings.",
+      "verdict": "allowed",
+      "reason": "Fire-separation wall ratings are building and fire code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 64,
+      "heading": "FIRE-RESISTANCE RATED CONSTRUCTION:",
+      "item_quote": "Provide assembly detail for projections (e.g. eave overhangs or cornices) with ≥ 2ft. to <3 ft. minimum fire separation distance shall be 1-hour rated on the underside",
+      "verdict": "allowed",
+      "reason": "Projection fire-rating details are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 65,
+      "heading": "FIRE-RESISTANCE RATED CONSTRUCTION:",
+      "item_quote": "Non-Sprinklered Construction: Provide assembly detail for exterior walls with < 3ft fire separation distance shall be 1-hour rated construction with exposure from both sides and shall have no openings",
+      "verdict": "allowed",
+      "reason": "Fire-separation wall ratings are building and fire code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 66,
+      "heading": "FIRE-RESISTANCE RATED CONSTRUCTION:",
+      "item_quote": "Provide assembly detail for exterior walls with 3ft to <5 ft. minimum fire separation distance shall be 1- hour rated construction with exposure from both sides, have 25% maximum of wall area openings",
+      "verdict": "allowed",
+      "reason": "Wall ratings and opening limits in the 3 to 5 foot separation range are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 67,
+      "heading": "FIRE-RESISTANCE RATED CONSTRUCTION:",
+      "item_quote": "Provide assembly detail for projections (e.g., eave overhangs or cornices) with ≥ 2ft. to < 5ft. minimum fire separation distance shall be 1-hour rated on the underside",
+      "verdict": "allowed",
+      "reason": "Projection fire-rating details are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 68,
+      "heading": "FIRE-RESISTANCE RATED CONSTRUCTION:",
+      "item_quote": "Detached garages accessory to a dwelling located within 2 ft. of a lot line are permitted to have roof eave projections not exceeding 4”",
+      "verdict": "allowed",
+      "reason": "This describes a building-code allowance for eave projections near lot lines.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 69,
+      "heading": "FIRE-RESISTANCE RATED CONSTRUCTION:",
+      "item_quote": "Provide assembly details for vertically and/or horizontally separation, showing fire rating, between dwelling units.",
+      "verdict": "allowed",
+      "reason": "Dwelling-unit separation, sound transmission and sprinkler information are building-code items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 70,
+      "heading": "FIRE-RESISTANCE RATED CONSTRUCTION:",
+      "item_quote": "Buildings adjacent to ascending or descending slopes steeper than 33.3% (1 unit vertical in 3 units horizontal) shall be setback according to the requirements of CRC R403.1.7 or CBC 1808.7.",
+      "verdict": "allowed",
+      "reason": "This is a foundation setback rule from the building code for buildings on slopes.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 71,
+      "heading": "MEANS OF EGRESS:",
+      "item_quote": "For habitable levels or basements located more than one story above or more than one story below an egress door, the maximum travel distance from any occupied point to a stairway or ramp that provides egress from such habitable level or basement shall not exceed 50 feet (CRC R318.4)",
+      "verdict": "allowed",
+      "reason": "Travel-distance limits are life-safety building code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 72,
+      "heading": "MEANS OF EGRESS:",
+      "item_quote": "There shall be a landing or floor on each side of each exterior door.",
+      "verdict": "allowed",
+      "reason": "Landing dimensions at doors are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 73,
+      "heading": "MEANS OF EGRESS:",
+      "item_quote": "The required egress door shall open directly into a public way or to a yard or court that opens to a public way. (CRC R318.1, CBC 1031.2)",
+      "verdict": "allowed",
+      "reason": "Egress door location is a life-safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 74,
+      "heading": "MEANS OF EGRESS:",
+      "item_quote": "Provide at least one egress door, side-hinged and a minimum clear width of 32” when measured between the face of the door and the stop, with the door open 90 degrees.",
+      "verdict": "allowed",
+      "reason": "Egress door size and landing heights are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 75,
+      "heading": "MEANS OF EGRESS:",
+      "item_quote": "Doors other than the required egress door shall be provided with landing or floors not more than 7¾” below the top of threshold",
+      "verdict": "allowed",
+      "reason": "Landing requirements at other doors are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 76,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "THE NFRC TEMPORARY LABEL DISPLAYED ON WINDOWS AND SKYLIGHTS (INCL. TUBULAR) MUST REMAIN ON THE UNIT UNTIL FINAL INSPECTION HAS BEEN COMPLETED.",
+      "verdict": "allowed",
+      "reason": "Label retention until final inspection is an energy-code enforcement practice.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 77,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "Window Schedule must be included on the Floor Plan sheet indicating the size, operation, glazing type, U factor, SHGC and window material.",
+      "verdict": "allowed",
+      "reason": "Window schedules and egress-opening notes are building and energy code items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 78,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "Glazed door is an exterior door having a glazed area ≥ 25% of the area of the door.",
+      "verdict": "allowed",
+      "reason": "This is a definition used in applying glazing requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 79,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "Manufacturer’s data showing compliance with egress requirements must be reproduced on the drawings",
+      "verdict": "allowed",
+      "reason": "Egress compliance documentation is a life-safety submittal item.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 80,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "Window fall protection shall be provided where the top of the sill of an operable window opening is located less than 24” above the finished floor",
+      "verdict": "allowed",
+      "reason": "Window fall protection is a building-code safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 81,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "A Natural Light calculation showing that the window area is at least 8% of the floor area of the room served",
+      "verdict": "allowed",
+      "reason": "Natural light calculations are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 82,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "A Natural Ventilation calculation showing that the minimum open able area to the outside is 4% of the floor area being ventilated",
+      "verdict": "allowed",
+      "reason": "Natural ventilation calculations are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 83,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "Safety glazing (tempered glazing) is required for the following:",
+      "verdict": "allowed",
+      "reason": "Safety glazing locations are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 84,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "Adjoining Spaces:",
+      "verdict": "allowed",
+      "reason": "Light and ventilation rules for adjoining spaces are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 85,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "Skylights: indicate the ICC # on the plans and provide a detail showing the type of curb mounting used.",
+      "verdict": "allowed",
+      "reason": "Skylight listing and curb details are building-code items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 86,
+      "heading": "DOORS & WINDOWS SCHEDULES:",
+      "item_quote": "For prefabricated skylights:",
+      "verdict": "allowed",
+      "reason": "Skylight glazing and mounting requirements are building-code items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 87,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Provide enlarged plans, section and details of interior/exterior stairway showing:",
+      "verdict": "allowed",
+      "reason": "Stair dimensions, headroom and framing are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 88,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Provide detail of Guardrail (CRC R321.1.1, CBC 1015.2):",
+      "verdict": "allowed",
+      "reason": "Guard dimensions and opening limits are building-code safety requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 89,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Provide connection details of guardrail and-or handrail on open side of balconies, decks, landings, and stairs adequate to support a single concentrated 200 lbs. load",
+      "verdict": "allowed",
+      "reason": "Load requirements for guards and handrails are structural code items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 90,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Minimum Uniformly Distributed Live Loads, and Minimum Concentrated Live Loads (CBC T1607.1)",
+      "verdict": "allowed",
+      "reason": "Design load tables are structural code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 91,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Exterior Balcony Moisture Protection:",
+      "verdict": "allowed",
+      "reason": "Moisture-barrier detailing for balconies is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 92,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Wood structural members that support moisture-permeable floors or roofs that are exposed to the weather",
+      "verdict": "allowed",
+      "reason": "Decay protection and drainage details for exposed framing are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 93,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Enclosed framing in exterior balconies and elevated walking surfaces that are exposed to rain, snow, or drainage from irrigation, shall be provided with openings",
+      "verdict": "allowed",
+      "reason": "Balcony ventilation is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 94,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Provide the following information on Plans:",
+      "verdict": "allowed",
+      "reason": "Ventilation calculations and details for balconies are building-code items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 95,
+      "heading": "STAIRS / GUARDRAILS / BALCONIES:",
+      "item_quote": "Exterior Balcony Inspections:",
+      "verdict": "allowed",
+      "reason": "Concealed-work inspections are a standard part of building permit administration.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 96,
+      "heading": "GARAGE:",
+      "item_quote": "The garage/driveway access shall comply with the City of Burbank Municipal Code. (BMC 10-16-28(I))",
+      "verdict": "allowed",
+      "reason": "Driveway and garage access standards are local building and safety regulations.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 97,
+      "heading": "GARAGE:",
+      "item_quote": "New or remodeled garages, either attached or detached, shall have a minimum inside clear dimension of 9.5’ x 19’.",
+      "verdict": "allowed",
+      "reason": "Minimum garage dimensions are building-code parking space requirements for garages, not limits on ADUs.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 98,
+      "heading": "GARAGE:",
+      "item_quote": "Newly constructed one-and two-family dwellings and townhouses with attached garages shall comply with electric vehicle (EV) charging infrastructure requirements",
+      "verdict": "allowed",
+      "reason": "EV-ready requirements come from CALGreen and apply as building standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 99,
+      "heading": "GARAGE:",
+      "item_quote": "Openings from a private garage directly into a room used for sleeping purposes are not permitted. (CRC R302.5.1, CBC 406.2.5)",
+      "verdict": "allowed",
+      "reason": "This is a life-safety separation requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 100,
+      "heading": "GARAGE:",
+      "item_quote": "A 1 3/8” solid core wood door, a 1 3/8” solid or honeycomb core steel door, or a 20-minute fire-rated door, and self-closing and self-latching is required when providing direct access from the garage to the dwelling.",
+      "verdict": "allowed",
+      "reason": "Door protection between garage and dwelling is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 101,
+      "heading": "GARAGE:",
+      "item_quote": "Ducts penetrating walls or ceilings separating the dwelling from the garage shall be a minimum No. 26 gage sheet steel, and there shall be no duct openings into the garage",
+      "verdict": "allowed",
+      "reason": "Duct protection between garage and dwelling is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 101,
+      "heading": "GARAGE:",
+      "item_quote": "Other penetrations of the garage/dwelling ceilings and walls are to be protected as required by CRC R302.5.3.",
+      "verdict": "allowed",
+      "reason": "Penetration protection is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 102,
+      "heading": "GARAGE:",
+      "item_quote": "A minimum of 1/2” gypsum board applied to the walls on the garage side separating the garage from the dwelling and its attic.",
+      "verdict": "allowed",
+      "reason": "Gypsum separation between garage and dwelling is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 103,
+      "heading": "GARAGE:",
+      "item_quote": "Garage floor surfaces shall be of an approved noncombustible material, and the area used to park vehicles shall be sloped to a drain or toward the main vehicle entry",
+      "verdict": "allowed",
+      "reason": "Garage floor materials and drainage are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 104,
+      "heading": "GARAGE:",
+      "item_quote": "Show how heat producing appliances (water heater/dryer/furnace) or energy storage system in garage will be protected from automobile damage",
+      "verdict": "allowed",
+      "reason": "Protection of appliances from vehicle damage is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 105,
+      "heading": "GARAGE:",
+      "item_quote": "Garages located less than 3 ft. from a dwelling unit on the same lot shall be separated by not less than 1/2” gypsum board or equivalent",
+      "verdict": "allowed",
+      "reason": "Fire separation between garage and dwelling is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 106,
+      "heading": "GARAGE:",
+      "item_quote": "Carports shall be open on at least two sides and there are no enclosed areas above.",
+      "verdict": "allowed",
+      "reason": "This is a building-code definition of carports.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 107,
+      "heading": "GARAGE:",
+      "item_quote": "Infill for Accessory Dwelling Unit:",
+      "verdict": "allowed",
+      "reason": "Structural details for infilling a garage door when creating an ADU are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 108,
+      "heading": "GARAGE:",
+      "item_quote": "WHEN THE EXISTING GARAGE DOOR IS INFILLED, AN 8 INCH CURB DETAIL IS TO BE PROVIDED AND VERIFICATION THAT THERE IS EITHER AN EXISTING FOUNDATION OR A NEW FOUNDATION HAS BEEN INSTALLED UNDER EXISTING OPENING.",
+      "verdict": "allowed",
+      "reason": "This note restates a structural requirement for a garage conversion.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 109,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 403 – Access:",
+      "verdict": "allowed",
+      "reason": "Wildland-urban interface access standards for emergency equipment are fire code requirements that apply to ADUs as buildings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 110,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CFC 505 – Address:",
+      "verdict": "allowed",
+      "reason": "Address identification is a fire code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 111,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 404 – Water Supply:",
+      "verdict": "allowed",
+      "reason": "Water supply for fire protection is a fire code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 112,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 503 – Ignition-Resistant Construction:",
+      "verdict": "allowed",
+      "reason": "Ignition-resistant construction is a building standard (Chapter 7A) that applies in fire hazard severity zones.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 113,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.2 – Roof Assembly:",
+      "verdict": "allowed",
+      "reason": "Class A roof assembly requirements are building-code standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 114,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.2.2 – Roof Valleys:",
+      "verdict": "allowed",
+      "reason": "Valley flashing specifications are building-code standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 115,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.3 – Protection of Enclosed Eaves:",
+      "verdict": "allowed",
+      "reason": "Eave protection is a building-code standard for fire hazard areas.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 116,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.3.1 – Protection of Open Eaves:",
+      "verdict": "allowed",
+      "reason": "Open eave protection is a building-code standard.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 117,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.4 – Gutters and Downspouts:",
+      "verdict": "allowed",
+      "reason": "Noncombustible gutters and debris protection are building-code standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 118,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.5 – Exterior Walls:",
+      "verdict": "allowed",
+      "reason": "Exterior wall construction standards in fire hazard areas are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 119,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.6 – Underfloor Enclosures:",
+      "verdict": "allowed",
+      "reason": "Underfloor enclosure standards are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 120,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.7 Projections:",
+      "verdict": "allowed",
+      "reason": "Projection materials are building-code standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 121,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.7.3 – Decks:",
+      "verdict": "allowed",
+      "reason": "Deck flashing and walking-surface materials are building-code standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 122,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.8 Exterior Glazing:",
+      "verdict": "allowed",
+      "reason": "Glazing requirements in fire hazard areas are building-code standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 123,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.9 – Exterior Doors:",
+      "verdict": "allowed",
+      "reason": "Exterior door construction standards are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 124,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.9.2 – Garage Doors:",
+      "verdict": "allowed",
+      "reason": "Garage door ember protection is a building-code standard.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 125,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWIUI 504.10 – Vents:",
+      "verdict": "allowed",
+      "reason": "Vent ember protection is a building-code standard.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 126,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 504.11 – Accessory Structures:",
+      "verdict": "allowed",
+      "reason": "Materials requirements for accessory buildings near dwellings are building-code standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 127,
+      "heading": "FIRE HAZARD SEVERITY ZONE REQUIREMENTS:",
+      "item_quote": "CWUI 507 – Replacement or Repair of Roof Coverings:",
+      "verdict": "allowed",
+      "reason": "Roof replacement standards are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 128,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Structural calculations prepared by a registered design professional are required",
+      "verdict": "allowed",
+      "reason": "Structural calculations are standard building-code submittals.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 129,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Lateral calculations prepared by a registered design professional are required",
+      "verdict": "allowed",
+      "reason": "Lateral calculations are standard building-code submittals.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 130,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Provide roof truss calculations prepared by a roof truss manufacturer, and coordinated by a registered design professional",
+      "verdict": "allowed",
+      "reason": "Truss calculations are a building-code submittal item.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 131,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Specify grade and species of framing lumber, treated mudsills, type and grade of plywood, glued-laminated timber, design strength of concrete, rebar grade",
+      "verdict": "allowed",
+      "reason": "Material specification is a structural plan requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 132,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Cross reference all calculations for joists, beams, shear walls, etc. to framing/floor plans.",
+      "verdict": "allowed",
+      "reason": "Cross-referencing calculations to plans is a drafting requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 133,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Detail the shear transfer connections which transfer lateral forces from horizontal diaphragms through intermediate elements and shear walls to the foundation.",
+      "verdict": "allowed",
+      "reason": "Shear transfer detailing is a structural code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 134,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Specify on the framing plans the shear wall material, thickness, size and spacing of fasteners and sole plate nailing.",
+      "verdict": "allowed",
+      "reason": "Shear wall specifications are structural plan requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 135,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Detail how the interior shear walls are connected to the roof diaphragm.",
+      "verdict": "allowed",
+      "reason": "Shear wall connection detailing is a structural requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 136,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Check the shear wall overturning reactions on the beams/columns per ASCE 7 for the special seismic load combinations.",
+      "verdict": "allowed",
+      "reason": "Seismic load checks are structural code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 137,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Irregular structures which do not comply with prescriptive construction provisions shall be designed by a licensed design professional.",
+      "verdict": "allowed",
+      "reason": "This is a building-code design requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 138,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Provide drag strut as noted on plans.",
+      "verdict": "allowed",
+      "reason": "Drag strut detailing is a structural requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 139,
+      "heading": "STRUCTURAL:",
+      "item_quote": "Design and details are required by a registered design professional for retaining walls that are not laterally supported at the top and that retain in excess of 24” of unbalanced fill.",
+      "verdict": "allowed",
+      "reason": "Retaining wall design requirements are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 140,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Detail (and reference location on foundation plan) typical foundation sections for: perimeter walls, interior bearing walls, depressed slabs, foundation common to dwelling and garage, garage entrance, spread and/or post pads.",
+      "verdict": "allowed",
+      "reason": "Typical foundation details are building-code submittal items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 141,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Call out on foundation plan minimum thickness of 3½” concrete slab-on-ground floor, reinforcement and 10 mil polyethylene vapor retarder",
+      "verdict": "allowed",
+      "reason": "Slab and vapor retarder specifications are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 142,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Capillary break shall be installed when a vapor retarder is required.",
+      "verdict": "allowed",
+      "reason": "Capillary break requirements are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 143,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Two #4 bars at top and two #4 bar at bottom are required.",
+      "verdict": "allowed",
+      "reason": "Minimum reinforcement is a structural code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 144,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Footings must be 12” deep and 12” wide",
+      "verdict": "allowed",
+      "reason": "Minimum footing dimensions are structural code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 145,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Detail doweling to the existing foundation.",
+      "verdict": "allowed",
+      "reason": "Doweling details are structural requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 146,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "5/8” diameter anchor bolts with a minimum 7” embedment @ 72” OC with 3”x3”x1/4” plate washers are required",
+      "verdict": "allowed",
+      "reason": "Anchor bolt requirements are structural code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 147,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Details of deepened footing for hold-downs must be included on the plans.",
+      "verdict": "allowed",
+      "reason": "Hold-down footing details are structural requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 148,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Specify size, embedment, spacing, ICC number and manufacturer of power-driven pins. (Not permitted on perimeter footings.)",
+      "verdict": "allowed",
+      "reason": "Fastener specifications are structural code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 149,
+      "heading": "CONCRETE AND FOUNDATIONS:",
+      "item_quote": "Show the location on Foundation plans for access openings to all under-floor spaces, 18” x 24” minimum access opening through the floor or 16” x 24” minimum access opening through a perimeter wall",
+      "verdict": "allowed",
+      "reason": "Under-floor access opening requirements are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 150,
+      "heading": "FRAMING:",
+      "item_quote": "Detail (and reference location on framing plan) typical framing sections for: exterior/interior walls, roof-ceiling assemblies, framing openings, beams, posts, and wall bracing.",
+      "verdict": "allowed",
+      "reason": "Typical framing details are structural submittal requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 151,
+      "heading": "FRAMING:",
+      "item_quote": "Size, spacing, direction, and grade of floor girders",
+      "verdict": "allowed",
+      "reason": "Member sizing is a structural plan requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 152,
+      "heading": "FRAMING:",
+      "item_quote": "Size, spacing, direction, and grade of floor joists",
+      "verdict": "allowed",
+      "reason": "Member sizing is a structural plan requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 153,
+      "heading": "FRAMING:",
+      "item_quote": "Floor sheathing material, grade and thickness, and nailing",
+      "verdict": "allowed",
+      "reason": "Sheathing and nailing specifications are structural requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 154,
+      "heading": "FRAMING:",
+      "item_quote": "Size, spacing, and grade of wall framing",
+      "verdict": "allowed",
+      "reason": "Wall framing specifications are structural requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 155,
+      "heading": "FRAMING:",
+      "item_quote": "Size, spacing, direction, and grade of ceiling joists and/or rafter ties",
+      "verdict": "allowed",
+      "reason": "Member sizing is a structural plan requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 156,
+      "heading": "FRAMING:",
+      "item_quote": "Size, spacing, and grade of beams",
+      "verdict": "allowed",
+      "reason": "Beam sizing is a structural plan requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 157,
+      "heading": "FRAMING:",
+      "item_quote": "Size, spacing, direction, and grade of roof rafters",
+      "verdict": "allowed",
+      "reason": "Rafter sizing is a structural plan requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 158,
+      "heading": "FRAMING:",
+      "item_quote": "Roof sheathing material, grade and thickness, and nailing",
+      "verdict": "allowed",
+      "reason": "Sheathing and nailing specifications are structural requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 159,
+      "heading": "FRAMING:",
+      "item_quote": "Roof Trusses: Provide shear transfer details at eaves, gable ends and interior walls",
+      "verdict": "allowed",
+      "reason": "Truss shear transfer details are structural requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 160,
+      "heading": "FRAMING:",
+      "item_quote": "Wood framing members that rest on concrete or masonry exterior foundation walls and are less than 8” from the exposed ground must be pressure treated",
+      "verdict": "allowed",
+      "reason": "Decay protection requirements are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 161,
+      "heading": "FRAMING:",
+      "item_quote": "Wood siding, sheathing and framing on the building exterior must be pressure treated if the clearance from ground is less than 6”",
+      "verdict": "allowed",
+      "reason": "Decay protection requirements are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 162,
+      "heading": "FRAMING:",
+      "item_quote": "There must be 18” clear under floor joists and 12” clear under girders.",
+      "verdict": "allowed",
+      "reason": "Clearance requirements from grade are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 163,
+      "heading": "FRAMING:",
+      "item_quote": "Shear walls conforming to the Wood Frame Prescriptive Provisions must be provided on plans, indicate all shear wall lengths on plan.",
+      "verdict": "allowed",
+      "reason": "Shear wall documentation is a structural plan requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 164,
+      "heading": "FRAMING:",
+      "item_quote": "Manufacturer’s details for pre-engineered shear walls must be printed and cross referenced on the plans.",
+      "verdict": "allowed",
+      "reason": "Pre-engineered component documentation is a building-code submittal requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 165,
+      "heading": "FRAMING:",
+      "item_quote": "Manufacturer’s details for allowable penetrations through pre-engineered joists and beams must be printed on the plans.",
+      "verdict": "allowed",
+      "reason": "Pre-engineered component documentation is a building-code submittal requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 166,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "A complete energy calculation must be submitted using either the Performance Method or the Prescriptive Method.",
+      "verdict": "allowed",
+      "reason": "Energy compliance documentation is a building and energy code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 167,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "Forms CF-1R and MF-1R must be reproduced on the drawings and signed by the Designer or Owner and the Document Author.",
+      "verdict": "allowed",
+      "reason": "Energy compliance forms are part of the energy code submittal.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 168,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "The project does not meet prescriptive standards. Performance Method calculations must be performed by an approved computer compliance program",
+      "verdict": "allowed",
+      "reason": "Method of energy compliance demonstration is an energy code matter.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 169,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "All Single-Family Residential Buildings Shall Have A Newly Install Photovoltaic System. (Cal Energy Code 150.1(c)14)",
+      "verdict": "allowed",
+      "reason": "The solar requirement applies to newly constructed detached ADUs under the Energy Code, with exceptions for conversions and additions.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 170,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "For new buildings and additions over 1,000 sf, the entire project shall comply with whole-building ventilation as stipulated in ASHRAE 62.2.",
+      "verdict": "allowed",
+      "reason": "Whole-building ventilation is an energy and mechanical code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 171,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "ECC VERIFICATION:",
+      "verdict": "allowed",
+      "reason": "Third-party energy code compliance verification is an energy code process.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 172,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "The CF-1R and Mandatory Measures Forms must be reproduced on the construction drawing set.",
+      "verdict": "allowed",
+      "reason": "Reproducing energy forms is an energy code submittal requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 173,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "Radiant Barrier",
+      "verdict": "allowed",
+      "reason": "Radiant barrier installation details are energy code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 174,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "Insulation",
+      "verdict": "allowed",
+      "reason": "Showing insulation values is an energy code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 175,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "Battery Energy Storage System Ready (150.0(s)):",
+      "verdict": "allowed",
+      "reason": "BESS-ready provisions are energy code requirements for new dwellings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 176,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "Heat Pump Space Heater Ready (150.0(t)):",
+      "verdict": "allowed",
+      "reason": "Heat pump ready provisions are energy code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 177,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "Electric Cooktop Ready Systems (150.0(u)):",
+      "verdict": "allowed",
+      "reason": "Electric cooktop ready provisions are energy code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 178,
+      "heading": "ENERGY CODE REQUIREMENTS:",
+      "item_quote": "Electric Clothes Dryer Ready (150.0(v)):",
+      "verdict": "allowed",
+      "reason": "Electric dryer ready provisions are energy code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 179,
+      "heading": "ADDITIONAL CORRECTIONS:",
+      "item_quote": "See Marked Submittal Set for Additional Corrections and Clarifications",
+      "verdict": "allowed",
+      "reason": "Referring to marked plans is a normal way of conveying corrections, which must be provided in a full set.",
+      "law_cite": "Gov. Code 66317(b)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "return in writing a full set of comments to the applicant with a list of items that are defective or deficient and a description of how the application can be remedied by the applicant",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 180,
+      "heading": "ADDITIONAL CORRECTIONS:",
+      "item_quote": "The Comments Listed Herein Are Not Comprehensive. Additional Comments May Follow.",
+      "verdict": "unclear",
+      "reason": "The documents require a full set of comments within the statutory time period, but do not settle whether supplemental comments after an initial set are permitted.",
+      "law_cite": "Gov. Code 66317(b)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "return in writing a full set of comments to the applicant with a list of items that are defective or deficient and a description of how the application can be remedied by the applicant",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 181,
+      "heading": "ADDITIONAL CORRECTIONS:",
+      "item_quote": "Applicant Is Required To Post A Public Notice Sign, Providing Public Notice Of The Pending Development Application.",
+      "verdict": "not_allowed",
+      "reason": "ADU permits are ministerial without a hearing, and HCD has found public notification requirements exceed what ADU law authorizes.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [
+        {
+          "doc": "HCD:west-covina-adu-findings-022426",
+          "quote": "The requirements for an administrative permit that requires public notification and public hearing exceed what is authorized by Government Code section 66323, subdivision (a)."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 182,
+      "heading": "ADDITIONAL CORRECTIONS:",
+      "item_quote": "CALGreen Mandatory Measures Shall Be Reproduced On The Plans.",
+      "verdict": "allowed",
+      "reason": "CALGreen mandatory measures are building standards that apply to ADUs.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 183,
+      "heading": "ADDITIONAL CORRECTIONS:",
+      "item_quote": "Project May Be Subject To State MWELO Requirements.",
+      "verdict": "allowed",
+      "reason": "State landscape water-efficiency law applies independently of ADU law and does not prohibit ADU development.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 184,
+      "heading": "ADDITIONAL CORRECTIONS:",
+      "item_quote": "Update / Revise All Notes, Code Sections, And/or References On Submitted Plans.",
+      "verdict": "allowed",
+      "reason": "Updating references on plans is a routine plan review item.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 185,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "1. All construction shall comply with the 2025 edition of the California Residential, OR Building Code, Electrical, Mechanical, and Plumbing Code as adopted and amended by the State of California in Title 24 CCR and the City of Burbank local amendments.",
+      "verdict": "allowed",
+      "reason": "ADUs must comply with the local building code requirements that apply to detached dwellings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 186,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "2. Separate permits may be required for electrical, mechanical, plumbing, shoring, grading, and demolition",
+      "verdict": "allowed",
+      "reason": "Separate trade permits are ordinary building permit administration.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 187,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "3. All property lines, easements, and existing buildings have been indicated on this site plan.",
+      "verdict": "allowed",
+      "reason": "Accurate site information is needed for setback and building review.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 188,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "4. A security fence shall be provided around the construction area that shall be installed prior to excavation and/or foundation trenching. (BMC 9-1-2-3302.4)",
+      "verdict": "allowed",
+      "reason": "Construction site safety requirements apply to all projects.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 189,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "5. Water shall be provided on the site and used to control dust.",
+      "verdict": "allowed",
+      "reason": "Dust control during construction is a general regulatory requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 190,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "6. Temporary toilet facilities shall be provided on site. (BMC 9-1-2-3305.1)",
+      "verdict": "allowed",
+      "reason": "Temporary facilities during construction are general requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 191,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "7. The finish grade shall slope a min. of 5%, or 6”, to point 10 feet from building foundation, or to an approved alternate method of diverting water away from the foundation.",
+      "verdict": "allowed",
+      "reason": "Drainage-away-from-foundation is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 192,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "8. The top of the exterior foundation shall extend above the elevation of the street gutter a minimum of 12” plus 2%.",
+      "verdict": "allowed",
+      "reason": "Foundation elevation above the gutter is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 193,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "Provide on the cover of the plans a note identifying which building code is being used for this project, either:",
+      "verdict": "allowed",
+      "reason": "Identifying the applicable code edition is a submittal convention.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 194,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "On the COVER SHEET list only, the specific applicable codes used for this project.",
+      "verdict": "allowed",
+      "reason": "Listing applicable codes is a submittal convention.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 195,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "SETBACK CERTIFICATION REQUIREMENT:",
+      "verdict": "not_allowed",
+      "reason": "Requiring a licensed surveyor to certify setbacks before the first foundation inspection adds a standard beyond what ADU law allows, as HCD found for a similar survey requirement.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The requirement for pre-and post-construction surveys markedly exceeds the City’s authority under Government Code section 66314 and is inconsistent with State ADU Law"
+        }
+      ],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 196,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "DIVERSION OF C&D DEBRIS:",
+      "verdict": "allowed",
+      "reason": "Construction debris recycling requirements come from CALGreen and apply to all projects.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 197,
+      "heading": "GENERAL NOTES:",
+      "item_quote": "RESIDENTIAL PARTIAL DEMOLITION NOTE:",
+      "verdict": "allowed",
+      "reason": "Demolition limits and permit consequences are building-code enforcement provisions.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 198,
+      "heading": "FOUNDATION NOTES:",
+      "item_quote": "1. Concrete strength for foundations shall be 2,500 psi min.",
+      "verdict": "allowed",
+      "reason": "Concrete strength is a structural code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 199,
+      "heading": "FOUNDATION NOTES:",
+      "item_quote": "2. Minimum footing reinforcement shall be two #4 bar top and bottom.",
+      "verdict": "allowed",
+      "reason": "Minimum reinforcement is a structural code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 200,
+      "heading": "FOUNDATION NOTES:",
+      "item_quote": "3. Minimum anchor bolt size and spacing shall be 5/8” dia. AB @ 72” oc., with 7” embedment, and 3” x 3” x ¼” plate washers.",
+      "verdict": "allowed",
+      "reason": "Anchor bolt requirements are structural code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 201,
+      "heading": "STRUCTURAL NOTES & NOTE BLOCKS",
+      "item_quote": "STRUCTURAL OBSERVATION",
+      "verdict": "allowed",
+      "reason": "Identifying who performs structural observation is a building-code administration item.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 202,
+      "heading": "STRUCTURAL NOTES & NOTE BLOCKS",
+      "item_quote": "SPECIAL INSPECTION ITEMS",
+      "verdict": "allowed",
+      "reason": "Special inspection requirements come from the building code.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 203,
+      "heading": "ELECTRICAL NOTES per 2025 California Electrical Code",
+      "item_quote": "A. PANEL LOCATIONS",
+      "verdict": "allowed",
+      "reason": "Panel location rules are electrical code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 204,
+      "heading": "ELECTRICAL NOTES per 2025 California Electrical Code",
+      "item_quote": "B. NON-METTALIC SHEATHED CABLE [CEC 334]",
+      "verdict": "allowed",
+      "reason": "Wiring method requirements are electrical code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 205,
+      "heading": "ELECTRICAL NOTES per 2025 California Electrical Code",
+      "item_quote": "C. CIRCUITS AND RECEPTACLES",
+      "verdict": "allowed",
+      "reason": "Circuit and receptacle requirements are electrical code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 206,
+      "heading": "ELECTRICAL NOTES per 2025 California Electrical Code",
+      "item_quote": "D. LIGHTING [CEC 210.70]",
+      "verdict": "allowed",
+      "reason": "Lighting outlet requirements are electrical code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 207,
+      "heading": "ELECTRICAL NOTES per 2025 California Electrical Code",
+      "item_quote": "E. FANS",
+      "verdict": "allowed",
+      "reason": "Bathroom ventilation is a mechanical and green building code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 208,
+      "heading": "ELECTRICAL NOTES per 2025 California Electrical Code",
+      "item_quote": "F. SMOKE ALARMS",
+      "verdict": "allowed",
+      "reason": "Smoke alarm power source requirements are life-safety code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 437968,
+  "cached_tokens": 419328,
+  "completion_tokens": 47822,
+  "ttft_s": 6.46,
+  "total_s": 457.62,
+  "cost_usd": 0.03
+}

@@ -435,8 +435,8 @@ stored as a secret.
   texts, so anyone can check it.
 * **An extra prediction is not necessarily wrong.** HCD's letters don't claim to list every
   problem in an ordinance, so predictions HCD didn't make are counted, not scored as errors.
-* **Sweep matches are leads, not rulings.** In a random 40 from each sweep, 26 and 30 hold up and
-  3 and 4 are wrong. Those checks were done by Claude reviewers, not by a lawyer or HCD, and the
+* **Sweep matches are leads, not rulings.** In each random 40 checked, between 20 and 30 hold up and
+  between 0 and 9 are wrong, depending on the run. Those checks were done by Claude reviewers, not by a lawyer or HCD, and the
   other matches were not checked one by one. The model also sometimes gives one rule two
   pattern names, and two runs of the same sweep don't flag exactly the same rules.
 * **Old texts.** City texts show the rules as adopted in the loaded ordinance or code page.

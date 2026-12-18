@@ -164,3 +164,17 @@ limit (HTTP 429) before answering are sent again until they run; an answered cal
   same measures 2 to 5, and a 40-provision precision sample drawn by the same script in the same
   batch as the planned sample (seed 20261219, sweeps given in the order pairs, full, topics), with
   the same rubric and reviewers who are not told which mode made an item.
+
+### Topic sweep repeat, planned 18 Dec 2026 before the runs
+
+The topic sweep was added after the plan and run once, so its precision lead is a lead, not a
+result. Written and pushed before the repeat runs start:
+
+- Two more topic runs (`sweep topics 1 10 r2` and `r3`), same code, prompts and library as run 1.
+- **Repeatability:** for each topic run, the share of its flagged provisions that another topic run
+  flags again, and the provisions flagged in at least two of three runs, as for the whole library.
+- **Precision:** a fresh random 40 kept matches from topic run 2, picked by `scripts/sample_third.py`
+  with seed 20261222, checked blind by Claude reviewers with `data/review/handcheck_rubric.md`. Each
+  batch also holds 40 fresh matches from per-pair run 1 (same seed), so reviewers can't tell the
+  modes apart. Reported per mode with a two-sided Fisher exact test on holds up against the rest.
+- Whatever these show is reported as it comes out, next to run 1's numbers.

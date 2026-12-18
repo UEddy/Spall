@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "pairs.san-juan-capistrano-ord-1136.roseville-adu-findings-010626.r1",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 269123,
+    "corpus_sha": "spall-831879636b4c9c74ad76d98ccc4418fba9b4417d",
+    "question": "The city_code documents are ADU ordinances or code chapters of 1 California cities\nand counties, as published on their own websites. Many cities copy each other's ordinances, so a rule HCD has rejected in one\nplace may still be in force elsewhere.\n\nFor the cities listed here, and only these: San Juan Capistrano (CITY:san-juan-capistrano-ord-1136)\n\nfind every provision that is substantially the same as a rule HCD has told a DIFFERENT\njurisdiction violates State ADU Law in one of the loaded hcd_letter documents. \"Substantially\nthe same\" means it imposes the same requirement HCD rejected (wording may differ). Ignore\nrules HCD rejected only in a letter to the same jurisdiction.\n\nReturn a JSON array, one object per (city provision, HCD letter) pair:\n{\n  \"pattern\": \"short kebab-case name for the rejected rule, reused for the same rule across cities, e.g. owner-occupancy-for-adu\",\n  \"topic\": \"one topic from the list\",\n  \"city_doc\": \"id of the city_code document\",\n  \"city_section\": \"section number in that city's code\",\n  \"city_quote\": \"verbatim words of the city's provision\",\n  \"letter_doc\": \"id of the HCD letter to another jurisdiction\",\n  \"letter_jurisdiction\": \"who that letter was sent to\",\n  \"letter_quote\": \"verbatim words where HCD rejects the equivalent rule\",\n  \"law_cite\": \"e.g. Gov. Code 66315\",\n  \"law_doc\": \"id of the state_law or handbook document\",\n  \"law_quote\": \"verbatim words from that document\",\n  \"why_same\": \"one sentence on why the two rules impose the same requirement\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "pairs.san-juan-capistrano-ord-1136.roseville-adu-findings-010626.r1",
+    "text": "I compared each provision of San Juan Capistrano's Ordinance No. 1136 (Exhibit 1, \u00a7 9-3.501.1) against the seven findings in HCD's January 6, 2026 letter to Roseville. On the points HCD flagged there:\n\n- **Unit allowance:** San Juan Capistrano follows the Gov. Code \u00a7 66323 combinations (converted ADU + JADU, one detached new-construction ADU, converted and detached multifamily ADUs), rather than capping a lot at one ADU or two units.\n- **Size caps:** its 850/1,000 square-foot maximums in \u00a7 9-3.501.1(g)(1) apply only to \"Type 2\" locally regulated ADUs; \u00a7 (g) expressly says it \"does not apply to Type 1 ADUs or JADUs,\" so it does not cap \u00a7 66323 units.\n- **Appearance:** it has objective design standards (matching materials, eaves, roof slope, lighting, entrance), but no \"subordinate to the primary dwelling\" language of the kind HCD called subjective.\n- **Parking:** \u00a7 (g)(5)(C)(i)\u2013(vi) reproduces all six Gov. Code \u00a7 66322(a) exceptions HCD said Roseville was missing.\n- **Sprinklers:** \u00a7 (f)(2)(B) states that ADU construction does not trigger sprinkler requirements in the existing primary dwelling, and \u00a7 (f)(2)(A) tracks the statutory rule for the ADU itself.\n- **Multifamily allowances:** \u00a7 (e)(1)(D) allows two detached ADUs where the multifamily dwelling is proposed and up to eight where it is existing, not exceeding the existing unit count.\n\nI found no San Juan Capistrano provision that imposes the same requirement HCD rejected in the Roseville letter.\n\n```json\n[]\n```",
+    "reasoning_chars": 46054,
+    "prompt_tokens": 62886,
+    "cached_tokens": 60032,
+    "completion_tokens": 8738,
+    "reasoning_tokens": 8335,
+    "ttft_s": 1.44,
+    "ttfa_s": 74.99,
+    "total_s": 79.87,
+    "cost_usd": 0.0053,
+    "cache_key": "spall-831879636b4c9c74ad76d98ccc4418fba9b4417d",
+    "approx_prompt_tokens": 67657,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

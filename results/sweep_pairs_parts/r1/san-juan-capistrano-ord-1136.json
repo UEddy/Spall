@@ -1,0 +1,3211 @@
+{
+  "city": "CITY:san-juan-capistrano-ord-1136",
+  "letters": 98,
+  "wall_s": 1236.4,
+  "calls": [
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.santa-clarita-adu-03242023.r1",
+      "prompt_tokens": 65331,
+      "cached_tokens": 60032,
+      "completion_tokens": 12187,
+      "ttft_s": 2.53,
+      "total_s": 116.23,
+      "cost_usd": 0.0072,
+      "letter": "HCD:santa-clarita-adu-03242023"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.piedmont-adu-041023.r1",
+      "prompt_tokens": 61883,
+      "cached_tokens": 57088,
+      "completion_tokens": 1670,
+      "ttft_s": 1.9,
+      "total_s": 16.94,
+      "cost_usd": 0.0019,
+      "letter": "HCD:piedmont-adu-041023"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.oakland-adu-07052023.r1",
+      "prompt_tokens": 66657,
+      "cached_tokens": 60032,
+      "completion_tokens": 10819,
+      "ttft_s": 2.59,
+      "total_s": 99.22,
+      "cost_usd": 0.0067,
+      "letter": "HCD:oakland-adu-07052023"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.modesto-adu-11272023.r1",
+      "prompt_tokens": 62881,
+      "cached_tokens": 60032,
+      "completion_tokens": 13178,
+      "ttft_s": 3.3,
+      "total_s": 122.67,
+      "cost_usd": 0.0075,
+      "letter": "HCD:modesto-adu-11272023"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.glendale-adu-findings-120723.r1",
+      "prompt_tokens": 65547,
+      "cached_tokens": 60032,
+      "completion_tokens": 18436,
+      "ttft_s": 2.14,
+      "total_s": 155.87,
+      "cost_usd": 0.0104,
+      "letter": "HCD:glendale-adu-findings-120723"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.port-hueneme-adu-ta-012424.r1",
+      "prompt_tokens": 66461,
+      "cached_tokens": 49024,
+      "completion_tokens": 4718,
+      "ttft_s": 2.55,
+      "total_s": 47.39,
+      "cost_usd": 0.0046,
+      "letter": "HCD:port-hueneme-adu-ta-012424"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.santa-cruz-adu-findings-020624.r1",
+      "prompt_tokens": 65180,
+      "cached_tokens": 60032,
+      "completion_tokens": 16752,
+      "ttft_s": 2.02,
+      "total_s": 142.16,
+      "cost_usd": 0.0095,
+      "letter": "HCD:santa-cruz-adu-findings-020624"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.santa-monica-adu-findings-022624.r1",
+      "prompt_tokens": 66151,
+      "cached_tokens": 0,
+      "completion_tokens": 14704,
+      "ttft_s": 3.17,
+      "total_s": 134.36,
+      "cost_usd": 0.014,
+      "letter": "HCD:santa-monica-adu-findings-022624"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.burlingame-adu-findings-041124.r1",
+      "prompt_tokens": 66279,
+      "cached_tokens": 60032,
+      "completion_tokens": 14668,
+      "ttft_s": 2.99,
+      "total_s": 128.39,
+      "cost_usd": 0.0086,
+      "letter": "HCD:burlingame-adu-findings-041124"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.ross-adu-findings-053124.r1",
+      "prompt_tokens": 66686,
+      "cached_tokens": 40960,
+      "completion_tokens": 16661,
+      "ttft_s": 2.84,
+      "total_s": 148.69,
+      "cost_usd": 0.0113,
+      "letter": "HCD:ross-adu-findings-053124"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.glendale-adu-nov-061924.r1",
+      "prompt_tokens": 64878,
+      "cached_tokens": 60032,
+      "completion_tokens": 8256,
+      "ttft_s": 2.3,
+      "total_s": 77.84,
+      "cost_usd": 0.0052,
+      "letter": "HCD:glendale-adu-nov-061924"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.port-hueneme-adu-nov-070924.r1",
+      "prompt_tokens": 62628,
+      "cached_tokens": 60032,
+      "completion_tokens": 6875,
+      "ttft_s": 1.01,
+      "total_s": 70.55,
+      "cost_usd": 0.0043,
+      "letter": "HCD:port-hueneme-adu-nov-070924"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.needles-adu-findings-072224.r1",
+      "prompt_tokens": 66357,
+      "cached_tokens": 60032,
+      "completion_tokens": 20493,
+      "ttft_s": 0.94,
+      "total_s": 167.4,
+      "cost_usd": 0.0115,
+      "letter": "HCD:needles-adu-findings-072224"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.san-marino-adu-findings-8262024.r1",
+      "prompt_tokens": 66193,
+      "cached_tokens": 60032,
+      "completion_tokens": 16576,
+      "ttft_s": 0.79,
+      "total_s": 127.33,
+      "cost_usd": 0.0095,
+      "letter": "HCD:san-marino-adu-findings-8262024"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.fort-bragg-adu-findings-090524.r1",
+      "prompt_tokens": 70322,
+      "cached_tokens": 60032,
+      "completion_tokens": 18430,
+      "ttft_s": 0.92,
+      "total_s": 150.8,
+      "cost_usd": 0.0108,
+      "letter": "HCD:fort-bragg-adu-findings-090524"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.kings-county-adu-findings-091624.r1",
+      "prompt_tokens": 64549,
+      "cached_tokens": 60032,
+      "completion_tokens": 16619,
+      "ttft_s": 0.97,
+      "total_s": 137.41,
+      "cost_usd": 0.0094,
+      "letter": "HCD:kings-county-adu-findings-091624"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.san-diego-county-adu-findings-092424.r1",
+      "prompt_tokens": 64415,
+      "cached_tokens": 60032,
+      "completion_tokens": 24586,
+      "ttft_s": 0.71,
+      "total_s": 214.19,
+      "cost_usd": 0.0133,
+      "letter": "HCD:san-diego-county-adu-findings-092424"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.rancho-cordova-adu-findings-102324.r1",
+      "prompt_tokens": 64085,
+      "cached_tokens": 60032,
+      "completion_tokens": 20251,
+      "ttft_s": 0.98,
+      "total_s": 165.85,
+      "cost_usd": 0.0111,
+      "letter": "HCD:rancho-cordova-adu-findings-102324"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.half-moon-bay-adu-findings-11062024.r1",
+      "prompt_tokens": 66451,
+      "cached_tokens": 60032,
+      "completion_tokens": 12221,
+      "ttft_s": 0.78,
+      "total_s": 102.84,
+      "cost_usd": 0.0074,
+      "letter": "HCD:half-moon-bay-adu-findings-11062024"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.los-angeles-adu-findings-111924.r1",
+      "prompt_tokens": 66401,
+      "cached_tokens": 60032,
+      "completion_tokens": 10683,
+      "ttft_s": 2.06,
+      "total_s": 84.06,
+      "cost_usd": 0.0066,
+      "letter": "HCD:los-angeles-adu-findings-111924"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.fountain-valley-adu-findings-120624.r1",
+      "prompt_tokens": 62260,
+      "cached_tokens": 60032,
+      "completion_tokens": 14180,
+      "ttft_s": 1.22,
+      "total_s": 123.52,
+      "cost_usd": 0.0079,
+      "letter": "HCD:fountain-valley-adu-findings-120624"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.dana-point-adu-nov-121024.r1",
+      "prompt_tokens": 73050,
+      "cached_tokens": 60032,
+      "completion_tokens": 16752,
+      "ttft_s": 1.52,
+      "total_s": 140.87,
+      "cost_usd": 0.0103,
+      "letter": "HCD:dana-point-adu-nov-121024"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.contra-costa-county-adu-findings-122424.r1",
+      "prompt_tokens": 63076,
+      "cached_tokens": 60032,
+      "completion_tokens": 4311,
+      "ttft_s": 1.12,
+      "total_s": 38.49,
+      "cost_usd": 0.0031,
+      "letter": "HCD:contra-costa-county-adu-findings-122424"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.napa-county-adu-findings-02182025.r1",
+      "prompt_tokens": 62713,
+      "cached_tokens": 60032,
+      "completion_tokens": 6335,
+      "ttft_s": 0.77,
+      "total_s": 55.58,
+      "cost_usd": 0.004,
+      "letter": "HCD:napa-county-adu-findings-02182025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.anaheim-adu-sb9-findings-032425.r1",
+      "prompt_tokens": 65788,
+      "cached_tokens": 60032,
+      "completion_tokens": 15683,
+      "ttft_s": 0.77,
+      "total_s": 134.97,
+      "cost_usd": 0.009,
+      "letter": "HCD:anaheim-adu-sb9-findings-032425"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.irvine-adu-ta-032725.r1",
+      "prompt_tokens": 62745,
+      "cached_tokens": 60032,
+      "completion_tokens": 1473,
+      "ttft_s": 0.9,
+      "total_s": 13.52,
+      "cost_usd": 0.0016,
+      "letter": "HCD:irvine-adu-ta-032725"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.cupertino-adu-findings-04242025.r1",
+      "prompt_tokens": 63128,
+      "cached_tokens": 60032,
+      "completion_tokens": 8081,
+      "ttft_s": 0.85,
+      "total_s": 73.41,
+      "cost_usd": 0.005,
+      "letter": "HCD:cupertino-adu-findings-04242025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.ukiah-adu-findings-04242025.r1",
+      "prompt_tokens": 65342,
+      "cached_tokens": 60032,
+      "completion_tokens": 13445,
+      "ttft_s": 0.73,
+      "total_s": 116.79,
+      "cost_usd": 0.0079,
+      "letter": "HCD:ukiah-adu-findings-04242025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.alameda-cou-adu-findings-043025.r1",
+      "prompt_tokens": 69487,
+      "cached_tokens": 60032,
+      "completion_tokens": 12012,
+      "ttft_s": 1.02,
+      "total_s": 94.81,
+      "cost_usd": 0.0076,
+      "letter": "HCD:alameda-cou-adu-findings-043025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.menifee-adu-findings-063025.r1",
+      "prompt_tokens": 63595,
+      "cached_tokens": 60032,
+      "completion_tokens": 16174,
+      "ttft_s": 0.73,
+      "total_s": 136.11,
+      "cost_usd": 0.009,
+      "letter": "HCD:menifee-adu-findings-063025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.upland-adu-findings-070825.r1",
+      "prompt_tokens": 62318,
+      "cached_tokens": 60032,
+      "completion_tokens": 4208,
+      "ttft_s": 0.75,
+      "total_s": 32.51,
+      "cost_usd": 0.0029,
+      "letter": "HCD:upland-adu-findings-070825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.dana-point-adu-nov-081325.r1",
+      "prompt_tokens": 78771,
+      "cached_tokens": 60032,
+      "completion_tokens": 16649,
+      "ttft_s": 1.48,
+      "total_s": 134.38,
+      "cost_usd": 0.0108,
+      "letter": "HCD:dana-point-adu-nov-081325"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.glendale-adu-follow-up-nov-081525.r1",
+      "prompt_tokens": 63645,
+      "cached_tokens": 60032,
+      "completion_tokens": 2022,
+      "ttft_s": 0.71,
+      "total_s": 19.07,
+      "cost_usd": 0.002,
+      "letter": "HCD:glendale-adu-follow-up-nov-081525"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.bradbury-adu-ta-100825.r1",
+      "prompt_tokens": 62886,
+      "cached_tokens": 60032,
+      "completion_tokens": 11065,
+      "ttft_s": 0.75,
+      "total_s": 96.02,
+      "cost_usd": 0.0064,
+      "letter": "HCD:bradbury-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.carmel-adu-ta-100825.r1",
+      "prompt_tokens": 62891,
+      "cached_tokens": 60032,
+      "completion_tokens": 10653,
+      "ttft_s": 0.69,
+      "total_s": 96.5,
+      "cost_usd": 0.0062,
+      "letter": "HCD:carmel-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.coachella-adu-ta-100825.r1",
+      "prompt_tokens": 62893,
+      "cached_tokens": 60032,
+      "completion_tokens": 24178,
+      "ttft_s": 0.7,
+      "total_s": 215.25,
+      "cost_usd": 0.013,
+      "letter": "HCD:coachella-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.davis-adu-ta-100825.r1",
+      "prompt_tokens": 62887,
+      "cached_tokens": 60032,
+      "completion_tokens": 17655,
+      "ttft_s": 1.49,
+      "total_s": 156.06,
+      "cost_usd": 0.0097,
+      "letter": "HCD:davis-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.fairfield-adu-ta-100825.r1",
+      "prompt_tokens": 62892,
+      "cached_tokens": 60032,
+      "completion_tokens": 24988,
+      "ttft_s": 1.14,
+      "total_s": 228.76,
+      "cost_usd": 0.0134,
+      "letter": "HCD:fairfield-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.hayward-adu-ta-100825.r1",
+      "prompt_tokens": 62902,
+      "cached_tokens": 60032,
+      "completion_tokens": 20121,
+      "ttft_s": 0.87,
+      "total_s": 184.35,
+      "cost_usd": 0.0109,
+      "letter": "HCD:hayward-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.hemet-adu-ta-100825.r1",
+      "prompt_tokens": 62916,
+      "cached_tokens": 60032,
+      "completion_tokens": 16411,
+      "ttft_s": 0.72,
+      "total_s": 152.67,
+      "cost_usd": 0.0091,
+      "letter": "HCD:hemet-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.merced-county-adu-ta-100825.r1",
+      "prompt_tokens": 62895,
+      "cached_tokens": 60032,
+      "completion_tokens": 44401,
+      "ttft_s": 0.96,
+      "total_s": 405.68,
+      "cost_usd": 0.0231,
+      "letter": "HCD:merced-county-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.norwalk-adu-ta-100825.r1",
+      "prompt_tokens": 62898,
+      "cached_tokens": 60032,
+      "completion_tokens": 14421,
+      "ttft_s": 1.31,
+      "total_s": 130.44,
+      "cost_usd": 0.0081,
+      "letter": "HCD:norwalk-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.ojai-adu-ta-100825.r1",
+      "prompt_tokens": 62902,
+      "cached_tokens": 60032,
+      "completion_tokens": 14456,
+      "ttft_s": 1.08,
+      "total_s": 129.8,
+      "cost_usd": 0.0081,
+      "letter": "HCD:ojai-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.oxnard-adu-ta-100825.r1",
+      "prompt_tokens": 62895,
+      "cached_tokens": 60032,
+      "completion_tokens": 11444,
+      "ttft_s": 0.8,
+      "total_s": 109.65,
+      "cost_usd": 0.0066,
+      "letter": "HCD:oxnard-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.poway-adu-ta-100825.r1",
+      "prompt_tokens": 62896,
+      "cached_tokens": 60032,
+      "completion_tokens": 10630,
+      "ttft_s": 1.92,
+      "total_s": 95.09,
+      "cost_usd": 0.0062,
+      "letter": "HCD:poway-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.vallejo-adu-ta-100825.r1",
+      "prompt_tokens": 62900,
+      "cached_tokens": 60032,
+      "completion_tokens": 13937,
+      "ttft_s": 0.69,
+      "total_s": 137.99,
+      "cost_usd": 0.0079,
+      "letter": "HCD:vallejo-adu-ta-100825"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.simi-valley-adu-findings-102925.r1",
+      "prompt_tokens": 66160,
+      "cached_tokens": 60032,
+      "completion_tokens": 21996,
+      "ttft_s": 0.96,
+      "total_s": 204.3,
+      "cost_usd": 0.0122,
+      "letter": "HCD:simi-valley-adu-findings-102925"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.los-angeles-county-adu-findings-120125.r1",
+      "prompt_tokens": 62301,
+      "cached_tokens": 60032,
+      "completion_tokens": 14832,
+      "ttft_s": 0.73,
+      "total_s": 134.45,
+      "cost_usd": 0.0082,
+      "letter": "HCD:los-angeles-county-adu-findings-120125"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.calabasas-adu-ta-12052025.r1",
+      "prompt_tokens": 64055,
+      "cached_tokens": 60032,
+      "completion_tokens": 16157,
+      "ttft_s": 0.73,
+      "total_s": 149.89,
+      "cost_usd": 0.0091,
+      "letter": "HCD:calabasas-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.orange-county-adu-ta-12052025.r1",
+      "prompt_tokens": 64054,
+      "cached_tokens": 60032,
+      "completion_tokens": 15563,
+      "ttft_s": 0.8,
+      "total_s": 149.81,
+      "cost_usd": 0.0088,
+      "letter": "HCD:orange-county-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.stockton-adu-ta-12052025.r1",
+      "prompt_tokens": 64055,
+      "cached_tokens": 60032,
+      "completion_tokens": 16148,
+      "ttft_s": 0.84,
+      "total_s": 147.14,
+      "cost_usd": 0.0091,
+      "letter": "HCD:stockton-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.temple-city-adu-ta-12052025.r1",
+      "prompt_tokens": 64057,
+      "cached_tokens": 60032,
+      "completion_tokens": 36443,
+      "ttft_s": 0.79,
+      "total_s": 345.93,
+      "cost_usd": 0.0192,
+      "letter": "HCD:temple-city-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.yorba-linda-adu-ta-12052025.r1",
+      "prompt_tokens": 64072,
+      "cached_tokens": 60032,
+      "completion_tokens": 7793,
+      "ttft_s": 1.85,
+      "total_s": 80.59,
+      "cost_usd": 0.0049,
+      "letter": "HCD:yorba-linda-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.coronado-adu-findings-121025.r1",
+      "prompt_tokens": 70432,
+      "cached_tokens": 60032,
+      "completion_tokens": 13601,
+      "ttft_s": 1.97,
+      "total_s": 120.9,
+      "cost_usd": 0.0084,
+      "letter": "HCD:coronado-adu-findings-121025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.oakland-adu-findings-121025.r1",
+      "prompt_tokens": 61962,
+      "cached_tokens": 60032,
+      "completion_tokens": 8340,
+      "ttft_s": 0.72,
+      "total_s": 72.32,
+      "cost_usd": 0.005,
+      "letter": "HCD:oakland-adu-findings-121025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.santa-clarita-adu-sb9-findings-121025.r1",
+      "prompt_tokens": 65694,
+      "cached_tokens": 60032,
+      "completion_tokens": 34525,
+      "ttft_s": 0.82,
+      "total_s": 325.54,
+      "cost_usd": 0.0184,
+      "letter": "HCD:santa-clarita-adu-sb9-findings-121025"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.hermosa-beach-adu-findings-122925.r1",
+      "prompt_tokens": 62576,
+      "cached_tokens": 60032,
+      "completion_tokens": 5149,
+      "ttft_s": 1.1,
+      "total_s": 41.46,
+      "cost_usd": 0.0034,
+      "letter": "HCD:hermosa-beach-adu-findings-122925"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.roseville-adu-findings-010626.r1",
+      "prompt_tokens": 62886,
+      "cached_tokens": 60032,
+      "completion_tokens": 8738,
+      "ttft_s": 1.44,
+      "total_s": 79.87,
+      "cost_usd": 0.0053,
+      "letter": "HCD:roseville-adu-findings-010626"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.west-covina-adu-nopv-01122026.r1",
+      "prompt_tokens": 61372,
+      "cached_tokens": 60032,
+      "completion_tokens": 183,
+      "ttft_s": 0.69,
+      "total_s": 2.25,
+      "cost_usd": 0.0008,
+      "letter": "HCD:west-covina-adu-nopv-01122026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.sacramento-adu-findings-012026.r1",
+      "prompt_tokens": 62390,
+      "cached_tokens": 60032,
+      "completion_tokens": 5550,
+      "ttft_s": 0.69,
+      "total_s": 49.34,
+      "cost_usd": 0.0036,
+      "letter": "HCD:sacramento-adu-findings-012026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.palmdale-adu-findings-021126.r1",
+      "prompt_tokens": 62409,
+      "cached_tokens": 60032,
+      "completion_tokens": 7308,
+      "ttft_s": 0.75,
+      "total_s": 67.6,
+      "cost_usd": 0.0045,
+      "letter": "HCD:palmdale-adu-findings-021126"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.west-covina-adu-findings-022426.r1",
+      "prompt_tokens": 67411,
+      "cached_tokens": 60032,
+      "completion_tokens": 19519,
+      "ttft_s": 0.79,
+      "total_s": 174.91,
+      "cost_usd": 0.0111,
+      "letter": "HCD:west-covina-adu-findings-022426"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.half-moon-bay-adu-ta-02272026.r1",
+      "prompt_tokens": 62958,
+      "cached_tokens": 60032,
+      "completion_tokens": 13492,
+      "ttft_s": 0.77,
+      "total_s": 122.02,
+      "cost_usd": 0.0076,
+      "letter": "HCD:half-moon-bay-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.oceanside-adu-ta-02272026.r1",
+      "prompt_tokens": 62962,
+      "cached_tokens": 60032,
+      "completion_tokens": 9666,
+      "ttft_s": 0.87,
+      "total_s": 89.74,
+      "cost_usd": 0.0057,
+      "letter": "HCD:oceanside-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.san-clemente-adu-ta-02272026.r1",
+      "prompt_tokens": 62978,
+      "cached_tokens": 60032,
+      "completion_tokens": 18370,
+      "ttft_s": 1.11,
+      "total_s": 174.58,
+      "cost_usd": 0.0101,
+      "letter": "HCD:san-clemente-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.south-pasadena-adu-ta-02272026.r1",
+      "prompt_tokens": 62950,
+      "cached_tokens": 60032,
+      "completion_tokens": 12285,
+      "ttft_s": 0.78,
+      "total_s": 113.06,
+      "cost_usd": 0.007,
+      "letter": "HCD:south-pasadena-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.tustin-adu-ta-02272026.r1",
+      "prompt_tokens": 62949,
+      "cached_tokens": 60032,
+      "completion_tokens": 21548,
+      "ttft_s": 0.75,
+      "total_s": 194.38,
+      "cost_usd": 0.0117,
+      "letter": "HCD:tustin-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.los-angeles-adu-ta-3242026.r1",
+      "prompt_tokens": 62678,
+      "cached_tokens": 60032,
+      "completion_tokens": 4897,
+      "ttft_s": 0.86,
+      "total_s": 47.36,
+      "cost_usd": 0.0033,
+      "letter": "HCD:los-angeles-adu-ta-3242026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.garden-grove-adu-findings-03302026.r1",
+      "prompt_tokens": 63996,
+      "cached_tokens": 60032,
+      "completion_tokens": 7981,
+      "ttft_s": 1.78,
+      "total_s": 80.28,
+      "cost_usd": 0.005,
+      "letter": "HCD:garden-grove-adu-findings-03302026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.west-sacramento-adu-findings-04072026.r1",
+      "prompt_tokens": 66171,
+      "cached_tokens": 60032,
+      "completion_tokens": 17935,
+      "ttft_s": 1.7,
+      "total_s": 171.15,
+      "cost_usd": 0.0102,
+      "letter": "HCD:west-sacramento-adu-findings-04072026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.san-bernardino-adu-findings-042226.r1",
+      "prompt_tokens": 65753,
+      "cached_tokens": 60032,
+      "completion_tokens": 27946,
+      "ttft_s": 1.9,
+      "total_s": 218.77,
+      "cost_usd": 0.0151,
+      "letter": "HCD:san-bernardino-adu-findings-042226"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.calabasas-adu-findings-05042026.r1",
+      "prompt_tokens": 65682,
+      "cached_tokens": 60032,
+      "completion_tokens": 9601,
+      "ttft_s": 0.75,
+      "total_s": 86.5,
+      "cost_usd": 0.006,
+      "letter": "HCD:calabasas-adu-findings-05042026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.san-carlos-adu-findings-050626.r1",
+      "prompt_tokens": 69423,
+      "cached_tokens": 60032,
+      "completion_tokens": 13589,
+      "ttft_s": 1.56,
+      "total_s": 119.54,
+      "cost_usd": 0.0083,
+      "letter": "HCD:san-carlos-adu-findings-050626"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.anaheim-adu-ta-05082026.r1",
+      "prompt_tokens": 62895,
+      "cached_tokens": 60032,
+      "completion_tokens": 806,
+      "ttft_s": 0.72,
+      "total_s": 7.6,
+      "cost_usd": 0.0013,
+      "letter": "HCD:anaheim-adu-ta-05082026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.gardena-adu-findings-05082026.r1",
+      "prompt_tokens": 64098,
+      "cached_tokens": 60032,
+      "completion_tokens": 19051,
+      "ttft_s": 0.83,
+      "total_s": 172.56,
+      "cost_usd": 0.0105,
+      "letter": "HCD:gardena-adu-findings-05082026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.hermosa-beach-sub-compliant-050826.r1",
+      "prompt_tokens": 60954,
+      "cached_tokens": 60032,
+      "completion_tokens": 290,
+      "ttft_s": 1.22,
+      "total_s": 4.55,
+      "cost_usd": 0.0008,
+      "letter": "HCD:hermosa-beach-sub-compliant-050826"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.la-mesa-adu-ta-05112026.r1",
+      "prompt_tokens": 62729,
+      "cached_tokens": 60032,
+      "completion_tokens": 14987,
+      "ttft_s": 0.7,
+      "total_s": 132.05,
+      "cost_usd": 0.0084,
+      "letter": "HCD:la-mesa-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.lakewood-adu-ta-05112026.r1",
+      "prompt_tokens": 62747,
+      "cached_tokens": 60032,
+      "completion_tokens": 11976,
+      "ttft_s": 1.25,
+      "total_s": 111.89,
+      "cost_usd": 0.0069,
+      "letter": "HCD:lakewood-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.monterey-adu-ta-05112026.r1",
+      "prompt_tokens": 62746,
+      "cached_tokens": 60032,
+      "completion_tokens": 14567,
+      "ttft_s": 0.88,
+      "total_s": 136.24,
+      "cost_usd": 0.0082,
+      "letter": "HCD:monterey-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.mountain-view-adu-ta-05112026.r1",
+      "prompt_tokens": 62741,
+      "cached_tokens": 60032,
+      "completion_tokens": 15490,
+      "ttft_s": 1.17,
+      "total_s": 142.0,
+      "cost_usd": 0.0086,
+      "letter": "HCD:mountain-view-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.san-pablo-adu-findings-052026.r1",
+      "prompt_tokens": 63156,
+      "cached_tokens": 60032,
+      "completion_tokens": 5974,
+      "ttft_s": 0.83,
+      "total_s": 50.52,
+      "cost_usd": 0.0039,
+      "letter": "HCD:san-pablo-adu-findings-052026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.napa-county-adu-findings-060126.r1",
+      "prompt_tokens": 63773,
+      "cached_tokens": 60032,
+      "completion_tokens": 13024,
+      "ttft_s": 1.18,
+      "total_s": 122.16,
+      "cost_usd": 0.0075,
+      "letter": "HCD:napa-county-adu-findings-060126"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.thousand-oaks-adu-findings-060126.r1",
+      "prompt_tokens": 62435,
+      "cached_tokens": 60032,
+      "completion_tokens": 11822,
+      "ttft_s": 0.86,
+      "total_s": 115.3,
+      "cost_usd": 0.0068,
+      "letter": "HCD:thousand-oaks-adu-findings-060126"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.covina-adu-findings-060226.r1",
+      "prompt_tokens": 62954,
+      "cached_tokens": 60032,
+      "completion_tokens": 7587,
+      "ttft_s": 0.66,
+      "total_s": 67.43,
+      "cost_usd": 0.0047,
+      "letter": "HCD:covina-adu-findings-060226"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.fremont-adu-ta-06122026.r1",
+      "prompt_tokens": 60994,
+      "cached_tokens": 60032,
+      "completion_tokens": 386,
+      "ttft_s": 0.96,
+      "total_s": 5.73,
+      "cost_usd": 0.0009,
+      "letter": "HCD:fremont-adu-ta-06122026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.berkeley-adu-findings-061626.r1",
+      "prompt_tokens": 62519,
+      "cached_tokens": 60032,
+      "completion_tokens": 8074,
+      "ttft_s": 0.77,
+      "total_s": 81.19,
+      "cost_usd": 0.0049,
+      "letter": "HCD:berkeley-adu-findings-061626"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.oceanside-adu-findings-061726.r1",
+      "prompt_tokens": 67390,
+      "cached_tokens": 60032,
+      "completion_tokens": 9152,
+      "ttft_s": 1.0,
+      "total_s": 83.37,
+      "cost_usd": 0.0059,
+      "letter": "HCD:oceanside-adu-findings-061726"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.el-monte-adu-findings-062426.r1",
+      "prompt_tokens": 65023,
+      "cached_tokens": 60032,
+      "completion_tokens": 12505,
+      "ttft_s": 0.76,
+      "total_s": 129.72,
+      "cost_usd": 0.0074,
+      "letter": "HCD:el-monte-adu-findings-062426"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.la-quinta-adu-findings-062426.r1",
+      "prompt_tokens": 62724,
+      "cached_tokens": 60032,
+      "completion_tokens": 1421,
+      "ttft_s": 0.8,
+      "total_s": 16.04,
+      "cost_usd": 0.0016,
+      "letter": "HCD:la-quinta-adu-findings-062426"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.larkspur-adu-findings-070726.r1",
+      "prompt_tokens": 62686,
+      "cached_tokens": 60032,
+      "completion_tokens": 20941,
+      "ttft_s": 1.86,
+      "total_s": 209.58,
+      "cost_usd": 0.0113,
+      "letter": "HCD:larkspur-adu-findings-070726"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.san-diego-county-adu-findings-070726.r1",
+      "prompt_tokens": 62380,
+      "cached_tokens": 60032,
+      "completion_tokens": 2028,
+      "ttft_s": 1.18,
+      "total_s": 24.51,
+      "cost_usd": 0.0018,
+      "letter": "HCD:san-diego-county-adu-findings-070726"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.los-altos-hills-adu-findings-071426.r1",
+      "prompt_tokens": 61834,
+      "cached_tokens": 60032,
+      "completion_tokens": 1274,
+      "ttft_s": 1.69,
+      "total_s": 13.87,
+      "cost_usd": 0.0014,
+      "letter": "HCD:los-altos-hills-adu-findings-071426"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.martinez-adu-findings-071426.r1",
+      "prompt_tokens": 61931,
+      "cached_tokens": 60032,
+      "completion_tokens": 9768,
+      "ttft_s": 1.64,
+      "total_s": 98.9,
+      "cost_usd": 0.0057,
+      "letter": "HCD:martinez-adu-findings-071426"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.colusa-adu-findings-072426.r1",
+      "prompt_tokens": 65740,
+      "cached_tokens": 60032,
+      "completion_tokens": 7431,
+      "ttft_s": 1.3,
+      "total_s": 74.25,
+      "cost_usd": 0.0049,
+      "letter": "HCD:colusa-adu-findings-072426"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.sacramento-adu-findings-081826.r1",
+      "prompt_tokens": 64469,
+      "cached_tokens": 60032,
+      "completion_tokens": 17461,
+      "ttft_s": 0.95,
+      "total_s": 183.37,
+      "cost_usd": 0.0098,
+      "letter": "HCD:sacramento-adu-findings-081826"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.san-bruno-adu-findings-082826.r1",
+      "prompt_tokens": 65503,
+      "cached_tokens": 60032,
+      "completion_tokens": 7869,
+      "ttft_s": 1.46,
+      "total_s": 81.86,
+      "cost_usd": 0.0051,
+      "letter": "HCD:san-bruno-adu-findings-082826"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.anaheim-adu-ta-09012026.r1",
+      "prompt_tokens": 62120,
+      "cached_tokens": 60032,
+      "completion_tokens": 1778,
+      "ttft_s": 0.99,
+      "total_s": 20.51,
+      "cost_usd": 0.0017,
+      "letter": "HCD:anaheim-adu-ta-09012026"
+    },
+    {
+      "name": "pairs.san-juan-capistrano-ord-1136.lawndale-adu-findings-091526.r1",
+      "prompt_tokens": 63537,
+      "cached_tokens": 60032,
+      "completion_tokens": 11358,
+      "ttft_s": 0.93,
+      "total_s": 112.19,
+      "cost_usd": 0.0066,
+      "letter": "HCD:lawndale-adu-findings-091526"
+    }
+  ],
+  "kept": [
+    {
+      "pattern": "adu-limited-to-residential-zones",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(1)(A)",
+      "city_quote": "may only be created on a lot located within a single-family or multi-family zoning district.",
+      "letter_doc": "HCD:santa-clarita-adu-03242023",
+      "letter_jurisdiction": "Santa Clarita",
+      "letter_quote": "Hence, ADUs may be allowed in zones, such as agricultural, commercial, or mixed-use zones wherever residential uses are allowed.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "Local agencies may, by ordinance, designate where ADUs are permitted within zones that allow residential use. However, any limits on where ADUs are allowed may only be based on the adequacy of water and sewer service and on the impacts on traffic flow and public safety.",
+      "why_same": "Both provisions restrict ADUs to residential zoning districts even though ADUs must be allowed wherever residential uses are allowed, including commercial or mixed-use zones.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-limited-to-residential-zones",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(1)(B)",
+      "city_quote": "may only be created on a lot in areas zoned to allow single family or multi-family dwelling residential use.",
+      "letter_doc": "HCD:santa-clarita-adu-03242023",
+      "letter_jurisdiction": "Santa Clarita",
+      "letter_quote": "Hence, ADUs may be allowed in zones, such as agricultural, commercial, or mixed-use zones wherever residential uses are allowed.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "Local agencies may, by ordinance, designate where ADUs are permitted within zones that allow residential use. However, any limits on where ADUs are allowed may only be based on the adequacy of water and sewer service and on the impacts on traffic flow and public safety.",
+      "why_same": "Both provisions restrict ADUs to residential zoning districts even though ADUs must be allowed wherever residential uses are allowed, including commercial or mixed-use zones.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-prohibited-in-overlay-area",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(8)",
+      "city_quote": "No ADU, or grading related to construction of an ADU, shall be permitted within 200 feet (horizontal) of a General Plan designated ridgeline, or as designated on a City subdivision.",
+      "letter_doc": "HCD:santa-clarita-adu-03242023",
+      "letter_jurisdiction": "Santa Clarita",
+      "letter_quote": "Any designation of an area where ADUs are not permitted may not be made on an ad-hoc basis, but rather must be designated and should be supported by the City’s findings.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "Local agencies may, by ordinance, designate where ADUs are permitted within zones that allow residential use. However, any limits on where ADUs are allowed may only be based on the adequacy of water and sewer service and on the impacts on traffic flow and public safety.",
+      "why_same": "Both provisions prohibit ADUs in an overlay area without showing that the prohibition is based on water or sewer adequacy, traffic flow, or public safety.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "front-setback-only-when-no-alternative-site",
+      "topic": "setbacks",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(2)(B)",
+      "city_quote": "If the front yard setback is the only location on the lot where an ADU may be lawfully constructed, then the ADU may encroach into the required front yard setback as necessary to enable the construction of a unit with 800 square feet of interior livable space.",
+      "letter_doc": "HCD:oakland-adu-07052023",
+      "letter_jurisdiction": "Oakland",
+      "letter_quote": "However, the absence of alternative siting may not be a prerequisite for allowing an ADU in the front setback.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "A local agency may apply front yard setbacks for ADUs, but front yard setbacks cannot preclude an ADU of at least 800 square feet from being built on the property, even if that ADU would exist partially or wholly within the front setback",
+      "why_same": "Both rules apply the full front setback to an ADU and allow front-setback placement only when no other location on the lot works, which is the condition HCD said cannot be a prerequisite.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-50-percent-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:modesto-adu-11272023",
+      "letter_jurisdiction": "Modesto",
+      "letter_quote": "While this requirement conforms with State ADU Law, Government Code section 65852.2, subdivision (c)(2)(C), prevents jurisdictions from precluding the development of an attached ADU of at least 800 square feet, regardless of size in relation to the primary dwelling.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "any other minimum or maximum size for an accessory dwelling unit, size based upon a percentage of the proposed or existing primary dwelling, or limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet",
+      "why_same": "Both provisions cap a new attached ADU at 50 percent of the existing primary dwelling's floor area, the same cap HCD flagged as potentially precluding an 800-square-foot ADU.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-50-percent-floor-area-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:glendale-adu-findings-120723",
+      "letter_jurisdiction": "Glendale",
+      "letter_quote": "Therefore, the City must allow for at least an 800 square foot ADU, even if the resulting floor area ratio would be greater than 50%.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "a maximum unit size for attached ADUs, but only if it does not restrict an ADU’s size to less than 850 square feet of interior livable space, or 1,000 square feet of interior livable space for ADUs with more than one bedroom",
+      "why_same": "Both impose the same 50-percent-of-primary floor area cap on attached ADUs, and San Juan Capistrano's version only guarantees 800 square feet against that cap, below the 850/1,000 square-foot minimums state law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "vague-fire-and-safety-setbacks",
+      "topic": "setbacks",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Section 9-3.501.1(e)(1)(A)(iii)",
+      "city_quote": "Has minimum interior side and rear setbacks sufficient for fire and safety, as dictated by applicable building and fire codes.",
+      "letter_doc": "HCD:port-hueneme-adu-ta-012424",
+      "letter_jurisdiction": "Port Hueneme",
+      "letter_quote": "Subdivision (a)(1)(D)(vii) is explicit in requiring no more than 4-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "why_same": "Both provisions leave ADU side and rear setbacks to a 'sufficient for fire and safety' judgment instead of the objective four-foot maximum HCD says state law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "front-setback-encroachment-only-if-needed",
+      "topic": "setbacks",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(2)(A)-(B)",
+      "city_quote": "If the front yard setback is the only location on the lot where an ADU may be lawfully constructed, then the ADU may encroach into the required front yard setback as necessary to enable the construction of a unit with 800 square feet of interior livable space.",
+      "letter_doc": "HCD:santa-cruz-adu-findings-020624",
+      "letter_jurisdiction": "Santa Cruz",
+      "letter_quote": "while jurisdictions can impose front setbacks, they cannot preclude an ADU of 800 square feet or fewer from existing in the front setback, regardless of whether such an ADU could exist somewhere else on the lot.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "A local agency may apply front yard setbacks for ADUs, but front yard setbacks cannot preclude an ADU of at least 800 square feet from being built on the property, even if that ADU would exist partially or wholly within the front setback",
+      "why_same": "Both rules let an 800-square-foot ADU into the front setback only when it cannot be placed elsewhere on the lot, which is the feasibility condition HCD said the statute does not allow.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-approval-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:santa-cruz-adu-findings-020624",
+      "letter_jurisdiction": "Santa Cruz",
+      "letter_quote": "As this section references no other ordinance sections regulating variances or special permits, ADUs may not be subject to discretionary review under any circumstances.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "Both keep a discretionary variance-type approval available for ADUs, which HCD rejected because ADU permits must be ministerial in all circumstances.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "minimum-rental-term-for-jadu",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(4)",
+      "city_quote": "No ADU or JADU may be rented for a term that is shorter than 30 calendar days. This prohibition applies regardless of when the ADU was created.",
+      "letter_doc": "HCD:santa-monica-adu-findings-022624",
+      "letter_jurisdiction": "Santa Monica",
+      "letter_quote": "However, this requirement applies only to ADUs and not to JADUs.",
+      "law_cite": "Gov. Code 66333(g)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "Both provisions impose a 30-day minimum rental term on JADUs, which HCD rejected in Santa Monica as a requirement authorized only for ADUs and not JADUs.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-conversion-limited-to-nonlivable-space",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(e)(1)(C)",
+      "city_quote": "One or more ADUs within portions of existing multi-family structures that are not used as livable space, including but not limited to storage rooms, boiler rooms, passageways, attics, basements, or garages, if each converted ADU complies with state building standards for dwellings.",
+      "letter_doc": "HCD:burlingame-adu-findings-041124",
+      "letter_jurisdiction": "Burlingame",
+      "letter_quote": "In addition to conversion of non-habitable space, the “located within” language allows for ADUs to be developed within habitable areas of multi-family structures. Therefore, the City must remove these references from the Ordinance.",
+      "law_cite": "Gov. Code 66314(d)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "(3) The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Both provisions limit ADUs in multifamily structures to non-livable space even though state law allows ADUs within habitable portions of an existing multifamily dwelling.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "utility-connection-required-for-66323-adus",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(2)",
+      "city_quote": "JADUs and ADUs are subject to the utility connection requirements and fees or charges imposed by the applicable utility provider.",
+      "letter_doc": "HCD:burlingame-adu-findings-041124",
+      "letter_jurisdiction": "Burlingame",
+      "letter_quote": "Therefore, the City must amend the Ordinance to clarify that all ADUs built pursuant to Government Code section 66323, subdivision (A)(1) shall not require a new or separate utility connection directly between the ADU and the utility.",
+      "law_cite": "Gov. Code 66311.5(d)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "(d) For an accessory dwelling unit or a junior accessory dwelling unit described in paragraph (1) of subdivision (a) of Section 66323, a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity charge,",
+      "why_same": "Both provisions would require utility connections or fees for ADUs and JADUs described in Government Code section 66323(a)(1), which state law exempts from new or separate utility connections and related charges.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-50-percent-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:ross-adu-findings-053124",
+      "letter_jurisdiction": "Town of Ross",
+      "letter_quote": "Restricting an attached ADU to 50 percent of the total area of the primary and neglecting to include the restrictions on zoning clearances, additional review, and front setback requirements to allow for an 800 square foot minimum attached or detached ADU, violates Government Code section 66321, subdivisions (b)(2) and (b)(3).",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "Both impose a percentage-of-primary-dwelling cap on attached ADUs that can reduce the allowed size below the 850/1,000 square-foot floor State ADU Law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "subjective-feasibility-standard",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(C)",
+      "city_quote": "If the ADU would be visible from an adjoining public right-of-way, the roof slope of the ADU must match the dominant roof slope of the primary dwelling, if feasible. The dominant roof slope is the slope of the largest portion of the roof.",
+      "letter_doc": "HCD:ross-adu-findings-053124",
+      "letter_jurisdiction": "Town of Ross",
+      "letter_quote": "The feasibility requirement for tree replacement is not an objective standard, as required by State ADU Law.",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "why_same": "Both condition an ADU standard on a subjective feasibility determination, which HCD treated as non-objective under State ADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-nonconforming-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:ross-adu-findings-053124",
+      "letter_jurisdiction": "Town of Ross",
+      "letter_quote": "Therefore, the Town must remove the requirement of any discretionary review to meet these standards.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "Both require a discretionary approval before an ADU that does not meet local standards may be permitted, instead of the ministerial process State ADU Law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "exterior-materials-must-match-primary",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(A)",
+      "city_quote": "The exterior, including the walls, trim, roof, windows, and doors shall each be the same material, texture and color as those of the primary dwelling.",
+      "letter_doc": "HCD:glendale-adu-nov-061924",
+      "letter_jurisdiction": "Glendale",
+      "letter_quote": "The letter identified more than 15 places in the ADU ordinance that do not comply with State ADU Law, including issues related to setbacks, subjective standards, parking, deed restrictions, and owner occupancy.",
+      "law_cite": "Gov. Code 66313(i); 66314(b)(1)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "are subjective and may not be imposed on ADU development",
+      "why_same": "The city requires an ADU's exterior materials, texture and color to replicate the primary dwelling, a subjective architectural-compatibility rule of the kind HCD grouped under the \"subjective standards\" findings it described for Glendale.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "roof-slope-must-match-primary",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(C)",
+      "city_quote": "If the ADU would be visible from an adjoining public right-of-way, the roof slope of the ADU must match the dominant roof slope of the primary dwelling, if feasible.",
+      "letter_doc": "HCD:glendale-adu-nov-061924",
+      "letter_jurisdiction": "Glendale",
+      "letter_quote": "The letter identified more than 15 places in the ADU ordinance that do not comply with State ADU Law, including issues related to setbacks, subjective standards, parking, deed restrictions, and owner occupancy.",
+      "law_cite": "Gov. Code 66313(i); 66314(b)(1)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "are subjective and may not be imposed on ADU development",
+      "why_same": "The city conditions the ADU's roof form on matching the primary dwelling and on a judgment of feasibility, which is the same sort of subjective design condition HCD grouped under the \"subjective standards\" findings it described for Glendale.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "screening-to-prevent-line-of-sight",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(F)",
+      "city_quote": "Fencing, landscaping, or privacy glass must be installed to prevent a direct line of sight from the ADU windows to contiguous developed residential property.",
+      "letter_doc": "HCD:glendale-adu-nov-061924",
+      "letter_jurisdiction": "Glendale",
+      "letter_quote": "The letter identified more than 15 places in the ADU ordinance that do not comply with State ADU Law, including issues related to setbacks, subjective standards, parking, deed restrictions, and owner occupancy.",
+      "law_cite": "Gov. Code 66313(i); 66314(b)(1)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "are subjective and may not be imposed on ADU development",
+      "why_same": "The city requires extra fencing, landscaping or glazing to eliminate window sightlines to neighbors, a privacy-based design condition that falls in the \"subjective standards\" category HCD described in its Glendale findings.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-adu-approval",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:needles-adu-findings-072224",
+      "letter_jurisdiction": "Needles",
+      "letter_quote": "However, Government Code section 66316 requires that local ADU Ordinances “shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units, except as otherwise provided in this article.”",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "why_same": "Both provisions subject an ADU permitting decision to a discretionary process rather than a purely ministerial one.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "subjective-direct-line-of-sight-window-standard",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(F)",
+      "city_quote": "Fencing, landscaping, or privacy glass must be installed to prevent a direct line of sight from the ADU windows to contiguous developed residential property.",
+      "letter_doc": "HCD:san-marino-adu-findings-8262024",
+      "letter_jurisdiction": "San Marino",
+      "letter_quote": "Terms such as “avoid direct line of sight” are subjective terms. Therefore, the City must adopt objective design standards.",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "why_same": "Both impose a window privacy rule that turns on avoiding or preventing a direct line of sight, which HCD treats as a subjective standard rather than an objective one.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "separate-utility-connection-for-jadu",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(2)",
+      "city_quote": "JADUs and ADUs are subject to the utility connection requirements and fees or charges imposed by the applicable utility provider.",
+      "letter_doc": "HCD:fort-bragg-adu-findings-090524",
+      "letter_jurisdiction": "Fort Bragg",
+      "letter_quote": "The Ordinance requires a separate utility connection, even though State JADU Law prohibits the JADU from being considered a separate or new dwelling unit for this purpose.",
+      "law_cite": "Gov. Code 66338",
+      "law_doc": "LAW:gov-66338",
+      "law_quote": "For purposes of providing service for water, sewer, or power, including a connection fee, a junior accessory dwelling unit shall not be considered a separate or new dwelling unit.",
+      "why_same": "Both provisions subject a JADU to utility connection requirements that can treat it as a separate dwelling unit, which HCD rejected under Government Code section 66338.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-exterior-must-match-primary-dwelling",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(A)",
+      "city_quote": "The exterior, including the walls, trim, roof, windows, and doors shall each be the same material, texture and color as those of the primary dwelling.",
+      "letter_doc": "HCD:rancho-cordova-adu-findings-102324",
+      "letter_jurisdiction": "Rancho Cordova",
+      "letter_quote": "are subjective and inconsistent with State ADU Law. The City must amend the Ordinance to remove these terms.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "why_same": "Both rules force the ADU's exterior materials and colors to conform to the primary dwelling, the architectural-conformity requirement HCD rejected as an unauthorized subjective design standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "subjective-architectural-matching",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(C)",
+      "city_quote": "If the ADU would be visible from an adjoining public right-of-way, the roof slope of the ADU must match the dominant roof slope of the primary dwelling, if feasible. The dominant roof slope is the slope of the largest portion of the roof.",
+      "letter_doc": "HCD:half-moon-bay-adu-findings-11062024",
+      "letter_jurisdiction": "Half Moon Bay",
+      "letter_quote": "the accessory dwelling unit shall use similar exterior siding materials, colors, window types, door and window trims, roofing materials, and roof pitch as the primary dwelling.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "why_same": "Both provisions require an ADU's roof and exterior design to match the primary dwelling, and HCD rejected the Half Moon Bay version because the matching criteria were subjective rather than objective.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "area-based-adu-prohibition",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(8)",
+      "city_quote": "No ADU, or grading related to construction of an ADU, shall be permitted within 200 feet (horizontal) of a General Plan designated ridgeline, or as designated on a City subdivision.",
+      "letter_doc": "HCD:los-angeles-adu-findings-111924",
+      "letter_jurisdiction": "Los Angeles",
+      "letter_quote": "The City has not adequately demonstrated that ADUs will impact public safety in the VHFHSZ. Therefore, the City must either remove this prohibition or provide, by resolution, specific evidence of areas within the VHFHSZ that would impact public safety via ADU development.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "why_same": "Both rules flatly prohibit ADUs in a mapped overlay area without tying the ban to water or sewer adequacy or to demonstrated traffic or public-safety impacts, the same defect HCD identified in the Los Angeles ordinance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-zone-variance-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:dana-point-adu-nov-121024",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "The City diverts ADU and JADU applications through discretionary review, contrary to State ADU Law. The City does this by requiring ADUs it “could prohibit” to obtain a Site Development Permit (SDP), which is a discretionary review.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "An existing accessory dwelling unit ordinance governing the creation of an accessory dwelling unit by a local agency or an accessory dwelling ordinance adopted by a local agency shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "why_same": "Both provisions route an ADU or JADU that the city will not approve ministerially into a discretionary permit process, the SDP in Dana Point and a zone variance in San Juan Capistrano.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "subjective-architectural-compatibility",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(C)",
+      "city_quote": "If the ADU would be visible from an adjoining public right-of-way, the roof slope of the ADU must match the dominant roof slope of the primary dwelling, if feasible. The dominant roof slope is the slope of the largest portion of the roof.",
+      "letter_doc": "HCD:dana-point-adu-nov-121024",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "The City reviews ADU applications per its local ordinance using subjective criteria, such as requiring ADUs to “maintain consistency” with a remodeled primary dwelling, be similar to the primary dwelling “with respect to architectural style…,” and “protect public views…to coastal areas.”",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Objective standards” means standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "why_same": "Both provisions make ADU approval depend on subjective architectural compatibility with the primary dwelling rather than a uniform objective benchmark.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-zone-variance-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:anaheim-adu-sb9-findings-032425",
+      "letter_jurisdiction": "Anaheim",
+      "letter_quote": "only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "why_same": "Both provisions let the city use discretionary judgment through a variance instead of a purely ministerial approval process for an ADU standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "subjective-architectural-design-standard",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(C)",
+      "city_quote": "If the ADU would be visible from an adjoining public right-of-way, the roof slope of the ADU must match the dominant roof slope of the primary dwelling, if feasible.",
+      "letter_doc": "HCD:anaheim-adu-sb9-findings-032425",
+      "letter_jurisdiction": "Anaheim",
+      "letter_quote": "As there is no objective standard for “architecturally compatible”, the City must remove this language.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "why_same": "Both provisions impose an architectural design requirement judged by a subjective criterion rather than a uniformly verifiable objective standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-utility-connection-fees",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "(h)(2)",
+      "city_quote": "JADUs and ADUs are subject to the utility connection requirements and fees or charges imposed by the applicable utility provider.",
+      "letter_doc": "HCD:ukiah-adu-findings-04242025",
+      "letter_jurisdiction": "Ukiah",
+      "letter_quote": "The City must amend the Ordinance to remove the additional utility fees for junior accessory dwelling units (JADUs) unless it is constructed concurrently with a new single-family dwelling.",
+      "law_cite": "Gov. Code 66338",
+      "law_doc": "LAW:gov-66338",
+      "law_quote": "For purposes of providing service for water, sewer, or power, including a connection fee, a junior accessory dwelling unit shall not be considered a separate or new dwelling unit.",
+      "why_same": "Both provisions subject a JADU to utility connection fees without the exception for a JADU built alongside a new single-family dwelling.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-size-floor-800",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Section 9-3.501.1(g)(1)(C)",
+      "city_quote": "no application of the percentage-based size limit in subsection (g)(1)(B) above or of a lot-coverage or front setback requirement may require the ADU to be less than 800 square feet of interior livable space.",
+      "letter_doc": "HCD:alameda-cou-adu-findings-043025",
+      "letter_jurisdiction": "Alameda County",
+      "letter_quote": "The Ordinance limits ADU floor area to 800 square feet, whereas statute prohibits limits lower than 850 or 1,000 square feet, depending on the number of bedrooms.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "Both provisions let a local standard reduce an ADU below the statutory 850/1,000 square-foot floor by allowing 800 square feet.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "parking-per-adu-not-bedroom",
+      "topic": "parking",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Section 9-3.501.1(g)(5)(A)",
+      "city_quote": "One off-street parking space measuring at least 9 feet wide by 19 feet long is required for each ADU on the property where the ADU is located.",
+      "letter_doc": "HCD:alameda-cou-adu-findings-043025",
+      "letter_jurisdiction": "Alameda County",
+      "letter_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "why_same": "Both require one parking space per ADU without reducing the requirement to zero for an efficiency unit with no bedroom, exceeding the per-bedroom cap.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-no-owner-occupancy",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Section 9-3.501.1(f)(6)(A)",
+      "city_quote": "ADUs are not subject to an owner-occupancy requirement.",
+      "letter_doc": "HCD:alameda-cou-adu-findings-043025",
+      "letter_jurisdiction": "Alameda County",
+      "letter_quote": "The County must amend the Ordinance to note that ADUs approved pursuant to Government Code section 66341 require owner occupancy.",
+      "law_cite": "Gov. Code 66341(c)(3)",
+      "law_doc": "LAW:gov-66341",
+      "law_quote": "A requirement that the qualified buyer occupy the accessory dwelling unit or primary dwelling as the buyer’s principal residence.",
+      "why_same": "Both state a blanket no-owner-occupancy rule for ADUs while omitting the owner-occupancy requirement that applies when an ADU is separately conveyed to a qualified buyer under section 66341.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-ordinance-severability",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Ordinance No. 1136, Section 7",
+      "city_quote": "If any provision of this Ordinance or its application to any person or circumstance is held to be invalid by a court of competent jurisdiction, such invalidity has no effect on the other provisions or applications of the Ordinance",
+      "letter_doc": "HCD:alameda-cou-adu-findings-043025",
+      "letter_jurisdiction": "Alameda County",
+      "letter_quote": "The Ordinance’s claim of severability contradicts the “null and void” provision in State ADU Law. The County must amend the Ordinance to delete the claim that the Ordinance is severable.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "If a local agency has an existing accessory dwelling unit ordinance that fails to meet the requirements of this article, that ordinance shall be null and void",
+      "why_same": "Both preserve the remaining ADU ordinance after a finding of invalidity, while State ADU Law makes the whole noncompliant ordinance null and void.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "separate-utility-connection-at-utility-request",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Section 9-3.501.1(h) (Utility Connections and Fees)",
+      "city_quote": "JADUs and ADUs are subject to the utility connection requirements and fees or charges imposed by the applicable utility provider.",
+      "letter_doc": "HCD:menifee-adu-findings-063025",
+      "letter_jurisdiction": "Menifee",
+      "letter_quote": "Government Code section 66324, subdivision (d) provides that ADUs and JADUs created on lots with proposed or existing single family dwellings, cannot be required to install a new or separate connection unless the ADU is constructed concurrently with a new single-family dwelling, or upon a separate conveyance of the ADU.",
+      "law_cite": "Gov. Code 66311.5(d)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity charge",
+      "why_same": "Both provisions leave an ADU or JADU subject to whatever new or separate utility connection and charges the serving utility demands, which is exactly the separate-connection requirement HCD found unlawful for units created under Government Code section 66323(a)(1).",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "severability-clause",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Section 7 (Ordinance No. 1136)",
+      "city_quote": "such invalidity has no effect on the other provisions or applications of the Ordinance that can be given effect without the invalid provision or application",
+      "letter_doc": "HCD:menifee-adu-findings-063025",
+      "letter_jurisdiction": "Menifee",
+      "letter_quote": "The City must remove the severability clause and amend its Ordinance to be fully compliant with state law.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "that ordinance shall be null and void and that agency shall thereafter apply the standards established in this article for the approval of accessory dwelling units",
+      "why_same": "Both are severability clauses that let the remaining provisions of an ADU ordinance stand even if part of it is held invalid, the clause HCD told Menifee to remove because a noncompliant ordinance is void as a whole under Government Code section 66316.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-utility-connection-fees",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(2)",
+      "city_quote": "Utility Connections and Fees. JADUs and ADUs are subject to the utility connection requirements and fees or charges imposed by the applicable utility provider.",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "However, Government Code section 66338, subdivision (a) states: “For purposes of providing service for water, sewer, or power, including a connection fee, a junior accessory dwelling unit shall not be considered a separate or new dwelling unit.”",
+      "law_cite": "Gov. Code 66338(a)",
+      "law_doc": "LAW:gov-66338",
+      "law_quote": "For purposes of providing service for water, sewer, or power, including a connection fee, a junior accessory dwelling unit shall not be considered a separate or new dwelling unit.",
+      "why_same": "Both apply ordinary utility connection requirements and fees to a JADU as though it were a separate new dwelling unit, which Government Code section 66338(a) forbids.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "parking-per-adu-no-bedroom-reduction",
+      "topic": "parking",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(5)(A)",
+      "city_quote": "One off-street parking space measuring at least 9 feet wide by 19 feet long is required for each ADU on the property where the ADU is located.",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "Efficiency dwelling units do not have a separate bedroom, because they have a living room that shares living, sleeping, dining and cooking functions, and are thus not required to have off-street parking.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "why_same": "Both demand one full parking space for every ADU regardless of bedroom count, so a zero-bedroom efficiency unit would still have to provide parking, exceeding the one-space-per-unit-or-bedroom limit.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "severability-clause",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Ordinance No. 1136, Section 7",
+      "city_quote": "If any provision of this Ordinance or its application to any person or circumstance is held to be invalid by a court of competent jurisdiction, such invalidity has no effect on the other provisions or applications of the Ordinance that can be given effect without the invalid provision or application",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "Therefore, the severability clause in the Ordinance conflicts with the phrase, “that ordinance shall be null and void” in the statute. The City must amend the Ordinance to delete the severability clause.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "If a local agency has an existing accessory dwelling unit ordinance that fails to meet the requirements of this article, that ordinance shall be null and void and that agency shall thereafter apply the standards established in this article for the approval of accessory dwelling units",
+      "why_same": "Both keep a severability clause that preserves the remainder of an ADU ordinance when part of it is invalid, whereas HCD found that such a clause conflicts with the statute's rule that a noncompliant ADU ordinance is null and void as a whole.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "building-code-applied-to-manufactured-home-adu",
+      "topic": "fire_safety_and_building_code",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(8)(A)",
+      "city_quote": "Subject to subsection (f)(8)(B) below, all ADUs and JADUs must comply with all local building code requirements.",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "While it is correct that most ADUs must comply with the CBSC, as it may be locally amended, this is not the case for manufactured homes that are used as ADUs.",
+      "law_cite": "Gov. Code 66313(a)(2)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "By definition, an ADU includes manufactured homes (Gov. Code, § 66313, subd. (a)(2); HSC, § 18007).",
+      "why_same": "Both apply the local building code to every ADU, which reaches manufactured homes that are ADUs even though those units are governed by federal manufactured housing standards instead.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-nonconforming-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:carmel-adu-ta-100825",
+      "letter_jurisdiction": "City of Carmel",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "The city provision applies a discretionary zone-variance ordinance to ADU and JADU approvals, which is the same kind of local discretionary review that the HCD letter says cannot be applied to ADU permit decisions.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-percentage-limit-below-850",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(C)",
+      "city_quote": "However, no application of the percentage-based size limit in subsection (g)(1)(B) above or of a lot-coverage or front setback requirement may require the ADU to be less than 800 square feet of interior livable space.",
+      "letter_doc": "HCD:coachella-adu-ta-100825",
+      "letter_jurisdiction": "Coachella",
+      "letter_quote": "Prohibits a local agency from establishing a maximum size of an ADU of less than 850 square feet, or 1,000 square feet if the ADU contains more than one bedroom and requires approval of a permit to build an ADU of up to 800 square feet",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "San Juan Capistrano's percentage cap, with an 800-square-foot floor, allows the city to limit an attached ADU below the 850/1,000-square-foot minimum HCD identified as unlawful.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "objective-standards-on-66323-units",
+      "topic": "height",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(3)",
+      "city_quote": "Height. (A) Except as otherwise provided by subsections (f)(3)(B) and (f)(3)(C) below, a detached ADU created on a lot with an existing or proposed single family or multifamily dwelling unit may not exceed 16 feet in height.",
+      "letter_doc": "HCD:coachella-adu-ta-100825",
+      "letter_jurisdiction": "Coachella",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a)",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The city applies this height limit to all Type 1 ADUs, including converted 66323 units, while HCD explained that 66323 Units may be subject only to the standards listed in section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-nonconforming-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:davis-adu-ta-100825",
+      "letter_jurisdiction": "Davis",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "The city allows a zone variance, a discretionary local process, to approve ADUs that do not meet its standards, which is the same kind of local discretionary requirement HCD said cannot be applied to ADU permits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-percentage-cap-below-850",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:davis-adu-ta-100825",
+      "letter_jurisdiction": "Davis",
+      "letter_quote": "Prohibits a local agency from establishing a maximum size of an ADU of less than 850 square feet, or 1,000 square feet if the ADU contains more than one bedroom and requires approval of a permit to build an ADU of up to 800 square feet (Gov. Code, § 66321, subds. (b)(2), (b)(3)).",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "The percentage cap can reduce an attached ADU below 850 square feet (the ordinance floors it at 800), which is the same below-850 maximum HCD said local agencies cannot impose.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-nonconforming-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:hayward-adu-ta-100825",
+      "letter_jurisdiction": "Hayward",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both rules let a separate local discretionary ordinance, rather than the ministerial ADU ordinance, decide whether a nonconforming ADU or JADU can be permitted.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "percentage-of-primary-dwelling-size-limit",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:hayward-adu-ta-100825",
+      "letter_jurisdiction": "Hayward",
+      "letter_quote": "Prohibits a local agency from establishing a maximum size of an ADU of less than 850 square feet, or 1,000 square feet if the ADU contains more than one bedroom",
+      "law_cite": "Gov. Code 66321(b)(2)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "The city's 50 percent cap can shrink a multi-bedroom attached ADU below 1,000 square feet (down to 800), the same ceiling HCD says local rules may not impose.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-zone-variance-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:norwalk-adu-ta-100825",
+      "letter_jurisdiction": "Norwalk",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both would allow another local ordinance, here a zone variance, to govern approval of an ADU or JADU permit instead of limiting review to the ministerial ADU standards.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-percentage-size-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:norwalk-adu-ta-100825",
+      "letter_jurisdiction": "Norwalk",
+      "letter_quote": "Prohibits a local agency from establishing a maximum size of an ADU of less than 850 square feet, or 1,000 square feet if the ADU contains more than one bedroom and requires approval of a permit to build an ADU of up to 800 square feet (Gov. Code, § 66321, subds. (b)(2), (b)(3)).",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "Both impose a size cap on attached ADUs based on a percentage of the primary dwelling that can reduce the allowed unit below 850 square feet.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-zone-variance-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:ojai-adu-ta-100825",
+      "letter_jurisdiction": "Ojai",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "Both concern applying a separate local discretionary ordinance, here a zone variance, to an ADU permit instead of deciding it ministerially.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-sq-ft-adu",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:ojai-adu-ta-100825",
+      "letter_jurisdiction": "Ojai",
+      "letter_quote": "ADUs up to 750 square feet are exempt from impact fees, and ADUs that are 750 square feet or larger may be charged impact fees, but those fees must be proportional in size (by square foot) to fees charged for the primary dwelling unit (Gov. Code, § 66324, subd. (c)(1)).",
+      "law_cite": "Gov. Code 66311.5",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both address the impact-fee exemption at 750 square feet for an ADU; the city exempts only units below 750, while HCD states 750 square feet is exempt.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-zone-variance-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:oxnard-adu-ta-100825",
+      "letter_jurisdiction": "Oxnard",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both involve applying a local ordinance outside the ADU ordinance—here a zone variance—to decide whether an ADU or JADU permit may be allowed, which HCD says cannot govern ADU/JADU permit approval.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-percentage-size-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:poway-adu-ta-100825",
+      "letter_jurisdiction": "Poway",
+      "letter_quote": "Prohibits a local agency from establishing a maximum size of an ADU of less than 850 square feet, or 1,000 square feet if the ADU contains more than one bedroom and requires approval of a permit to build an ADU of up to 800 square feet (Gov. Code, § 66321, subds. (b)(2), (b)(3)).",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "The city's 50-percent cap can shrink an attached ADU below 850 square feet (or 1,000 square feet for two bedrooms), the same undercut HCD says a local maximum-size rule may not impose.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-nonconforming-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:poway-adu-ta-100825",
+      "letter_jurisdiction": "Poway",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "The city's zone-variance route is a discretionary local ordinance applied to ADU approval, which HCD says cannot be applied because ADU permits are ministerial.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "parking-exemption-incomplete-historic-district",
+      "topic": "parking",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(5)(C)(ii)",
+      "city_quote": "The ADU is located within the Los Rios Historical Residential District or the Mission Residential Zoning District.",
+      "letter_doc": "HCD:simi-valley-adu-findings-102925",
+      "letter_jurisdiction": "Simi Valley",
+      "letter_quote": "Per State ADU Law, the local agency shall not impose any parking standards for an ADU that is located within an architecturally and historically significant historic district.",
+      "law_cite": "Gov. Code 66322(a)(2)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "Where the accessory dwelling unit is located within an architecturally and historically significant historic district.",
+      "why_same": "Both provisions leave ADUs in some architecturally or historically significant historic districts subject to parking requirements that Gov. Code 66322 forbids.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "front-setback-last-resort",
+      "topic": "setbacks",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(2)(B)",
+      "city_quote": "If the front yard setback is the only location on the lot where an ADU may be lawfully constructed, then the ADU may encroach into the required front yard setback as necessary to enable the construction of a unit with 800 square feet of interior livable space.",
+      "letter_doc": "HCD:los-angeles-county-adu-findings-120125",
+      "letter_jurisdiction": "Los Angeles County",
+      "letter_quote": "The County’s Ordinance restricting the location of ADUs is inconsistent with State ADU Law. Accordingly, the County must amend the Ordinance to remove this limiting language.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards.",
+      "why_same": "Both provisions make front-yard placement available only when no other location on the lot can accommodate the ADU, the same last-resort siting condition HCD found inconsistent with the 800-square-foot front-setback allowance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-only-below-750",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:calabasas-adu-ta-12052025",
+      "letter_jurisdiction": "Calabasas",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "The city exempts impact fees only below 750 square feet, so an ADU of exactly 750 square feet is charged, while the HCD-quoted rule exempts 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-size-floor-at-800-instead-of-850",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(C)",
+      "city_quote": "no application of the percentage-based size limit in subsection (g)(1)(B) above or of a lot-coverage or front setback requirement may require the ADU to be less than 800 square feet of interior livable space.",
+      "letter_doc": "HCD:calabasas-adu-ta-12052025",
+      "letter_jurisdiction": "Calabasas",
+      "letter_quote": "Prohibits a local agency from establishing a maximum size of an ADU of less than 850 square feet, or 1,000 square feet if the ADU contains more than one bedroom",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space.",
+      "why_same": "The city allows its percentage-based size limit to reduce an attached ADU to 800 square feet, while the HCD-quoted rule requires local maximums to allow at least 850 square feet (or 1,000 for multi-bedroom ADUs).",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-on-750-sq-ft-adu",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(C)",
+      "city_quote": "Any impact fee that is required for an ADU that is 750 square feet or larger of interior livable space must be charged proportionately in relation to the square footage of the primary dwelling unit.",
+      "letter_doc": "HCD:orange-county-adu-ta-12052025",
+      "letter_jurisdiction": "Orange County",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "The city treats a 750-square-foot ADU as fee-liable, while HCD states that ADUs at 750 square feet or less are exempt from impact fees.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:orange-county-adu-ta-12052025",
+      "letter_jurisdiction": "Orange County",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "why_same": "The city allows a discretionary zone variance for nonconforming ADU/JADU proposals, which is the same kind of discretionary local approval HCD says cannot be applied to ADU permits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-square-feet",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(C)",
+      "city_quote": "Any impact fee that is required for an ADU that is 750 square feet or larger of interior livable space must be charged proportionately in relation to the square footage of the primary dwelling unit.",
+      "letter_doc": "HCD:stockton-adu-ta-12052025",
+      "letter_jurisdiction": "Stockton",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "The City charges proportional impact fees at exactly 750 square feet, while HCD and section 66311.5 exempt ADUs of 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-nonconforming-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:stockton-adu-ta-12052025",
+      "letter_jurisdiction": "Stockton",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "why_same": "The City provides a discretionary zone-variance route for nonconforming ADUs/JADUs, while HCD states no other local ordinance may be applied to ADU permit approval and state law requires only ministerial processing.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "height-limit-on-66323-converted-adu",
+      "topic": "height",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(3)(A)",
+      "city_quote": "Except as otherwise provided by subsections (f)(3)(B) and (f)(3)(C) below, a detached ADU created on a lot with an existing or proposed single family or multifamily dwelling unit may not exceed 16 feet in height.",
+      "letter_doc": "HCD:stockton-adu-ta-12052025",
+      "letter_jurisdiction": "Stockton",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a).",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The City applies a 16-foot height cap to detached Type 1 ADUs, including conversions, although section 66323 does not authorize height limits for those converted units.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-square-feet",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:temple-city-adu-ta-12052025",
+      "letter_jurisdiction": "Temple City",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "Both address the same 750-square-foot impact fee exemption, and the city's 'less than 750' threshold would charge a fee at exactly 750 square feet, which HCD's letter says is exempt.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-approval",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:temple-city-adu-ta-12052025",
+      "letter_jurisdiction": "Temple City",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "why_same": "The city's variance path applies a discretionary local ordinance to ADU approval, which is the kind of extra local regulation HCD's letter says may not be applied to an ADU or JADU permit application.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-threshold-750-sq-ft",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:yorba-linda-adu-ta-12052025",
+      "letter_jurisdiction": "Yorba Linda",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both address the impact-fee exemption threshold, and the city's rule permits a fee at exactly 750 square feet while HCD's letter states the statute bars impact fees at 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "same-exterior-materials-and-colors",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(A)",
+      "city_quote": "The exterior, including the walls, trim, roof, windows, and doors shall each be the same material, texture and color as those of the primary dwelling.",
+      "letter_doc": "HCD:coronado-adu-findings-121025",
+      "letter_jurisdiction": "Coronado",
+      "letter_quote": "A junior or accessory dwelling unit, whether attached or detached, shall utilize the same architectural style, exterior materials, and colors as the existing or proposed primary dwelling, and the quality of the materials shall be the same or exceed that of the primary dwelling.",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Objective standards” means standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "why_same": "Both provisions require an ADU’s exterior materials and colors to match the primary dwelling, a subjective architectural rule HCD rejected.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-less-than-750",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:coronado-adu-findings-121025",
+      "letter_jurisdiction": "Coronado",
+      "letter_quote": "The City must amend the Ordinance to indicate 750 square feet or less or 500 square feet of interior livable space or less for the exemption from impact fees.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both set the impact-fee exemption at less than 750 square feet, leaving an ADU of exactly 750 square feet subject to fees even though statute exempts 750 or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-delay-until-primary-acted-on",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(d)(3)(C)(ii)",
+      "city_quote": "the city may delay acting on the permit application for the ADU or JADU until the city acts on the permit application to create the new single-family or multifamily dwelling",
+      "letter_doc": "HCD:coronado-adu-findings-121025",
+      "letter_jurisdiction": "Coronado",
+      "letter_quote": "The Ordinance’s use of “acted upon,” “acts on” and “processed” do not match the statutory language “approving or denying.”",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "the permitting agency may delay approving or denying the permit application for the accessory dwelling unit until the permitting agency approves or denies the permit application to create the new single-family or multifamily dwelling",
+      "why_same": "Both use delay-acting or acts-on language rather than the statutory approve-or-deny language HCD found required.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "front-setback-only-location-prerequisite",
+      "topic": "setbacks",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(2)(B)",
+      "city_quote": "If the front yard setback is the only location on the lot where an ADU may be lawfully constructed, then the ADU may encroach into the required front yard setback as necessary to enable the construction of a unit with 800 square feet of interior livable space.",
+      "letter_doc": "HCD:oakland-adu-findings-121025",
+      "letter_jurisdiction": "Oakland",
+      "letter_quote": "However, Government Code section 66321, subdivision (b)(3), which prohibits front setbacks from precluding a unit up to 800 square feet, does not provide for prerequisites (such as the lack of other placement options) from conditioning such units.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards.",
+      "why_same": "Both provisions let an ADU reach 800 square feet in the front setback only after the applicant shows there is no other lawful placement option, which is the prerequisite HCD said section 66321(b)(3) does not allow.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "incomplete-800-sq-ft-size-exception-list",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(C)",
+      "city_quote": "However, no application of the percentage-based size limit in subsection (g)(1)(B) above or of a lot-coverage or front setback requirement may require the ADU to be less than 800 square feet of interior livable space.",
+      "letter_doc": "HCD:hermosa-beach-adu-findings-122925",
+      "letter_jurisdiction": "Hermosa Beach",
+      "letter_quote": "This is an incomplete recreation of the exceptions required in Government Code section 66321, subdivision (b)(3); the City must add floor area ratio and minimum lot size as two other conditions that may not restrict a unit to be below 800 square feet to come into consistency with State ADU Law.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "or limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet",
+      "why_same": "Both provisions list standards that cannot reduce an ADU below 800 square feet but omit floor area ratio and minimum lot size, which HCD found to be an incomplete implementation of Government Code section 66321(b)(3).",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "mixed-use-zone-excluded",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(1)(A)",
+      "city_quote": "may only be created on a lot located within a single-family or multi-family zoning district. The City has no mixed-use zoning district.",
+      "letter_doc": "HCD:west-covina-adu-findings-022426",
+      "letter_jurisdiction": "West Covina",
+      "letter_quote": "Therefore, a lot in a mixed use zone that includes a proposed or existing dwelling is eligible for an ADU pursuant to State ADU Law.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "why_same": "Both provisions confine ADUs to lots zoned for single-family or multifamily residential use, which excludes lots in mixed-use zones that contain a dwelling; the city's statement that it has no mixed-use district does not change the text of the rule.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "delay-acting-on-adu-until-primary-decision",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(d)(3)(C)(ii)",
+      "city_quote": "the city may delay acting on the permit application for the ADU or JADU until the city acts on the permit application to create the new single-family or multifamily dwelling",
+      "letter_doc": "HCD:west-covina-adu-findings-022426",
+      "letter_jurisdiction": "West Covina",
+      "letter_quote": "The term “act” is misleading and inconsistent with the timelines and requirements of State ADU Law. State ADU Law authorizes “either approve or deny”, rather than ‘act(ing) on’ to facilitate the creation of ADUs and JADUs",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "the permitting agency may delay approving or denying the permit application for the accessory dwelling unit until the permitting agency approves or denies the permit application to create the new single-family or multifamily dwelling",
+      "why_same": "Both provisions describe the allowed delay as the agency 'acting' on the ADU application until it 'acts' on the new primary dwelling application, the wording HCD found inconsistent with the statute's 'approve or deny' standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-750-sq-ft",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:tustin-adu-ta-02272026",
+      "letter_jurisdiction": "Tustin",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "The city exempts ADUs from impact fees only below 750 square feet (and JADUs below 500), so a unit at exactly those sizes is still charged a fee, the same fee outcome HCD's letter says the law prohibits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "thirty-day-minimum-rental-term",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(4)",
+      "city_quote": "No ADU or JADU may be rented for a term that is shorter than 30 calendar days.",
+      "letter_doc": "HCD:tustin-adu-ta-02272026",
+      "letter_jurisdiction": "Tustin",
+      "letter_quote": "Requires rental terms for JADUs for terms longer than 30 days",
+      "law_cite": "Gov. Code 66333",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "The city's 30-day minimum still allows a JADU to be rented for exactly 30 days, while the rule HCD described requires a term longer than 30 days, so both address the same short-term rental limit and the city's version leaves the 30-day rental allowed.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "design-compatibility-with-primary-dwelling",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(A)",
+      "city_quote": "The exterior, including the walls, trim, roof, windows, and doors shall each be the same material, texture and color as those of the primary dwelling.",
+      "letter_doc": "HCD:west-sacramento-adu-findings-04072026",
+      "letter_jurisdiction": "West Sacramento",
+      "letter_quote": "Therefore, the City must amend the Ordinance to include only objective standards.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "why_same": "Both impose a design-compatibility mandate requiring the ADU's exterior design and materials to mirror the primary dwelling, which HCD rejected as a subjective standard not authorized by State ADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-review-for-adus",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:west-sacramento-adu-findings-04072026",
+      "letter_jurisdiction": "West Sacramento",
+      "letter_quote": "The City must amend the Ordinance to establish a process to approve or deny an ADU application that includes only ministerial provisions for the approval of ADUs.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "Both subject an ADU permit to discretionary review, which HCD's findings and Government Code section 66317(a)(1) require to be ministerial only.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "acting-on-instead-of-approving-or-denying",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(d)(3)(C)(ii)",
+      "city_quote": "the city may delay acting on the permit application for the ADU or JADU until the city acts on the permit application to create the new single-family or multifamily dwelling",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "The City must amend the Ordinance to replace the ambiguous phrases “acting on” and “acts on” with “approving or denying” and “approves or denies,” respectively.",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "the permitting agency may delay approving or denying the permit application for the accessory dwelling unit until the permitting agency approves or denies the permit application to create the new single-family or multifamily dwelling",
+      "why_same": "Both provisions use “acting on/acts on” instead of the statute’s “approving or denying/approves or denies” for deciding an ADU application.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "66323-only-combination-list",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(e)(1)",
+      "city_quote": "An ADU and JADU approved under subsection (a)(1)(A) may be combined with an ADU approved under subsection Error! Reference source not found., and ADUs approved under subsection Error! Reference source not found. may be combined with ADUs approved under subsection Error! Reference source not found..",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "While the Ordinance correctly describes the ADU and junior accessory dwelling unit (JADU) combinations that must be permitted under section 66323 (“66323 units”), it is silent on the significant legal fact that an ADU approved under section 66314 may be combined with 66323 units.",
+      "law_cite": "Gov. Code 66323(a); 66314",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "In addition to the units described in Government Code section 66323, a local agency must allow at least one unit described in Section 66314 and may impose objective development and design standards on such units.",
+      "why_same": "Both combination provisions list only the section 66323 unit pairings and omit that a section 66314 ADU may be combined with them.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-article-3-reference-through-66339",
+      "topic": "jadu",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(e)(1)(A)(iv)",
+      "city_quote": "In the case of a JADU, the JADU complies with the requirements of sections 66333 – 66339 of the Government Code.",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "The City must amend the Ordinance to reference the whole of Article 3, which currently includes Government Code sections 66333 through 66339.5.",
+      "law_cite": "Gov. Code 66323(a)(1)(D)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "The junior accessory dwelling unit complies with the requirements of Article 3 (commencing with Section 66333).",
+      "why_same": "Both require JADU compliance with sections 66333–66339 only, leaving out section 66339.5 of Article 3.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-multistory-height-above-grade",
+      "topic": "height",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(3)(C)",
+      "city_quote": "A detached ADU created on a lot with an existing or proposed multifamily dwelling that has more than one story above grade may not exceed 18 feet in height.",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "The Ordinance qualifies the requirement for a multifamily, multistory dwelling with “story above grade,” whereas State ADU Law does not, making the Ordinance more restrictive and noncompliant.",
+      "law_cite": "Gov. Code 66321(b)(4)(C)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "why_same": "Both tie the 18-foot multifamily ADU height allowance to the dwelling having a story “above grade,” a qualifier the statute does not contain.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "no-conversion-setback-exception",
+      "topic": "setbacks",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(2)(D)",
+      "city_quote": "No setback is required for an ADU that is subject to this subsection (g) if the ADU is constructed in the same location and to the same dimensions as an existing structure.",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "The Ordinance omits the exception from setback requirements for an ADU that is formed from an existing living area or accessory structure that is converted to an ADU or a portion of an ADU.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "why_same": "Both apply the no-setback rule only to structures built in the same location and dimensions as an existing structure, without exempting conversions of existing living area or accessory structures.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "direct-line-of-sight-window-screening",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(F)",
+      "city_quote": "Fencing, landscaping, or privacy glass must be installed to prevent a direct line of sight from the ADU windows to contiguous developed residential property.",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "The City must amend the Ordinance to delete the subjective, ambiguous, and unreasonable prohibition on a direct line of sight.",
+      "law_cite": "Gov. Code 66313(i); 66314(b)(1)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "means standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal.",
+      "why_same": "Both impose a screening requirement aimed at eliminating a “direct line of sight” to neighboring property, which is not an objective, knowable standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-under-750-sf",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "The Ordinance allows for impact fees on an ADU with exactly 750 square feet of interior livable space, but State ADU Law does not authorize this limitation.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both exempt an ADU from impact fees only when it is under 750 square feet, so an ADU of exactly 750 square feet is still charged.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-nonconforming-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "Because the City’s Ordinance is out of compliance with State ADU Law, no discretionary review is authorized; rather, the City is required to ministerially approve applications that conform to the standards that the City lawfully imposes, consistent with State ADU Law.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units, except as otherwise provided in this article.",
+      "why_same": "Both create a discretionary path (zone variance or conditional use permit) for an ADU that does not meet the ordinance’s standards instead of a ministerial decision.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-under-750-sf",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:calabasas-adu-findings-05042026",
+      "letter_jurisdiction": "Calabasas",
+      "letter_quote": "The Ordinance fails to specify interior livable space square footage for fee calculation. Also, the Ordinance fails to exempt ADUs with exactly 750 interior livable space from impact fees.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both rules exempt an ADU from impact fees only when it is smaller than 750 square feet of interior livable space, leaving an ADU of exactly 750 square feet subject to fees.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-threshold-excludes-750-sq-ft-adu",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:san-carlos-adu-findings-050626",
+      "letter_jurisdiction": "San Carlos",
+      "letter_quote": "The City must amend the Ordinance to exempt ADUs with 750 square feet of interior livable space or less from impact fees, as well as JADUs with 500 square feet of interior livable space or less.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "Both rules use a \"less than 750 square feet\" cut-off, so an ADU of exactly 750 square feet of interior livable space is still charged impact fees even though state law exempts ADUs of 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-square-feet",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:la-mesa-adu-ta-05112026",
+      "letter_jurisdiction": "La Mesa",
+      "letter_quote": "Revises the limitations on impact fees to, instead, prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both provisions set the impact-fee threshold at 750 square feet, but the city exempts only units under 750 while HCD's cited rule exempts units at 750 or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-square-feet",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(C)",
+      "city_quote": "Any impact fee that is required for an ADU that is 750 square feet or larger of interior livable space must be charged proportionately in relation to the square footage of the primary dwelling unit.",
+      "letter_doc": "HCD:la-mesa-adu-ta-05112026",
+      "letter_jurisdiction": "La Mesa",
+      "letter_quote": "Revises the limitations on impact fees to, instead, prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both provisions address impact fees at the 750-square-foot threshold, but the city charges proportional fees at 750 while HCD's cited rule prohibits any fee at 750 or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-30-day-rental-minimum",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(4)",
+      "city_quote": "No ADU or JADU may be rented for a term that is shorter than 30 calendar days.",
+      "letter_doc": "HCD:la-mesa-adu-ta-05112026",
+      "letter_jurisdiction": "La Mesa",
+      "letter_quote": "Requires rental terms for JADUs for terms longer than 30 days (Gov. Code, § 66333, subd. (g)).",
+      "law_cite": "Gov. Code 66333(g)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "Both provisions address the same 30-day rental threshold, and the city's wording permits a 30-day JADU rental while HCD's cited rule requires a term longer than 30 days.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-square-feet",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:monterey-adu-ta-05112026",
+      "letter_jurisdiction": "Monterey",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both rules leave an ADU with exactly 750 square feet subject to impact fees, while HCD's letter states that ADUs at 750 square feet or less must be exempt.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-thirty-day-rental-minimum",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(4)",
+      "city_quote": "No ADU or JADU may be rented for a term that is shorter than 30 calendar days. This prohibition applies regardless of when the ADU was created.",
+      "letter_doc": "HCD:monterey-adu-ta-05112026",
+      "letter_jurisdiction": "Monterey",
+      "letter_quote": "Requires rental terms for JADUs for terms longer than 30 days (Gov. Code, § 66333, subd. (g)).",
+      "law_cite": "Gov. Code 66333(g)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "Both rules permit a 30-day rental term for a JADU, while HCD's letter says JADU rentals must be for longer than 30 days.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-sq-ft",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(h)(1)(A)",
+      "city_quote": "No impact fee is required for a JADU or for an ADU that is less than 750 square feet of interior livable space.",
+      "letter_doc": "HCD:mountain-view-adu-ta-05112026",
+      "letter_jurisdiction": "Mountain View",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "Both provisions treat a 750-square-foot ADU as fee-bearing, while State ADU Law exempts ADUs of 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "30-day-rental-term",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(4)",
+      "city_quote": "No ADU or JADU may be rented for a term that is shorter than 30 calendar days.",
+      "letter_doc": "HCD:mountain-view-adu-ta-05112026",
+      "letter_jurisdiction": "Mountain View",
+      "letter_quote": "Requires rental terms for JADUs for terms longer than 30 days",
+      "law_cite": "Gov. Code 66333(g)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "Both allow a 30-day rental term, while State ADU Law requires JADU rentals to be longer than 30 days.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "height-standard-on-66323-units",
+      "topic": "height",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(3)(A)",
+      "city_quote": "Except as otherwise provided by subsections (f)(3)(B) and (f)(3)(C) below, a detached ADU created on a lot with an existing or proposed single family or multifamily dwelling unit may not exceed 16 feet in height.",
+      "letter_doc": "HCD:mountain-view-adu-ta-05112026",
+      "letter_jurisdiction": "Mountain View",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a).",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The city applies its height limit to all Type 1 ADUs, including 66323 conversions, which HCD says may not be subjected to development standards not authorized by section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-50-percent-primary-size-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:napa-county-adu-findings-060126",
+      "letter_jurisdiction": "Napa County",
+      "letter_quote": "maximum size allowances for units subject to section 66314 are, as stated in section 66321, subdivision (b)(2), 850 square feet of interior livable space or 1,000 square feet of interior livable space for units with more than one bedroom.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following:",
+      "why_same": "Both provisions cap an attached ADU at 50 percent of the primary dwelling's floor area with an 800-square-foot floor, so both can produce a maximum below the 850-square-foot statutory minimum.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-design-must-match-primary-dwelling",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(A)",
+      "city_quote": "The exterior, including the walls, trim, roof, windows, and doors shall each be the same material, texture and color as those of the primary dwelling.",
+      "letter_doc": "HCD:covina-adu-findings-060226",
+      "letter_jurisdiction": "Covina",
+      "letter_quote": "The City must eliminate all subjective language and ensure that only objective standards are applied to ADUs developed pursuant to Government Code section 66314.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "why_same": "Both provisions condition ADU approval on the ADU's exterior finishes, colors, and roof matching the primary dwelling, the kind of design-match standard HCD found improper under the objective-standards rule.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "parking-one-space-per-adu-regardless-of-bedrooms",
+      "topic": "parking",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(5)(A)",
+      "city_quote": "One off-street parking space measuring at least 9 feet wide by 19 feet long is required for each ADU on the property where the ADU is located.",
+      "letter_doc": "HCD:oceanside-adu-findings-061726",
+      "letter_jurisdiction": "Oceanside",
+      "letter_quote": "For ADU efficiency units, which have zero bedrooms, no off-street parking may be required.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less. These spaces may be provided as tandem parking on a driveway.",
+      "why_same": "Both provisions require one parking space per ADU regardless of bedroom count, so an efficiency unit with zero bedrooms would still need a space, contrary to the per-bedroom cap in State ADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-50-percent-floor-area-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(1)(B)",
+      "city_quote": "A new attached ADU that is created on a lot with an existing primary dwelling is further limited to 50 percent of the floor area of the existing primary dwelling.",
+      "letter_doc": "HCD:oceanside-adu-findings-061726",
+      "letter_jurisdiction": "Oceanside",
+      "letter_quote": "The City must amend the Ordinance to remove the arbitrary 50 percent rule, or qualify that the percentage does not limit an ADU’s floor area to less than 850 square feet or less than 1,000 square feet of interior livable space, depending on the number of bedrooms in the ADU.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space. (B) One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "Both provisions cap an attached ADU at 50 percent of the primary dwelling's floor area without guaranteeing the 850 square-foot (or 1,000 square-foot for multi-bedroom) minimum that State ADU Law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "exterior-materials-must-match-primary-dwelling",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(A)",
+      "city_quote": "The exterior, including the walls, trim, roof, windows, and doors shall each be the same material, texture and color as those of the primary dwelling.",
+      "letter_doc": "HCD:larkspur-adu-findings-070726",
+      "letter_jurisdiction": "Larkspur",
+      "letter_quote": "Therefore, the City must remove the subjective terms “similar” and “family of colors” from the Ordinance and impose only objective development standards.",
+      "law_cite": "Gov. Code 66313(i)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "standards that involve no personal or subjective judgment by a public official and are uniformly verifiable by reference to an external and uniform benchmark or criterion available and knowable by both the development applicant or proponent and the public official prior to submittal",
+      "why_same": "Both provisions condition ADU approval on the unit's exterior materials and colors matching the primary dwelling, the same exterior-matching design rule HCD found must be objective and free of subjective terms.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-30-day-rental-term",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(4)",
+      "city_quote": "No ADU or JADU may be rented for a term that is shorter than 30 calendar days.",
+      "letter_doc": "HCD:larkspur-adu-findings-070726",
+      "letter_jurisdiction": "Larkspur",
+      "letter_quote": "The City must amend the Ordinance to precisely reflect this requirement.",
+      "law_cite": "Gov. Code 66333(g)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "Both provisions set a 30-day floor for rentals of a JADU (San Juan Capistrano by barring terms shorter than 30 days, Larkspur by requiring terms exceeding 30 days), and HCD found the city's version must precisely track the statutory 'longer than 30 days' rule.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "front-setback-without-800sf-exception",
+      "topic": "setbacks",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(2)(A)-(B)",
+      "city_quote": "Subject to subsection (g)(2)(B) below, an ADU subject to this subsection (g) must conform to a 30-foot front yard setback.",
+      "letter_doc": "HCD:martinez-adu-findings-071426",
+      "letter_jurisdiction": "Martinez",
+      "letter_quote": "However, Government Code section 66321, subdivision (b)(3) does not allow front setbacks (or the effective front setback described as a sight distance area in 22.43.055) to preclude a unit that is 800 square feet or smaller.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "A local agency may apply front yard setbacks for ADUs, but front yard setbacks cannot preclude an ADU of at least 800 square feet from being built on the property, even if that ADU would exist partially or wholly within the front setback",
+      "why_same": "Both impose a front setback that can preclude an 800-square-foot ADU: Martinez applied the primary dwelling's front setback with no exception, and San Juan Capistrano allows the 800-square-foot encroachment only when the front yard is the sole lawful location, so a smaller but lawful rear-yard ADU still blocks the 800-square-foot unit.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-limited-to-residential-zones-excluding-mixed-use",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(1)(A)",
+      "city_quote": "may only be created on a lot located within a single-family or multi-family zoning district. The City has no mixed-use zoning district.",
+      "letter_doc": "HCD:colusa-adu-findings-072426",
+      "letter_jurisdiction": "Colusa",
+      "letter_quote": "the omission of mixed-use zones is a defect where the language in an ordinance does not clearly extend ADU eligibility to those zones.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both provisions confine ADU eligibility to residential zoning and omit mixed-use zones that allow residential development, which is the restriction HCD found inconsistent with section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-code-reference-omits-66339-5",
+      "topic": "jadu",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(e)(1)(A)(iv)",
+      "city_quote": "In the case of a JADU, the JADU complies with the requirements of sections 66333 – 66339 of the Government Code.",
+      "letter_doc": "HCD:san-bruno-adu-findings-082826",
+      "letter_jurisdiction": "San Bruno",
+      "letter_quote": "However, JADU Law can be found in Government Code sections 66333 through 66339.5. The City must amend the Ordinance to reference the correct Code sections.",
+      "law_cite": "Gov. Code 66339.5",
+      "law_doc": "LAW:gov-66339.5",
+      "law_quote": "Except as provided in subdivision (b), this article shall supersede a conflicting local ordinance.",
+      "why_same": "Both the San Juan Capistrano ordinance and the San Bruno ordinance HCD reviewed cite the JADU statutes as ending at section 66339, while HCD treats section 66339.5 as part of JADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "architectural-compatibility-subjective",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(6)(C)",
+      "city_quote": "If the ADU would be visible from an adjoining public right-of-way, the roof slope of the ADU must match the dominant roof slope of the primary dwelling, if feasible.",
+      "letter_doc": "HCD:lawndale-adu-findings-091526",
+      "letter_jurisdiction": "Lawndale",
+      "letter_quote": "The terms “compatible” and “not limited to” are subjective, which is inconsistent with State ADU Law. Therefore, the City must amend the Ordinance to remove the subjective terms and ensure all standards are knowable and objective.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "why_same": "Both provisions impose architectural design standards requiring an ADU's roof and exterior to mirror the primary dwelling, and both leave the requirement open to subjective judgment ('compatible'/'not limited to' in Lawndale, 'if feasible' in San Juan Capistrano).",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    }
+  ],
+  "dropped": [
+    {
+      "pattern": "adu-limited-to-residential-zoning",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(1)(A)",
+      "city_quote": "may only be created on a lot located within a single-family or multi-family zoning district. The City has no mixed-use zoning district.",
+      "letter_doc": "HCD:san-marino-adu-findings-8262024",
+      "letter_jurisdiction": "San Marino",
+      "letter_quote": "However, ADUs must be allowed in all areas zoned to allow single-family or multi-family use, whether these areas are exclusively zoned for residential use or not.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both provisions limit ADUs to residential zoning districts and exclude mixed-use zones where residential use is allowed.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-variance-for-nonconforming-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(j)",
+      "city_quote": "Any proposed ADU or JADU that does not conform to the objective standards set forth in subsections (a) through (i) of this section may be allowed by the City with a zone variance, in accordance with Section 9-2.351 of this Code.",
+      "letter_doc": "HCD:san-marino-adu-findings-8262024",
+      "letter_jurisdiction": "San Marino",
+      "letter_quote": "However, state law requires that when a local agency denies an application for an ADU or JADU, the permitting agency shall, within 60 days, return in writing a full set of comments to the applicant with a list of items that are defective or deficient and a description of how the application can be remedied by the applicant.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "why_same": "Both make a nonconforming ADU or JADU subject to discretionary approval, such as a variance, instead of the ministerial approval process state law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-owner-occupancy-parcel-owner",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(f)(6)(B)(i)",
+      "city_quote": "A natural person with legal or equitable title to the property must reside on the property, in either the primary dwelling or the JADU, as the person’s legal domicile and permanent residence.",
+      "letter_doc": "HCD:san-marino-adu-findings-8262024",
+      "letter_jurisdiction": "San Marino",
+      "letter_quote": "However, owner-occupancy is required for the owner of the single-family residence which will contain the JADU, rather than the owner of the parcel on which the residence sits.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If the junior accessory dwelling unit has shared sanitation facilities with the existing structure, require owner-occupancy in the single family residence in which the junior accessory dwelling unit will be permitted.",
+      "why_same": "Both tie JADU owner-occupancy to title to the property or parcel rather than expressly to the single-family residence that contains the JADU.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "severability-clause",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Section 7",
+      "city_quote": "such invalidity has no effect on the other provisions or applications of the Ordinance that can be given effect without the invalid provision or application, and to this extent, the provisions of the Ordinance are severable.",
+      "letter_doc": "HCD:ukiah-adu-findings-04242025",
+      "letter_jurisdiction": "Ukiah",
+      "letter_quote": "The Severability clause implies that some parts of the Ordinance will be valid even if other parts are not valid. The City must remove the Severability clause and apply the standards under Government Code section 66316 when the existing accessory dwelling unit ordinance that fails to meet the requirements of this article.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "If a local agency has an existing accessory dwelling unit ordinance that fails to meet the requirements of this article, that ordinance shall be null and void and that agency shall thereafter apply the standards established in this article for the approval of accessory dwelling units, unless and until the agency adopts an ordinance that complies with this article.",
+      "why_same": "Both preserve valid portions of a noncompliant ADU ordinance instead of treating the entire ordinance as null and void under Government Code section 66316.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "severability-clause",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "Ordinance No. 1136, Section 7",
+      "city_quote": "If any provision of this Ordinance or its application to any person or circumstance is held to be invalid by a court of competent jurisdiction, such invalidity has no effect on the other provisions ... and to this extent, the provisions of the Ordinance are severable.",
+      "letter_doc": "HCD:upland-adu-findings-070825",
+      "letter_jurisdiction": "Upland",
+      "letter_quote": "The Severability clause implies that some parts of the Ordinance will be valid even if other parts are not valid. The City must remove the Severability clause and apply the standards under Government Code sections 66310-66342 when the existing accessory dwelling unit ordinance fails to meet the requirements of this article.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "If a local agency has an existing accessory dwelling unit ordinance that fails to meet the requirements of this article, that ordinance shall be null and void and that agency shall thereafter apply the standards established in this article for the approval of accessory dwelling units",
+      "why_same": "Both clauses let the remaining parts of the ADU ordinance survive if one provision is held invalid, the same severability rule HCD rejected because a noncompliant ordinance must be treated as null and void in its entirety.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "conditional-front-setback",
+      "topic": "setbacks",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(2)(B)",
+      "city_quote": "If the front yard setback is the only location on the lot where an ADU may be lawfully constructed, then the ADU may encroach into the required front yard setback as necessary to enable the construction of a unit with 800 square feet of interior livable space.",
+      "letter_doc": "HCD:garden-grove-adu-findings-03302026",
+      "letter_jurisdiction": "Garden Grove",
+      "letter_quote": "Requiring an alternative site for an ADU due to front setback requirements restricts the ability of homeowners to create ADUs in zones in which they are authorized by local ordinance.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "why_same": "Both provisions allow an ADU in the front setback only when an 800-square-foot ADU cannot otherwise be built, which is the alternative-site restriction HCD rejected.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "parking-exemption-historic-districts",
+      "topic": "parking",
+      "city_doc": "CITY:san-juan-capistrano-ord-1136",
+      "city_section": "9-3.501.1(g)(5)(C)(ii)",
+      "city_quote": "The ADU is located within the Los Rios Historical Residential District or the Mission Residential Zoning District.",
+      "letter_doc": "HCD:el-monte-adu-findings-062426",
+      "letter_jurisdiction": "El Monte",
+      "letter_quote": "The City must amend the Ordinance to include this parking requirement exception for architecturally and historically significant districts.",
+      "law_cite": "Gov. Code 66322(a)(2)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "Where the accessory dwelling unit is located within an architecturally and historically significant historic district.",
+      "why_same": "San Juan Capistrano exempts ADUs from parking only in two named districts, so ADUs in any other architecturally or historically significant historic district must still provide parking - the same requirement HCD found unlawful in El Monte's ordinance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    }
+  ]
+}

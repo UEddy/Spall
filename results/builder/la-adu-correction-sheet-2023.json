@@ -1,0 +1,1369 @@
+{
+  "city": "Los Angeles",
+  "items": [
+    {
+      "item": 1,
+      "item_quote": "The lot shall include an existing single family dwelling.",
+      "verdict": "not_allowed",
+      "reason": "State law allows an ADU or JADU on a lot with a proposed or existing single-family dwelling, not only an existing one.",
+      "law_cite": "Gov. Code 66323(a)(1)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "item_quote": "The ADU must be within the existing space of an accessory structure.",
+      "verdict": "not_allowed",
+      "reason": "State law also allows conversion within proposed or existing single-family dwelling space, not only existing accessory-structure space.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "The accessory dwelling unit or junior accessory dwelling unit is within the proposed space of a single-family dwelling or existing space of a single-family dwelling or accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "item_quote": "The total addition shall not exceed 150 sf.",
+      "verdict": "allowed",
+      "reason": "A conversion of existing accessory-structure space may include up to 150 square feet of expansion.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "item_quote": "Any addition shall be limited to accommodating ingress and egress only.",
+      "verdict": "allowed",
+      "reason": "The 150-square-foot expansion allowed for a conversion is limited to ingress and egress.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "An expansion beyond the physical dimensions of the existing accessory structure shall be limited to accommodating ingress and egress.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "item_quote": "The total area for an ADU shall not exceed 1,200 sf.",
+      "verdict": "allowed",
+      "reason": "State law sets 1,200 square feet as the default maximum for a detached ADU where no compliant local ordinance provides otherwise.",
+      "law_cite": "Gov. Code 66314(d)(5)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The total floor area for a detached accessory dwelling unit shall not exceed 1,200 square feet.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "item_quote": "The lot shall include an existing or proposed single family or multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "ADUs are allowed on lots zoned for single-family or multifamily residential use that include a proposed or existing dwelling.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "item_quote": "An ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area 12.22 A.33 (c)(4)",
+      "verdict": "not_allowed",
+      "reason": "HCD has treated a blanket VHFHSZ prohibition as inconsistent with State ADU Law unless the city supports it with specific evidence; the documents do not show such evidence for this project.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Designate areas within the jurisdiction of the local agency where accessory dwelling units may be permitted. The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must either remove this prohibition or provide, by resolution, specific evidence of areas within the VHFHSZ that would impact public safety via ADU development."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "item_quote": "The proposed project exceeds the maximum Residential Floor Area of ________ sf, and maximum grading of _________ cubic yards.",
+      "verdict": "unclear",
+      "reason": "Residential floor area and grading limits are permitted only if they do not prevent an 800-square-foot ADU with four-foot side and rear setbacks; the letter gives too little project detail to tell.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "item_quote": "Building exceeds ___________ ft height for __________ zone.",
+      "verdict": "unclear",
+      "reason": "Height limits are allowed only within the statutory minimum height allowances, and the documents do not show this project’s height or the applicable allowance.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 10,
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line (new construction or addition).",
+      "verdict": "allowed",
+      "reason": "Four-foot side and rear setbacks are the maximum State ADU Law requires for new construction or additions.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure or a new structure constructed in the same location and to the same dimensions as an existing structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "item_quote": "A detached ADU is not permitted on front half of lot, except when located minimum 55-ft from the front line (12.21C5(b))",
+      "verdict": "not_allowed",
+      "reason": "A front-setback rule cannot preclude an 800-square-foot ADU with four-foot side and rear setbacks, and HCD has told Los Angeles to remove such restrictions.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must amend the Ordinance to remove these provisions that could restrict the creation of ADUs."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 12,
+      "item_quote": "ADU shall not be located between a dwelling unit and the Front Lot Line (12.22 A.33(d)(3))",
+      "verdict": "not_allowed",
+      "reason": "This location restriction can preclude an otherwise allowed ADU and is the kind of restriction HCD told Los Angeles to remove.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must amend the Ordinance to remove these provisions that could restrict the creation of ADUs."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 13,
+      "item_quote": "ADU is limited to two stories maximum (12.22 A.33(d)(2))",
+      "verdict": "not_allowed",
+      "reason": "HCD’s Los Angeles findings say this language must be removed because it can prevent second-story ADUs that State ADU Law requires the city to allow.",
+      "law_cite": "Gov. Code 66321(b)(4)(D)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 25 feet or the height limitation in the local zoning ordinance that applies to the primary dwelling, whichever is lower, for an accessory dwelling unit that is attached to a primary dwelling. This subparagraph shall not require a local agency to allow an accessory dwelling unit to exceed two stories.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must remove this language from the Ordinance."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 14,
+      "item_quote": "The lot shall include an existing or proposed single family dwelling.",
+      "verdict": "allowed",
+      "reason": "A detached new-construction ADU may be created on a lot with a proposed or existing single-family dwelling.",
+      "law_cite": "Gov. Code 66323(a)(2)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One detached, new construction, accessory dwelling unit that does not exceed four-foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 15,
+      "item_quote": "A detached ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area, unless it meets one of the exceptions in 12.22 A.33 (c)(4).",
+      "verdict": "not_allowed",
+      "reason": "HCD has found a blanket VHFHSZ prohibition unsupported without specific evidence; the same reasoning applies to this detached-ADU rule.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Designate areas within the jurisdiction of the local agency where accessory dwelling units may be permitted. The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must either remove this prohibition or provide, by resolution, specific evidence of areas within the VHFHSZ that would impact public safety via ADU development."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 16,
+      "item_quote": "ADU must be new construction or an addition.",
+      "verdict": "allowed",
+      "reason": "This section governs detached new-construction ADUs, so requiring new construction is consistent with that category.",
+      "law_cite": "Gov. Code 66323(a)(2)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One detached, new construction, accessory dwelling unit that does not exceed four-foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 17,
+      "item_quote": "If the ADU is attached to an existing accessory building the ADU can only be located within the additional floor area.",
+      "verdict": "not_allowed",
+      "reason": "State law requires allowing conversion within existing accessory-structure space, not only within newly added floor area.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "The accessory dwelling unit or junior accessory dwelling unit is within the proposed space of a single-family dwelling or existing space of a single-family dwelling or accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 18,
+      "item_quote": "The total area for an ADU (new or addition) shall not exceed 800 sf.",
+      "verdict": "allowed",
+      "reason": "For a detached new-construction ADU under section 66323(a)(2), the local agency may impose an 800-square-foot floor-area limit.",
+      "law_cite": "Gov. Code 66323(a)(2)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A total floor area limitation of not more than 800 square feet of livable space.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 19,
+      "item_quote": "ADU exceeds 16’ height limit.",
+      "verdict": "allowed",
+      "reason": "The item acknowledges the statutory 16-foot base and the 18-foot transit allowance plus two feet for roof pitch, which tracks State ADU Law for detached ADUs.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 20,
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line.",
+      "verdict": "allowed",
+      "reason": "Four-foot side and rear setbacks are the maximum State ADU Law requires for new construction.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure or a new structure constructed in the same location and to the same dimensions as an existing structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 21,
+      "item_quote": "A detached ADU is not permitted on front half of lot, except when located minimum 55-ft from the front line (12.21C5(b)).",
+      "verdict": "not_allowed",
+      "reason": "This can preclude an 800-square-foot ADU with compliant side and rear setbacks, which State ADU Law does not allow.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must amend the Ordinance to remove these provisions that could restrict the creation of ADUs."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 22,
+      "item_quote": "ADU shall not be located between a dwelling unit and the Front Lot Line (12.22 A.33(d)(3)).",
+      "verdict": "not_allowed",
+      "reason": "This location restriction can preclude an otherwise allowed ADU and is the kind of restriction HCD told Los Angeles to remove.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must amend the Ordinance to remove these provisions that could restrict the creation of ADUs."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 23,
+      "item_quote": "The lot shall include an existing or proposed multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "ADUs may be created on lots in residential or mixed-use zones, including lots with an existing or proposed multifamily dwelling.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 24,
+      "item_quote": "Site is limited to max two detached ADU’s.",
+      "verdict": "not_allowed",
+      "reason": "A lot with an existing multifamily dwelling must be allowed up to eight detached ADUs, not just two, subject to the existing-unit count.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 25,
+      "item_quote": "A detached ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area, unless it meets one of the exceptions in 12.22 A (c)(4).",
+      "verdict": "not_allowed",
+      "reason": "HCD has found a VHFHSZ prohibition unsupported without specific evidence; the documents do not show such evidence.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Designate areas within the jurisdiction of the local agency where accessory dwelling units may be permitted. The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must either remove this prohibition or provide, by resolution, specific evidence of areas within the VHFHSZ that would impact public safety via ADU development."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 26,
+      "item_quote": "ADU exceeds the height limit.",
+      "verdict": "allowed",
+      "reason": "The item lists the 16-foot base and the 18-foot transit allowance plus two feet for roof pitch, which is consistent with the detached-ADU height allowances.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 27,
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line for conversions, additions, or new construction.",
+      "verdict": "not_allowed",
+      "reason": "Conversion ADUs are exempt from setback requirements, so a four-foot setback cannot be applied to conversions.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 28,
+      "item_quote": "A detached ADU is not permitted on front half of lot, except when located minimum 55-ft from the front line (12.21C5(b)).",
+      "verdict": "not_allowed",
+      "reason": "This front-yard restriction can preclude an 800-square-foot ADU with compliant side and rear setbacks.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must amend the Ordinance to remove these provisions that could restrict the creation of ADUs."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 29,
+      "item_quote": "ADU shall not be located between a dwelling unit and the Front Lot Line (12.22 A.33(d)(3)).",
+      "verdict": "not_allowed",
+      "reason": "This location restriction can preclude an otherwise allowed ADU.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must amend the Ordinance to remove these provisions that could restrict the creation of ADUs."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 30,
+      "item_quote": "The lot shall include an existing single family dwelling.",
+      "verdict": "not_allowed",
+      "reason": "State law allows the ADU or JADU on a lot with a proposed or existing single-family dwelling.",
+      "law_cite": "Gov. Code 66323(a)(1)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 31,
+      "item_quote": "No additional floor area can be added to the existing single family dwelling or ADU.",
+      "verdict": "allowed",
+      "reason": "For a conversion within existing single-family dwelling space, State ADU Law does not authorize an expansion of the primary dwelling; the 150-square-foot expansion allowance applies to an existing accessory structure.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "An expansion beyond the physical dimensions of the existing accessory structure shall be limited to accommodating ingress and egress.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 32,
+      "item_quote": "The lot shall include a proposed single family dwelling.",
+      "verdict": "allowed",
+      "reason": "ADUs may be created on a lot with a proposed single-family dwelling.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 33,
+      "item_quote": "The proposed project exceeds the maximum Residential Floor Area of ________ sf, and maximum grading of ________ cubic yards.",
+      "verdict": "unclear",
+      "reason": "These limits are permitted only if they do not preclude an 800-square-foot ADU with four-foot side and rear setbacks; the documents do not give enough project detail.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 34,
+      "item_quote": "Building exceeds ___________ ft height for __________ zone.",
+      "verdict": "unclear",
+      "reason": "The documents do not show the project height or which statutory height allowance applies.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 35,
+      "item_quote": "Determine required prevailing setback for front yard.",
+      "verdict": "unclear",
+      "reason": "A front setback may apply, but it cannot prevent an 800-square-foot ADU with four-foot side and rear setbacks; the letter does not show whether it would.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 36,
+      "item_quote": "Provide and dimension on plan: Front Yard, Side Yard, and Rear Yard as required for Zone for the main dwelling.",
+      "verdict": "unclear",
+      "reason": "These dimensions are allowed for the main dwelling, but they cannot be applied to an ADU in a way that precludes an 800-square-foot unit.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 37,
+      "item_quote": "Maintain minimum 10’ separation between dwelling and accessory building(s).",
+      "verdict": "unclear",
+      "reason": "The documents do not show whether this separation would prevent a 66323 unit or an 800-square-foot ADU; if it does, it is not allowed.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 38,
+      "item_quote": "The lot shall include an existing or proposed single family or multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "This matches the requirement that the lot be zoned for residential use and include a proposed or existing dwelling.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 39,
+      "item_quote": "ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area, unless it meets one of the exceptions in 12.22 A.33 (c)(4).",
+      "verdict": "not_allowed",
+      "reason": "HCD has found a blanket VHFHSZ prohibition unsupported without specific evidence; the documents do not show such evidence.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Designate areas within the jurisdiction of the local agency where accessory dwelling units may be permitted. The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "Therefore, the City must either remove this prohibition or provide, by resolution, specific evidence of areas within the VHFHSZ that would impact public safety via ADU development."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 40,
+      "item_quote": "The total area for an ADU attached to an existing main dwelling shall be limited to maximum 50% of existing dwelling area (excluding garage).",
+      "verdict": "unclear",
+      "reason": "A 50-percent-of-primary floor-area standard is allowed for attached ADUs only if it does not reduce the unit below the statutory 800/850/1,000-square-foot protection.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 41,
+      "item_quote": "The proposed project exceeds the maximum Residential Floor Area of ________ sf, and maximum grading of ________ cubic yards.",
+      "verdict": "unclear",
+      "reason": "These limits are allowed only if they do not preclude an 800-square-foot ADU; the documents do not provide enough project detail.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 42,
+      "item_quote": "Building exceeds ___________ ft height for __________ zone.",
+      "verdict": "unclear",
+      "reason": "The documents do not show the project height or the applicable statutory height allowance.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 43,
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line for the ADU.",
+      "verdict": "unclear",
+      "reason": "Four feet is the maximum for new construction, but no setback may be required for a conversion; the documents do not show which unit type this applies to.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 44,
+      "item_quote": "Provide and dimension on plan: Front Yard, Side Yard, and Rear Yard as required for Zone for the main dwelling.",
+      "verdict": "unclear",
+      "reason": "These dimensions may apply to the main dwelling, but they cannot preclude an 800-square-foot ADU.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 45,
+      "item_quote": "The lot shall include an existing multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "ADUs may be created within existing multifamily dwelling structures.",
+      "law_cite": "Gov. Code 66323(a)(3)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 46,
+      "item_quote": "Number of ADUs exceeds max 25% of the existing dwelling units. Min 1 ADU allowed within existing multi-family dwelling.",
+      "verdict": "allowed",
+      "reason": "State law allows at least one ADU and up to 25 percent of existing multifamily units within existing non-livable space.",
+      "law_cite": "Gov. Code 66323(a)(3)(B)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall allow at least one accessory dwelling unit within an existing multifamily dwelling and shall allow up to 25 percent of the existing multifamily dwelling units.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 47,
+      "item_quote": "No additional floor area can be added to the multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "The multifamily conversion allowance is for portions of existing structures not used as livable space, so a no-expansion rule is consistent with that category.",
+      "law_cite": "Gov. Code 66323(a)(3)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 48,
+      "item_quote": "ADU(s) must be located within existing non-livable space.",
+      "verdict": "allowed",
+      "reason": "The 66323 multifamily conversion allowance applies to existing portions not used as livable space.",
+      "law_cite": "Gov. Code 66323(a)(3)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 49,
+      "item_quote": "Existing commercial space in mixed-use building cannot be converted to ADU(s).",
+      "verdict": "unclear",
+      "reason": "ADUs are allowed in mixed-use zones, but the documents do not clearly settle whether this particular commercial-to-residential conversion must be allowed.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a local agency may, by ordinance, provide for the creation of accessory dwelling units in areas zoned to allow single-family or multifamily dwelling residential use",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 50,
+      "item_quote": "The lot shall include an existing or proposed single family dwelling.",
+      "verdict": "allowed",
+      "reason": "A JADU is allowed on a lot zoned for single-family residences with a single-family residence built or proposed.",
+      "law_cite": "Gov. Code 66333(a)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "One per residential lot zoned for single-family residences with a single-family residence built, or proposed to be built, on the lot.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 51,
+      "item_quote": "JADU is permitted in single-family zones only.",
+      "verdict": "allowed",
+      "reason": "State JADU Law limits JADUs to single-family residential zones.",
+      "law_cite": "Gov. Code 66333",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "a local agency may, by ordinance, provide for the creation of junior accessory dwelling units in single-family residential zones",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 52,
+      "item_quote": "JADU shall be within a single-family dwelling.",
+      "verdict": "allowed",
+      "reason": "A JADU must be constructed within the walls of the proposed or existing single-family residence.",
+      "law_cite": "Gov. Code 66333(d)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 53,
+      "item_quote": "No additional floor area can be added if a JADU is converted from an existing single family dwelling.",
+      "verdict": "allowed",
+      "reason": "A JADU is a unit contained within the single-family residence; State JADU Law does not authorize an expansion for a JADU.",
+      "law_cite": "Gov. Code 66333(d)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 54,
+      "item_quote": "The maximum size of a JADU shall be limited to 500 sf.",
+      "verdict": "allowed",
+      "reason": "A JADU is defined as no more than 500 square feet of interior livable space.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 55,
+      "item_quote": "The JADU shall have exterior access separate from the main entrance to the single family dwelling.",
+      "verdict": "allowed",
+      "reason": "State JADU Law requires a separate entrance from the main entrance to the single-family residence.",
+      "law_cite": "Gov. Code 66333(e)(1)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to include a separate entrance from the main entrance to the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 56,
+      "item_quote": "The JADU does not have a bathroom. In addition to the exterior access, provide an interior entry to the main living area of the single family dwelling",
+      "verdict": "allowed",
+      "reason": "If a JADU lacks a separate bathroom, State JADU Law requires a separate entrance plus an interior entry to the main living area.",
+      "law_cite": "Gov. Code 66333(e)(2)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If a permitted junior accessory dwelling unit does not include a separate bathroom, the permitted junior accessory dwelling unit shall include a separate entrance from the main entrance to the structure, with an interior entry to the main living area.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 57,
+      "item_quote": "The JADU shall include at least an efficiency kitchen including a. A cooking facility with at least two appliances. b. A food preparation counter and storage cabinets.",
+      "verdict": "not_allowed",
+      "reason": "State JADU Law requires a cooking facility with appliances and a counter with cabinets; it does not authorize a two-appliance minimum.",
+      "law_cite": "Gov. Code 66333(f)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require the permitted junior accessory dwelling unit to include an efficiency kitchen, which shall include all of the following: (1) A cooking facility with appliances. (2) A food preparation counter and storage cabinets that are of reasonable size in relation to the size of the junior accessory dwelling unit.",
+      "support": [
+        {
+          "doc": "HCD:needles-adu-findings-072224",
+          "quote": "Therefore, the requirement of specific waste line diameters, voltages above 120v, and gas appliances are more stringent than State JADU Law."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 58,
+      "item_quote": "The proposed project exceeds the maximum Residential Floor Area of ________ sf, and maximum grading of ________ cubic yards.",
+      "verdict": "unclear",
+      "reason": "The documents do not settle how residential floor area and grading limits apply to a JADU or to the main dwelling containing it.",
+      "law_cite": "Gov. Code 66333",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "a local agency may, by ordinance, provide for the creation of junior accessory dwelling units in single-family residential zones",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 59,
+      "item_quote": "Building exceeds ___________ ft height for __________ zone.",
+      "verdict": "unclear",
+      "reason": "The documents do not settle whether this height limit is being applied to the JADU or to new construction of the main dwelling.",
+      "law_cite": "Gov. Code 66333",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "a local agency may, by ordinance, provide for the creation of junior accessory dwelling units in single-family residential zones",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 60,
+      "item_quote": "Determine required prevailing setback for front yard.",
+      "verdict": "unclear",
+      "reason": "A front setback may apply to the main dwelling, but the documents do not show whether it would preclude the JADU or an 800-square-foot ADU.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 61,
+      "item_quote": "Provide and dimension on plan: Front Yard, Side Yard, and Rear Yard as required for Zone for the new construction of a main dwelling with JADU.",
+      "verdict": "unclear",
+      "reason": "These standards may apply to the new main dwelling, but the documents do not show whether they would preclude the JADU.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 62,
+      "item_quote": "A recorded affidavit is required (see Page 2). Obtain a copy of instruction to process affidavits from LADBS and follow the instructions.",
+      "verdict": "unclear",
+      "reason": "The documents do not clearly address a general recorded affidavit for a JADU; they do address the narrower deed restriction allowed for JADUs.",
+      "law_cite": "Gov. Code 66333(c)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require the recordation of a deed restriction, which shall run with the land, shall be filed with the permitting agency",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 63,
+      "item_quote": "MTH shall meet the following requirements to be considered for an ADU.",
+      "verdict": "unclear",
+      "reason": "The documents do not settle whether a movable tiny house is an ADU; HCD notes some tiny homes may qualify while others are closer to recreational vehicles.",
+      "law_cite": "Gov. Code 66313(a)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "An accessory dwelling unit also includes the following: (1) An efficiency unit. (2) A manufactured home, as defined in Section 18007 of the Health and Safety Code.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "While some tiny homes may be considered ADUs, MTHs may be more akin to recreational vehicles, as defined in the California Health and Safety Code section 18010, than ADUs."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 64,
+      "item_quote": "The lot shall include an existing or proposed single family or multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "An ADU must be on a lot zoned for residential use that includes a proposed or existing dwelling.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 65,
+      "item_quote": "Only 1 MTH is allowed on a lot.",
+      "verdict": "not_allowed",
+      "reason": "If an MTH is an ADU, State ADU Law requires multiple ADU types and combinations to be allowed, not just one.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 66,
+      "item_quote": "Show location of new MTH utility hookups (post).",
+      "verdict": "allowed",
+      "reason": "Utility connection and building-code requirements generally apply to ADUs, subject to the specific utility fee statutes.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 67,
+      "item_quote": "Zoning Requirements: Limited to 2 stories. One parking space is required for a MTH unless: i) Located within ½ mile walking distance from a bus or rail stop, ii) Located within one block of a designated car share pickup or drop off location, iii) Located within an applicable historic district or any Historic Preservation Overlay Zone",
+      "verdict": "not_allowed",
+      "reason": "If the MTH is an ADU, several of these zoning standards exceed what State ADU Law permits, including incomplete parking exceptions and restrictions not authorized for 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 68,
+      "item_quote": "Required Provisions (Add as notes to plans): The undercarriage (wheels, axles, tongue and hitch) shall be hidden/screened from view.",
+      "verdict": "allowed",
+      "reason": "Utility, screening, and life-safety requirements may be applied as building-code standards, subject to whether the MTH qualifies as an ADU.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 69,
+      "item_quote": "Required Design Elements (Add as notes to plans): Cladding and Trim. Materials used on the exterior of a movable tiny house shall exclude single piece composite, laminates, or interlocked metal sheathing.",
+      "verdict": "not_allowed",
+      "reason": "If the MTH is an ADU, these are added design standards not authorized for units protected by section 66323.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 70,
+      "item_quote": "Complete, notarize and return Owner’s Declaration and Acknowledgement for Movable Tiny House.",
+      "verdict": "unclear",
+      "reason": "The documents do not clearly address this declaration form or whether it is a permitted administrative requirement.",
+      "law_cite": "Gov. Code 66317",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 71,
+      "item_quote": "Provide a copy of the Certificates of Occupancy and building permits (with plot plan) showing the legal existing uses and parking spaces for all existing buildings on the lot.",
+      "verdict": "unclear",
+      "reason": "The city may verify existing uses, but it may not deny an ADU because of unpermitted structures that are not a threat and are unaffected by the ADU.",
+      "law_cite": "Gov. Code 66322(b)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "The local agency shall not deny an application for a permit to create an accessory dwelling unit due to the correction of nonconforming zoning conditions, building code violations, or unpermitted structures that do not present a threat to public health and safety and are not affected by the construction of the accessory dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 72,
+      "item_quote": "An ADU is not permitted in the ___________ zone.",
+      "verdict": "unclear",
+      "reason": "A city may designate areas where ADUs are permitted, but it must allow them in areas zoned for single-family or multifamily residential use; the blank zone is not identified.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a local agency may, by ordinance, provide for the creation of accessory dwelling units in areas zoned to allow single-family or multifamily dwelling residential use",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 73,
+      "item_quote": "Provide _________ paved parking spaces. A min. of _______ spaces shall be standard stalls (12.21 A4 & 12.21A17(h) & 12.21C10(g)).",
+      "verdict": "allowed",
+      "reason": "Parking for an ADU is allowed up to one space per ADU or per bedroom, whichever is less.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 74,
+      "item_quote": "Minimum of one additional covered or uncovered off-street standard parking stall shall be provided except when the ADU is (12.22 A.33(c)(12)(i)): a. Located within ½ mile of public transit b. Located within Historic District c. Conversion of existing primary residence, proposed primary residence, or existing accessory structure. d. Located within one block of a designated pickup and drop-off location of a car share vehicle",
+      "verdict": "allowed",
+      "reason": "One additional space is within the statutory cap, but the exception list is incomplete because State ADU Law also exempts an ADU submitted with a new single-family or multifamily dwelling on the same lot.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [
+        {
+          "doc": "HCD:half-moon-bay-adu-findings-11062024",
+          "quote": "The Ordinance must be amended to reflect all instances where no parking standards will be imposed."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 75,
+      "item_quote": "Provide parking layout, including parking stall and access aisle dimensions, striping details, driveway slope, and stall slope. (12.21A5)",
+      "verdict": "allowed",
+      "reason": "Objective parking-layout standards may be applied to the parking that is allowed for an ADU.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 76,
+      "item_quote": "Parking located in a required front yard must be located on an existing driveway. (12.22 A.33(c)(12)(ii))",
+      "verdict": "allowed",
+      "reason": "State ADU Law permits off-street parking in setback areas as determined by the local agency, subject to feasibility findings.",
+      "law_cite": "Gov. Code 66314(d)(10)(B)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Offstreet parking shall be permitted in setback areas in locations determined by the local agency or through tandem parking",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 77,
+      "item_quote": "Driveway access areas located in the required front yard shall not be expanded to provide required parking. (12.22 A.33(c)(12)(ii))",
+      "verdict": "allowed",
+      "reason": "This is an objective parking-siting rule that does not itself prohibit an ADU.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 78,
+      "item_quote": "Automobiles are not permitted to back onto a public street or sidewalk. (12.21A5(i)(1))",
+      "verdict": "allowed",
+      "reason": "This is a general traffic-safety and parking-design requirement, not an ADU-specific prohibition.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 79,
+      "item_quote": "Revise plans to maintain a _______ backup aisle based on a stall width of ___________.",
+      "verdict": "allowed",
+      "reason": "Backup-aisle standards are objective parking-design requirements.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 80,
+      "item_quote": "Parking areas or access driveways within 15 ft. of a property line must be enclosed by a (3 ft.) (5 ft-9 in.) high (solid) (masonry) fence.",
+      "verdict": "allowed",
+      "reason": "This is an objective screening and parking-design standard.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 81,
+      "item_quote": "Determine required prevailing setback for front yard.",
+      "verdict": "unclear",
+      "reason": "A front setback may apply, but it cannot preclude an 800-square-foot ADU; the documents do not show whether it would.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 82,
+      "item_quote": "Provide and dimension _________ front yard, but not less than the prevailing setback, _________ side yard, and _________ rear yard.",
+      "verdict": "unclear",
+      "reason": "These yard dimensions are allowed only if they do not preclude an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 83,
+      "item_quote": "Provide 30” minimum clear access around main building(s), accessory living quarters, and at addition to ADU. (12.22C20(l))",
+      "verdict": "unclear",
+      "reason": "State law says no passageway may be required, but the documents do not clearly show whether this 30-inch access is a passageway or a fire-safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(6)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No passageway shall be required in conjunction with the construction of an accessory dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 84,
+      "item_quote": "Provide topographic map with the building or structure outlined to determine height of building or structure. (12.03)",
+      "verdict": "allowed",
+      "reason": "This is an objective submittal requirement for measuring height.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 85,
+      "item_quote": "Basement containing a habitable room shall be considered a story for side and rear yard and Height District requirements. (12.21C1(l) & 12.21.1A8)",
+      "verdict": "allowed",
+      "reason": "This is a general building-code and zoning measurement rule.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 86,
+      "item_quote": "Maximum eave projection of ______ inches allowed in _______________ yard provided the yard is not reduced to less than 30\".",
+      "verdict": "allowed",
+      "reason": "This is an objective projection standard that does not itself preclude an ADU.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 87,
+      "item_quote": "Projection of ____________________________ into the _______________ yard / passageway is not permitted or limited to __________. (12.22C20)",
+      "verdict": "unclear",
+      "reason": "The documents do not settle this specific projection rule, especially whether it would restrict a required ADU entrance or passageway.",
+      "law_cite": "Gov. Code 66314(d)(6)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No passageway shall be required in conjunction with the construction of an accessory dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 88,
+      "item_quote": "Provide copy of most recent Los Angeles County Tax Assessor’s records to verify existing Residential Floor Area with cumulative area less than 1,000 sq. ft. (12.03)",
+      "verdict": "allowed",
+      "reason": "This is an objective records requirement for calculating existing floor area.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 89,
+      "item_quote": "The HILLSIDE ORDINANCE may apply to this project. Obtain determination of street type (standard or substandard) from Public Works. (12.21A17)",
+      "verdict": "unclear",
+      "reason": "Hillside restrictions may be applied only if they are supported and do not preclude required ADUs; the documents do not show the project specifics.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Designate areas within the jurisdiction of the local agency where accessory dwelling units may be permitted. The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 90,
+      "item_quote": "The BASELINE HILLSIDE ORDINANCE applies to this project. Obtain and complete the Joint Referral Form from City Planning to determine the permitted maximum Residential Floor Area.",
+      "verdict": "unclear",
+      "reason": "A hillside floor-area limit is allowed only if it does not preclude an 800-square-foot ADU with four-foot side and rear setbacks, and the documents do not provide enough detail.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 91,
+      "item_quote": "Provide a summary of the total site RFA. Clearly indicate the RFA per structure on site and any exemptions used.",
+      "verdict": "unclear",
+      "reason": "This is an objective calculation aid, but the underlying RFA limit may not prevent an 800-square-foot ADU; the documents do not show the resulting limit.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 92,
+      "item_quote": "Building exceeds maximum floor area ratio for height district and zone. (12.21.1.A.1)",
+      "verdict": "not_allowed",
+      "reason": "A floor-area-ratio limit may not preclude an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 431635,
+  "cached_tokens": 0,
+  "completion_tokens": 37743,
+  "ttft_s": 10.35,
+  "total_s": 452.73,
+  "cost_usd": 0.062
+}

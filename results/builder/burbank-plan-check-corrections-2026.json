@@ -1,0 +1,203 @@
+{
+  "city": "Burbank",
+  "items": [
+    {
+      "item": 1,
+      "item_quote": "A separate permit is required for any of the following:",
+      "verdict": "allowed",
+      "reason": "ADUs still go through building-code permitting, and a separate demolition permit is contemplated by state law, but it must be reviewed with the ADU application and issued at the same time.",
+      "law_cite": "Gov. Code 66314(e)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Require that a demolition permit for a detached garage that is to be replaced with an accessory dwelling unit be reviewed with the application for the accessory dwelling unit and issued at the same time.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "item_quote": "A Geotechnical\\Soils report is required when any of the following conditions are met:",
+      "verdict": "allowed",
+      "reason": "A soils report is an ordinary building-code submittal item, and ADUs remain subject to local building code requirements that apply to detached dwellings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "item_quote": "A Community Development Fee of $ _______________ must be paid.",
+      "verdict": "unclear",
+      "reason": "Fees may be charged on ADUs in some cases, but impact fees are barred for ADUs of 750 sq ft or less (JADUs of 500 sq ft or less), and the letter does not say what this fee funds or how large it is.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "item_quote": "Additional Plan Check fee will be required after the third review on an hourly rate basis.",
+      "verdict": "unclear",
+      "reason": "Plan-check fees are cost-recovery charges rather than impact fees, and the documents do not discuss resubmittal fees; the 60-day approve-or-deny rule still governs the application.",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the local agency has not approved or denied the completed application within 60 days, the application shall be deemed approved.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "item_quote": "Per SENATE BILL 13 (SB 13) Accessory Dwelling Unit’s 750 Square Feet and over are allowed to be charged a proportional Development Impact Fee.",
+      "verdict": "not_allowed",
+      "reason": "As written it permits an impact fee on an ADU of exactly 750 square feet; state law exempts ADUs with 750 sq ft of interior livable space or less, and only units above that threshold may be charged proportionally.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "support": [
+        {
+          "doc": "HCD:calabasas-adu-findings-05042026",
+          "quote": "Also, the Ordinance fails to exempt ADUs with exactly 750 interior livable space from impact fees."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "item_quote": "New or remodeled garages, either attached or detached, shall have a minimum inside clear dimension of 9.5’ x 19’.",
+      "verdict": "allowed",
+      "reason": "This is a building-code dimension standard for garages that are actually being built or remodeled, and ADUs must meet local building code requirements for detached dwellings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "item_quote": "Newly constructed one-and two-family dwellings and townhouses with attached garages shall comply with electric vehicle (EV) charging infrastructure requirements in accordance with 2025 CALGreen Division 4.106.4.",
+      "verdict": "allowed",
+      "reason": "CALGreen is part of the building standards that apply to newly constructed dwellings, and state ADU law keeps building-code requirements in place apart from the specific exceptions it lists.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "item_quote": "The garage/driveway access shall comply with the City of Burbank Municipal Code.",
+      "verdict": "unclear",
+      "reason": "Parking and driveway standards can apply to ADUs only within state limits (one space maximum, no replacement parking), and the documents do not show what Burbank's code actually requires.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "item_quote": "Buildings and structures hereafter construction, modified or relocated into or within wildland-urban interface areas shall meet the construction requirement in accordance with Chapter 5.",
+      "verdict": "allowed",
+      "reason": "Ignition-resistant construction rules in fire hazard zones are building-material standards; HCD notes the fire severity maps are meant to govern construction, not to bar ADUs.",
+      "law_cite": "HCD ADU Handbook (Zoning, Development, and Other Standards)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "However, according to CAL FIRE, the HFHSZ and VHFHSZ maps are intended to govern building materials used in construction and defining zones of defensibility around structures.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 10,
+      "item_quote": "All Single-Family Residential Buildings Shall Have A Newly Install Photovoltaic System. (Cal Energy Code 150.1(c)14)",
+      "verdict": "allowed",
+      "reason": "The Handbook says newly constructed detached ADUs are subject to the Energy Code solar requirement, with exceptions; conversions of existing space are not subject to it.",
+      "law_cite": "HCD ADU Handbook (Solar Requirements)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "newly constructed ADUs are subject to the California Energy Code requirement (excluding manufactured homes) to provide solar systems if the unit(s) is a newly constructed, detached ADU (though some exceptions apply)",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "item_quote": "Applicant Is Required To Post A Public Notice Sign, Providing Public Notice Of The Pending Development Application.",
+      "verdict": "unclear",
+      "reason": "ADU review must be ministerial with no hearing, but the documents do not specifically address whether a posted site notice, standing alone, is a prohibited discretionary step.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 12,
+      "item_quote": "Project May Be Subject To State MWELO Requirements. See Attached Documents.",
+      "verdict": "unclear",
+      "reason": "Landscape standards may be imposed on ADUs approved under section 66314, but units meeting section 66323 are exempt from local landscape requirements, and the documents do not show how the City would apply MWELO here.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 13,
+      "item_quote": "A California State licensed surveyor is required to certify the location and setbacks of all new construction prior to the first foundation inspection.",
+      "verdict": "not_allowed",
+      "reason": "Requiring a licensed surveyor's certification adds a standard beyond section 66314; HCD has told other cities that pre- and post-construction survey requirements are not authorized.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The requirement for pre-and post-construction surveys markedly exceeds the City’s authority under Government Code section 66314 and is inconsistent with State ADU Law"
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 437747,
+  "cached_tokens": 419072,
+  "completion_tokens": 13725,
+  "ttft_s": 2.76,
+  "total_s": 174.96,
+  "cost_usd": 0.0129
+}

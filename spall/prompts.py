@@ -155,6 +155,10 @@ heading; judge it against the law for that path. Say "unclear" when the document
 open, and do not stretch an HCD letter about a different rule to cover the item. When the reason
 says HCD told a city something, put that letter in "support".
 
+Cover every correction item on the form, in order, from the first to the last. An item that repeats
+under another heading is a separate item: judge it again under that heading. Do not skip or merge
+items; on a long form keep each reason to one sentence.
+
 Return a JSON array, one object per item in the letter's order:
 {{
   "item": 1,

@@ -20,7 +20,8 @@ impact fees on an ADU with exactly 750 square feet of interior livable space, bu
 does not authorize this limitation."* The law exempts an ADU of 750 square feet **or less**
 (Gov. Code 66311.5(c)(1)).
 
-Spall's whole-library sweep flagged that cutoff in all three of its runs. The retrieval version
+Spall's whole-library sweep flagged that cutoff in all four of its runs, and two of the three
+topic-by-topic runs caught it too. The retrieval version
 of the same sweep ranked the San Bernardino letter outside the 20 letters closest to Alameda
 County's text, so its prompt never contained it; it caught the cutoff in one of its two runs,
 through HCD's letter to San Carlos. This is one example, not proof; the comparison with
@@ -165,8 +166,9 @@ We ran it in two rounds.
 * **Round 2, planned first:** [`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) was pushed before any
   round-2 call. It fixes seven new cities (Garden Grove, El Monte, La Quinta, Oceanside,
   Larkspur, Covina and Los Angeles County, 75 findings), five runs per setup, the main
-  comparison, the test, and the rule for calling a winner. Each answer key was checked by hand
-  before scoring; the edits are listed in the key files.
+  comparison, the test, and the rule for calling a winner. Savant drew each answer key from
+  HCD's letter in a separate call, and the key was checked against the letter by us, not by a
+  lawyer, before scoring; the edits are listed in the key files.
 
 ### Round 2 result
 
@@ -251,7 +253,7 @@ closest to it (up to 222,179 tokens). Then we checked 40 random matches from eac
 | Matches (one per city and letter) | 81 | 75 |
 | Found only by this mode | 59 | 53 |
 | Matches citing a letter retrieval's search did not give that city | 43 of 81 | none, by design |
-| Estimated cost of the run | $0.32 (16 calls) | $0.48 (17 calls: one read a text later excluded and matched nothing) |
+| Estimated cost of the run | $0.32 (16 calls) | $0.48 for the 16 city texts ($0.51 with a 17th text, later excluded, that matched nothing) |
 | Median time per call | 7 min | 6 min |
 
 The checks were done by separate Claude reviewers reading the full city text, the HCD letter
@@ -273,7 +275,8 @@ What this shows:
   only the law and handbook at the front, so 4% to 12% of their tokens came from the cache, against
   94% for the whole library.
 * **Each run is a sample.** Nine city texts contain HCD's rejected "less than 750 square feet" fee
-  cutoff. Three whole-library runs flagged 7, 4 and 5 of them (all 9 together); two retrieval runs
+  cutoff. The three whole-library runs used here (an earlier run, run 1 and run 2) flagged 7, 4 and 5
+  of them (all 9 together); a run 3, made later for the third test, flagged 6. Two retrieval runs
   flagged 7 and 6 (all 9 together). A second run of either sweep finds only a third to a half of
   the first run's verified matches again.
 * **Close to even at the same cost.** Three whole-library runs ($1.09; one is an earlier run that also read a 17th text later excluded) found 22 of the 30 matches
@@ -328,7 +331,10 @@ What this shows:
   not a test. The three topic runs caught the 750 cutoff in 5, 9 and 6 of nine texts.
 * **One run is a sample.** Each whole-library run's flags came back in another run 61% to 68% of
   the time, and each topic run's 65% to 71%. 85 of 193 provisions appear in at least two of three
-  whole-library runs, and 168 of 361 in at least two of three topic runs. The second per-pair run
+  whole-library runs, and 168 of 361 in at least two of three topic runs. Looking back over every
+  sampled topic match (not planned): where two or more topic runs flag the same provision, 42 of 55
+  held up and none was wrong; where only one does, 17 of 25 held up and 2 were wrong. For the
+  one-question whole-library runs, agreement made no difference (56% against 54%). The second per-pair run
   was dropped for lack of time, so per-pair repeatability is not known.
 
 Whole-library run 1 has now been sampled twice, once for the retrieval comparison (26 of 40 hold
@@ -343,8 +349,9 @@ Full tables are in `results/SUMMARY.md` under "Third test".
 We ran builder mode on two real blank forms: the Los Angeles ADU, JADU and Movable Tiny House
 correction sheet (Rev. 1/1/2023) and Burbank's general residential plan check list (01/2026). Each
 run is one call that reads the whole form against the whole library. We changed the prompt between
-runs as reviewers found mistakes, and two Claude reviewers checked every run separately. The fourth
-run, with the current prompt:
+runs as reviewers found mistakes, and two Claude reviewers checked every run separately. Because
+the prompt was tuned on these two forms, the figures below are tuning-set results, not a test on
+unseen forms. The fourth run, with the current prompt:
 
 | | Los Angeles | Burbank |
 |---|---|---|
@@ -357,8 +364,9 @@ run, with the current prompt:
 
 What this shows:
 
-* **"Allowed" is dependable.** Over the third and fourth runs, 109 of 120 randomly drawn "allowed"
-  verdicts held up for both reviewers and none was called wrong.
+* **"Allowed" is mostly dependable.** Over the third and fourth runs, 109 of 120 randomly drawn
+  "allowed" verdicts held up for both reviewers and none was called wrong. It is not proof: Burbank's
+  750 square foot fee line, below, was marked allowed in three of four runs.
 * **Flags are leads.** Fewer than half of the Los Angeles "not allowed" or "unclear" verdicts held
   up for both reviewers. Most of the rest were weak rather than wrong, often where "unclear" would
   have been fairer. Telling the model that rules for a new or enlarged main house are ordinary

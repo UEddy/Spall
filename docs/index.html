@@ -135,7 +135,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
       <p class="src"><b>Alameda County, ADU ordinance</b>, final reading January 2026</p>
       <p class="text">“No Park Dedication impact fees are required for Accessory Dwelling Units measuring <span class="hl">less than 750 square feet</span> in interior livable space …”</p>
     </div>
-    <p class="verdict r4">HCD told San Bernardino this cutoff breaks state law, which also exempts an ADU of exactly 750 square feet. Alameda County's ordinance, written to match state law, has the same cutoff. Spall's whole-library sweep flagged it in all three runs; a retrieval version that never showed Alameda the San Bernardino letter caught it in one of two. It is one clear example, not the evidence: the tests below are.</p>
+    <p class="verdict r4">HCD told San Bernardino this cutoff breaks state law, which also exempts an ADU of exactly 750 square feet. Alameda County's ordinance, written to match state law, has the same cutoff. Spall's whole-library sweep flagged it in all four runs; a retrieval version that never showed Alameda the San Bernardino letter caught it in one of two. It is one clear example, not the evidence: the tests below are.</p>
   </div>
   <div class="notes">
     <div class="r2">
@@ -189,14 +189,14 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
   </div>
   <div class="aside">
     <p>The checks were done by Claude reviewers against the full city text, the letter and the statute, not by a lawyer. Weak matches, the rest of each sample, are a related rule that something else in the city's text softens. Every verdict and its reason is on the results page.</p>
-    <p>Runs of the same sweep don't flag exactly the same rules. Of nine city texts with the “less than 750” cutoff, three whole-library runs flagged 7, 4 and 5, and two retrieval runs 7 and 6; each mode found all 9 across its runs. At about the same cost, three whole-library runs found 22 of retrieval's 30 verified matches, and two retrieval runs found 15 of the whole library's 26.</p>
+    <p>Runs of the same sweep don't flag exactly the same rules. Of nine city texts with the “less than 750” cutoff, three whole-library runs flagged 7, 4 and 5 (a fourth, later, flagged 6), and two retrieval runs 7 and 6; each mode found all 9 across its runs. At about the same cost, three whole-library runs found 22 of retrieval's 30 verified matches, and two retrieval runs found 15 of the whole library's 26.</p>
   </div>
 </section>
 
 <section id="test" class="grid">
   <div class="main">
     <h2>Does reading everything find more?</h2>
-    <p>We tested it blind, with the plan pushed to the repo before the first run. Seven cities Spall had never been tuned on: for each, Savant gets the ordinance HCD reviewed, with that city's own HCD letters taken out of the library, and has to find what HCD found. A separate call scores the answers against HCD's real letter, checked by hand. Five runs per setup.</p>
+    <p>We tested it blind, with the plan pushed to the repo before the first run. Seven cities Spall had never been tuned on: for each, Savant gets the ordinance HCD reviewed, with that city's own HCD letters taken out of the library, and has to find what HCD found. A separate call scores the answers against an answer key drawn from HCD's real letter, which we checked against the letter before scoring. Five runs per setup.</p>
     <div class="chart" aria-describedby="chart-table">
 <div class="c-row" tabindex="0"><div class="c-label">Law and handbook only<small>no letters</small></div><div class="c-track"><div class="c-fill" style="width:26.7%"></div><span class="c-val" style="left:26.7%">27%</span></div><div class="tip">No HCD letters. 60 of 225 findings over 21 runs.</div></div>
 <div class="c-row" tabindex="0"><div class="c-label">Plus the 10 closest letters<small>whole-text BM25</small></div><div class="c-track"><div class="c-fill" style="width:38.4%"></div><span class="c-val" style="left:38.4%">38%</span></div><div class="tip">BM25 picks the 10 letters closest to the city's text. 144 of 375 over 35 runs.</div></div>

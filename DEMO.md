@@ -12,7 +12,7 @@ San Bernardino that exactly this cutoff breaks state law: the law says 750 or le
 On screen: the library in one request.
 Say: "Spall puts the whole rulebook in one Savant request: the state ADU law, HCD's handbook,
 99 HCD review letters, and the ADU ordinances of 16 cities and counties. That's about 560,000
-tokens, cached after the first call. All three whole-library runs flagged Alameda's cutoff. A
+tokens, cached after the first call. All four whole-library runs flagged Alameda's cutoff. A
 retrieval version, which shows each city only the 20 closest letters, caught it in one run of
 two, through a different letter."
 

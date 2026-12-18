@@ -343,6 +343,24 @@ def third_md() -> list[str]:
                     votes[x] += 1
             md += [f"Provisions flagged in at least two of the three {name}: "
                    f"{sum(1 for v in votes.values() if v >= 2)} (of {len(votes)} flagged by any).", ""]
+            # Added after the runs, not planned: do the sampled matches whose provision two or more
+            # runs flag hold up more often? Uses every sample check already made on these runs.
+            mode = "topics" if ks is topic_ks else "full"
+            vc = {"2+": defaultdict(int), "1": defaultdict(int)}
+            for f in ("pairs_handcheck.json", "topics_repeat_handcheck.json"):
+                fp = config.ROOT / "data" / "review" / f
+                if not fp.exists():
+                    continue
+                for r in json.loads(fp.read_text())["items"]:
+                    if mode in r.get("sampled_from", []):
+                        v = votes.get(provision(r), 0)
+                        vc["2+" if v >= 2 else "1"][r["verdict"]] += 1
+            if sum(vc["2+"].values()):
+                row = lambda d: (f"{d['holds']} of {sum(d.values())} hold up "
+                                 f"({_pct(d['holds'], sum(d.values()))}), {d['wrong']} wrong")
+                md += [f"Sampled matches from the {name}, split by whether two or more of the three runs flag "
+                       f"the same provision (added after the runs, not planned): flagged by two or more, "
+                       f"{row(vc['2+'])}; flagged by one, {row(vc['1'])}.", ""]
     pk = [k for k in provs if k.startswith("Per pair")]
     if "Whole library, run 1" in provs and pk:
         u_full = set().union(*[provs[k] for k in full_ks])

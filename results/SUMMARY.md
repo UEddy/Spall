@@ -149,7 +149,11 @@ For each run, how many of its flagged provisions another run of the same mode fl
 
 Provisions flagged in at least two of the three whole-library runs: 85 (of 193 flagged by any).
 
+Sampled matches from the whole-library runs, split by whether two or more of the three runs flag the same provision (added after the runs, not planned): flagged by two or more, 15 of 27 hold up (56%), 3 wrong; flagged by one, 7 of 13 hold up (54%), 1 wrong.
+
 Provisions flagged in at least two of the three topic runs: 168 (of 361 flagged by any).
+
+Sampled matches from the topic runs, split by whether two or more of the three runs flag the same provision (added after the runs, not planned): flagged by two or more, 42 of 55 hold up (76%), 0 wrong; flagged by one, 17 of 25 hold up (68%), 2 wrong.
 
 Across all runs, 193 provisions were flagged by the whole library and 666 by
 per-pair calls; 159 by both.

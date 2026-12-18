@@ -12,7 +12,7 @@ San Bernardino that exactly this cutoff breaks state law: the law says 750 or le
 On screen: the library in one request.
 Say: "Spall puts the whole rulebook in one Savant request: the state ADU law, HCD's handbook,
 99 HCD review letters, and the ADU ordinances of 16 cities and counties. That's about 560,000
-tokens, cached after the first call. Every whole-library run flagged Alameda's cutoff. A
+tokens, cached after the first call. All three whole-library runs flagged Alameda's cutoff. A
 retrieval version, which shows each city only the 20 closest letters, caught it in one run of
 two, through a different letter."
 
@@ -34,9 +34,11 @@ percent of the right letters. One call over all of them found 56 percent, agains
 search and 33 for a 20-letter one."
 
 **1:35 to 1:55. Builder mode.**
-On screen: `python -m spall builder data/samples/sample-corrections-letter.txt` and its output.
-Say: "Paste a corrections letter and each item comes back allowed or not allowed, with the
-statute quoted. This one is a sample letter we wrote with clear-cut items. All nine verdicts match the statute."
+On screen: the "Builder mode on real city forms" section of the landing page, then a few verdicts from `results/builder/la-adu-correction-sheet-2023-v4.json`.
+Say: "Builder mode reads a city's whole correction form in one call. Los Angeles's ADU sheet has
+197 items, and reading it cost about seven cents. When it says the city may ask for something,
+two reviewers agreed 26 times out of 30. When it says the city may not, fewer than half held up,
+so those are questions to raise, not answers."
 
 **1:55 to 2:00. Close.**
 Say: "Spall. Open source, built on Savant. Not legal advice: it shows what the documents say."

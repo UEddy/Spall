@@ -41,6 +41,7 @@ loaded texts; a city may have changed them since.
 | Part | What you get | Command |
 |---|---|---|
 | City sweep | Rules in force in one city that HCD has rejected in another, each with the city's text, HCD's words and the statute, all quote-checked | `python -m spall sweep` |
+| Check a city | Pick one of the 16 cities and read each rule the whole-library sweep flagged there, how many runs flagged it, HCD's words, the statute and the sample-check verdict where there is one | [`docs/cities.html`](docs/cities.html), built by `python -m spall report` |
 | Builder mode | Paste a corrections letter; each item comes back allowed, not allowed or unclear under state law, with checked quotes and the cost of the call | `python -m spall builder letter.txt` |
 | Blind test | Can Savant find what HCD found in a city's ordinance, without seeing that city's own letter? Scored against HCD's real findings | `python -m spall blind <city>` then `judge <city>` |
 | Quote-match filter | Every quote Spall shows is checked against the loaded source. Quotes that don't match are dropped and counted, never shown | built into every command |
@@ -100,11 +101,13 @@ statute it rests on is in a third document. Retrieval has to guess which few doc
 before reading any of them. Savant reads all of them at once, so it can line up a clause in
 city A with a finding HCD wrote to city B and the code section both depend on.
 
-Three planned tests below measure this against retrieval on the same documents. On the census,
-which asks which letters reject a kind of rule, one call over the whole library found more than a
-top-k search, which never loaded 30% of the right letters; reading each letter in its own call did
-better still. On the blind test, it came out even with a tuned search and ahead of a plain one.
-The sweep comparison checks matches by hand.
+The planned tests below measure this against short-context methods on the same documents. On the
+census, which asks which letters reject a kind of rule, one call over the whole library found more
+than a top-k search, which never loaded 30% of the right letters; reading each letter in its own
+call did better still. On the blind test, it came out even with a tuned search and ahead of a plain
+one. On the sweep, reading every city against every letter in its own call flagged the most rules
+that hold up, at about 40 times the cost; asking the whole library one topic at a time got about
+half that reach with fewer wrong matches, for a tenth of the cost.
 
 ## Census: which letters reject each kind of rule
 
@@ -281,10 +284,85 @@ The report also lists, for each kept match, the other city texts that share at l
 city quote word for word, and whether the sweep flagged them too. Same words are a lead, not a
 finding.
 
+## Third test: whole library against one call per city and letter
+
+The sweep needs more than one document at a time, so the strongest short-context rival is to read
+every city text against every letter, one pair per call: 1,579 calls. The measures were fixed in
+[`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) before the first per-pair call. Every call used the same
+question, model, effort and quote check. A provision is a city text plus its section number.
+
+| | Whole library, one question per city | Per pair | Whole library, one topic group per call |
+|---|---|---|---|
+| Calls | 16 | 1,579 | 80 |
+| Estimated cost | $0.32 | $13.26 | $1.27 |
+| Summed call time | 1.6 h | 67 h | 4.1 h |
+| City provisions flagged | 96 | 667 | 202 |
+| Sampled matches that hold up | 22 of 40 | 20 of 40 | 30 of 40 |
+| Sampled matches that are wrong | 4 of 40 | 9 of 40 | 0 of 40 |
+| Provisions that hold up (flagged times hold-up rate) | about 53 | about 334 | about 152 |
+| Estimated cost per provision that holds up | about $0.006 | about $0.04 | about $0.008 |
+| Texts with the 750 sq ft cutoff flagged | 4 of 9 | 9 of 9 | 5 of 9 |
+
+The 120 sampled matches were shuffled together and checked by eight Claude reviewers, 15 each, who
+were not told which run a match came from (`data/review/pairs_handcheck.json`). They are not
+lawyers.
+
+What this shows:
+
+* **Per pair reaches furthest.** It flagged about six times as many provisions that hold up as a
+  one-question whole-library run and caught the 750 cutoff in all nine texts, for 41 times the
+  cost and 99 times the calls. On the planned precision test the two were even (p = 0.82). The plan
+  said that if this happened we would report it plainly, and that the whole library's case would
+  then rest on cost and call count.
+* **Asking the whole library narrower questions closes much of the gap.** The topic run was added
+  after we had seen half the per-pair results, so it is outside the plan. Each call still holds the
+  whole library but asks about one city and one of five topic groups. It flagged 202 provisions, 162
+  of them also flagged per pair, for a tenth of the cost. In the same blind sample 30 of its 40
+  matches held up and none was wrong, against 20 and 9 for per pair (Fisher p = 0.04; one of two
+  tests added after the plan, so treat it as a lead).
+* **One run is a sample.** Each whole-library run's flags came back in another run 59% to 67% of
+  the time, and 84 of 195 provisions appear in at least two of three runs. The second per-pair run
+  was dropped for lack of time, so per-pair repeatability is not known.
+
+Full tables are in `results/SUMMARY.md` under "Third test".
+
+## Builder mode on real city forms
+
+We ran builder mode on two real blank forms: the Los Angeles ADU, JADU and Movable Tiny House
+correction sheet (Rev. 1/1/2023) and Burbank's general residential plan check list (01/2026). Each
+run is one call that reads the whole form against the whole library. We changed the prompt between
+runs as reviewers found mistakes, and two Claude reviewers checked every run separately. The fourth
+run, with the current prompt:
+
+| | Los Angeles | Burbank |
+|---|---|---|
+| Items read | 197 | 237 |
+| Allowed / not allowed / unclear | 152 / 21 / 24 | 233 / 0 / 4 |
+| Estimated cost | $0.07 | $0.03 |
+| "Allowed", 30 drawn at random: both reviewers say it holds | 26 of 30 | 27 of 30 |
+| "Not allowed" or "unclear": both reviewers say it holds | 18 of 45 | 2 of 4 |
+| "Not allowed" or "unclear": either reviewer says wrong | 4 of 45 | 1 of 4 |
+
+What this shows:
+
+* **"Allowed" is dependable.** Over the third and fourth runs, 109 of 120 randomly drawn "allowed"
+  verdicts held up for both reviewers and none was called wrong.
+* **Flags are leads.** Fewer than half of the Los Angeles "not allowed" or "unclear" verdicts held
+  up for both reviewers. Most of the rest were weak rather than wrong, often where "unclear" would
+  have been fairer. Telling the model that rules for a new or enlarged main house are ordinary
+  zoning cut the flags either reviewer called wrong from 11 of 39 in the third run to 4 of 45.
+* **Runs vary.** Burbank's list says ADUs of "750 Square Feet and over" may be charged an impact
+  fee, while the law exempts an ADU of 750 square feet or less (Gov. Code 66311.5(c)(1)). The first
+  run flagged that line as not allowed; the next three marked it allowed, one of them while noting
+  the problem at exactly 750 square feet in its reason.
+
+Every verdict and both reviewers' notes are in `data/review/builder_*_check.json`; every run is in
+`results/builder/` and summed up in `results/SUMMARY.md`.
+
 ## Cost and speed
 
-Totals over all 676 Savant calls in this repo: 115,570,925 prompt tokens (63,062,016 of them
-served from cache) and 9,815,847 output tokens, about **$10.79** at Savant's launch prices as
+Totals over all 2,452 Savant calls in this repo: 279,697,570 prompt tokens (213,841,536 of them
+served from cache) and 36,985,669 output tokens, about **$27.22** at Savant's launch prices as
 reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's
 own docs list no price, so dollar figures are estimates; token counts come from the API's usage
 field, and `SPALL_PRICE_*` in `.env` changes the prices.

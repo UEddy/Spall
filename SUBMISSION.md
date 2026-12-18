@@ -8,8 +8,7 @@ The rules ask for the X post first, then the form.
 
 ## Before posting
 
-1. Make `UEddy/Spall` public (Settings > General > Danger Zone > Change visibility). It has to
-   stay public until the winners are announced.
+1. `UEddy/Spall` is public now. Keep it public until the winners are announced.
 2. Record the demo from `DEMO.md` (2 minutes or less).
 3. Check `results/SUMMARY.md` shows the latest numbers.
 4. Put the site on Vercel: on vercel.com, Add New > Project, import `UEddy/Spall`, keep the

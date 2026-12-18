@@ -119,14 +119,14 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 <div class="page">
 <header class="top">
   <a class="word" href="./">Spall</a>
-  <nav aria-label="Page"><a href="#how">How it works</a><a href="#retrieval">Against retrieval</a><a href="#test">Blind test</a><a href="#census">Census</a><a href="#elsewhere">Beyond ADUs</a><a href="results">All results</a></nav>
+  <nav aria-label="Page"><a href="#how">How it works</a><a href="#test">Blind test</a><a href="#census">Census</a><a href="#pairs">Every pair</a><a href="cities">Check a city</a><a href="results">All results</a></nav>
 </header>
 
 <main>
 <div class="hero">
   <h1>Find city rules the state has already rejected somewhere else.</h1>
   <p class="lede">Spall reads California's ADU rulebook in one request: the state law, HCD's handbook, 99 HCD review letters and the ADU rules of 16 cities and counties. Then it shows where a city repeats a rule HCD has already told another city to remove, with every quote checked word for word.</p>
-  <div class="actions"><a class="go" href="results">See every match</a><a class="quiet" href="https://github.com/UEddy/Spall">Read the code</a></div>
+  <div class="actions"><a class="go" href="cities">Check a city</a><a class="quiet" href="results">See every result</a></div>
 </div>
 
 <div class="sheet play grid" aria-label="One example, Alameda County">
@@ -239,6 +239,45 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
   </div>
 </section>
 
+<section id="pairs" class="grid">
+  <div class="main">
+    <h2>Or one call for every city and letter?</h2>
+    <p>The strongest short-context way to run the sweep is to read every city text against every letter, one pair per call: 1,579 calls. We fixed the measures in the plan before the first one. Reviewers who weren't told which run a match came from checked 40 random matches from each.</p>
+    <table class="cmp">
+      <tr><th></th><th>Whole library</th><th>One call per pair</th><th>Whole library, by topic</th></tr>
+      <tr><td>Calls</td><td>16</td><td>1,579</td><td>80</td></tr>
+      <tr><td>Estimated cost</td><td>$0.32</td><td>$13.26</td><td>$1.27</td></tr>
+      <tr><td>City provisions flagged</td><td>96</td><td>667</td><td>202</td></tr>
+      <tr><td>Sampled matches that hold up</td><td>22 of 40</td><td>20 of 40</td><td>30 of 40</td></tr>
+      <tr><td>Sampled matches that are wrong</td><td>4 of 40</td><td>9 of 40</td><td>0 of 40</td></tr>
+      <tr><td>Provisions that hold up, estimated</td><td>about 53</td><td>about 334</td><td>about 152</td></tr>
+    </table>
+    <p>Reading every pair reached furthest: about six times as many provisions that hold up as one whole-library question per city, for 41 times the cost. Asking the whole library about one topic at a time closed much of that gap for a tenth of the per-pair cost, and none of its sampled matches was wrong.</p>
+  </div>
+  <div class="aside">
+    <p>The plan said that if per-pair calls flagged more that hold up, we would say so, and the whole library's case would rest on cost and call count. They did, so it does.</p>
+    <p>The topic run was added after we had seen half the per-pair results, so it sits outside the plan. Its precision lead over per-pair calls (Fisher p = 0.04) is a lead, not a result.</p>
+  </div>
+</section>
+
+<section id="forms" class="grid">
+  <div class="main">
+    <h2>Builder mode on real city forms</h2>
+    <p>Los Angeles's ADU correction sheet and Burbank's residential plan check list, each read item by item in one call against the whole library. Two reviewers checked each run separately.</p>
+    <table class="cmp">
+      <tr><th></th><th>Los Angeles</th><th>Burbank</th></tr>
+      <tr><td>Items read</td><td>197</td><td>237</td></tr>
+      <tr><td>Estimated cost</td><td>$0.07</td><td>$0.03</td></tr>
+      <tr><td>“Allowed”, 30 at random, both reviewers agree</td><td>26 of 30</td><td>27 of 30</td></tr>
+      <tr><td>“Not allowed” or “unclear”, both reviewers agree</td><td>18 of 45</td><td>2 of 4</td></tr>
+    </table>
+    <p>When builder mode says a city may ask for something, it is almost always right. When it says a city may not, treat it as a question to raise, not an answer.</p>
+  </div>
+  <div class="aside">
+    <p>Runs vary. Burbank's list says ADUs of “750 Square Feet and over” may be charged an impact fee, though the law exempts 750 or less. The first run flagged it; the next three did not.</p>
+  </div>
+</section>
+
 <section class="grid">
   <div class="main">
     <h2>Two ways to use it</h2>
@@ -267,6 +306,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
     <ul>
       <li>Sweep matches are leads for a person to check, not rulings. Claude reviewers, not lawyers, checked 40 random matches from each sweep, and every verdict is published.</li>
       <li>City texts are the rules as adopted in the loaded ordinance. A city may have changed them since.</li>
+      <li>Reading every city against every letter, one call each, flagged the most rules that hold up, at about 40 times the cost of one whole-library call per city.</li>
       <li>On the planned blind test, the whole library tied with a tuned search. The census lead over search is not settled, and its truth comes from Savant reading one letter at a time, not from a lawyer.</li>
       <li>Spall reports what the documents show. It is not legal advice.</li>
     </ul>

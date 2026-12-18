@@ -82,6 +82,62 @@ foresee. For fire sprinklers, the every-letter call read the rule narrowly (spri
 ADU when not required for the house) and answered that no letter matched, both runs; the per-letter
 truth read it more broadly. No rule was dropped.
 
+## Third test: whole library against one call per city and letter
+
+Planned in `BLIND_TEST_PLAN.md` before any per-pair call. The same sweep question asked two ways:
+whole library (one call per city with all 99 letters and all 16 city texts cached) and per pair (one
+call per city and letter, holding the law, the handbook, that city's text and that one letter).
+A city provision is a city text plus its normalised section number.
+
+| Run | Calls | Prompt tokens | Est. cost | Summed call time | Matches kept | Dropped by the quote check | City provisions flagged | Provision and letter pairs | Texts with the 750 sq ft cutoff flagged |
+|---|---|---|---|---|---|---|---|---|---|
+| Whole library, run 1 | 16 | 8.9M (94% cached) | $0.32 | 1.6 h | 98 | 47 | 96 | 98 | 4 of 9 |
+| Whole library, run 2 | 16 | 8.9M (87% cached) | $0.38 | 2.1 h | 99 | 48 | 97 | 99 | 5 of 9 |
+| Whole library, run 3 | 16 | 8.9M (80% cached) | $0.46 | 1.8 h | 108 | 46 | 107 | 108 | 6 of 9 |
+| Per pair, run 1 | 1,579 | 100.6M (91% cached) | $13.26 | 67.0 h (7.2 h wall) | 3067 | 343 | 667 | 3057 | 9 of 9 |
+| Whole library by topic, run 1 | 80 | 44.6M (99% cached) | $1.27 | 4.1 h | 241 | 91 | 202 | 225 | 5 of 9 |
+
+### Precision: a random sample checked by reviewers
+
+40 kept matches drawn at random from each of three sweep runs (per pair run 1, whole library run 1, whole library by topic run 1; scripts/sample_third.py, seed 20261219, as BLIND_TEST_PLAN.md sets out). The 120 matches were shuffled together and split into 8 batches; each batch went to a separate Claude reviewer who was not told which run any match came from and checked it against the full city text, the HCD letter and the statute with data/review/handcheck_rubric.md. Not checked by a lawyer.
+
+| Run | Checked | Holds up | Weak | Wrong |
+|---|---|---|---|---|
+| Per pair, run 1 | 40 | 20 (50%) | 11 | 9 |
+| Whole library, run 1 | 40 | 22 (55%) | 14 | 4 |
+| Whole library by topic, run 1 | 40 | 30 (75%) | 10 | 0 |
+
+Two-sided Fisher exact tests, holds up against the rest:
+
+* per pair against whole library (planned): p = 0.823
+* topic run against per pair (added after the plan): p = 0.037
+* topic run against whole library (added after the plan): p = 0.100
+
+### Reach: provisions flagged times the sampled hold-up rate
+
+| Run | City provisions flagged | Sampled hold-up rate | Estimated provisions that hold up |
+|---|---|---|---|
+| Per pair, run 1 | 667 | 50% | about 334 |
+| Whole library, run 1 | 96 | 55% | about 53 |
+| Whole library by topic, run 1 | 202 | 75% | about 152 |
+
+### Repeatability
+
+For each run, how many of its flagged provisions another run of the same mode flags again:
+
+| Run | Provisions flagged | Flagged again by another run of the same mode |
+|---|---|---|
+| Whole library, run 1 | 96 | 64 (67%) |
+| Whole library, run 2 | 97 | 62 (64%) |
+| Whole library, run 3 | 107 | 63 (59%) |
+
+Provisions flagged in at least two of the three whole-library runs: 84 (of 195 flagged by any).
+
+Across all runs, 195 provisions were flagged by the whole library and 667 by
+per-pair calls; 158 by both.
+
+The topic run flagged 202 provisions: 162 also flagged by per-pair calls and 98 also flagged by a one-question whole-library run.
+
 ## Blind test
 
 Each city's own HCD letters are left out. A Savant judge matches predictions to HCD's findings;
@@ -598,13 +654,34 @@ what the rule does.
 
 Each builder verdict on the sample letter was read against the statute text: 9 of 9 hold (`data/review/builder_handcheck.json`). The letter is made up and its items are clear-cut.
 
-## Builder mode (sample letter)
+## Builder mode on real correction forms
 
-allowed: 3, not_allowed: 6
+Each run reads one city form against the whole library in one call. A form is a blank list of standard items; the run says, item by item, whether State ADU Law lets the city require it. Reviewer checks are blind and not by a lawyer.
+
+| City | Run | Items | Allowed / not allowed / unclear | Cost | Check |
+|---|---|---|---|---|---|
+| Burbank | v1 | 13 | 6 / 2 / 5 | $0.013 | `builder_burbank_check.json` |
+| Burbank | v2 | 30 | 26 / 0 / 4 | $0.013 | not checked |
+| Burbank | v3 | 209 | 204 / 2 / 3 | $0.030 | `builder_burbank_v3_check.json` |
+| Burbank | v4 | 237 | 233 / 0 / 4 | $0.028 | `builder_burbank_v4_check.json` |
+| Los Angeles | first text | 14 | 6 / 7 / 1 | $0.012 | `builder_la_check.json` |
+| Los Angeles | v1 | 92 | 41 / 22 / 29 | $0.062 | `builder_la_columns_check.json` |
+| Los Angeles | v2 | 29 | 20 / 8 / 1 | $0.053 | `builder_la_v2_check.json` |
+| Los Angeles | v3 | 198 | 159 / 25 / 14 | $0.024 | `builder_la_v3_check.json` |
+| Los Angeles | v4 | 197 | 152 / 21 / 24 | $0.069 | `builder_la_v4_check.json` |
+
+* Burbank v1: Reviewer 1: 8 hold, 5 weak, 0 wrong. Reviewer 2: 8 hold, 4 weak, 1 wrong. Both say holds for 7 of 13; both say wrong for none.
+* Burbank v3: Every item marked not allowed or unclear: 5 items. Reviewer 1: 2 hold, 3 weak, 0 wrong. Reviewer 2: 3 hold, 2 weak, 0 wrong. Both say holds for 2; both say wrong for 0. 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 30 hold, 0 weak, 0 wrong. Reviewer 2: 30 hold, 0 weak, 0 wrong. Both say holds for 30; both say wrong for 0.
+* Burbank v4: Every item marked not allowed or unclear: 4 items. Reviewer 1: 2 hold, 1 weak, 1 wrong. Reviewer 2: 2 hold, 2 weak, 0 wrong. Both say holds for 2; both say wrong for 0. 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 27 hold, 3 weak, 0 wrong. Reviewer 2: 28 hold, 2 weak, 0 wrong. Both say holds for 27; both say wrong for 0.
+* Los Angeles first text: Reviewer 1: 8 hold, 5 weak, 1 wrong. Reviewer 2: 9 hold, 4 weak, 1 wrong. Both say holds for 8 of 14; both say wrong for item 3.
+* Los Angeles v1: Reviewer 1: 57 hold, 31 weak, 4 wrong. Reviewer 2: 57 hold, 29 weak, 6 wrong. Both say holds for 51 of 92; both say wrong for item 2, item 17, item 30, item 92.
+* Los Angeles v2: Reviewer 1: 20 hold, 9 weak, 0 wrong. Reviewer 2: 20 hold, 9 weak, 0 wrong. Both say holds for 20 of 29; both say wrong for none.
+* Los Angeles v3: Every item marked not allowed or unclear: 39 items. Reviewer 1: 20 hold, 16 weak, 3 wrong. Reviewer 2: 17 hold, 11 weak, 11 wrong. Both say holds for 14; both say wrong for 3. 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 28 hold, 2 weak, 0 wrong. Reviewer 2: 26 hold, 4 weak, 0 wrong. Both say holds for 26; both say wrong for 0.
+* Los Angeles v4: Every item marked not allowed or unclear: 45 items. Reviewer 1: 22 hold, 19 weak, 4 wrong. Reviewer 2: 23 hold, 19 weak, 3 wrong. Both say holds for 18; both say wrong for 3. 30 items marked allowed, drawn at random: 30 items. Reviewer 1: 26 hold, 4 weak, 0 wrong. Reviewer 2: 26 hold, 4 weak, 0 wrong. Both say holds for 26; both say wrong for 0.
 
 ## Cost and speed
 
-* Savant calls logged: 676
-* Prompt tokens: 115,570,925 (of which cached: 63,062,016); output tokens: 9,815,847
+* Savant calls logged: 2452
+* Prompt tokens: 279,697,570 (of which cached: 213,841,536); output tokens: 36,985,669
 * Largest single prompt: 2,165,767 tokens
-* Estimated cost of every call above: $10.79, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.
+* Estimated cost of every call above: $27.22, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.

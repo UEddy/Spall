@@ -189,4 +189,12 @@ def parse_json(text: str):
                     return json.loads(c[i:j + 1])
                 except json.JSONDecodeError:
                     continue
+    # A list written without its opening bracket: {...}, {...} ]
+    t = text.strip()
+    i, j = t.find("{"), t.rfind("}")
+    if i >= 0 and j > i:
+        try:
+            return json.loads("[" + t[i:j + 1] + "]")
+        except json.JSONDecodeError:
+            pass
     raise ValueError("no JSON found in model answer")

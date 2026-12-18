@@ -472,11 +472,17 @@ def sweep_pairs(lib: Library, workers: int = 10, run: str = "", only: list[str] 
 
 # ---------------------------------------------------------------- builder mode
 
-def builder(lib: Library, letter_text: str, city: str | None = None, name: str = "builder") -> dict:
-    corpus = render(lib.law + lib.letters)
-    q = prompts.BUILDER.format(letter=letter_text.strip(),
-                               city_line=f"in {city}" if city else "")
-    res = savant.ask(name, corpus, q, instructions=prompts.INSTRUCTIONS)
+def builder(lib: Library, letter_text: str, city: str | None = None, name: str = "builder",
+            from_log: str | None = None) -> dict:
+    """Builder mode. With from_log, re-read an answer already logged in results/calls/ (no new call)."""
+    if from_log:
+        res = savant.CallResult(**{k: v for k, v in json.loads(Path(from_log).read_text())["result"].items()
+                                   if k in savant.CallResult.__dataclass_fields__})
+    else:
+        corpus = render(lib.law + lib.letters)
+        q = prompts.BUILDER.format(letter=letter_text.strip(),
+                                   city_line=f"in {city}" if city else "")
+        res = savant.ask(name, corpus, q, instructions=prompts.INSTRUCTIONS)
     items = savant.parse_json(res.text)
     if isinstance(items, dict):  # sometimes wrapped as {"items": [...]}
         items = next((v for v in items.values() if isinstance(v, list)), [])

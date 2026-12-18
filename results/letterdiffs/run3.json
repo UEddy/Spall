@@ -1,0 +1,73 @@
+{
+  "run": "3",
+  "pairs_returned": 4,
+  "kept": [
+    {
+      "topic": "unit_size_and_count",
+      "rule": "number of detached ADUs allowed on a multifamily lot",
+      "letter_a": "HCD:los-angeles-adu-findings-111924",
+      "quote_a": "This standard simultaneously applies to ADUs created pursuant to Government Code section 66323, subdivisions (a)(3) and (4), which permits both ADUs within the portions of existing multifamily dwelling structures on lots with proposed or existing multifamily dwellings and two detached ADUs according to specified requirements.",
+      "position_a": "HCD described section 66323(a)(4) as allowing two detached ADUs on a multifamily lot.",
+      "letter_b": "HCD:cupertino-adu-findings-04242025",
+      "quote_b": "Under State ADU Law, a lot with a proposed or existing duplex not created through the provisions of Government Code section 65852.21, may create up to (1) eight detached ADUs, and (2) at least one ADU converted from non-livable space that meets “state building standards for dwellings.”",
+      "position_b": "HCD said a multifamily lot may have up to eight detached ADUs, capped by the number of existing units.",
+      "explained": "law_change",
+      "why": "SB 1211 (Chapter 296, Statutes of 2024), effective January 1, 2025, raised the detached-ADU allowance on a lot with an existing multifamily dwelling to eight, capped by the number of existing units.",
+      "date_a": "2024-11-19",
+      "date_b": "2025-04-24",
+      "place_a": "Los Angeles",
+      "place_b": "Cupertino"
+    },
+    {
+      "topic": "review_process_and_timelines",
+      "rule": "certificate of occupancy sequencing between an ADU and the primary dwelling",
+      "letter_a": "HCD:fort-bragg-adu-findings-090524",
+      "quote_a": "While it is true that an ADU may be built concurrently with the primary dwelling, the Ordinance implies an ADU may be completed and receive a certificate of occupancy before the primary dwelling, which is incorrect and counter to the intent of ADU law.",
+      "position_a": "HCD said an ADU may not receive a certificate of occupancy before the primary dwelling.",
+      "letter_b": "HCD:coronado-adu-findings-121025",
+      "quote_b": "However, the corresponding section of State ADU Law was recently amended to create an exception to the general rule that the primary dwelling must have a certificate of occupancy before, or concurrently with, the ADU or JADU.",
+      "position_b": "HCD said the law now has an exception allowing an ADU certificate of occupancy before the primary dwelling in the emergency circumstances specified in section 66328.",
+      "explained": "law_change",
+      "why": "AB 462 (Chapter 491, Statutes of 2025), effective October 10, 2025, added the emergency-related exception in Government Code section 66328(b).",
+      "date_a": "2024-09-05",
+      "date_b": "2025-12-10",
+      "place_a": "Fort Bragg",
+      "place_b": "Coronado"
+    }
+  ],
+  "dropped": [
+    {
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "rule": "owner-occupancy requirement for a JADU",
+      "letter_a": "HCD:ross-adu-findings-053124",
+      "quote_a": "Pursuant to this subdivision, a single-family dwelling with a JADU must require owner occupancy in either the primary unit or the JADU, with exceptions.",
+      "position_a": "HCD said a JADU ordinance must require the owner to occupy either the primary unit or the JADU, subject only to the stated exceptions.",
+      "letter_b": "HCD:larkspur-adu-findings-070726",
+      "quote_b": "However, Government Code section 66333, subdivision (b) only requires owner-occupancy “[i]f the junior accessory dwelling unit has shared sanitation facilities with the existing structure.”",
+      "position_b": "HCD said owner occupancy may be required only when the JADU shares sanitation facilities with the existing structure.",
+      "explained": "law_change",
+      "why": "AB 1154 (Chapter 507, Statutes of 2025), effective January 1, 2026, limited the JADU owner-occupancy requirement to JADUs with shared sanitation facilities and added the separate-sanitation exception.",
+      "dropped_because": "quote_b failed the word-for-word check"
+    },
+    {
+      "topic": "rental_terms_and_sale",
+      "rule": "minimum rental term for a JADU",
+      "letter_a": "HCD:glendale-adu-findings-120723",
+      "quote_a": "Government Code section 65852.22 does not have a similar provision of a minimum rental term that applies to JADUs. Therefore, the City must amend the Ordinance to comply with State ADU Law.",
+      "position_a": "HCD said State JADU Law had no minimum rental term, so the city could not impose one.",
+      "letter_b": "HCD:larkspur-adu-findings-070726",
+      "quote_b": "Please note that Government Code section 66333, subdivision (g) states that local JADU ordinances must “[r]equire that a rental of a junior accessory dwelling unit be for a term longer than 30 days.”",
+      "position_b": "HCD said JADU ordinances must require rentals to be longer than 30 days.",
+      "explained": "law_change",
+      "why": "AB 1154, effective January 1, 2026, added Government Code section 66333(g), requiring JADU rentals to be longer than 30 days.",
+      "dropped_because": "quote_b failed the word-for-word check"
+    }
+  ],
+  "prompt_tokens": 419501,
+  "cached_tokens": 419456,
+  "completion_tokens": 17454,
+  "ttft_s": 12.39,
+  "total_s": 323.65,
+  "cost_usd": 0.0129,
+  "finish_reason": "stop"
+}

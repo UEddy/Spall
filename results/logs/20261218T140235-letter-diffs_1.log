@@ -1,0 +1,14 @@
+  [letterdiffs-r1] prompt=419,501 cached=419,072 out=34,599 ttft=7.12s ttfa=585.29s total=603.39s
+{
+  "run": "1",
+  "pairs_returned": 7,
+  "prompt_tokens": 419501,
+  "cached_tokens": 419072,
+  "completion_tokens": 34599,
+  "ttft_s": 7.12,
+  "total_s": 603.39,
+  "cost_usd": 0.0215,
+  "finish_reason": "stop",
+  "kept": 3,
+  "dropped": 4
+}

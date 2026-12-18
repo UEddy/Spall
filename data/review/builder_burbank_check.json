@@ -1,0 +1,112 @@
+{
+ "what": "Check of builder mode on the City of Burbank BPAP plan check correction list (01/2026), output in results/builder/burbank-plan-check-corrections-2026.json. Two reviewers checked every verdict separately against the list, the statute text and the HCD letters, without seeing each other's notes.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_burbank.md",
+ "summary": "Reviewer 1: 8 hold, 5 weak, 0 wrong. Reviewer 2: 8 hold, 4 weak, 1 wrong. Both say holds for 7 of 13; both say wrong for none.",
+ "items": [
+  {
+   "item": 1,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Separate permits for grading, retaining walls, pools, demolition and other structures are ordinary building permits. Gov. Code 66314(e) does contemplate a demolition permit for a garage replaced by an ADU, provided it is reviewed and issued with the ADU permit, as the verdict says.",
+   "check_2": "holds",
+   "note_2": "Requiring separate permits for grading, retaining walls, pools, demolition and similar work is ordinary building permitting, and 66314(e) assumes a demolition permit exists but requires it to be reviewed with the ADU application and issued at the same time. The verdict and its caveat match the statute."
+  },
+  {
+   "item": 2,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The soils-report triggers (basements, new two-story structures, hillside lots, deep excavation) are building-code submittals. Building code requirements still apply to ADUs under 66314(d)(8), and the Handbook says conversions remain subject to applicable building codes.",
+   "check_2": "holds",
+   "note_2": "The soils report applies to all new two-story, basement, hillside and similar construction, so it is a building-code submittal that applies to detached dwellings under 66314(d)(8). No HCD letter in the set treats soils reports as barred."
+  },
+  {
+   "item": 3,
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "The list leaves the amount blank and does not say what the Community Development Fee funds. It could be a barred impact fee on a unit of 750 sq ft or less under 66311.5(c)(1), or a permissible processing fee, so unclear is fair.",
+   "check_2": "holds",
+   "note_2": "The blank Community Development Fee could be an impact fee, which 66311.5(c)(1) bars at 750 sq ft or less, or a cost-recovery processing fee, which is allowed. The form does not say which, so unclear is fair."
+  },
+  {
+   "item": 4,
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "An hourly plan-check fee after the third review is a cost-recovery charge, not an impact fee under the 66000(b) definition the Handbook quotes. 66311.5(a) routes ADU fees through the Mitigation Fee Act chapters, and 66317(a)(3) lets an agency charge fees to reimburse its costs, so allowed would be fairer. The 60-day deemed-approved rule it cites does not bear on the fee.",
+   "check_2": "weak",
+   "note_2": "The cited section 66317(a)(3) ends with 'A local agency may charge a fee to reimburse it for costs incurred to implement this section', and 66311.5(a) sends ADU fees to the Mitigation Fee Act. Hourly plan-check fees after a third review are cost recovery, so allowed is better supported than the reason's claim that the documents are silent."
+  },
+  {
+   "item": 5,
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "The item says ADUs of 750 sq ft and over may be charged, but 66311.5(c)(1) exempts 750 sq ft of interior livable space or less. The Calabasas letter exists and contains the quoted finding on exactly 750 sq ft, and the San Bernardino letter makes the same point.",
+   "check_2": "holds",
+   "note_2": "'750 Square Feet and over' takes in a unit of exactly 750 sq ft, which 66311.5(c)(1) exempts from impact fees. The Calabasas findings letter exists and makes this exact point about exactly-750 ADUs."
+  },
+  {
+   "item": 6,
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "The 9.5 x 19 ft clear dimension is a parking-space standard under the city's garage rules, not a building-code requirement under 66314(d)(8). Applied to a garage partly converted to an ADU, which counts as a 'remodeled' garage, it could in effect require replacement parking, which 66314(d)(11) bars; the reasoning misses this.",
+   "check_2": "weak",
+   "note_2": "The 9.5' x 19' clear dimension is a municipal-code parking standard, not a building-code rule under 66314(d)(8), so it reaches ADUs only as an objective parking standard. That standard cannot apply to 66323 units (66323(b)) and cannot work as replacement parking when a garage is converted or partly converted (66314(d)(11)), and the reason misses both limits."
+  },
+  {
+   "item": 7,
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "CALGreen is a state building standard and can apply where its own scope reaches. But the item targets newly built one- and two-family dwellings with attached garages, and CALGreen 4.106.4 itself exempts ADUs and JADUs without additional parking (from general knowledge; the documents are silent). So for most ADUs it will not apply, and 66314(d)(8), which covers local building codes, is not the right hook.",
+   "check_2": "holds",
+   "note_2": "CALGreen 4.106.4 is a state building standard, and the item applies only to newly built dwellings with attached garages. A city can apply it to an ADU that fits that description under 66314(d)(8); CALGreen's own ADU exception for units without added parking (outside the corpus) narrows it further but does not change the verdict."
+  },
+  {
+   "item": 8,
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "BMC 10-1628(I) is not in the documents, and any garage or driveway rule can reach an ADU only within the one-space cap and the no-replacement rule of 66314(d)(10)-(11). Unclear is fair.",
+   "check_2": "holds",
+   "note_2": "The item only cross-references BMC 10-1628(I), and nothing in the documents shows what it requires. Driveway and garage access rules can apply within the 66314(d)(10)-(11) parking limits, so unclear is fair."
+  },
+  {
+   "item": 9,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Wildland-urban interface ignition-resistant construction is a state building-materials standard. The Handbook quote exists and says CAL FIRE's hazard maps are meant to govern building materials, not to bar ADUs.",
+   "check_2": "holds",
+   "note_2": "Wildland-urban interface ignition-resistant construction is a state building standard that applies to detached dwellings under 66314(d)(8). The handbook passage quoted exists and says the fire-zone maps govern building materials."
+  },
+  {
+   "item": 10,
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The Handbook quote is accurate: newly built detached ADUs are subject to the Energy Code solar requirement, with exceptions, while conversions and additions are not. The verdict correctly limits it that way.",
+   "check_2": "holds",
+   "note_2": "The handbook passage exists and says newly built detached ADUs are subject to the Energy Code solar requirement, with exceptions. The form also notes the small-system exception. Additions are also exempt, which the reason leaves out, but the verdict stands for new detached ADUs."
+  },
+  {
+   "item": 11,
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Unclear is defensible because nothing in the statutes, Handbook or letters addresses a general posted-notice sign for a ministerial ADU permit. But the reasoning misses 66314(f), which bars requiring written notice or a placard for demolishing a detached garage replaced by an ADU outside historic districts, so the sign is plainly barred in that common case.",
+   "check_2": "wrong",
+   "note_2": "The reason says the documents do not address a posted notice, but the West Covina findings letter tells that city to remove public notification requirements because they exceed 66314/66315 and conflict with 66317(c). 66314(f) separately bars placards for garage demolition. A sign that must stay up until the building permit issues is an added requirement on a ministerial permit, so not_allowed is the supported answer."
+  },
+  {
+   "item": 12,
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "Unclear is fair for a hedged 'may be subject to' reference: 66314(b)(1) allows landscape standards, and the Handbook says 66323 units are exempt from local landscaping requirements. MWELO itself is a state regulation that the documents do not discuss, and the verdict gives no quote from 66323(b).",
+   "check_2": "weak",
+   "note_2": "Unclear is defensible because the item only says the project 'may be subject' to MWELO. But MWELO is a state water-efficiency regulation with its own thresholds, not a local landscape standard, and the reason's 66323(b) point (with no quote given) treats it as local, so the analysis misses the main question."
+  },
+  {
+   "item": 13,
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The Coronado letter exists and says pre- and post-construction surveys exceed authority under 66314. But that finding concerned surveys to verify no-setback conversions and same-footprint rebuilds, where the city already has records. Burbank's item is a one-time building-code setback certification (BMC 9-1-1-107) for all new construction, so extending Coronado to it is a stretch and unclear would be fairer.",
+   "check_2": "weak",
+   "note_2": "The Coronado letter exists and says pre- and post-construction surveys exceed 66314, but it is the only such letter, not several cities. It concerned verifying existing structures for setback-exempt conversions ('particularly with regard to legally approved structures'). Burbank's rule is a Title 9 building-code inspection step for all new construction, arguably within 66314(d)(8) for new ADUs subject to 4-ft setbacks, so unclear or a split verdict would be fairer."
+  }
+ ]
+}

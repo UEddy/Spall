@@ -1,6 +1,6 @@
 # Spall
 
-**Spall reads California's ADU rulebook in one request: the state law, HCD's handbook,
+**Spall asks Savant about California's ADU rules with the whole rulebook in each prompt: the state law, HCD's handbook,
 every HCD review letter we could find, and the ADU ordinances of 16 cities and
 counties. Then it shows where a city's rules repeat something HCD has already rejected
 somewhere else, with every quote checked word for word against its source.**
@@ -42,7 +42,7 @@ loaded texts; a city may have changed them since.
 |---|---|---|
 | City sweep | Rules in force in one city that HCD has rejected in another, each with the city's text, HCD's words and the statute, all quote-checked | `python -m spall sweep` |
 | Check a city | Pick one of the 16 cities and read each rule the whole-library sweep flagged there, how many runs flagged it, HCD's words, the statute and the sample-check verdict where there is one | [`docs/cities.html`](docs/cities.html), built by `python -m spall report` |
-| Builder mode | Paste a corrections letter; each item comes back allowed, not allowed or unclear under state law, with checked quotes and the cost of the call | `python -m spall builder letter.txt` |
+| Builder mode | Give it a city's corrections letter or form as a text file; each item comes back allowed, not allowed or unclear under state law, with checked quotes and the cost of the call | `python -m spall builder letter.txt` |
 | Blind test | Can Savant find what HCD found in a city's ordinance, without seeing that city's own letter? Scored against HCD's real findings | `python -m spall blind <city>` then `judge <city>` |
 | Quote-match filter | Every quote Spall shows is checked against the loaded source. Quotes that don't match are dropped and counted, never shown | built into every command |
 
@@ -250,7 +250,7 @@ closest to it (up to 222,179 tokens). Then we checked 40 random matches from eac
 | Matches (one per city and letter) | 81 | 75 |
 | Found only by this mode | 59 | 53 |
 | Matches citing a letter retrieval's search did not give that city | 43 of 81 | none, by design |
-| Estimated cost, 16 calls | $0.32 | $0.48 |
+| Estimated cost of the run | $0.32 (16 calls) | $0.48 (17 calls: one read a text later excluded and matched nothing) |
 | Median time per call | 7 min | 6 min |
 
 The checks were done by separate Claude reviewers reading the full city text, the HCD letter
@@ -275,7 +275,7 @@ What this shows:
   cutoff. Three whole-library runs flagged 7, 4 and 5 of them (all 9 together); two retrieval runs
   flagged 7 and 6 (all 9 together). A second run of either sweep finds only a third to a half of
   the first run's verified matches again.
-* **Close to even at the same cost.** Three whole-library runs ($1.09) found 22 of the 30 matches
+* **Close to even at the same cost.** Three whole-library runs ($1.09; one is an earlier run that also read a 17th text later excluded) found 22 of the 30 matches
   reviewers verified from retrieval; two retrieval runs ($0.98) found 15 of the whole library's 26,
   and flagged more city sections overall. The samples are small. Details in `results/SUMMARY.md`
   under "Repeat runs".
@@ -296,10 +296,10 @@ question, model, effort and quote check. A provision is a city text plus its sec
 | Calls | 16 | 1,579 | 80 |
 | Estimated cost | $0.32 | $13.26 | $1.27 |
 | Summed call time | 1.6 h | 67 h | 4.1 h |
-| City provisions flagged | 96 | 667 | 202 |
+| City provisions flagged | 96 | 666 | 202 |
 | Sampled matches that hold up | 22 of 40 | 20 of 40 | 30 of 40 |
 | Sampled matches that are wrong | 4 of 40 | 9 of 40 | 0 of 40 |
-| Provisions that hold up (flagged times hold-up rate) | about 53 | about 334 | about 152 |
+| Provisions that hold up (flagged times hold-up rate) | about 53 | about 333 | about 152 |
 | Estimated cost per provision that holds up | about $0.006 | about $0.04 | about $0.008 |
 | Texts with the 750 sq ft cutoff flagged | 4 of 9 | 9 of 9 | 5 of 9 |
 
@@ -320,9 +320,13 @@ What this shows:
   of them also flagged per pair, for a tenth of the cost. In the same blind sample 30 of its 40
   matches held up and none was wrong, against 20 and 9 for per pair (Fisher p = 0.04; one of two
   tests added after the plan, so treat it as a lead).
-* **One run is a sample.** Each whole-library run's flags came back in another run 59% to 67% of
-  the time, and 84 of 195 provisions appear in at least two of three runs. The second per-pair run
+* **One run is a sample.** Each whole-library run's flags came back in another run 61% to 68% of
+  the time, and 85 of 193 provisions appear in at least two of three runs. The second per-pair run
   was dropped for lack of time, so per-pair repeatability is not known.
+
+Whole-library run 1 has now been sampled twice, once for the retrieval comparison (26 of 40 hold
+up) and once here (22 of 40). Across the 67 different matches the two samples cover, 39 hold up
+(58%). On the 13 matches both samples drew, the two sets of reviewers agreed on 10.
 
 Full tables are in `results/SUMMARY.md` under "Third test".
 

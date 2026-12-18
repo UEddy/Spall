@@ -100,3 +100,11 @@ def test_loader_skips_raw_pdf_bytes(tmp_path, monkeypatch):
 
 def test_empty_quote_never_verifies():
     assert not quotes.check("", SRC).ok
+
+
+def test_section_key_drops_titles():
+    from spall.report import section_key
+    assert section_key("17.55.140 – Park Dedication Fees") == section_key("17.55.140") == "1755140"
+    assert section_key("Section 9.22.040.B.2 Height") == section_key("9.22.040(B)(2)")
+    assert section_key("Section 18.13.070 H.4.") == section_key("18.13.070(H)(4)")
+    assert section_key("ADU standards") == "adustandards"

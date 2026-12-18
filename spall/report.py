@@ -199,11 +199,23 @@ def _fmt_p(p: float) -> str:
     return "<0.001" if p < 0.001 else f"{p:.3f}"
 
 
+def section_key(sec: str) -> str:
+    """A section reference without the title some answers add after it, normalised:
+    "17.55.140 – Park Dedication Fees" and "Sec. 17.55.140" both become "1755140"."""
+    from .tasks import _norm_section
+    head = re.split(r"\s[\u2013\u2014-]\s|:", sec or "")[0]
+    if not re.search(r"[0-9]", head):
+        return _norm_section(sec or "")
+    toks = head.split()
+    while len(toks) > 1 and re.fullmatch(r"[A-Za-z]{3,}[.,;]?", toks[-1]) and toks[-1].lower() not in ("sec", "sec.", "section"):
+        toks.pop()
+    return _norm_section(" ".join(toks)) or _norm_section(sec or "")
+
+
 def provision(it: dict) -> tuple[str, str]:
     """A flagged city provision: city text plus normalised section number, else the city quote."""
-    from .tasks import _norm_section
     city = str(it.get("city_doc", "")).split(":")[-1]
-    return city, _norm_section(it.get("city_section") or "") or " ".join(words(it.get("city_quote") or ""))
+    return city, section_key(it.get("city_section") or "") or " ".join(words(it.get("city_quote") or ""))
 
 
 def _fisher_p(a: int, b: int, c: int, d: int) -> float:

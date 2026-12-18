@@ -1,0 +1,3001 @@
+{
+  "city": "Los Angeles",
+  "items": [
+    {
+      "item": 1,
+      "heading": "A. PERMIT APPLICATION",
+      "item_quote": "Provide a fully dimensioned 8½” x 11” plot plan to scale, in ink, on the PCIS application plot plan sheet.",
+      "verdict": "allowed",
+      "reason": "A dimensioned plot plan is an ordinary application submittal item and does not impose an extra ADU development standard.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "heading": "A. PERMIT APPLICATION",
+      "item_quote": "Provide complete and correct legal description (Tract, Lot, Block, and a copy of the Grant Deed).",
+      "verdict": "allowed",
+      "reason": "This is an administrative identification requirement for the permit application.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "heading": "A. PERMIT APPLICATION",
+      "item_quote": "Obtain separate applications for the following items:",
+      "verdict": "allowed",
+      "reason": "Separate building permits for grading, electrical, plumbing, demolition, and similar work are ordinary building-code administration.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "heading": "A. PERMIT APPLICATION",
+      "item_quote": "The permit application must be signed by the property owner or licensed contractor or authorized agent at the time the permit is to be issued:",
+      "verdict": "allowed",
+      "reason": "Signature and authorization requirements are ordinary permit administration.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "heading": "B. CLEARANCES",
+      "item_quote": "Obtain all clearances as noted on the attached Clearance Summary Worksheet.",
+      "verdict": "unclear",
+      "reason": "The documents do not show what clearances the worksheet lists; clearances are allowed only to the extent they are not a discretionary delay of an ADU.",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "heading": "B. CLEARANCES",
+      "item_quote": "Obtain lot cut date from Land Records of Public Works.",
+      "verdict": "unclear",
+      "reason": "The documents do not settle whether this is merely a records check or a requirement to correct a nonconforming lot condition.",
+      "law_cite": "Gov. Code 66322(b)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "The local agency shall not deny an application for a permit to create an accessory dwelling unit due to the correction of nonconforming zoning conditions",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "heading": "B. CLEARANCES",
+      "item_quote": "Provide copies of the following recorded document(s)",
+      "verdict": "unclear",
+      "reason": "The documents do not identify which recorded documents are required.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "heading": "B. CLEARANCES",
+      "item_quote": "A recorded affidavit is required",
+      "verdict": "unclear",
+      "reason": "The documents do not show the affidavit’s content or whether it operates as an extra ADU restriction.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "heading": "B. CLEARANCES",
+      "item_quote": "Soil/Foundation/Geology report(s) must be approved by the Grading Section.",
+      "verdict": "allowed",
+      "reason": "Geotechnical review is a building-code and safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 10,
+      "heading": "B. CLEARANCES",
+      "item_quote": "Provide a copy of the Grading Pre-inspection report and comply with the conditions of report.",
+      "verdict": "allowed",
+      "reason": "Grading inspection is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "heading": "B. CLEARANCES",
+      "item_quote": "Fire lane access is required (for new construction)",
+      "verdict": "allowed",
+      "reason": "Fire access is a fire and life-safety requirement, not an ADU land-use restriction.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 12,
+      "heading": "B. CLEARANCES",
+      "item_quote": "Obtain written approval from DWP for any work, including conversion to an ADU, located in or within 10’ of a DWP easement.",
+      "verdict": "allowed",
+      "reason": "Easement clearance is a utility and safety requirement, not a discretionary ADU standard.",
+      "law_cite": "Gov. Code 66313(k)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "Permitting agency means any entity that is involved in the review of a permit for an accessory dwelling unit or junior accessory dwelling unit and for which there is no substitute",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 13,
+      "heading": "C. ADMINISTRATION",
+      "item_quote": "Each sheet of the architectural and structural plans shall bear the signature, registration number, and expiration date of an architect or engineer registered in the State of California.",
+      "verdict": "allowed",
+      "reason": "Professional stamping is a building-code submittal requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 14,
+      "heading": "C. ADMINISTRATION",
+      "item_quote": "Show the address of the building, the name and address of the owner, and the name and address of the consultants on the first sheet of the plans.",
+      "verdict": "allowed",
+      "reason": "Title-sheet information is administrative.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 15,
+      "heading": "C. ADMINISTRATION",
+      "item_quote": "(One) / (Two) / (Three) sets of plans will be required for permit issuance.",
+      "verdict": "allowed",
+      "reason": "Plan-set quantity is administrative.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 16,
+      "heading": "C. ADMINISTRATION",
+      "item_quote": "The final set of plans must be stamped by:",
+      "verdict": "allowed",
+      "reason": "Department stamps are ordinary clearance administration, subject to the no-delay rule.",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 17,
+      "heading": "C. ADMINISTRATION",
+      "item_quote": "Provide the following with each set of plans:",
+      "verdict": "allowed",
+      "reason": "A list of required drawing sheets is an ordinary submittal requirement.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 18,
+      "heading": "C. ADMINISTRATION",
+      "item_quote": "Provide complete existing and proposed floor plans, framing plans, and foundation plans.",
+      "verdict": "allowed",
+      "reason": "Complete plans are necessary for building-code review.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 19,
+      "heading": "A.1 DETACHED/CONVERSION ADU PER GCS 65852.2(e)(1)(A)",
+      "item_quote": "The lot shall include an existing single family dwelling.",
+      "verdict": "allowed",
+      "reason": "The conversion path requires a proposed or existing single-family dwelling.",
+      "law_cite": "Gov. Code 66323(a)(1)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 20,
+      "heading": "A.1 DETACHED/CONVERSION ADU PER GCS 65852.2(e)(1)(A)",
+      "item_quote": "The ADU must be within the existing space of an accessory structure.",
+      "verdict": "allowed",
+      "reason": "Conversion within existing accessory-structure space is one form allowed by the conversion path, though it is not the only allowed form.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "The accessory dwelling unit or junior accessory dwelling unit is within the proposed space of a single-family dwelling or existing space of a single-family dwelling or accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 21,
+      "heading": "A.1 DETACHED/CONVERSION ADU PER GCS 65852.2(e)(1)(A)",
+      "item_quote": "The total addition shall not exceed 150 sf.",
+      "verdict": "allowed",
+      "reason": "The statute limits expansion beyond an existing accessory structure to 150 square feet.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 22,
+      "heading": "A.1 DETACHED/CONVERSION ADU PER GCS 65852.2(e)(1)(A)",
+      "item_quote": "Any addition shall be limited to accommodating ingress and egress only.",
+      "verdict": "allowed",
+      "reason": "The statute limits the 150-square-foot expansion to ingress and egress.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "An expansion beyond the physical dimensions of the existing accessory structure shall be limited to accommodating ingress and egress.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 23,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "The total area for an ADU shall not exceed 1,200 sf.",
+      "verdict": "allowed",
+      "reason": "A 1,200-square-foot detached maximum is the statutory default, subject to the 850/1,000 square-foot minimum allowances.",
+      "law_cite": "Gov. Code 66314(d)(5)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The total floor area for a detached accessory dwelling unit shall not exceed 1,200 square feet.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 24,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "The lot shall include an existing or proposed single family or multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "State law requires a proposed or existing dwelling on the lot.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 25,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "An ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area",
+      "verdict": "not_allowed",
+      "reason": "A blanket VHFHSZ/hillside prohibition is not supported by evidence of a specific ADU safety impact.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "The City has not adequately demonstrated that ADUs will impact public safety in the VHFHSZ."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 26,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "The proposed project exceeds the maximum Residential Floor Area",
+      "verdict": "allowed",
+      "reason": "Floor-area limits may apply to section 66314 ADUs only if they do not preclude an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 27,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "Building exceeds ___________ ft height for __________ zone.",
+      "verdict": "allowed",
+      "reason": "Height limits may be applied only within the statutory minimum allowances for detached and attached ADUs.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 16 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 28,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line (new construction or addition).",
+      "verdict": "allowed",
+      "reason": "Four-foot side and rear setbacks are the statutory maximum for new construction ADUs.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 29,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "A detached ADU is not permitted on front half of lot, except when located minimum 55-ft from the front line",
+      "verdict": "not_allowed",
+      "reason": "An absolute front-half restriction can preclude an 800-square-foot ADU and cannot condition placement on lack of alternatives.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 30,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "ADU shall not be located between a dwelling unit and the Front Lot Line",
+      "verdict": "not_allowed",
+      "reason": "This location restriction can preclude an 800-square-foot ADU in the front setback area.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 31,
+      "heading": "A.2 DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "ADU is limited to two stories maximum",
+      "verdict": "allowed",
+      "reason": "State law does not require a local agency to allow more than two stories.",
+      "law_cite": "Gov. Code 66321(b)(4)(D)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "This subparagraph shall not require a local agency to allow an accessory dwelling unit to exceed two stories.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 32,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "The lot shall include an existing or proposed single family dwelling.",
+      "verdict": "allowed",
+      "reason": "The detached 66323 ADU allowance is tied to a lot with a proposed or existing single-family dwelling.",
+      "law_cite": "Gov. Code 66323(a)(2)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "for a lot with a proposed or existing single-family dwelling",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 33,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "A detached ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area",
+      "verdict": "not_allowed",
+      "reason": "A blanket prohibition in these areas is not supported by specific evidence of an ADU safety threat.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "The City has not adequately demonstrated that ADUs will impact public safety in the VHFHSZ."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 34,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "ADU must be new construction or an addition.",
+      "verdict": "allowed",
+      "reason": "This describes the detached new-construction path and does not bar conversion units under another path.",
+      "law_cite": "Gov. Code 66323(a)(2)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One detached, new construction, accessory dwelling unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 35,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "If the ADU is attached to an existing accessory building the ADU can only be located within the additional floor area.",
+      "verdict": "not_allowed",
+      "reason": "This is a local design restriction not authorized for 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 36,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "The total area for an ADU (new or addition) shall not exceed 800 sf.",
+      "verdict": "allowed",
+      "reason": "The statute permits an 800-square-foot total floor-area limit for this detached 66323 unit.",
+      "law_cite": "Gov. Code 66323(a)(2)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A total floor area limitation of not more than 800 square feet of livable space.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 37,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "ADU exceeds 16’ height limit.",
+      "verdict": "allowed",
+      "reason": "The item itself lists the 18-foot transit allowance and the extra two feet for roof pitch, which track the statute.",
+      "law_cite": "Gov. Code 66321(b)(4)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit that is within one-half of one mile walking distance of a major transit stop or a high-quality transit corridor",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 38,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line.",
+      "verdict": "allowed",
+      "reason": "Four-foot side and rear setbacks are the statutory standard for this detached unit.",
+      "law_cite": "Gov. Code 66323(a)(2)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "that does not exceed four-foot side and rear yard setbacks",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 39,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "A detached ADU is not permitted on front half of lot",
+      "verdict": "not_allowed",
+      "reason": "Front-half placement restrictions cannot be applied to 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 40,
+      "heading": "A.3 DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "ADU shall not be located between a dwelling unit and the Front Lot Line",
+      "verdict": "not_allowed",
+      "reason": "This location restriction is not authorized for 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 41,
+      "heading": "A.4 DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "The lot shall include an existing or proposed multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "The multifamily detached ADU allowance applies to lots with existing or proposed multifamily dwellings.",
+      "law_cite": "Gov. Code 66323(a)(4)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 42,
+      "heading": "A.4 DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "Site is limited to max two detached ADU’s.",
+      "verdict": "not_allowed",
+      "reason": "A lot with an existing multifamily dwelling must be allowed up to eight detached ADUs, capped by the number of existing units.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 43,
+      "heading": "A.4 DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "A detached ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area",
+      "verdict": "not_allowed",
+      "reason": "A blanket prohibition is not supported by specific evidence of an ADU safety impact.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "The City has not adequately demonstrated that ADUs will impact public safety in the VHFHSZ."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 44,
+      "heading": "A.4 DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "ADU exceeds the height limit.",
+      "verdict": "allowed",
+      "reason": "Height limits for these units may not be lower than the statutory 16/18/20-foot allowances.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 45,
+      "heading": "A.4 DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line for conversions, additions, or new construction.",
+      "verdict": "not_allowed",
+      "reason": "Conversion ADUs are exempt from setback requirements, while detached new construction is limited to four feet.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 46,
+      "heading": "A.4 DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "A detached ADU is not permitted on front half of lot",
+      "verdict": "not_allowed",
+      "reason": "This front-half restriction is not authorized for 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 47,
+      "heading": "A.4 DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "ADU shall not be located between a dwelling unit and the Front Lot Line",
+      "verdict": "not_allowed",
+      "reason": "This location restriction is not authorized for 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 48,
+      "heading": "B.1 ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR CONVERSION OF PORTION OF EXISTING SFD ONLY",
+      "item_quote": "The lot shall include an existing single family dwelling.",
+      "verdict": "allowed",
+      "reason": "The conversion path requires a proposed or existing single-family dwelling.",
+      "law_cite": "Gov. Code 66323(a)(1)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 49,
+      "heading": "B.1 ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR CONVERSION OF PORTION OF EXISTING SFD ONLY",
+      "item_quote": "No additional floor area can be added to the existing single family dwelling or ADU.",
+      "verdict": "allowed",
+      "reason": "For conversion within an existing single-family dwelling, the statute does not authorize new floor area; the 150-square-foot expansion is tied to an existing accessory structure.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 50,
+      "heading": "B.2 ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR NEW SFD ONLY",
+      "item_quote": "The lot shall include a proposed single family dwelling.",
+      "verdict": "allowed",
+      "reason": "The conversion path expressly covers proposed single-family dwelling space.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "within the proposed space of a single-family dwelling",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 51,
+      "heading": "B.2 ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR NEW SFD ONLY",
+      "item_quote": "The proposed project exceeds the maximum Residential Floor Area",
+      "verdict": "not_allowed",
+      "reason": "Local floor-area limits are not authorized for units approved under section 66323.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 52,
+      "heading": "B.2 ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR NEW SFD ONLY",
+      "item_quote": "Building exceeds ___________ ft height for __________ zone.",
+      "verdict": "not_allowed",
+      "reason": "Height standards outside the allowances in section 66323 cannot be applied to 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 53,
+      "heading": "B.2 ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR NEW SFD ONLY",
+      "item_quote": "Determine required prevailing setback for front yard.",
+      "verdict": "not_allowed",
+      "reason": "Front setbacks are not among the standards authorized for 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 54,
+      "heading": "B.2 ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR NEW SFD ONLY",
+      "item_quote": "Provide and dimension on plan: (__________) Front Yard, (__________) Side Yard, and (__________) Rear Yard as required for Zone (__________) for the main dwelling.",
+      "verdict": "not_allowed",
+      "reason": "Underlying zoning yard requirements cannot be imposed on 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 55,
+      "heading": "B.2 ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR NEW SFD ONLY",
+      "item_quote": "Maintain minimum 10’ separation between dwelling and accessory building(s).",
+      "verdict": "not_allowed",
+      "reason": "A 10-foot separation standard is not authorized for 66323 units beyond fire and safety requirements.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 56,
+      "heading": "B.3 ATTACHED ADU PER LAMC 12.22 A.33(c) AND (e) FOR EXISTING OR NEW SFD OR MULTI-FAMILY",
+      "item_quote": "The lot shall include an existing or proposed single family or multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "An ADU under section 66314 requires a proposed or existing dwelling on the lot.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 57,
+      "heading": "B.3 ATTACHED ADU PER LAMC 12.22 A.33(c) AND (e) FOR EXISTING OR NEW SFD OR MULTI-FAMILY",
+      "item_quote": "ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area",
+      "verdict": "not_allowed",
+      "reason": "A blanket prohibition is not supported by specific evidence of an ADU safety impact.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "The City has not adequately demonstrated that ADUs will impact public safety in the VHFHSZ."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 58,
+      "heading": "B.3 ATTACHED ADU PER LAMC 12.22 A.33(c) AND (e) FOR EXISTING OR NEW SFD OR MULTI-FAMILY",
+      "item_quote": "The total area for an ADU attached to an existing main dwelling shall be limited to maximum 50% of existing dwelling area (excluding garage).",
+      "verdict": "allowed",
+      "reason": "The 50-percent rule is allowed for an attached ADU only if it does not reduce the unit below the statutory 850/1,000/800-square-foot allowances.",
+      "law_cite": "Gov. Code 66314(d)(4)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "If there is an existing primary dwelling, the total floor area of an attached accessory dwelling unit shall not exceed 50 percent of the existing primary dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 59,
+      "heading": "B.3 ATTACHED ADU PER LAMC 12.22 A.33(c) AND (e) FOR EXISTING OR NEW SFD OR MULTI-FAMILY",
+      "item_quote": "The proposed project exceeds the maximum Residential Floor Area",
+      "verdict": "allowed",
+      "reason": "Floor-area limits may apply to section 66314 ADUs only if they do not preclude an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 60,
+      "heading": "B.3 ATTACHED ADU PER LAMC 12.22 A.33(c) AND (e) FOR EXISTING OR NEW SFD OR MULTI-FAMILY",
+      "item_quote": "Building exceeds ___________ ft height for __________ zone.",
+      "verdict": "allowed",
+      "reason": "Height limits may be applied only within the statutory minimum allowances.",
+      "law_cite": "Gov. Code 66321(b)(4)(D)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 25 feet or the height limitation in the local zoning ordinance that applies to the primary dwelling, whichever is lower, for an accessory dwelling unit that is attached to a primary dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 61,
+      "heading": "B.3 ATTACHED ADU PER LAMC 12.22 A.33(c) AND (e) FOR EXISTING OR NEW SFD OR MULTI-FAMILY",
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line for the ADU.",
+      "verdict": "allowed",
+      "reason": "Four-foot side and rear setbacks are the statutory maximum for new construction ADUs.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 62,
+      "heading": "B.3 ATTACHED ADU PER LAMC 12.22 A.33(c) AND (e) FOR EXISTING OR NEW SFD OR MULTI-FAMILY",
+      "item_quote": "Provide and dimension on plan: (__________) Front Yard, (__________) Side Yard, and (__________) Rear Yard as required for Zone (__________) for the main dwelling.",
+      "verdict": "allowed",
+      "reason": "Underlying yard standards may apply to section 66314 ADUs, but front setbacks cannot preclude an 800-square-foot unit.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 63,
+      "heading": "B.4 ATTACHED ADU PER GCS 65852.2(e)(1)(C) FOR EXISTING MULTI-FAMILY",
+      "item_quote": "The lot shall include an existing multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "Conversion of non-livable space under this path requires an existing multifamily dwelling structure.",
+      "law_cite": "Gov. Code 66323(a)(3)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 64,
+      "heading": "B.4 ATTACHED ADU PER GCS 65852.2(e)(1)(C) FOR EXISTING MULTI-FAMILY",
+      "item_quote": "Number of ADUs exceeds max 25% of the existing dwelling units. Min 1 ADU allowed within existing multi-family dwelling.",
+      "verdict": "allowed",
+      "reason": "The statute allows at least one and up to 25 percent of existing multifamily units as conversions.",
+      "law_cite": "Gov. Code 66323(a)(3)(B)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall allow at least one accessory dwelling unit within an existing multifamily dwelling and shall allow up to 25 percent of the existing multifamily dwelling units.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 65,
+      "heading": "B.4 ATTACHED ADU PER GCS 65852.2(e)(1)(C) FOR EXISTING MULTI-FAMILY",
+      "item_quote": "No additional floor area can be added to the multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "The conversion allowance is for portions of existing structures not used as livable space, without an expansion allowance.",
+      "law_cite": "Gov. Code 66323(a)(3)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 66,
+      "heading": "B.4 ATTACHED ADU PER GCS 65852.2(e)(1)(C) FOR EXISTING MULTI-FAMILY",
+      "item_quote": "ADU(s) must be located within existing non-livable space.",
+      "verdict": "allowed",
+      "reason": "That is the statutory description of this conversion category.",
+      "law_cite": "Gov. Code 66323(a)(3)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "within the portions of existing multifamily dwelling structures that are not used as livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 67,
+      "heading": "B.4 ATTACHED ADU PER GCS 65852.2(e)(1)(C) FOR EXISTING MULTI-FAMILY",
+      "item_quote": "Existing commercial space in mixed-use building cannot be converted to ADU(s).",
+      "verdict": "unclear",
+      "reason": "The documents do not settle whether commercial space in a mixed-use building is part of an existing multifamily dwelling structure for this conversion allowance.",
+      "law_cite": "Gov. Code 66323(a)(3)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "within the portions of existing multifamily dwelling structures that are not used as livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 68,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The lot shall include an existing or proposed single family dwelling.",
+      "verdict": "allowed",
+      "reason": "A JADU is limited to a lot zoned for single-family residences with a single-family residence built or proposed.",
+      "law_cite": "Gov. Code 66333(a)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Limit the number of junior accessory dwelling units to one per residential lot zoned for single-family residences with a single-family residence built, or proposed to be built, on the lot.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 69,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "JADU is permitted in single-family zones only.",
+      "verdict": "allowed",
+      "reason": "State JADU law authorizes JADUs in single-family residential zones.",
+      "law_cite": "Gov. Code 66333(a)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Limit the number of junior accessory dwelling units to one per residential lot zoned for single-family residences with a single-family residence built, or proposed to be built, on the lot.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 70,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "JADU shall be within a single-family dwelling.",
+      "verdict": "allowed",
+      "reason": "A JADU must be constructed within the walls of the single-family residence.",
+      "law_cite": "Gov. Code 66333(d)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 71,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "No additional floor area can be added if a JADU is converted from an existing single family dwelling.",
+      "verdict": "allowed",
+      "reason": "A JADU is limited to 500 square feet within the residence and has no statutory expansion allowance.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "A unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 72,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The maximum size of a JADU shall be limited to 500 sf.",
+      "verdict": "allowed",
+      "reason": "The 500-square-foot limit is statutory, but it must be measured as interior livable space.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "A unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 73,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The JADU shall have exterior access separate from the main entrance to the single family dwelling.",
+      "verdict": "allowed",
+      "reason": "A separate entrance from the main entrance is required for JADUs.",
+      "law_cite": "Gov. Code 66333(e)(1)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to include a separate entrance from the main entrance to the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 74,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The JADU does not have a bathroom. In addition to the exterior access, provide an interior entry to the main living area of the single family dwelling",
+      "verdict": "allowed",
+      "reason": "An interior entry is required when the JADU lacks a separate bathroom.",
+      "law_cite": "Gov. Code 66333(e)(2)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If a permitted junior accessory dwelling unit does not include a separate bathroom, the permitted junior accessory dwelling unit shall include a separate entrance from the main entrance to the structure, with an interior entry to the main living area.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 75,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The JADU shall include at least an efficiency kitchen including",
+      "verdict": "not_allowed",
+      "reason": "The statute requires a cooking facility with appliances but does not require at least two appliances; the counter and cabinet requirement is allowed.",
+      "law_cite": "Gov. Code 66333(f)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "A cooking facility with appliances.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 76,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The proposed project exceeds the maximum Residential Floor Area",
+      "verdict": "not_allowed",
+      "reason": "A JADU is governed by Article 3, and the documents do not authorize a separate RFA limit for it.",
+      "law_cite": "Gov. Code 66333",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Notwithstanding Article 2 (commencing with Section 66314), a local agency may, by ordinance, provide for the creation of junior accessory dwelling units in single-family residential zones.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 77,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "Building exceeds ___________ ft height for __________ zone.",
+      "verdict": "not_allowed",
+      "reason": "JADU law does not authorize a separate zoning height limit for a JADU within the residence.",
+      "law_cite": "Gov. Code 66333",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 78,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "Determine required prevailing setback for front yard.",
+      "verdict": "not_allowed",
+      "reason": "JADU law does not authorize a prevailing front-yard setback requirement for the JADU.",
+      "law_cite": "Gov. Code 66333",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 79,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "Provide and dimension on plan: (_________) Front Yard, (_________) Side Yard, and (_________) Rear Yard as required for Zone (_________) for the new construction of a main dwelling with JADU.",
+      "verdict": "not_allowed",
+      "reason": "These yard standards cannot be imposed on the JADU; they may apply to the main dwelling only as otherwise allowed.",
+      "law_cite": "Gov. Code 66333",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 80,
+      "heading": "C. JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "A recorded affidavit is required",
+      "verdict": "unclear",
+      "reason": "The documents do not show what the affidavit would contain or whether it is an extra JADU restriction.",
+      "law_cite": "Gov. Code 66333(c)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require the recordation of a deed restriction",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 81,
+      "heading": "D. MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "MTH shall meet the following requirements to be considered for an ADU.",
+      "verdict": "unclear",
+      "reason": "The documents do not define movable tiny houses beyond saying a unit must meet the ADU definition and building standards.",
+      "law_cite": "Gov. Code 66313(a)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "An accessory dwelling unit also includes the following: (1) An efficiency unit. (2) A manufactured home, as defined in Section 18007 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 82,
+      "heading": "D. MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "The lot shall include an existing or proposed single family or multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "If the MTH is an ADU, it must be on a lot with a proposed or existing primary residence.",
+      "law_cite": "Gov. Code 66313(a)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "is located on a lot with a proposed or existing primary residence",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 83,
+      "heading": "D. MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Only 1 MTH is allowed on a lot.",
+      "verdict": "not_allowed",
+      "reason": "If the MTH is an ADU, a one-unit cap conflicts with the multiple 66323 allowances.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "any combination of the following units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 84,
+      "heading": "D. MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Show location of new MTH utility hookups (post).",
+      "verdict": "allowed",
+      "reason": "Utility connection details are ordinary building-code review.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 85,
+      "heading": "D. MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Zoning Requirements:",
+      "verdict": "unclear",
+      "reason": "The listed MTH zoning items mix allowed building-code items with local standards whose application to ADUs is not settled.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": null,
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": false
+      }
+    },
+    {
+      "item": 86,
+      "heading": "D. MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Required Provisions (Add as notes to plans)",
+      "verdict": "allowed",
+      "reason": "These are building, fire, and utility requirements that apply to a dwelling unit.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 87,
+      "heading": "D. MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Required Design Elements (Add as notes to plans)",
+      "verdict": "unclear",
+      "reason": "The documents do not settle whether these objective design limits for MTHs are permissible ADU standards or precluded local design requirements.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 88,
+      "heading": "D. MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Complete, notarize and return Owner’s Declaration and Acknowledgement for Movable Tiny House.",
+      "verdict": "allowed",
+      "reason": "An owner acknowledgment is administrative.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 89,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Provide a copy of the Certificates of Occupancy and building permits (with plot plan) showing the legal existing uses and parking spaces for all existing buildings on the lot.",
+      "verdict": "unclear",
+      "reason": "Records may be requested, but they cannot be used to require correction of unpermitted structures as a condition of an ADU.",
+      "law_cite": "Gov. Code 66322(b)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "The local agency shall not deny an application for a permit to create an accessory dwelling unit due to the correction of nonconforming zoning conditions, building code violations, or unpermitted structures",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 90,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "An ADU is not permitted in the ___________ zone.",
+      "verdict": "unclear",
+      "reason": "The zone is blank, so the documents cannot show whether it is a residential or mixed-use zone where ADUs must be allowed.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 91,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Provide _________ paved parking spaces.",
+      "verdict": "allowed",
+      "reason": "Parking may be required only up to one space per ADU or bedroom, whichever is less, and subject to all exemptions.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 92,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Minimum of one additional covered or uncovered off-street standard parking stall shall be provided except when the ADU is",
+      "verdict": "not_allowed",
+      "reason": "The item omits mandatory parking exemptions and cannot apply parking standards to 66323 units.",
+      "law_cite": "Gov. Code 66322(a)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "A local agency shall not impose any parking standards for an accessory dwelling unit in any of the following instances",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 93,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Provide parking layout, including parking stall and access aisle dimensions, striping details, driveway slope, and stall slope.",
+      "verdict": "allowed",
+      "reason": "Parking geometry is a building-code and site-safety standard.",
+      "law_cite": "Gov. Code 66314(d)(10)(A)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "These spaces may be provided as tandem parking on a driveway.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 94,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Parking located in a required front yard must be located on an existing driveway.",
+      "verdict": "allowed",
+      "reason": "This is an objective parking-location rule; off-street parking in setback areas must generally be permitted.",
+      "law_cite": "Gov. Code 66314(d)(10)(B)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Offstreet parking shall be permitted in setback areas in locations determined by the local agency or through tandem parking",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 95,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Driveway access areas located in the required front yard shall not be expanded to provide required parking.",
+      "verdict": "allowed",
+      "reason": "This is an objective limit on driveway expansion, not a prohibition on the ADU itself.",
+      "law_cite": "Gov. Code 66314(d)(10)(B)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Offstreet parking shall be permitted in setback areas in locations determined by the local agency or through tandem parking",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 96,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Automobiles are not permitted to back onto a public street or sidewalk.",
+      "verdict": "allowed",
+      "reason": "This is a traffic-safety standard.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 97,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Revise plans to maintain a _______ backup aisle based on a stall width of ___________.",
+      "verdict": "allowed",
+      "reason": "Backup-aisle geometry is a parking design and safety standard.",
+      "law_cite": "Gov. Code 66314(d)(10)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Parking requirements for accessory dwelling units shall not exceed one parking space per accessory dwelling unit or per bedroom, whichever is less.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 98,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Parking areas or access driveways within 15 ft. of a property line must be enclosed by a (3 ft.) (5 ft-9 in.) high (solid) (masonry) fence.",
+      "verdict": "allowed",
+      "reason": "This is an objective screening and safety standard for parking areas.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 99,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Determine required prevailing setback for front yard.",
+      "verdict": "allowed",
+      "reason": "A front setback may apply to section 66314 ADUs only if it does not preclude an 800-square-foot ADU.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 100,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Provide and dimension _________ front yard, but not less than the prevailing setback, _________ side yard, and _________ rear yard.",
+      "verdict": "allowed",
+      "reason": "These yard dimensions may apply to section 66314 ADUs only within the 800-square-foot and four-foot side/rear protections.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 101,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Provide 30” minimum clear access around main building(s), accessory living quarters, and at addition to ADU.",
+      "verdict": "unclear",
+      "reason": "The documents do not settle whether this is a fire/safety access rule or an extra development standard that could preclude a conversion ADU.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 102,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Provide topographic map with the building or structure outlined to determine height of building or structure.",
+      "verdict": "allowed",
+      "reason": "A topographic map for height measurement is an administrative and building-code item.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 16 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 103,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Basement containing a habitable room shall be considered a story for side and rear yard and Height District requirements.",
+      "verdict": "allowed",
+      "reason": "This is a building-code height and story rule.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 104,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Maximum eave projection of ______ inches allowed in _______________ yard provided the yard is not reduced to less than 30\".",
+      "verdict": "allowed",
+      "reason": "Eave projections are an objective yard standard, subject to not precluding an 800-square-foot ADU.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 105,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Projection of ____________________________ into the _______________ yard / passageway is not permitted or limited to __________.",
+      "verdict": "allowed",
+      "reason": "This is an objective yard projection rule, subject to the 800-square-foot ADU protection.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 106,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "Provide copy of most recent Los Angeles County Tax Assessor’s records to verify existing Residential Floor Area with cumulative area less than 1,000 sq. ft.",
+      "verdict": "allowed",
+      "reason": "This is an administrative records request for floor-area calculation.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 107,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "The HILLSIDE ORDINANCE may apply to this project. Obtain determination of street type (standard or substandard) from Public Works.",
+      "verdict": "unclear",
+      "reason": "A mere determination is not itself a prohibition, but the documents do not show how the hillside rules will be applied to an ADU.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 108,
+      "heading": "E. GENERAL ZONING REQUIREMENTS",
+      "item_quote": "The BASELINE HILLSIDE ORDINANCE applies to this project. Obtain and complete the Joint Referral Form from City Planning to determine the permitted maximum Residential Floor Area.",
+      "verdict": "unclear",
+      "reason": "Hillside floor-area limits can conflict with the 800-square-foot ADU protection, but the documents do not show the actual limit for this lot.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 109,
+      "heading": "F. MAXIMUM RESIDENTIAL FLOOR AREA (RFA)",
+      "item_quote": "Provide a summary of the total site RFA. Clearly indicate the RFA per structure on site and any exemptions used.",
+      "verdict": "allowed",
+      "reason": "RFA calculation methods are allowed, subject to the rule that they cannot preclude an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 110,
+      "heading": "G. MAXIMUM FLOOR AREA RATIO (FAR)",
+      "item_quote": "Building exceeds maximum floor area ratio for height district and zone.",
+      "verdict": "allowed",
+      "reason": "FAR limits may apply to section 66314 ADUs only if they do not preclude the statutory 800-square-foot unit.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 111,
+      "heading": "A. OCCUPANCY CLASSIFICATION",
+      "item_quote": "U Occupancy garage is limited to 1,000 / 3,000 sq. ft. and one-story in height.",
+      "verdict": "allowed",
+      "reason": "This is a building-code occupancy rule for garages.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 112,
+      "heading": "A. OCCUPANCY CLASSIFICATION",
+      "item_quote": "Separation from the dwelling unit and its attic area by means of a minimum 1/2-inch gypsum board applied to the garage side.",
+      "verdict": "allowed",
+      "reason": "Fire separation between a garage and dwelling is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 113,
+      "heading": "A. OCCUPANCY CLASSIFICATION",
+      "item_quote": "Separation from all habitable rooms above by not less than a 5/8-inch Type X gypsum board or equivalent.",
+      "verdict": "allowed",
+      "reason": "This is a building-code fire separation requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 114,
+      "heading": "A. OCCUPANCY CLASSIFICATION",
+      "item_quote": "Doors between garage and dwelling unit shall be self-closing and self-latching",
+      "verdict": "allowed",
+      "reason": "This is a building-code door requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 115,
+      "heading": "A. OCCUPANCY CLASSIFICATION",
+      "item_quote": "Exterior walls of a detached U occupancy less than 5' from a property line must be one-hour construction without openings.",
+      "verdict": "allowed",
+      "reason": "Fire-resistance for walls near property lines is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 116,
+      "heading": "A. OCCUPANCY CLASSIFICATION",
+      "item_quote": "Garage shall not open directly into a room used for sleeping purposes.",
+      "verdict": "allowed",
+      "reason": "This is a building-code and life-safety rule.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 117,
+      "heading": "A. OCCUPANCY CLASSIFICATION",
+      "item_quote": "Detail on plan that exterior posts shall be at least 1” above floor/slab and 6” above exposed earth.",
+      "verdict": "allowed",
+      "reason": "Post protection from moisture and termites is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 118,
+      "heading": "B. BUILDING LIMITATION",
+      "item_quote": "Provide calculations for establishing grade plane as per Section 202.",
+      "verdict": "allowed",
+      "reason": "Grade-plane calculation is a building-code height measurement requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 119,
+      "heading": "B. BUILDING LIMITATION",
+      "item_quote": "Show maximum height of the structure (in feet and stories) from top of roof to grade plane on all elevation views.",
+      "verdict": "allowed",
+      "reason": "This is a building-code height documentation requirement, but ADU height must still meet the statutory minimum allowances.",
+      "law_cite": "Gov. Code 66321(b)(4)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 16 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 120,
+      "heading": "B. BUILDING LIMITATION",
+      "item_quote": "Lowest level is determined not to be a basement. This level is considered as 1st story above grade plane.",
+      "verdict": "allowed",
+      "reason": "This is a building-code story-height determination.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 121,
+      "heading": "B. BUILDING LIMITATION",
+      "item_quote": "Maximum 3 stories allowed for R-3, Type (VA, VB) construction.",
+      "verdict": "allowed",
+      "reason": "This is a building-code allowance for R-3 construction.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 122,
+      "heading": "C. SPECIAL USE OR AREAS",
+      "item_quote": "Show the pool enclosure on the plan. A 5' high fence and gate are required.",
+      "verdict": "allowed",
+      "reason": "Pool enclosure requirements are building-code safety rules, not ADU development standards.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 123,
+      "heading": "C. SPECIAL USE OR AREAS",
+      "item_quote": "Pool shall be equipped with two drowning prevention safety features.",
+      "verdict": "allowed",
+      "reason": "This is a building-code pool safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 124,
+      "heading": "C. SPECIAL USE OR AREAS",
+      "item_quote": "Attach Green Building Code Form numbers 1, 11, 14, and 16 as part of plans.",
+      "verdict": "allowed",
+      "reason": "Green Building Code forms are building-code submittals.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 125,
+      "heading": "D. FIRE-RESISTANCE RATED CONSTRUCTION",
+      "item_quote": "Provide 1-hr fire-resistance rating for exterior walls for R-3 and/or U occupancy less than 5’ from property line or assumed property line.",
+      "verdict": "allowed",
+      "reason": "Exterior-wall fire resistance is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 126,
+      "heading": "D. FIRE-RESISTANCE RATED CONSTRUCTION",
+      "item_quote": "Projections beyond exterior walls shall not extend any closer to the line used to determine the fire separation distance",
+      "verdict": "allowed",
+      "reason": "This is a building-code fire separation rule.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 127,
+      "heading": "D. FIRE-RESISTANCE RATED CONSTRUCTION",
+      "item_quote": "The exterior walls shall be fire rated per Table 601, Table R302.1(1), Table R302.1(2) and 602 (___ hr. rated).",
+      "verdict": "allowed",
+      "reason": "This is a building-code fire rating requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 128,
+      "heading": "D. FIRE-RESISTANCE RATED CONSTRUCTION",
+      "item_quote": "Provide complete analysis for protected and unprotected exterior wall openings per section 705.8 and Equation 7-2.",
+      "verdict": "allowed",
+      "reason": "Opening protection analysis is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 129,
+      "heading": "D. FIRE-RESISTANCE RATED CONSTRUCTION",
+      "item_quote": "Provide (1-hr) (2-hr) rated Fire Partition between units.",
+      "verdict": "allowed",
+      "reason": "Fire partitions between units are a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 130,
+      "heading": "E. FIRE PROTECTION",
+      "item_quote": "Smoke detectors shall be provided in each sleeping room, on the ceiling or wall immediately outside of each sleeping room, and on each story and basement",
+      "verdict": "allowed",
+      "reason": "Smoke detector requirements are building-code life-safety rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 131,
+      "heading": "E. FIRE PROTECTION",
+      "item_quote": "The power source for smoke detectors shall be as follows:",
+      "verdict": "allowed",
+      "reason": "Smoke-detector power-source rules are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 132,
+      "heading": "E. FIRE PROTECTION",
+      "item_quote": "Carbon monoxide alarm is required.",
+      "verdict": "allowed",
+      "reason": "Carbon monoxide alarms are a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 133,
+      "heading": "E. FIRE PROTECTION",
+      "item_quote": "Sprinkler system shall be required for the ADU if the existing dwelling has a sprinkler system.",
+      "verdict": "allowed",
+      "reason": "An ADU need not have sprinklers if the primary residence does not, but sprinklers may be required where the primary residence already has them.",
+      "law_cite": "Gov. Code 66314(d)(12)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Accessory dwelling units shall not be required to provide fire sprinklers if they are not required for the primary residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 134,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Provide emergency egress from sleeping rooms and basement.",
+      "verdict": "allowed",
+      "reason": "Emergency egress is a building-code life-safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 135,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "At least one door shall be 36” wide by 80” high.",
+      "verdict": "allowed",
+      "reason": "Door-size requirements are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 136,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Landing at a door shall have a length measured in the direction of travel of no less than (36”) (44”).",
+      "verdict": "allowed",
+      "reason": "Landing dimensions are building-code egress requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 137,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Provide 42” high guards with less than 4” spacing opening between rails.",
+      "verdict": "allowed",
+      "reason": "Guard requirements are building-code safety rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 138,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Show the following stairway details on plans:",
+      "verdict": "allowed",
+      "reason": "Stairway dimensions and details are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 139,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Enclosed useable space under interior stairs requires one-hour fire-resistive construction on enclosed side.",
+      "verdict": "allowed",
+      "reason": "Fire-resistive construction under stairs is a building-code rule.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 140,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Show stairway landing details.",
+      "verdict": "allowed",
+      "reason": "Landing details are building-code egress requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 141,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Ramp slopes shall not exceed 1:12 (8%).",
+      "verdict": "allowed",
+      "reason": "Ramp slope is a building-code accessibility requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 142,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Occupied roofs shall be provided with exits as required for stories.",
+      "verdict": "allowed",
+      "reason": "Exit requirements for occupied roofs are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 143,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Provide a minimum of two exits if occupant load for R-____ occupancy group exceeds _____ occupants.",
+      "verdict": "allowed",
+      "reason": "Exit numbers based on occupant load are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 144,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Exits shall be separated by at least (1/2) (1/3) the maximum diagonal of the area served.",
+      "verdict": "allowed",
+      "reason": "Exit separation is a building-code egress rule.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 145,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "The required number of exits from any story, basement or individual space shall be maintained until arrival at grade or the public way.",
+      "verdict": "allowed",
+      "reason": "Continuous egress is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 146,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Egress shall not pass through kitchens, storage rooms, garage, closets or spaces used for similar purposes.",
+      "verdict": "allowed",
+      "reason": "Egress-path restrictions are building-code life-safety rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 147,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "Provide min 7’-6”, 7’-0” ceiling height along means of egress.",
+      "verdict": "allowed",
+      "reason": "Egress ceiling height is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 148,
+      "heading": "F. MEANS OF EGRESS",
+      "item_quote": "For glass handrails and guards, the panels and their support system shall be designed to withstand the loads specified in Chapter 16.",
+      "verdict": "allowed",
+      "reason": "Glass guard loads are building-code structural safety requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 149,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "Required ceiling height is 7’-6”, 7’-0” min., 7’-0” min. in kitchen, bathrooms, laundry rooms and storage rooms.",
+      "verdict": "allowed",
+      "reason": "Ceiling-height requirements are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 150,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "Provide natural light in habitable rooms with an area not less than _______ (8%) of floor area or provide artificial light",
+      "verdict": "allowed",
+      "reason": "Light and ventilation requirements are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 151,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "Provide natural ventilation in habitable rooms by means of operable exterior openings",
+      "verdict": "allowed",
+      "reason": "Ventilation is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 152,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "Rooms containing bathtubs, shower, spas, and similar bathing fixtures, shall be mechanically ventilated.",
+      "verdict": "allowed",
+      "reason": "Bathroom ventilation is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 153,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "Provide 15” min between center line of water closet to any side wall or obstruction and 24” clear space in front of water closet.",
+      "verdict": "allowed",
+      "reason": "Fixture clearances are plumbing and building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 154,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "Provide (16”) / (18”) x 24” min. underfloor access, clearance and ventilation.",
+      "verdict": "allowed",
+      "reason": "Underfloor access and ventilation are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 155,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "Provide (20”) / (22”) x 30” min. attic access, clearance and ventilation.",
+      "verdict": "allowed",
+      "reason": "Attic access and ventilation are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 156,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "In residential buildings, every interior door through which occupants pass shall have a minimum width of 32”.",
+      "verdict": "allowed",
+      "reason": "Interior door width is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 157,
+      "heading": "G. INTERIOR ENVIRONMENT",
+      "item_quote": "Provide Sound Transmission Class (STC) of 50 / Impact Insulation Class (IIC) of 50 separation",
+      "verdict": "allowed",
+      "reason": "Sound separation is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 158,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Provide a Class A, B or C fire-retardant cool roof labeled and certified by the CRRC.",
+      "verdict": "allowed",
+      "reason": "Roof covering and energy requirements are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 159,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Glazing in hazardous locations shall be tempered",
+      "verdict": "allowed",
+      "reason": "Hazardous-location glazing is a building-code safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 160,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Show roof slopes, drains and overflow drains or scuppers on the roof plan.",
+      "verdict": "allowed",
+      "reason": "Roof drainage details are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 161,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Window sill of openable windows more than 72 inches above finished grade or other surface below shall not be less than 24/42 inches from finished floor",
+      "verdict": "allowed",
+      "reason": "Window-sill and fall-protection rules are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 162,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Details of the guards at the floor and roof openings, occupied roofs and balconies or porches more than 30” above grade are required.",
+      "verdict": "allowed",
+      "reason": "Guard details are building-code safety requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 163,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Clearly indicate on the plans the location of glass or plastic skylights.",
+      "verdict": "allowed",
+      "reason": "Skylight requirements are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 164,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "For pre-fab fireplaces, provide manufacturer, model, and Underwriter Laboratories certification number",
+      "verdict": "allowed",
+      "reason": "Fireplace standards are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 165,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Show on plan that top of chimney must extend a minimum of 2’ above any part of the building within 10', but not less than 3’ above from the adjacent roof below.",
+      "verdict": "allowed",
+      "reason": "Chimney height is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 166,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Comply to Title 24 energy requirements",
+      "verdict": "allowed",
+      "reason": "Energy-code compliance is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 167,
+      "heading": "H. BUILDING ENVELOPE",
+      "item_quote": "Every dwelling unit shall be provided with a water closet, lavatory, bathtub or shower, and kitchen.",
+      "verdict": "allowed",
+      "reason": "Minimum dwelling facilities are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 168,
+      "heading": "I. NOTES ON PLANS",
+      "item_quote": "The construction shall not restrict a five-foot clear and unobstructed access to any water or power distribution facilities",
+      "verdict": "allowed",
+      "reason": "Utility access is a safety and building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 169,
+      "heading": "I. NOTES ON PLANS",
+      "item_quote": "An approved Seismic Gas Shut Off Valve or Excess Flow Shut Off Valve will be installed on the fuel gas line",
+      "verdict": "allowed",
+      "reason": "Seismic gas shutoff is a building-code safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 170,
+      "heading": "I. NOTES ON PLANS",
+      "item_quote": "Provide ultra-flush water closets for all new construction.",
+      "verdict": "allowed",
+      "reason": "Water-conservation fixture requirements are plumbing-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 171,
+      "heading": "I. NOTES ON PLANS",
+      "item_quote": "Provide (70) (72) inch high non-absorbent wall adjacent to shower and approved shatter-resistant materials for shower enclosure.",
+      "verdict": "allowed",
+      "reason": "Shower enclosure requirements are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 172,
+      "heading": "I. NOTES ON PLANS",
+      "item_quote": "Water heater must be strapped to wall.",
+      "verdict": "allowed",
+      "reason": "Water-heater strapping is a plumbing and seismic safety requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 173,
+      "heading": "I. NOTES ON PLANS",
+      "item_quote": "Sprinkler system must be approved by the Mechanical Division prior to installation.",
+      "verdict": "allowed",
+      "reason": "Sprinkler approval is a building-code process, subject to the ADU sprinkler limits.",
+      "law_cite": "Gov. Code 66314(d)(12)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Accessory dwelling units shall not be required to provide fire sprinklers if they are not required for the primary residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 174,
+      "heading": "I. NOTES ON PLANS",
+      "item_quote": "A fire alarm (visual and audible) system is required.",
+      "verdict": "allowed",
+      "reason": "Fire alarm requirements are building and fire-code life-safety rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 175,
+      "heading": "I. NOTES ON PLANS",
+      "item_quote": "Carbon monoxide alarm is required.",
+      "verdict": "allowed",
+      "reason": "Carbon monoxide alarms are a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 176,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide (6-mil) (10-mil) polyethylene or approved vapor retarder below the concrete floor slab.",
+      "verdict": "allowed",
+      "reason": "Slab vapor retarder is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 177,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide a Los Angeles City Research Report number for ___________________________________________.",
+      "verdict": "allowed",
+      "reason": "Research-report approval is a building-code process.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 178,
+      "heading": "J. STRUCTURE",
+      "item_quote": "All sheets of plans and cover sheet of calculations must be signed and stamped by a civil or structural engineer, or architect, licensed by the State of California.",
+      "verdict": "allowed",
+      "reason": "Professional stamping is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 179,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Dimension exterior and bearing wall foundations per the WFPP.",
+      "verdict": "allowed",
+      "reason": "Foundation dimensioning is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 180,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Footings of foundations for buildings and structures founded on expansive soils shall be designed per 1808.6.",
+      "verdict": "allowed",
+      "reason": "Expansive-soil foundation design is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 181,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide material specifications for Concrete (Min. concrete strength is 2,500 psi), Masonry (reinforcements) Steel",
+      "verdict": "allowed",
+      "reason": "Material specifications are building-code submittals.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 182,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide design by a licensed engineer or architect for the (vertical) (seismic/wind lateral) force resisting system",
+      "verdict": "allowed",
+      "reason": "Lateral-force design is a building-code structural requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 183,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide a nailing schedule for plywood diaphragms and shear walls on plans.",
+      "verdict": "allowed",
+      "reason": "Nailing schedules are structural building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 184,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide size, spacing and direction of girders, floor joists, ceiling joists, rafters",
+      "verdict": "allowed",
+      "reason": "Framing sizes and spacing are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 185,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide shear wall elevations and connection details on plans, to show shear load transfer path.",
+      "verdict": "allowed",
+      "reason": "Shear-wall details are structural building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 186,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide approved plate washers.",
+      "verdict": "allowed",
+      "reason": "Plate washers are a structural building-code detail.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 187,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Show hold-down locations on the foundation plan.",
+      "verdict": "allowed",
+      "reason": "Hold-down locations are structural building-code details.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 188,
+      "heading": "J. STRUCTURE",
+      "item_quote": "A licensed fabricator is required for _______________.",
+      "verdict": "allowed",
+      "reason": "Fabricator licensing is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 189,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Continuous Special Inspection, Periodic Special Inspection is required for _________________ per Sec 1704.",
+      "verdict": "allowed",
+      "reason": "Special inspection is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 190,
+      "heading": "J. STRUCTURE",
+      "item_quote": "The maximum height-width ratio for shear panels is 2:1 for plywood or 1.5:1 for stucco.",
+      "verdict": "allowed",
+      "reason": "Shear-panel aspect ratios are structural building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 191,
+      "heading": "J. STRUCTURE",
+      "item_quote": "The Wood Frame Prescriptive Provisions (WFPP) sheet requires spacing between braced wall lines to be 25 feet max in both directions.",
+      "verdict": "allowed",
+      "reason": "Braced-wall-line spacing is a structural building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 192,
+      "heading": "J. STRUCTURE",
+      "item_quote": "The Wood Frame Prescriptive Provisions (WFPP) sheet requires minimum length of plywood, stucco, shear panels",
+      "verdict": "allowed",
+      "reason": "Shear-panel length is a structural building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 193,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide foundation anchor bolts not less than 1/2 inch diameter with embedment depth into the concrete or masonry and spacing",
+      "verdict": "allowed",
+      "reason": "Anchor-bolt requirements are structural building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 194,
+      "heading": "J. STRUCTURE",
+      "item_quote": "Provide the following distances for construction on slope:",
+      "verdict": "allowed",
+      "reason": "Slope construction setbacks and daylight distances are geotechnical building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 195,
+      "heading": "K. STRUCTURAL NOTES ON PLANS",
+      "item_quote": "Specify that all construction shall comply with the WFPP.",
+      "verdict": "allowed",
+      "reason": "A note requiring compliance with the Wood Frame Prescriptive Provisions is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 196,
+      "heading": "K. STRUCTURAL NOTES ON PLANS",
+      "item_quote": "Structural observation is required per Sec 1709 for shear walls in excess of 300 plf, hold-down anchors, diaphragm",
+      "verdict": "allowed",
+      "reason": "Structural observation is a building-code requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 197,
+      "heading": "K. STRUCTURAL NOTES ON PLANS",
+      "item_quote": "Specify that bolt holes shall be max. 1/16” oversized.",
+      "verdict": "allowed",
+      "reason": "Bolt-hole tolerances are structural building-code details.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 198,
+      "heading": "K. STRUCTURAL NOTES ON PLANS",
+      "item_quote": "Specify continuous inspection for:",
+      "verdict": "allowed",
+      "reason": "Continuous inspection requirements are building-code rules.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 431856,
+  "cached_tokens": 419328,
+  "completion_tokens": 36875,
+  "ttft_s": 5.74,
+  "total_s": 405.45,
+  "cost_usd": 0.0239
+}

@@ -1,0 +1,15 @@
+  [burbank-plan-check-corrections-2026-v3] prompt=437,968 cached=419,328 out=47,822 ttft=6.46s ttfa=254.86s total=457.62s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/Spall/Spall/spall/__main__.py", line 3, in <module>
+    main()
+  File "/home/runner/work/Spall/Spall/spall/cli.py", line 256, in main
+    r = tasks.builder(lib, text, city=" ".join(rest).title() if rest else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Spall/Spall/spall/tasks.py", line 480, in builder
+    items = savant.parse_json(res.text)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Spall/Spall/spall/savant.py", line 192, in parse_json
+    raise ValueError("no JSON found in model answer")
+ValueError: no JSON found in model answer

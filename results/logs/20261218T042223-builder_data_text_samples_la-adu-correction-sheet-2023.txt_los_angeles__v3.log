@@ -1,0 +1,10 @@
+  [la-adu-correction-sheet-2023-v3] prompt=431,856 cached=419,328 out=36,875 ttft=5.74s ttfa=181.69s total=405.45s
+{
+  "city": "Los Angeles",
+  "prompt_tokens": 431856,
+  "cached_tokens": 419328,
+  "completion_tokens": 36875,
+  "ttft_s": 5.74,
+  "total_s": 405.45,
+  "cost_usd": 0.0239
+}

@@ -276,8 +276,8 @@ def third_md() -> list[str]:
             prow.append([lab, str(n), f"{c['holds']} ({_pct(c['holds'], n)})", str(c["weak"]), str(c["wrong"])])
         hr = lambda m: (cnt[m]["holds"], sum(cnt[m].values()) - cnt[m]["holds"])
         tests = [("per pair against whole library (planned)", "pairs", "full"),
-                 ("topic run against per pair", "topics", "pairs"),
-                 ("topic run against whole library", "topics", "full")]
+                 ("topic run against per pair (added after the plan)", "topics", "pairs"),
+                 ("topic run against whole library (added after the plan)", "topics", "full")]
         lines = [f"* {lab}: p = {_fmt_p(_fisher_p(*hr(x), *hr(y)))}" for lab, x, y in tests if cnt[x] and cnt[y]]
         md += ["### Precision: a random sample checked by reviewers", "",
                meta.get("what", ""), "",
@@ -638,12 +638,7 @@ def build() -> Path:
                f"Each builder verdict on the sample letter was read against the statute text: {ok} of {len(items)} hold "
                "(`data/review/builder_handcheck.json`). The letter is made up and its items are clear-cut.", ""]
 
-    for b in builders:
-        n = defaultdict(int)
-        for it in b.get("items", []):
-            n[it.get("verdict", "?")] += 1
-        md += [f"## Builder mode ({b.get('city') or 'sample letter'})", "",
-               ", ".join(f"{k}: {v}" for k, v in sorted(n.items())), ""]
+    md += _builder_md()
 
     md += ["## Cost and speed", "",
            f"* Savant calls logged: {calls['n']}",
@@ -658,6 +653,46 @@ def build() -> Path:
     _html(md, sweep)
     _cities_html()
     return out
+
+
+def _builder_md() -> list[str]:
+    """One row per builder run on a real form, with the reviewer check recorded for it, if any."""
+    checks = {}
+    for f in sorted((config.ROOT / "data" / "review").glob("builder_*check.json")):
+        meta = json.loads(f.read_text())
+        m = re.search(r"results/builder/[a-z0-9.-]+\.json", meta.get("result_file", "") or meta.get("what", ""))
+        if m:
+            checks[Path(m.group(0)).name] = (f, meta)
+    rows, notes_by_row = [], []
+    for f in sorted((config.RESULTS / "builder").glob("*.json")):
+        if f.stem.startswith("sample"):
+            continue
+        b = json.loads(f.read_text())
+        n = defaultdict(int)
+        for it in b.get("items", []):
+            n[it.get("verdict", "?")] += 1
+        run = f.stem.rsplit("-", 1)[-1] if re.search(r"-(v\d+|first-text)$", f.stem) else "v1"
+        if f.stem.endswith("first-text"):
+            run = "first text"
+        chk = checks.get(f.name)
+        summ = chk[1].get("summary", "") if chk else ""
+        if isinstance(summ, dict):
+            label = {"flagged": "Every item marked not allowed or unclear", "allowed_sample": "30 items marked allowed, drawn at random"}
+            summ = " ".join(f"{label.get(k, k)}: {v}" for k, v in summ.items())
+        rows.append([b.get("city") or "", run, str(sum(n.values())),
+                     f"{n['allowed']} / {n['not_allowed']} / {n['unclear']}",
+                     f"${b.get('cost_usd', 0):.3f}", f"`{chk[0].name}`" if chk else "not checked"])
+        notes_by_row.append(f"* {b.get('city')} {run}: {summ}" if chk else "")
+    if not rows:
+        return []
+    order = lambda r: (r[0], {"first text": 0}.get(r[1], int(r[1][1:]) if r[1][1:].isdigit() else 99))
+    keyed = sorted(zip(rows, notes_by_row), key=lambda x: order(x[0]))
+    rows = [r for r, _ in keyed]
+    notes = [n for _, n in keyed if n]
+    return ["## Builder mode on real correction forms", "",
+            "Each run reads one city form against the whole library in one call. A form is a blank list of standard items; "
+            "the run says, item by item, whether State ADU Law lets the city require it. Reviewer checks are blind and not by a lawyer.", "",
+            _md_table(["City", "Run", "Items", "Allowed / not allowed / unclear", "Cost", "Check"], rows), ""] + notes + [""]
 
 
 def _lib():

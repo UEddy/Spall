@@ -1,0 +1,471 @@
+{
+  "city": "Los Angeles",
+  "items": [
+    {
+      "item": 1,
+      "heading": "DETACHED/CONVERSION ADU PER GCS 65852.2(e)(1)(A)",
+      "item_quote": "The lot shall include an existing single family dwelling.",
+      "verdict": "not_allowed",
+      "reason": "State law covers lots with a proposed or existing single-family dwelling, so requiring an existing one is narrower than the statute for the units it must approve.",
+      "law_cite": "Gov. Code 66323(a)(1)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "heading": "DETACHED/CONVERSION ADU PER GCS 65852.2(e)(1)(A)",
+      "item_quote": "The ADU must be within the existing space of an accessory structure.",
+      "verdict": "allowed",
+      "reason": "This simply describes the conversion path, which covers units built in the existing space of a dwelling or accessory structure.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "within the proposed space of a single-family dwelling or existing space of a single-family dwelling or accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "heading": "DETACHED/CONVERSION ADU PER GCS 65852.2(e)(1)(A)",
+      "item_quote": "The total addition shall not exceed 150 sf.",
+      "verdict": "allowed",
+      "reason": "The statute itself caps expansion of a converted accessory structure at 150 square feet.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "heading": "DETACHED/CONVERSION ADU PER GCS 65852.2(e)(1)(A)",
+      "item_quote": "Any addition shall be limited to accommodating ingress and egress only.",
+      "verdict": "allowed",
+      "reason": "The statute limits any expansion beyond the existing dimensions to ingress and egress.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "An expansion beyond the physical dimensions of the existing accessory structure shall be limited to accommodating ingress and egress.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "heading": "DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "The total area for an ADU shall not exceed 1,200 sf.",
+      "verdict": "allowed",
+      "reason": "This is the same 1,200-square-foot cap the statute sets for detached ADUs under the local-standard path.",
+      "law_cite": "Gov. Code 66314(d)(5)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The total floor area for a detached accessory dwelling unit shall not exceed 1,200 square feet.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "heading": "DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "The lot shall include an existing or proposed single family or multifamily dwelling.",
+      "verdict": "allowed",
+      "reason": "This tracks the statutory requirement that the lot be zoned for single-family or multifamily use and include a proposed or existing dwelling.",
+      "law_cite": "Gov. Code 66314(d)(2)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The lot is zoned to allow single-family or multifamily dwelling residential use and includes a proposed or existing dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "heading": "DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "An ADU is not permitted on a lot that is located in both a Very High Fire Hazard Severity Zone (VHFHSZ) and Hillside area 12.22 A.33 (c)(4)",
+      "verdict": "not_allowed",
+      "reason": "HCD has taken the position that fire hazard maps are not a development moratorium and that area limits must rest on evidence about ADU traffic and safety impacts, and such limits cannot bar the units the statute requires be approved.",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "support": [
+        {
+          "doc": "HCD:oakland-adu-07052023",
+          "quote": "Note that the VHFHSZ mapping was not intended to serve as a development moratorium."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "heading": "DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line (new construction or addition).",
+      "verdict": "allowed",
+      "reason": "For a non-converted ADU the statute allows a side and rear setback of up to four feet.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "heading": "DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "A detached ADU is not permitted on front half of lot, except when located minimum 55-ft from the front line",
+      "verdict": "not_allowed",
+      "reason": "Front setback rules and siting conditions may not preclude an 800-square-foot ADU with four-foot side and rear setbacks, and no alternatives test is allowed.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards",
+      "support": [
+        {
+          "doc": "HCD:sacramento-adu-findings-081826",
+          "quote": "The City must amend the Resolution to allow an ADU of up to 800 square feet to encroach into the front yard setback in situations where it is not feasible to avoid the front yard."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 10,
+      "heading": "DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "ADU shall not be located between a dwelling unit and the Front Lot Line",
+      "verdict": "not_allowed",
+      "reason": "This is a front-yard siting restriction that can preclude a compliant 800-square-foot unit, which the statute does not permit.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards",
+      "support": [
+        {
+          "doc": "HCD:sacramento-adu-findings-081826",
+          "quote": "The City must amend the Resolution to allow an ADU of up to 800 square feet to encroach into the front yard setback in situations where it is not feasible to avoid the front yard."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "heading": "DETACHED ADU PER LAMC 12.22 A.33(c) AND (d)",
+      "item_quote": "ADU is limited to two stories maximum",
+      "verdict": "allowed",
+      "reason": "The statute does not require a local agency to allow an ADU to exceed two stories.",
+      "law_cite": "Gov. Code 66321(b)(4)(D)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "This subparagraph shall not require a local agency to allow an accessory dwelling unit to exceed two stories.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 12,
+      "heading": "DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "The total area for an ADU (new or addition) shall not exceed 800 sf.",
+      "verdict": "allowed",
+      "reason": "The statute expressly permits an 800-square-foot livable-space cap on the detached unit approved under this path.",
+      "law_cite": "Gov. Code 66323(a)(2)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A total floor area limitation of not more than 800 square feet of livable space.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 13,
+      "heading": "DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "ADU exceeds 16’ height limit.",
+      "verdict": "allowed",
+      "reason": "Height limits for detached ADUs may be set at the statutory levels, which are 16 feet, 18 feet near transit (plus two feet for roof pitch), and 18 feet with a multistory multifamily dwelling; the subitem notes the transit exception.",
+      "law_cite": "Gov. Code 66321(b)(4)(A)-(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 16 feet for a detached accessory dwelling unit on a lot with an existing or proposed single family or multifamily dwelling unit.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 14,
+      "heading": "DETACHED NEW CONSTRUCTION ADU PER GCS 65852.2(e)(1)(B) AND LAMC 12.22 A.33(c),(d) AND (g)",
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line.",
+      "verdict": "allowed",
+      "reason": "The detached unit approved under this path is capped at four-foot side and rear setbacks.",
+      "law_cite": "Gov. Code 66323(a)(2)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One detached, new construction, accessory dwelling unit that does not exceed four-foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 15,
+      "heading": "DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "ADU exceeds the height limit.",
+      "verdict": "allowed",
+      "reason": "Detached ADUs on multifamily lots are subject to the same statutory height allowances, which include 18 feet where the multifamily dwelling is multistory.",
+      "law_cite": "Gov. Code 66321(b)(4)(C)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A height of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed multifamily, multistory dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 16,
+      "heading": "DETACHED ADUs FOR MULTI-FAMILY PER GCS 65852.2(e)(1)(D) AND LAMC 12.22 A.33(c)(d) AND (g)",
+      "item_quote": "Provide minimum 4-ft setback from rear property line and 4-ft setback from side property line for conversions, additions, or new construction.",
+      "verdict": "not_allowed",
+      "reason": "No setback may be required where existing living area or an accessory structure is converted; four feet is only a maximum for non-converted units.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 17,
+      "heading": "ATTACHED ADU PER GCS 65852.2(e)(1)(A) FOR CONVERSION OF PORTION OF EXISTING SFD ONLY",
+      "item_quote": "No additional floor area can be added to the existing single family dwelling or ADU.",
+      "verdict": "allowed",
+      "reason": "The 150-square-foot expansion allowance is written for an existing accessory structure, not for expansion of a single-family dwelling converted to an ADU.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 18,
+      "heading": "ATTACHED ADU PER LAMC 12.22 A.33(c) AND (e) FOR EXISTING OR NEW SFD OR MULTI-FAMILY",
+      "item_quote": "The total area for an ADU attached to an existing main dwelling shall be limited to maximum 50% of existing dwelling area (excluding garage).",
+      "verdict": "allowed",
+      "reason": "The 50-percent cap appears in the statute for attached ADUs, though it may not reduce a unit below 850 square feet (1,000 with more than one bedroom).",
+      "law_cite": "Gov. Code 66314(d)(4)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "If there is an existing primary dwelling, the total floor area of an attached accessory dwelling unit shall not exceed 50 percent of the existing primary dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 19,
+      "heading": "ATTACHED ADU PER GCS 65852.2(e)(1)(C) FOR EXISTING MULTI-FAMILY",
+      "item_quote": "Number of ADUs exceeds max 25% of the existing dwelling units. Min 1 ADU allowed within existing multi-family dwelling.",
+      "verdict": "allowed",
+      "reason": "The statute allows at least one ADU within an existing multifamily dwelling and up to 25 percent of its units.",
+      "law_cite": "Gov. Code 66323(a)(3)(B)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall allow at least one accessory dwelling unit within an existing multifamily dwelling and shall allow up to 25 percent of the existing multifamily dwelling units.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 20,
+      "heading": "ATTACHED ADU PER GCS 65852.2(e)(1)(C) FOR EXISTING MULTI-FAMILY",
+      "item_quote": "ADU(s) must be located within existing non-livable space.",
+      "verdict": "allowed",
+      "reason": "Conversion ADUs on multifamily lots are limited by the statute to portions of the existing structure that are not livable space.",
+      "law_cite": "Gov. Code 66323(a)(3)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 21,
+      "heading": "JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "JADU is permitted in single-family zones only.",
+      "verdict": "allowed",
+      "reason": "A JADU ordinance is limited to lots zoned for single-family residences with a single-family residence built or proposed.",
+      "law_cite": "Gov. Code 66333(a)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Limit the number of junior accessory dwelling units to one per residential lot zoned for single-family residences with a single-family residence built, or proposed to be built, on the lot.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 22,
+      "heading": "JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The maximum size of a JADU shall be limited to 500 sf.",
+      "verdict": "allowed",
+      "reason": "The statute defines a JADU as no more than 500 square feet of interior livable space.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 23,
+      "heading": "JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The JADU shall have exterior access separate from the main entrance to the single family dwelling.",
+      "verdict": "allowed",
+      "reason": "A JADU ordinance must require a separate entrance from the main entrance to the single-family residence.",
+      "law_cite": "Gov. Code 66333(e)(1)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to include a separate entrance from the main entrance to the proposed or existing single-family residence.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 24,
+      "heading": "JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "The JADU does not have a bathroom. In addition to the exterior access, provide an interior entry to the main living area of the single family dwelling",
+      "verdict": "allowed",
+      "reason": "Where a JADU lacks its own bathroom, the statute requires a separate entrance with an interior entry to the main living area.",
+      "law_cite": "Gov. Code 66333(e)(2)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If a permitted junior accessory dwelling unit does not include a separate bathroom, the permitted junior accessory dwelling unit shall include a separate entrance from the main entrance to the structure, with an interior entry to the main living area.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 25,
+      "heading": "JUNIOR ACCESSORY DWELLING UNIT PER GCS 65852.2(e)(1)(A) AND 65852.22",
+      "item_quote": "A cooking facility with at least two appliances.",
+      "verdict": "not_allowed",
+      "reason": "State JADU Law requires only a cooking facility with appliances; a two-appliance minimum is an added requirement.",
+      "law_cite": "Gov. Code 66333(f)(1)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "A cooking facility with appliances.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 26,
+      "heading": "MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Is no smaller than 150 square feet and no larger than 430 square feet as measured within the exterior faces of the exterior walls.",
+      "verdict": "unclear",
+      "reason": "Movable tiny houses qualify as ADUs only if they meet the statutory definition and applicable building standards, and the documents do not settle what size cap may be applied to them.",
+      "law_cite": "Gov. Code 66313(a)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "It shall include permanent provisions for living, sleeping, eating, cooking, and sanitation on the same parcel as the single-family or multifamily dwelling is or will be situated.",
+      "support": [
+        {
+          "doc": "HCD:los-angeles-adu-findings-111924",
+          "quote": "While some tiny homes may be considered ADUs, MTHs may be more akin to recreational vehicles, as defined in the California Health and Safety Code section 18010, than ADUs."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 27,
+      "heading": "MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Only 1 MTH is allowed on a lot.",
+      "verdict": "not_allowed",
+      "reason": "A one-unit cap conflicts with the multiple detached ADUs the statute requires be approved on lots with existing multifamily dwellings.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 28,
+      "heading": "MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Minimum 4’ rear and side yard setbacks are required.",
+      "verdict": "allowed",
+      "reason": "Four-foot side and rear setbacks are the statutory maximum for a new detached ADU, and no setback is required for a conversion.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 29,
+      "heading": "MOVABLE TINY HOUSE PER LAMC 12.22 A.33(c) AND (f)",
+      "item_quote": "Shall not be located between the primary dwelling unit and the street adjoining the front yard, except where the MTH is on a Through Lot and complies with LAMC 12.21 C5(k).",
+      "verdict": "not_allowed",
+      "reason": "As with the other front-yard siting restrictions, this can preclude an 800-square-foot ADU with four-foot side and rear setbacks that the statute protects.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards",
+      "support": [
+        {
+          "doc": "HCD:sacramento-adu-findings-081826",
+          "quote": "The City must amend the Resolution to allow an ADU of up to 800 square feet to encroach into the front yard setback in situations where it is not feasible to avoid the front yard."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 431799,
+  "cached_tokens": 0,
+  "completion_tokens": 19019,
+  "ttft_s": 12.78,
+  "total_s": 198.39,
+  "cost_usd": 0.0527
+}

@@ -1,0 +1,13 @@
+  [burbank-plan-check-corrections-2026-v2] prompt=437,911 cached=419,072 out=31,004 ttft=2.73s ttfa=276.6s total=340.68s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/Spall/Spall/spall/__main__.py", line 3, in <module>
+    main()
+  File "/home/runner/work/Spall/Spall/spall/cli.py", line 256, in main
+    r = tasks.builder(lib, text, city=" ".join(rest).title() if rest else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Spall/Spall/spall/tasks.py", line 484, in builder
+    law = lib.get(it.get("law_doc", "") or "")
+                  ^^^^^^
+AttributeError: 'str' object has no attribute 'get'

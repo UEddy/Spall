@@ -125,6 +125,22 @@ Return a JSON array, one object per (city provision, HCD letter) pair:
   "why_same": "one sentence on why the two rules impose the same requirement"
 }}"""
 
+# The same sweep question, split by topic: each call still holds the whole library, but looks
+# at one group of topics, so one answer does not have to cover every kind of rule at once.
+TOPIC_GROUPS = [
+    ["zones_and_lot_eligibility", "unit_size_and_count", "lot_coverage_far_open_space"],
+    ["height", "setbacks", "conversions_and_nonconforming"],
+    ["parking", "fees_and_utility_connections", "fire_safety_and_building_code"],
+    ["owner_occupancy_and_deed_restrictions", "rental_terms_and_sale", "jadu"],
+    ["design_and_objective_standards", "review_process_and_timelines", "definitions_and_other"],
+]
+
+SWEEP_TOPIC_FOCUS = """
+
+This call covers only city provisions on these topics: {topics}. Other calls cover the other
+topics. Read every section of the city's text that touches these topics, and compare each one
+with every loaded HCD letter, not only the best-known examples. Report every match you find."""
+
 BUILDER = """A builder received the city corrections letter below on an ADU permit application
 {city_line}. For each correction item, say whether State ADU Law (as the statute, the
 handbook and HCD's letters read it) allows the city to require it.

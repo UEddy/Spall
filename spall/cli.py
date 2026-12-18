@@ -20,8 +20,9 @@
                         text to the wrong document (saved under results/scores_lenient/)
   sweep-pairs [WORKERS] [rN] [CITY..]
                         per-pair baseline: one small call per city and HCD letter (resumable)
-  sweep [full|retrieval] [BATCH] [WORKERS] [rN]
-                        cross-city sweep; "retrieval" is the retrieval baseline (one city per call)
+  sweep [full|retrieval|topics] [BATCH] [WORKERS] [rN]
+                        cross-city sweep; "retrieval" is the retrieval baseline (one city per call);
+                        "topics" holds the whole library but asks one city and one topic group per call
   builder FILE [CITY]   builder mode on a corrections letter text file
   report                write results/*.md and docs/results.html from saved results
 """

@@ -225,6 +225,7 @@ def third_md() -> list[str]:
     """The third planned test: the whole library in one call per city against one call per city and letter."""
     runs = [(f"Whole library, run {i}", f) for i, f in enumerate(("sweep.json", "sweep.r2.json", "sweep.r3.json"), 1)]
     runs += [(f"Per pair, run {i}", f) for i, f in enumerate(("sweep_pairs.json", "sweep_pairs.r2.json"), 1)]
+    runs += [("Whole library by topic, run 1", "sweep_topics.json")]
     data = {lab: (_load(f) or [None])[0] for lab, f in runs}
     data = {k: v for k, v in data.items() if v}
     if not any(v.get("mode") == "pairs" for v in data.values()):
@@ -260,13 +261,16 @@ def third_md() -> list[str]:
     rate = {}
     if p.exists():
         meta = json.loads(p.read_text())
-        cnt = {m: defaultdict(int) for m in ("pairs", "full")}
+        cnt = {m: defaultdict(int) for m in ("pairs", "full", "topics")}
         for r in meta["items"]:
             for m in r.get("sampled_from", []):
                 cnt[m][r["verdict"]] += 1
         prow = []
-        for m, lab in (("pairs", "Per pair, run 1"), ("full", "Whole library, run 1")):
+        for m, lab in (("pairs", "Per pair, run 1"), ("full", "Whole library, run 1"),
+                       ("topics", "Whole library by topic, run 1")):
             c = cnt[m]
+            if not c:
+                continue
             n = sum(c.values())
             rate[m] = c["holds"] / n if n else 0
             prow.append([lab, str(n), f"{c['holds']} ({_pct(c['holds'], n)})", str(c["weak"]), str(c["wrong"])])
@@ -278,21 +282,21 @@ def third_md() -> list[str]:
                f"Two-sided Fisher exact test, holds up against the rest: p = {_fmt_p(_fisher_p(a, b, c_, d))}.", ""]
     # reach
     if rate:
-        r1 = [(k, len(provs[k])) for k in ("Per pair, run 1", "Whole library, run 1") if k in provs]
+        mk = {"Per pair, run 1": "pairs", "Whole library, run 1": "full", "Whole library by topic, run 1": "topics"}
+        r1 = [(k, len(provs[k]), rate[m]) for k, m in mk.items() if k in provs and m in rate]
         md += ["### Reach: provisions flagged times the sampled hold-up rate", "",
                _md_table(["Run", "City provisions flagged", "Sampled hold-up rate", "Estimated provisions that hold up"],
-                         [[k, str(n), _pct(round(rate["pairs" if k.startswith("Per") else "full"] * 100), 100),
-                           f"about {n * rate['pairs' if k.startswith('Per') else 'full']:.0f}"] for k, n in r1]), ""]
+                         [[k, str(n), _pct(round(r * 100), 100), f"about {n * r:.0f}"] for k, n, r in r1]), ""]
     # repeatability
     rep = []
     for mode in ("Whole library", "Per pair"):
-        ks = [k for k in provs if k.startswith(mode)]
+        ks = [k for k in provs if k.startswith(mode + ",")]
         for k in ks:
             others = set().union(*[provs[o] for o in ks if o != k]) if len(ks) > 1 else set()
             if others:
                 again = len(provs[k] & others)
                 rep.append([k, str(len(provs[k])), f"{again} ({_pct(again, len(provs[k]))})"])
-    full_ks = [k for k in provs if k.startswith("Whole library")]
+    full_ks = [k for k in provs if k.startswith("Whole library, run")]
     md += ["### Repeatability", "",
            "For each run, how many of its flagged provisions another run of the same mode flags again:", "",
            _md_table(["Run", "Provisions flagged", "Flagged again by another run of the same mode"], rep), ""]
@@ -309,6 +313,11 @@ def third_md() -> list[str]:
         u_pair = set().union(*[provs[k] for k in pk])
         md += [f"Across all runs, {len(u_full)} provisions were flagged by the whole library and {len(u_pair)} by",
                f"per-pair calls; {len(u_full & u_pair)} by both.", ""]
+        tk = "Whole library by topic, run 1"
+        if tk in provs:
+            t = provs[tk]
+            md += [f"The topic run flagged {len(t)} provisions: {len(t & u_pair)} also flagged by per-pair calls and "
+                   f"{len(t & u_full)} also flagged by a one-question whole-library run.", ""]
     return md
 
 

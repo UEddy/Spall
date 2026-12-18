@@ -302,6 +302,8 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
 
     mode="full": every call carries the whole library (law, handbook, all 99 letters, every
     city text) as one cached prefix, and asks about `batch` cities at a time.
+    mode="topics": the whole library in every call, as in "full", but one city per call and one
+    group of topics per call (prompts.TOPIC_GROUPS), so each answer covers fewer kinds of rule.
     mode="retrieval": the retrieval baseline. Each city gets its own prompt with law,
     handbook, the 20 letters a section-level BM25 search ranks closest to that city's text,
     and that city's text only. Same question, same checks.
@@ -317,6 +319,14 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
         if mode == "full":
             corpus, n, picked = full_corpus, len(lib.cities), None
             tag = f"sweep.batch{i // batch + 1}" if batch > 1 else f"sweep.{group[0].id.split(':', 1)[1]}"
+        elif mode == "topics":
+            assert batch == 1, "topic sweep runs one city per call"
+            for g, topics in enumerate(prompts.TOPIC_GROUPS, 1):
+                tag = f"sweep_topics.{group[0].id.split(':', 1)[1]}.g{g}" + (f".{run}" if run else "")
+                q = prompts.SWEEP.format(n_cities=len(lib.cities), cities=names) + \
+                    prompts.SWEEP_TOPIC_FOCUS.format(topics=", ".join(topics))
+                jobs.append((tag, full_corpus, q, None))
+            continue
         elif mode == "retrieval":
             assert batch == 1, "retrieval sweep runs one city per call"
             c = group[0]
@@ -344,7 +354,7 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
         return call, [x for x in got if isinstance(x, dict)]
 
     results = []
-    if jobs and workers > 1 and mode == "full":
+    if jobs and workers > 1 and mode in ("full", "topics"):
         results.append(ask_one(jobs[0]))  # warm the shared cache before running the rest in parallel
         jobs = jobs[1:]
     with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:

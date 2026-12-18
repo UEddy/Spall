@@ -152,3 +152,15 @@ There is no ground truth list for the sweep, so this test is descriptive apart f
 test. If the per-pair map flags more provisions that hold up, that is reported plainly, and the
 whole library's case rests on cost and call count alone. Calls refused by the API's concurrency
 limit (HTTP 429) before answering are sent again until they run; an answered call is not rerun.
+
+### Changes after the runs started (18 Dec 2026)
+
+- Per-pair calls took about two minutes each, so the first per-pair run (99 calls per city) hit the
+  workflow's five-hour limit after 9 of 16 cities. It is being finished from where it stopped. The
+  second per-pair run is dropped for lack of time, so per-pair repeatability is not reported.
+- Added after seeing per-pair results for those 9 cities, so it is not part of the planned test:
+  a **topic sweep**. Every call still holds the whole library, but asks about one city and one of
+  five topic groups (`prompts.TOPIC_GROUPS`), 80 calls in all. It gets the same quote checks, the
+  same measures 2 to 5, and a 40-provision precision sample drawn by the same script in the same
+  batch as the planned sample (seed 20261219, sweeps given in the order pairs, full, topics), with
+  the same rubric and reviewers who are not told which mode made an item.

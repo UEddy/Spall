@@ -1,0 +1,102 @@
+  [sweep_topics.alameda-county-adu-2026.g1] prompt=557,773 cached=0 out=13,365 ttft=10.31s ttfa=132.43s total=138.25s
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on input tokens per min (ITPM): Limit 5,000,000, Used 4,461,871, Requested 557,742. Please try again in 59s. See https://docs.subq.ai/using-the-api/rate-limits to r
+  [sweep_topics.alameda-county-adu-2026.g4] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on input tokens per min (ITPM): Limit 5,000,000, Used 4,461,871, Requested 557,743. Please try again in 59s. See https://docs.subq.ai/using-the-api/rate-limits to r
+  [sweep_topics.alameda-county-adu-2026.g4] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on input tokens per min (ITPM): Limit 5,000,000, Used 4,461,871, Requested 557,743. Please try again in 28s. See https://docs.subq.ai/using-the-api/rate-limits to r
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on input tokens per min (ITPM): Limit 5,000,000, Used 4,461,871, Requested 557,742. Please try again in 28s. See https://docs.subq.ai/using-the-api/rate-limits to r
+  [sweep_topics.arcadia-adu-code.g3] prompt=557,762 cached=557,696 out=5,231 ttft=4.04s ttfa=44.21s total=54.59s
+  [sweep_topics.berkeley-ord-7983.g2] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on input tokens per min (ITPM): Limit 5,000,000, Used 4,461,901, Requested 557,725. Please try again in 4s. See https://docs.subq.ai/using-the-api/rate-limits to ra
+  [sweep_topics.alameda-county-adu-2026.g4] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,461,864, Requested 557,743. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,461,864, Requested 557,742. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.berkeley-ord-7983.g1] prompt=557,766 cached=557,312 out=12,152 ttft=3.69s ttfa=119.56s total=125.75s
+  [sweep_topics.arcadia-adu-code.g2] prompt=557,755 cached=557,312 out=12,999 ttft=2.63s ttfa=117.84s total=131.53s
+  [sweep_topics.arcadia-adu-code.g4] prompt=557,766 cached=557,696 out=13,788 ttft=3.84s ttfa=130.64s total=139.1s
+  [sweep_topics.alameda-county-adu-2026.g3] prompt=557,769 cached=557,696 out=13,232 ttft=3.91s ttfa=140.72s total=146.82s
+  [sweep_topics.berkeley-ord-7983.g3] prompt=557,762 cached=557,696 out=6,650 ttft=2.18s ttfa=70.34s total=73.99s
+  [sweep_topics.alameda-county-adu-2026.g4] attempt 4 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,461,868, Requested 557,743. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 4 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,461,868, Requested 557,742. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.arcadia-adu-code.g5] prompt=557,765 cached=557,696 out=19,980 ttft=3.97s ttfa=204.8s total=212.46s
+  [sweep_topics.arcadia-adu-code.g1] prompt=557,766 cached=557,696 out=24,409 ttft=4.25s ttfa=248.88s total=255.59s
+  [sweep_topics.alameda-county-adu-2026.g2] prompt=557,762 cached=557,696 out=24,036 ttft=4.27s ttfa=250.21s total=259.56s
+  [sweep_topics.canyon-lake-adu-ord-2026.g3] prompt=557,766 cached=557,696 out=4,006 ttft=2.78s ttfa=50.43s total=50.46s
+  [sweep_topics.berkeley-ord-7983.g2] prompt=557,755 cached=557,696 out=19,538 ttft=3.06s ttfa=212.6s total=216.64s
+  [sweep_topics.berkeley-ord-7983.g4] prompt=557,766 cached=557,696 out=16,558 ttft=2.05s ttfa=178.24s total=180.34s
+  [sweep_topics.berkeley-ord-7983.g5] prompt=557,765 cached=557,696 out=17,041 ttft=2.16s ttfa=167.98s total=176.95s
+  [sweep_topics.canyon-lake-adu-ord-2026.g4] prompt=557,770 cached=557,696 out=9,364 ttft=2.0s ttfa=94.39s total=98.69s
+  [sweep_topics.canyon-lake-adu-ord-2026.g1] prompt=557,770 cached=557,312 out=22,394 ttft=2.51s ttfa=210.0s total=218.89s
+  [sweep_topics.canyon-lake-adu-ord-2026.g2] prompt=557,759 cached=557,696 out=20,349 ttft=2.86s ttfa=172.57s total=187.51s
+  [sweep_topics.canyon-lake-adu-ord-2026.g5] prompt=557,769 cached=557,696 out=16,989 ttft=2.27s ttfa=155.42s total=164.89s
+  [sweep_topics.colton-ord-o-01-25.g4] prompt=557,769 cached=557,696 out=13,664 ttft=2.16s ttfa=106.61s total=119.42s
+  [sweep_topics.colton-ord-o-01-25.g1] prompt=557,769 cached=557,312 out=17,970 ttft=1.96s ttfa=175.77s total=178.71s
+  [sweep_topics.colton-ord-o-01-25.g3] prompt=557,765 cached=557,696 out=13,365 ttft=3.08s ttfa=124.01s total=131.01s
+  [sweep_topics.alameda-county-adu-2026.g4] attempt 5 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,893,638, Requested 557,743. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 5 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,893,638, Requested 557,742. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.colton-ord-o-01-25.g2] prompt=557,758 cached=557,696 out=23,388 ttft=2.62s ttfa=222.06s total=234.12s
+  [sweep_topics.colton-ord-o-01-25.g5] prompt=557,768 cached=557,696 out=25,436 ttft=2.03s ttfa=217.73s total=234.42s
+  [sweep_topics.colusa-ord-568.g2] prompt=557,755 cached=557,696 out=23,205 ttft=2.54s ttfa=197.48s total=210.57s
+  [sweep_topics.colusa-ord-568.g1] prompt=557,766 cached=557,312 out=26,296 ttft=2.81s ttfa=229.59s total=242.55s
+  [sweep_topics.colusa-ord-568.g4] prompt=557,766 cached=557,696 out=22,338 ttft=2.24s ttfa=198.93s total=209.38s
+  [sweep_topics.downey-ord-26-1544.g2] prompt=557,758 cached=557,696 out=16,246 ttft=2.59s ttfa=141.56s total=152.14s
+  [sweep_topics.downey-ord-26-1544.g1] prompt=557,769 cached=557,312 out=27,169 ttft=2.25s ttfa=238.61s total=249.81s
+  [sweep_topics.colusa-ord-568.g3] prompt=557,762 cached=557,696 out=28,493 ttft=2.9s ttfa=266.8s total=275.36s
+  [sweep_topics.downey-ord-26-1544.g3] prompt=557,765 cached=557,696 out=16,833 ttft=1.97s ttfa=159.32s total=162.4s
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 6 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,899,789, Requested 557,742. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.east-palo-alto-adu-2024.g5] attempt 1 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,899,789, Requested 557,741. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.downey-ord-26-1544.g4] prompt=557,769 cached=557,696 out=17,788 ttft=1.99s ttfa=159.23s total=167.04s
+  [sweep_topics.east-palo-alto-adu-2024.g2] prompt=557,761 cached=557,696 out=9,014 ttft=2.2s ttfa=76.09s total=84.25s
+  [sweep_topics.east-palo-alto-adu-2024.g3] prompt=557,768 cached=557,696 out=9,189 ttft=2.22s ttfa=72.25s total=84.24s
+  [sweep_topics.east-palo-alto-adu-2024.g5] attempt 2 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,899,777, Requested 557,741. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.colusa-ord-568.g5] prompt=557,765 cached=557,696 out=41,913 ttft=2.2s ttfa=346.23s total=373.42s
+  [sweep_topics.downey-ord-26-1544.g5] prompt=557,768 cached=557,696 out=22,605 ttft=4.55s ttfa=202.77s total=212.39s
+  [sweep_topics.east-palo-alto-adu-2024.g5] attempt 3 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,461,896, Requested 557,741. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.east-palo-alto-adu-2024.g4] prompt=557,772 cached=557,696 out=17,163 ttft=2.15s ttfa=127.72s total=146.59s
+  [sweep_topics.gardena-ord-1883.g3] prompt=557,763 cached=557,696 out=9,236 ttft=2.87s ttfa=99.7s total=102.03s
+  [sweep_topics.gardena-ord-1883.g1] prompt=557,767 cached=557,312 out=12,013 ttft=3.01s ttfa=107.88s total=116.95s
+  [sweep_topics.gardena-ord-1883.g4] prompt=557,767 cached=557,696 out=7,027 ttft=2.36s ttfa=62.13s total=67.45s
+  [sweep_topics.east-palo-alto-adu-2024.g1] prompt=557,772 cached=557,312 out=26,380 ttft=2.71s ttfa=232.19s total=242.43s
+  [sweep_topics.gardena-ord-1883.g2] prompt=557,756 cached=557,696 out=17,258 ttft=2.14s ttfa=168.12s total=174.06s
+  [sweep_topics.east-palo-alto-adu-2024.g5] attempt 4 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,899,794, Requested 557,741. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.la-habra-ord-cc2025-05.g1] prompt=557,772 cached=557,312 out=14,414 ttft=2.22s ttfa=123.89s total=130.86s
+  [sweep_topics.la-habra-ord-cc2025-05.g4] prompt=557,772 cached=557,696 out=10,732 ttft=2.56s ttfa=91.42s total=96.66s
+  [sweep_topics.la-habra-ord-cc2025-05.g3] prompt=557,768 cached=557,696 out=12,184 ttft=2.95s ttfa=111.38s total=114.69s
+  [sweep_topics.gardena-ord-1883.g5] prompt=557,766 cached=557,696 out=21,996 ttft=2.25s ttfa=189.86s total=201.97s
+  [sweep_topics.alameda-county-adu-2026.g4] prompt=557,773 cached=557,696 out=27,354 ttft=1.99s ttfa=269.31s total=272.69s
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 7 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,899,774, Requested 557,742. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.morro-bay-doc-21222.g1] prompt=557,770 cached=557,312 out=13,440 ttft=2.28s ttfa=112.39s total=118.52s
+  [sweep_topics.morro-bay-doc-21222.g4] prompt=557,770 cached=557,696 out=8,994 ttft=2.03s ttfa=85.5s total=90.55s
+  [sweep_topics.la-habra-ord-cc2025-05.g2] prompt=557,761 cached=557,696 out=25,100 ttft=2.66s ttfa=197.75s total=224.51s
+  [sweep_topics.la-habra-ord-cc2025-05.g5] prompt=557,771 cached=557,696 out=24,327 ttft=2.02s ttfa=210.99s total=226.64s
+  [sweep_topics.morro-bay-doc-21222.g2] prompt=557,759 cached=557,696 out=14,576 ttft=2.5s ttfa=131.89s total=138.79s
+  [sweep_topics.morro-bay-doc-21222.g3] prompt=557,766 cached=557,696 out=15,163 ttft=2.19s ttfa=166.34s total=170.3s
+  [sweep_topics.east-palo-alto-adu-2024.g5] attempt 5 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,893,699, Requested 557,741. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.pleasant-hill-ord-983.g3] prompt=557,763 cached=557,696 out=15,300 ttft=1.95s ttfa=156.95s total=165.58s
+  [sweep_topics.morro-bay-doc-21222.g5] prompt=557,769 cached=557,696 out=23,066 ttft=2.1s ttfa=227.77s total=239.65s
+  [sweep_topics.pleasant-hill-ord-983.g4] prompt=557,767 cached=557,696 out=19,320 ttft=2.22s ttfa=192.88s total=199.51s
+  [sweep_topics.san-diego-o-21989.g1] prompt=557,768 cached=557,312 out=19,674 ttft=2.24s ttfa=201.18s total=205.6s
+  [sweep_topics.san-diego-o-21989.g2] prompt=557,757 cached=557,696 out=18,119 ttft=2.18s ttfa=170.28s total=178.41s
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 8 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,893,711, Requested 557,742. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.san-diego-o-21989.g4] prompt=557,768 cached=557,696 out=11,445 ttft=2.05s ttfa=97.68s total=103.18s
+  [sweep_topics.pleasant-hill-ord-983.g1] prompt=557,767 cached=557,312 out=40,353 ttft=2.04s ttfa=389.86s total=398.35s
+  [sweep_topics.pleasant-hill-ord-983.g2] prompt=557,756 cached=557,696 out=38,211 ttft=2.58s ttfa=371.43s total=379.58s
+  [sweep_topics.san-juan-capistrano-ord-1136.g3] prompt=557,770 cached=557,696 out=11,592 ttft=2.7s ttfa=103.4s total=109.69s
+  [sweep_topics.san-diego-o-21989.g3] prompt=557,764 cached=557,696 out=27,246 ttft=2.05s ttfa=230.97s total=243.9s
+  [sweep_topics.san-juan-capistrano-ord-1136.g1] prompt=557,774 cached=557,312 out=18,505 ttft=2.58s ttfa=169.17s total=175.41s
+  [sweep_topics.san-juan-capistrano-ord-1136.g2] prompt=557,763 cached=557,696 out=18,918 ttft=2.06s ttfa=163.88s total=172.35s
+  [sweep_topics.east-palo-alto-adu-2024.g5] attempt 6 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,893,727, Requested 557,741. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.pleasant-hill-ord-983.g5] prompt=557,766 cached=557,696 out=41,740 ttft=1.99s ttfa=377.01s total=390.57s
+  [sweep_topics.san-diego-o-21989.g5] prompt=557,767 cached=557,696 out=27,572 ttft=2.62s ttfa=274.72s total=274.72s
+  [sweep_topics.santa-barbara-ord-5974.g3] prompt=557,765 cached=557,696 out=10,964 ttft=2.14s ttfa=93.07s total=95.73s
+  [sweep_topics.san-juan-capistrano-ord-1136.g4] prompt=557,774 cached=557,696 out=22,682 ttft=2.83s ttfa=205.36s total=209.03s
+  [sweep_topics.san-juan-capistrano-ord-1136.g5] prompt=557,773 cached=557,696 out=23,070 ttft=3.31s ttfa=181.42s total=196.49s
+  [sweep_topics.santa-barbara-ord-5974.g1] prompt=557,769 cached=557,312 out=19,917 ttft=2.56s ttfa=153.11s total=168.2s
+  [sweep_topics.alameda-county-adu-2026.g5] attempt 9 failed: RuntimeError: HTTP 429: {"error":{"message":"Rate limit reached for subq-savant-1.4 in organization 63047a98-0d03-4676-bec9-191a208b70a9 (Start tier) on concurrent input tokens: Limit 5,000,000, Used 4,899,812, Requested 557,742. Please try again in 5s. See https://docs.subq.ai/using-the-api/rate-limits to raise 
+  [sweep_topics.santa-barbara-ord-5974.g4] prompt=557,769 cached=557,696 out=23,648 ttft=2.19s ttfa=178.85s total=193.8s
+  [sweep_topics.santa-barbara-ord-5974.g2] prompt=557,758 cached=557,696 out=24,929 ttft=2.04s ttfa=201.18s total=210.98s
+  [sweep_topics.winters-ord-2026-03.g3] prompt=557,763 cached=557,696 out=11,103 ttft=2.44s ttfa=93.09s total=97.63s
+  [sweep_topics.santa-barbara-ord-5974.g5] prompt=557,768 cached=557,696 out=26,439 ttft=1.91s ttfa=220.17s total=227.91s
+  [sweep_topics.winters-ord-2026-03.g4] prompt=557,767 cached=557,696 out=13,266 ttft=1.93s ttfa=109.58s total=113.4s
+  [sweep_topics.winters-ord-2026-03.g2] prompt=557,756 cached=557,696 out=18,427 ttft=3.12s ttfa=157.51s total=164.55s
+  [sweep_topics.winters-ord-2026-03.g5] prompt=557,766 cached=557,696 out=17,638 ttft=2.07s ttfa=119.27s total=137.1s
+  [sweep_topics.winters-ord-2026-03.g1] prompt=557,767 cached=557,312 out=39,013 ttft=2.09s ttfa=350.66s total=359.71s
+  [sweep_topics.east-palo-alto-adu-2024.g5] prompt=557,771 cached=557,696 out=19,243 ttft=1.96s ttfa=152.53s total=166.94s
+  [sweep_topics.alameda-county-adu-2026.g5] prompt=557,772 cached=557,696 out=42,956 ttft=2.28s ttfa=414.41s total=419.02s
+241 kept, 91 dropped; 198 patterns

@@ -1,0 +1,10 @@
+  [dublin-adu-jadu-checklist] prompt=422,175 cached=419,072 out=29,238 ttft=5.83s ttfa=293.72s total=394.73s
+{
+  "city": "Dublin",
+  "prompt_tokens": 422175,
+  "cached_tokens": 419072,
+  "completion_tokens": 29238,
+  "ttft_s": 5.83,
+  "total_s": 394.73,
+  "cost_usd": 0.0191
+}

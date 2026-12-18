@@ -1,0 +1,10 @@
+  [stockton-preapproved-adu-checklist] prompt=420,448 cached=419,072 out=21,412 ttft=6.15s ttfa=270.64s total=308.11s
+{
+  "city": "Stockton",
+  "prompt_tokens": 420448,
+  "cached_tokens": 419072,
+  "completion_tokens": 21412,
+  "ttft_s": 6.15,
+  "total_s": 308.11,
+  "cost_usd": 0.015
+}

@@ -1,0 +1,181 @@
+{
+  "city": "Roseville",
+  "items": [
+    {
+      "item": 1,
+      "heading": "DOCUMENTS",
+      "item_quote": "Air Quality Certificate of Compliance for Residential Construction, if applicable",
+      "verdict": "unclear",
+      "reason": "Nothing in the loaded documents addresses air-quality certificates, so it is not settled whether this is ordinary health-and-safety compliance or an extra local requirement that may not delay an ADU permit.",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "heading": "DOCUMENTS",
+      "item_quote": "Certification of Development Fees",
+      "verdict": "allowed",
+      "reason": "A fee certification is an administrative submittal, and ADU fees are permitted as long as they follow the statutory limits (no impact fees at 750 square feet or less, proportional fees above that).",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "heading": "PLANS",
+      "item_quote": "Complete, stamped and signed (electronic signatures accepted) building plans, which typically include coversheet, architectural, structural, plumbing, mechanical, electrical, energy compliance, green code worksheet, fire sprinklers (if applicable) and photovoltaic (if applicable).",
+      "verdict": "allowed",
+      "reason": "A full plan set is the ordinary way to show compliance with the building standards that apply to detached dwellings, and the sprinkler and solar sheets are only requested 'if applicable'.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "heading": "TECHNICAL DOCUMENTS",
+      "item_quote": "Plumbing fixture count (for existing and proposed units)",
+      "verdict": "allowed",
+      "reason": "Fixture counts are plumbing-code information and also underlie any proportional utility connection fee, which statute allows to be based on square feet or drainage fixture units.",
+      "law_cite": "Gov. Code 66311.5(e)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "the connection may be subject to a connection fee or capacity charge that shall be proportionate to the burden of the proposed accessory dwelling unit, based upon either its square feet or the number of its drainage fixture unit (DFU) values",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "heading": "TECHNICAL DOCUMENTS",
+      "item_quote": "Structural calculations, if applicable",
+      "verdict": "allowed",
+      "reason": "Structural calculations are part of the building-code compliance that an ADU must meet like any detached dwelling.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "heading": "TECHNICAL DOCUMENTS",
+      "item_quote": "Truss calculations, if applicable",
+      "verdict": "allowed",
+      "reason": "Truss design calculations are a standard building-code submittal for roof framing and are not an extra standard aimed at ADUs.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "heading": "TECHNICAL DOCUMENTS",
+      "item_quote": "Truss acceptance letter from the engineer of record, if applicable",
+      "verdict": "allowed",
+      "reason": "An engineer's truss acceptance letter is a routine building-code document tied to the structural design, not a development standard on the ADU.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "heading": "TECHNICAL DOCUMENTS",
+      "item_quote": "Electric Load Worksheet",
+      "verdict": "allowed",
+      "reason": "An electrical load calculation is required by the electrical code for the permit and applies to ADUs as to any dwelling.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "heading": "TECHNICAL DOCUMENTS",
+      "item_quote": "Title 24 energy calculations, if applicable",
+      "verdict": "allowed",
+      "reason": "Title 24 energy compliance is part of the California Building Standards Code that every new dwelling, including an ADU, must meet.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 10,
+      "heading": "TECHNICAL DOCUMENTS",
+      "item_quote": "Hydraulic calculations with current fire flow letter, if fire sprinklers are proposed",
+      "verdict": "allowed",
+      "reason": "Calculations are only asked for when sprinklers are proposed, and HCD has told Roseville that ADU construction must not trigger sprinkler requirements in either the ADU or the primary dwelling, so this item cannot be used to force sprinklers or fire-flow upgrades.",
+      "law_cite": "Gov. Code 66314(d)(12)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Accessory dwelling units shall not be required to provide fire sprinklers if they are not required for the primary residence.",
+      "support": [
+        {
+          "doc": "HCD:roseville-adu-findings-010626",
+          "quote": "Therefore, the City must amend the Ordinance to clarify that the construction of ADUs do not trigger sprinkler requirements either in the ADU or in the primary dwelling."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "heading": "TECHNICAL DOCUMENTS",
+      "item_quote": "Special Inspection and Testing Agreement, if applicable",
+      "verdict": "allowed",
+      "reason": "A special inspection agreement is a building-code enforcement document for work requiring special inspection, and the documents show no ADU-specific limit on it.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 420218,
+  "cached_tokens": 419072,
+  "completion_tokens": 14333,
+  "ttft_s": 6.04,
+  "total_s": 234.82,
+  "cost_usd": 0.0115
+}

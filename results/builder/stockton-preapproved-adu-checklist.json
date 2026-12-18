@@ -1,0 +1,356 @@
+{
+  "city": "Stockton",
+  "items": [
+    {
+      "item": 1,
+      "heading": "Submittal Checklist",
+      "item_quote": "Building Permit Application",
+      "verdict": "allowed",
+      "reason": "A building permit application is the ordinary vehicle for an ADU, and State ADU Law directs that such an application be considered and approved ministerially.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "heading": "Submittal Checklist",
+      "item_quote": "Owner Builder Form – if owner will be the permit holder",
+      "verdict": "allowed",
+      "reason": "The form applies only when the owner is the permit holder, and it is standard permit paperwork that does not restrict the ADU.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "heading": "Submittal Checklist",
+      "item_quote": "Digital copy of site plan (USB) – See page 2 for detailed example of site plan",
+      "verdict": "allowed",
+      "reason": "A site plan is standard application documentation, and the USB format is a filing detail that does not limit the ADU.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "heading": "Submittal Checklist",
+      "item_quote": "Hold Harmless Agreement",
+      "verdict": "unclear",
+      "reason": "No document addresses hold harmless agreements; State ADU Law bars additional standards, and HCD has treated other agreements extracted from ADU applicants as inconsistent with state law, so the answer is not settled here.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "support": [
+        {
+          "doc": "HCD:dana-point-adu-nov-121024",
+          "quote": "The City requires this waiver in addition to a deed restriction with the submission of an application, both of which are inconsistent with state law."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "heading": "Submittal Checklist",
+      "item_quote": "ADU Survey",
+      "verdict": "unclear",
+      "reason": "The documents do not say whether a one-time survey for a pre-approved ADU plan is an additional standard, while HCD has objected to pre- and post-construction survey mandates used to verify existing structures.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "support": [
+        {
+          "doc": "HCD:coronado-adu-findings-121025",
+          "quote": "The requirement for pre-and post-construction surveys markedly exceeds the City’s authority under Government Code section 66314 and is inconsistent with State ADU Law"
+        }
+      ],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "heading": "Additional Requirements",
+      "item_quote": "Newly constructed ADU’s may require a roof-mounted photovoltaic solar system – a separate permit is required. (The solar permit must have a final inspection approval prior to ADU final approval.)",
+      "verdict": "allowed",
+      "reason": "Newly constructed detached ADUs must meet the California Energy Code solar requirement, so a solar permit and its final inspection may be tied to ADU final approval.",
+      "law_cite": "California Energy Code (Title 24), as described by HCD",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "Yes, newly constructed ADUs are subject to the California Energy Code requirement (excluding manufactured homes) to provide solar systems if the unit(s) is a newly constructed, detached ADU (though some exceptions apply).",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "heading": "Additional Requirements",
+      "item_quote": "School fees may be applicable. A copy of the completed School Fee Compliance form and receipt for any applicable fees must be submitted to the City.",
+      "verdict": "allowed",
+      "reason": "School districts may levy school impact fees on ADUs over 500 square feet, and units under that size are treated as not increasing assessable space, so asking for the fee form and receipt is within the law.",
+      "law_cite": "Gov. Code 66311.5(c)(3)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "an accessory dwelling unit or junior accessory dwelling unit that contains less than 500 square feet of interior livable space shall ... be considered other residential construction that does not increase assessable space by 500 square feet.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "heading": "Permit Documents Provided at Issuance",
+      "item_quote": "Signed permit, Smoke and Carbon Declaration Form, Jobsite card, and Hold Harmless Agreement",
+      "verdict": "unclear",
+      "reason": "The signed permit, jobsite card and smoke/carbon form are ordinary code documents, but the hold harmless agreement is not addressed by any document, so the item as a whole is not settled.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "support": [
+        {
+          "doc": "HCD:dana-point-adu-nov-121024",
+          "quote": "The City requires this waiver in addition to a deed restriction with the submission of an application, both of which are inconsistent with state law."
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "heading": "Permit Documents Provided at Issuance",
+      "item_quote": "Approved Plans – Including stamped City plans and site plan",
+      "verdict": "allowed",
+      "reason": "Stamped approved plans are the normal product of a ministerial permit decision and impose nothing extra on the ADU.",
+      "law_cite": "Gov. Code 66316",
+      "law_doc": "LAW:gov-66316",
+      "law_quote": "shall provide an approval process that includes only ministerial provisions for the approval of accessory dwelling units and shall not include any discretionary processes, provisions, or requirements for those units, except as otherwise provided in this article.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 10,
+      "heading": "Permit Documents Provided at Issuance",
+      "item_quote": "Registered Energy Calcs (provided by the City)",
+      "verdict": "allowed",
+      "reason": "The Energy Code applies to ADUs, and the calculations are supplied by the City at issuance rather than demanded of the applicant.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Scale – Site plan must be drawn to scale",
+      "verdict": "allowed",
+      "reason": "A to-scale site plan is ordinary documentation that lets the City verify setbacks, and it places no limit on the ADU.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 12,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Orientation – Include North arrow",
+      "verdict": "allowed",
+      "reason": "A north arrow is a drafting convention on the site plan and imposes nothing on the ADU.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 13,
+      "heading": "Site Plan Requirements",
+      "item_quote": "House Footprint – Include garage, porch, patio, and all other structures on the property",
+      "verdict": "allowed",
+      "reason": "Showing the existing footprint and all structures is factual documentation of the lot, not a limit on the ADU.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 14,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Dimensions – Include distances to property lines and between structures",
+      "verdict": "allowed",
+      "reason": "Showing distances is documentation only; it does not itself set a separation or setback standard for the ADU.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 15,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Street Address & Main Streets – Must be included on site plan",
+      "verdict": "allowed",
+      "reason": "Including the address and main streets is basic application identification.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 16,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Property lines, sidewalks, driveways – Must be shown on site plan",
+      "verdict": "allowed",
+      "reason": "Showing property lines, sidewalks and driveways is factual documentation of existing conditions.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 17,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Gas – Show gas line, and provide length, diameter of pipe, and material",
+      "verdict": "allowed",
+      "reason": "Showing the gas line and its size and material is plumbing documentation for building code review, not a standard limiting the ADU.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 18,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Sewer – Show existing, where the connection will be made, length, material, and diameter of pipe.",
+      "verdict": "allowed",
+      "reason": "Showing the existing sewer line and connection point is documentation; for ADUs described in section 66323(a)(1) the City cannot require a new or separate connection or a capacity charge.",
+      "law_cite": "Gov. Code 66311.5(d)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity charge",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 19,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Electric – Show existing electrical main panel location and size and connection to ADU",
+      "verdict": "allowed",
+      "reason": "Showing the panel location, size and connection is documentation; for ADUs described in section 66323(a)(1) the City cannot require a new or separate connection or a capacity charge.",
+      "law_cite": "Gov. Code 66311.5(d)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity charge",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 20,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Utilities, Hydrants, Other Public Facilities – include PG&E power poles on property",
+      "verdict": "allowed",
+      "reason": "Showing utilities, hydrants and power poles is documentation of existing public facilities.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 21,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Easements – Public or private",
+      "verdict": "allowed",
+      "reason": "Showing recorded public or private easements is documentation of existing conditions on the lot.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 22,
+      "heading": "Site Plan Requirements",
+      "item_quote": "Existing & Proposed Structures, Accessory Structures – Include gazebos, sheds, swimming pool, and any other detached structures",
+      "verdict": "allowed",
+      "reason": "Listing existing and proposed structures is documentation the City needs to review where the ADU will sit, and it imposes no standard of its own.",
+      "law_cite": "Gov. Code 66317(a)(2)(B)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "If the permitting agency determines an application is incomplete, the permitting agency shall provide the applicant with a list of incomplete items and a description of how the application can be made complete.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 420448,
+  "cached_tokens": 419072,
+  "completion_tokens": 21412,
+  "ttft_s": 6.15,
+  "total_s": 308.11,
+  "cost_usd": 0.015
+}

@@ -1,0 +1,10 @@
+  [roseville-adu-checklist] prompt=420,218 cached=419,072 out=14,333 ttft=6.04s ttfa=215.44s total=234.82s
+{
+  "city": "Roseville",
+  "prompt_tokens": 420218,
+  "cached_tokens": 419072,
+  "completion_tokens": 14333,
+  "ttft_s": 6.04,
+  "total_s": 234.82,
+  "cost_usd": 0.0115
+}

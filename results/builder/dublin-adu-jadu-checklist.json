@@ -1,0 +1,811 @@
+{
+  "city": "Dublin",
+  "items": [
+    {
+      "item": 1,
+      "heading": "Additional Agency Approvals",
+      "item_quote": "Contact the Planning Division at (925) 833-6610 for rules and regulations regarding ADUs.",
+      "verdict": "allowed",
+      "reason": "Planning review of an ADU application is part of the ministerial permitting process, so the city may direct applicants to the planning division.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "heading": "Additional Agency Approvals",
+      "item_quote": "Approval must be attained from DSRSD prior to issuance of the City Building Permit.",
+      "verdict": "allowed",
+      "reason": "A water or sewer provider may review an ADU and charge proportionate fees, except for conversion units described in section 66323(a)(1).",
+      "law_cite": "Gov. Code 66311.5(e)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "For an accessory dwelling unit that is not described in paragraph (1) of subdivision (a) of Section 66323, a local agency, special district, or water corporation may require a new or separate utility connection directly between the accessory dwelling unit and the utility.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "heading": "Additional Agency Approvals",
+      "item_quote": "Fire staff reviews plans for conformance to projects exposed to any Fire Hazard Severity Zone.",
+      "verdict": "allowed",
+      "reason": "Fire-code review for construction in a hazard zone is a building-code requirement that applies to ADUs.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "A completed permit application worksheet.",
+      "verdict": "allowed",
+      "reason": "A completed application form is ordinary submittal material and does not restrict ADU creation.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Permit Application Form",
+      "verdict": "allowed",
+      "reason": "A permit application form is ordinary submittal material and does not restrict ADU creation.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Contractor’s City of Dublin Business License must be current.",
+      "verdict": "allowed",
+      "reason": "A business-license requirement applies to all construction work and is not an ADU-specific standard.",
+      "law_cite": "Gov. Code 66311",
+      "law_doc": "LAW:gov-66311",
+      "law_quote": "provisions in this ordinance relating to matters including unit size, parking, fees, and other requirements, are not so arbitrary, excessive, or burdensome so as to unreasonably restrict the ability of homeowners to create accessory dwelling units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Complete the ADU Permit/Plan Check Fee Waiver Form. This form is required for all ADUs regardless of size (square feet).",
+      "verdict": "allowed",
+      "reason": "A fee-waiver form is a procedural device that supports the statutory fee exemptions for ADUs.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Architectural and Structural Plans supporting the proposed design.",
+      "verdict": "allowed",
+      "reason": "Plans are needed to show compliance with the building standards that apply to dwellings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Structural calculations sets, stamped and signed by the licensed professional (as applicable).",
+      "verdict": "allowed",
+      "reason": "Stamped structural calculations are a building-code requirement for the proposed construction.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 10,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Complete Special Inspection & Testing Agreement form completed and signed by all parties (as applicable).",
+      "verdict": "allowed",
+      "reason": "Special inspection agreements are ordinary building-code administration for permitted work.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Title 24 energy reports signed by energy designer and owner (as applicable).",
+      "verdict": "allowed",
+      "reason": "Energy Code compliance documentation is part of the building standards that apply to new ADUs.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 12,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Waste Management Plan. [Required when the total project valuation is greater than or equal to $100,000.]",
+      "verdict": "allowed",
+      "reason": "A construction-waste plan is a general requirement tied to project valuation, not an ADU-specific restriction.",
+      "law_cite": "Gov. Code 66311",
+      "law_doc": "LAW:gov-66311",
+      "law_quote": "provisions in this ordinance relating to matters including unit size, parking, fees, and other requirements, are not so arbitrary, excessive, or burdensome so as to unreasonably restrict the ability of homeowners to create accessory dwelling units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 13,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "Plan check fee payment, if applicable.",
+      "verdict": "allowed",
+      "reason": "Plan check fees are processing fees that must be set under the Mitigation Fee Act framework, which State ADU Law incorporates.",
+      "law_cite": "Gov. Code 66311.5(a)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "Fees charged for the construction of accessory dwelling units or junior accessory dwelling units shall be determined in accordance with Chapter 5 (commencing with Section 66000) and Chapter 7 (commencing with Section 66012).",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 14,
+      "heading": "Plan Submittal for Construction",
+      "item_quote": "For all units (attached and detached), excluding JADUs, gas (if applicable) and electric meters must be separate from the main residence meters. Dublin Municipal Code §7.34.070(c)",
+      "verdict": "not_allowed",
+      "reason": "This applies to every ADU, including conversion ADUs described in section 66323(a)(1), for which a city may not require a new or separate utility connection, although it may for other ADUs.",
+      "law_cite": "Gov. Code 66311.5(d)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity charge",
+      "support": [
+        {
+          "doc": "HCD:san-marino-adu-findings-8262024",
+          "quote": "for ADUs described in paragraph (1) of subdivision (a) of Government Code Section 66323, a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the ADU and the utility or impose a related connection fee or capacity charge"
+        }
+      ],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 15,
+      "heading": "Minimum Plan Requirements",
+      "item_quote": "Plans can be prepared by anyone for ADUs of wood frame construction if the building is not more than two stories (including a basement).",
+      "verdict": "allowed",
+      "reason": "State law requires local agencies to allow at least two stories where the height limits and building code permit, so a two-story plan threshold is consistent.",
+      "law_cite": "Gov. Code 66321(b)(4)(D)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "This subparagraph shall not require a local agency to allow an accessory dwelling unit to exceed two stories.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 16,
+      "heading": "Cover Sheet and / or Site Plan",
+      "item_quote": "Job address / name and address of owner, contractor and contact person / address, phone number, title and registration of designer or design professional",
+      "verdict": "allowed",
+      "reason": "Project identification on the cover sheet is ordinary permit administration.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 17,
+      "heading": "Cover Sheet and / or Site Plan",
+      "item_quote": "Site plan identifying lot and building location / setback dimensions from new addition to all property lines and other existing buildings / location of easements and utilities / north arrow.",
+      "verdict": "allowed",
+      "reason": "A site plan showing setbacks and utilities is standard documentation for permit review.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 18,
+      "heading": "Architectural Plans",
+      "item_quote": "Floor plan identifying new and existing room uses / door and window schedule.",
+      "verdict": "allowed",
+      "reason": "A floor plan and door and window schedule are ordinary architectural submittal items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 19,
+      "heading": "Architectural Plans",
+      "item_quote": "Details for stairs, handrails, guards, decks / occupancy separation elements and fire rating details (when applicable).",
+      "verdict": "allowed",
+      "reason": "These are building-code details for life safety and construction.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 20,
+      "heading": "Architectural Plans",
+      "item_quote": "Attic and under floor vent calculations.",
+      "verdict": "allowed",
+      "reason": "Vent calculations are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 21,
+      "heading": "Architectural Plans",
+      "item_quote": "Exterior elevations identifying construction materials / wall covering specifications and fire rating (*if located on fire hazardous area or within fire setbacks) / maximum building height and fireplace height.",
+      "verdict": "allowed",
+      "reason": "Elevations with materials and height are standard building-permit documentation.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 22,
+      "heading": "Structural Plans",
+      "item_quote": "Structural identification of floor framing / roof framing / wall framing / location of shear walls and associated schedule.",
+      "verdict": "allowed",
+      "reason": "Structural framing and shear-wall information is required for building-code review.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 23,
+      "heading": "Structural Plans",
+      "item_quote": "Foundation plan / new footing details / connection to existing foundation system / reinforcement.",
+      "verdict": "allowed",
+      "reason": "Foundation and reinforcement details are building-code requirements.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 24,
+      "heading": "Structural Plans",
+      "item_quote": "Manufactured truss diagram (calculations stamped and wet signed by design professional).",
+      "verdict": "allowed",
+      "reason": "Stamped truss calculations are standard structural submittal items.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 25,
+      "heading": "Structural Plans",
+      "item_quote": "Soils report prepared by a licensed professional if: a) the dwelling unit is 750 ft² or larger or b) if less than 750 ft²and the City does not have a copy of the original soils report on file.",
+      "verdict": "allowed",
+      "reason": "A geotechnical report supports structural design under the building code and is not an ADU-specific restriction.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 26,
+      "heading": "Structural Plans",
+      "item_quote": "Note: For attached ADUs/JADUs, the proposed foundation design shall be similar to the existing foundation (e.g., pier and grade beam with new pier and grade beam).",
+      "verdict": "allowed",
+      "reason": "This is a structural-safety requirement for connecting new work to an existing foundation.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 27,
+      "heading": "Mechanical / Electrical / Plumbing Plans",
+      "item_quote": "Mechanical Plans - Identify all supply and return air registers / HVAC and AC equipment size, exhaust systems, location, access.",
+      "verdict": "allowed",
+      "reason": "Mechanical plans are required for building-code compliance.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 28,
+      "heading": "Mechanical / Electrical / Plumbing Plans",
+      "item_quote": "Electrical Plans - Identify size and location of main and sub-panels / electrical outlet receptacles, switches, light fixtures and types (TR, GFCI, WP).",
+      "verdict": "allowed",
+      "reason": "Electrical plans are required for building-code compliance.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 29,
+      "heading": "Mechanical / Electrical / Plumbing Plans",
+      "item_quote": "Plumbing Plans - Identify size and location of piping / materials / gas piping (if applicable) calculations.",
+      "verdict": "allowed",
+      "reason": "Plumbing plans are required for building-code compliance.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 30,
+      "heading": "Mechanical / Electrical / Plumbing Plans",
+      "item_quote": "Separate gas (if applicable) and electrical meters are required for detached units. Dublin Municipal Code §7.34.070(c)",
+      "verdict": "unclear",
+      "reason": "Whether this is lawful depends on whether the detached ADU is a conversion of existing space, for which no separate connection may be required, or new construction, for which one may be required.",
+      "law_cite": "Gov. Code 66311.5(d)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "For an accessory dwelling unit or a junior accessory dwelling unit described in paragraph (1) of subdivision (a) of Section 66323, a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 31,
+      "heading": "Special Inspection & Testing Agreement",
+      "item_quote": "Special Inspection & Testing Agreement forms completed and signed by all parties prior to permit issuance (as applicable).",
+      "verdict": "allowed",
+      "reason": "Special inspection agreements are ordinary building-code administration.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 32,
+      "heading": "Special Inspection & Testing Agreement",
+      "item_quote": "Note: The design engineer of record may perform the required inspections in lieu of a Special Inspection Agency on a case-by-case basis.",
+      "verdict": "allowed",
+      "reason": "This note merely offers an alternative inspection option and imposes no ADU restriction.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 33,
+      "heading": "Title 24 Energy Compliance",
+      "item_quote": "Mandatory forms completed, signed and reproduced on plans. Photovoltaic (solar) systems must be included in the energy report.",
+      "verdict": "allowed",
+      "reason": "Energy Code documentation, including any required solar, is a building standard applicable to new ADUs.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 34,
+      "heading": "Photovoltaic/Solar Plans",
+      "item_quote": "Per California Energy Code § CEC 150.1(c)14: All new detached dwelling units shall have a photovoltaic (PV) system meeting the minimum qualification requirements as determined by the California Energy Code and energy report. Attached units and garage conversions are not subject to this requirement.",
+      "verdict": "allowed",
+      "reason": "HCD's handbook confirms that the Energy Code solar requirement applies to newly constructed detached ADUs and not to conversions.",
+      "law_cite": "Cal. Energy Code; HCD ADU Handbook",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "newly constructed ADUs are subject to the California Energy Code requirement (excluding manufactured homes) to provide solar systems if the unit(s) is a newly constructed, detached ADU",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 35,
+      "heading": "All Electric Buildings",
+      "item_quote": "Per Dublin Municipal Code §7.94.050 and §7.94.070, All newly constructed buildings shall be all-electric buildings.",
+      "verdict": "allowed",
+      "reason": "This is a local building-code amendment applicable to new construction, and State ADU Law defers to local building standards for dwellings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 36,
+      "heading": "All Electric Buildings",
+      "item_quote": "Per Dublin Municipal Code §7.94.060, Electric Vehicle Service Equipment (EVSE) required for detached new construction.",
+      "verdict": "allowed",
+      "reason": "An EVSE requirement for detached new construction is a building-code standard, not an ADU-specific limit.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 37,
+      "heading": "Fire Separation Distance",
+      "item_quote": "The distance measured from the building face to one of the following: 1. To the closest interior lot line. 2. To the centerline of a street, alley, or public way, 3. To an imaginary line between two buildings on the lot",
+      "verdict": "allowed",
+      "reason": "Fire-separation measurement is a building-code concept used to set fire-resistance ratings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 38,
+      "heading": "Fire Separation Distance",
+      "item_quote": "*Note: required fire-resistance ratings differ for fire sprinklered dwellings. Refer to CRC Table R302.1(2)",
+      "verdict": "allowed",
+      "reason": "This is a building-code note about fire-resistance ratings.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 39,
+      "heading": "Flood Zone Verification",
+      "item_quote": "Complete two elevation certificates if property is in either A, AE or AO flood zones.",
+      "verdict": "allowed",
+      "reason": "Floodplain elevation certificates are ordinary building-permit requirements for property in a flood zone.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 40,
+      "heading": "Fire Hazard Severity Zone",
+      "item_quote": "Comply with construction requirements for buildings located in the Fire Hazard Severity Zone; see the California Wildland-Urban Interface Code for additional information.",
+      "verdict": "allowed",
+      "reason": "Wildland-urban interface construction standards are building-code requirements that apply to ADUs.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 41,
+      "heading": "Design Criteria",
+      "item_quote": "The City of Dublin has adopted the following codes and amendments:",
+      "verdict": "allowed",
+      "reason": "The adopted California Building Standards Code and local amendments govern construction of ADUs.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 42,
+      "heading": "Design Criteria",
+      "item_quote": "Wind speed design factor: Vult = 92 mph",
+      "verdict": "allowed",
+      "reason": "Wind, seismic and climate design parameters are engineering criteria, not ADU restrictions.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 43,
+      "heading": "Plan Check Time",
+      "item_quote": "Please allow 10 business days for each review.",
+      "verdict": "allowed",
+      "reason": "This is an advisory estimate of review time and does not displace the statutory 60-day approval or denial deadline.",
+      "law_cite": "Gov. Code 66317(a)(3)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "The permitting agency shall either approve or deny the application to create or serve an accessory dwelling unit within 60 days from the date the permitting agency receives a completed application if there is an existing single-family or multifamily dwelling on the lot.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 44,
+      "heading": "Permit Issuance",
+      "item_quote": "Proof of current contractor’s license / business license / Worker’s Compensation insurance (for contractors only)",
+      "verdict": "allowed",
+      "reason": "Contractor and workers' compensation verification applies to all permitted construction.",
+      "law_cite": "Gov. Code 66311",
+      "law_doc": "LAW:gov-66311",
+      "law_quote": "provisions in this ordinance relating to matters including unit size, parking, fees, and other requirements, are not so arbitrary, excessive, or burdensome so as to unreasonably restrict the ability of homeowners to create accessory dwelling units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 45,
+      "heading": "Permit Issuance",
+      "item_quote": "Prior approval of the Waste Management Plan (if valuation is $100,000 or greater)",
+      "verdict": "allowed",
+      "reason": "A construction-waste plan tied to valuation is a general requirement, not an ADU-specific standard.",
+      "law_cite": "Gov. Code 66311",
+      "law_doc": "LAW:gov-66311",
+      "law_quote": "provisions in this ordinance relating to matters including unit size, parking, fees, and other requirements, are not so arbitrary, excessive, or burdensome so as to unreasonably restrict the ability of homeowners to create accessory dwelling units",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 46,
+      "heading": "Permit Issuance",
+      "item_quote": "Dublin School District fees (if applicable, for square footage 750 square feet or greater)",
+      "verdict": "allowed",
+      "reason": "School districts may charge impact fees for ADUs larger than 500 square feet, so the city's 750-square-foot threshold is less restrictive than the statute allows.",
+      "law_cite": "Gov. Code 66311.5(c)(3); Education Code 17620",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "School districts are authorized to, but do not have to, levy impact fees for ADUs larger than 500 square feet of interior livable space",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 47,
+      "heading": "Permit Issuance",
+      "item_quote": "Outstanding building fee payment.",
+      "verdict": "allowed",
+      "reason": "Outstanding permit fees are ordinary charges that must be set consistently with the Mitigation Fee Act framework.",
+      "law_cite": "Gov. Code 66311.5(a)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "Fees charged for the construction of accessory dwelling units or junior accessory dwelling units shall be determined in accordance with Chapter 5 (commencing with Section 66000) and Chapter 7 (commencing with Section 66012).",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 48,
+      "heading": "Permit Issuance",
+      "item_quote": "Please print the necessary documents (permit record, approved forms, all stamped construction documents, and inspection record card).",
+      "verdict": "allowed",
+      "reason": "This is an administrative instruction for assembling permit documents.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 49,
+      "heading": "Permit Issuance",
+      "item_quote": "One set of approved plans must be maintained at the construction site until the final inspection has been made.",
+      "verdict": "allowed",
+      "reason": "Keeping approved plans on site is a standard building-code inspection requirement.",
+      "law_cite": "Gov. Code 66314(d)(8)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Local building code requirements that apply to detached dwellings, except that the construction of an accessory dwelling unit shall not constitute a Group R occupancy change under the local building code",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 50,
+      "heading": "Inspections",
+      "item_quote": "When you are ready for your inspection(s) please do so from your project in CSS.",
+      "verdict": "allowed",
+      "reason": "This is an administrative instruction about scheduling inspections.",
+      "law_cite": "Gov. Code 66328",
+      "law_doc": "LAW:gov-66328",
+      "law_quote": "A local agency shall not issue a certificate of occupancy for an accessory dwelling unit before the local agency issues a certificate of occupancy for the primary dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 51,
+      "heading": "Inspections",
+      "item_quote": "Online inspections can be scheduled each day up until 5:00 AM the day of your inspection. The inspection record card, the permit and all required energy form(s) must be presented to the City Building Inspector before each inspection.",
+      "verdict": "allowed",
+      "reason": "Inspection scheduling and record-card presentation are ordinary building-department procedures.",
+      "law_cite": "Gov. Code 66328",
+      "law_doc": "LAW:gov-66328",
+      "law_quote": "A local agency shall not issue a certificate of occupancy for an accessory dwelling unit before the local agency issues a certificate of occupancy for the primary dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 52,
+      "heading": "Inspections",
+      "item_quote": "Please note, when inspectors schedule their routes each morning (Mon-Fri) the applicant will receive an email notification with the start time of the 2-hour inspection window.",
+      "verdict": "allowed",
+      "reason": "This is an administrative note about inspection scheduling.",
+      "law_cite": "Gov. Code 66328",
+      "law_doc": "LAW:gov-66328",
+      "law_quote": "A local agency shall not issue a certificate of occupancy for an accessory dwelling unit before the local agency issues a certificate of occupancy for the primary dwelling.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 53,
+      "heading": "Questions",
+      "item_quote": "Contact the Building & Safety Division at (925) 833-6620 for inquiries on plan check, building fees, and school district fees.",
+      "verdict": "allowed",
+      "reason": "This is contact information for applicants and imposes no requirement.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 422175,
+  "cached_tokens": 419072,
+  "completion_tokens": 29238,
+  "ttft_s": 5.83,
+  "total_s": 394.73,
+  "cost_usd": 0.0191
+}

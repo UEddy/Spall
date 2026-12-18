@@ -1,0 +1,626 @@
+{
+  "city": "Sacramento",
+  "items": [
+    {
+      "item": 1,
+      "heading": "Option 2: Compliance with AB 2533 (Health & Safety Code 17920.3)",
+      "item_quote": "As a note, the fire apparatus access/road shall comply with the requirements of the California Fire Code §503 and local amendments.",
+      "verdict": "unclear",
+      "reason": "Fire-safety standards can apply to ADUs, but the documents do not say whether a city may condition legalizing a pre-2020 unpermitted ADU on bringing the road up to California Fire Code section 503.",
+      "law_cite": "Gov. Code 66311.7(a)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding any other law, and except as otherwise provided in subdivision (b), a local agency shall not deny a permit for an unpermitted accessory dwelling unit or an unpermitted junior accessory dwelling unit that was constructed before January 1, 2020, due to either of the following:",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 2,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(1) Lack of, or improper water closet, lavatory, or bathtub or shower in a dwelling unit.",
+      "verdict": "allowed",
+      "reason": "This is a Health and Safety Code section 17920.3 condition, so the city may require it be corrected before permitting a pre-2020 unpermitted ADU; showing the required fixtures on plans is how compliance is shown.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 3,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(2) Lack of, or improper water closets, lavatories, and bathtubs or showers per number of guests in a hotel.",
+      "verdict": "unclear",
+      "reason": "An ADU is a dwelling unit, not a hotel, so this condition has no apparent application and the documents do not say how a city must treat an inapplicable section 17920.3 entry.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 4,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(3) Lack of, or improper kitchen sink.",
+      "verdict": "allowed",
+      "reason": "This is a section 17920.3 condition that the city may require be corrected, and showing the kitchen sink on plans is part of demonstrating that correction.",
+      "law_cite": "Gov. Code 66311.7(a)(1)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "The accessory dwelling unit or junior accessory dwelling unit is in violation of building standards pursuant to Article 1 (commencing with Section 17960) of Chapter 5 of Part 1.5 of Division 13 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 5,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(4) Lack of hot and cold running water to plumbing fixtures in a hotel.",
+      "verdict": "unclear",
+      "reason": "This entry addresses hotels rather than dwelling units, and the documents do not address how it applies to an ADU.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 6,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(5) Lack of hot and cold running water to plumbing fixtures in a dwelling unit.",
+      "verdict": "allowed",
+      "reason": "Lack of hot and cold running water is a section 17920.3 condition that the city may require be corrected before permitting a pre-2020 unpermitted ADU.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 7,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(6) Lack of adequate heating.",
+      "verdict": "allowed",
+      "reason": "Inadequate heating is listed in section 17920.3, so requiring it be corrected is within the city's authority for a pre-2020 unpermitted unit.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 8,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(7) Lack of, or improper operation of required ventilating equipment.",
+      "verdict": "allowed",
+      "reason": "This is a section 17920.3 condition and may be required to be corrected as part of a legalization permit.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 9,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(8) Lack of minimum amounts of natural light and ventilation required by this code.",
+      "verdict": "allowed",
+      "reason": "Insufficient natural light and ventilation is a section 17920.3 condition, so it may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 10,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(9) Room and space dimensions less than required by this code.",
+      "verdict": "allowed",
+      "reason": "Undersized rooms are a section 17920.3 condition that the city may require be corrected, and room uses and dimensions on plans show how that is done.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 11,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(10) Lack of required electrical lighting.",
+      "verdict": "allowed",
+      "reason": "Missing required electrical lighting is a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 12,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(11) Dampness of habitable rooms.",
+      "verdict": "allowed",
+      "reason": "Dampness of habitable rooms is listed in section 17920.3 and may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 13,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(12) Infestation of insects, vermin, or rodents as determined by a health officer or, if an agreement does not exist with an agency that has a health officer, the infestation can be determined by a code enforcement officer, as defined in Section 829.5 of the Penal Code, upon successful completion of a course of study in the appropriate subject matter as determined by the local jurisdiction.",
+      "verdict": "allowed",
+      "reason": "Infestation is a section 17920.3 condition that the city may require be corrected, and the statute itself supplies the determination process quoted here.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 14,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(13) Visible mold growth, as determined by a health officer or a code enforcement officer, as defined in Section 829.5 of the Penal Code, excluding the presence of mold that is minor and found on surfaces that can accumulate moisture as part of their properly functioning and intended use.",
+      "verdict": "allowed",
+      "reason": "Visible mold growth meeting this description is a section 17920.3 condition that may be required to be corrected, with the statutory exclusions the city has reproduced.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 15,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(14) General dilapidation or improper maintenance.",
+      "verdict": "allowed",
+      "reason": "General dilapidation is a section 17920.3 condition that the city may require be corrected before permitting a pre-2020 unpermitted ADU.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 16,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(15) Lack of connection to required sewage disposal system.",
+      "verdict": "allowed",
+      "reason": "Lack of connection to a required sewage disposal system is a section 17920.3 condition that may be required to be corrected, and plans showing the connection are how that is demonstrated.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 17,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(16) Lack of adequate garbage and rubbish storage and removal facilities, as determined by a health officer or, if an agreement does not exist with an agency that has a health officer, the lack of adequate garbage and rubbish removal facilities can be determined by a code enforcement officer as defined in Section 829.5 of the Penal Code.",
+      "verdict": "allowed",
+      "reason": "Inadequate garbage and rubbish storage or removal is a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 18,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(1) Deteriorated or inadequate foundations",
+      "verdict": "allowed",
+      "reason": "Inadequate foundations are a section 17920.3 condition that may be required to be corrected, and footing details on plans demonstrate the fix.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 19,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(2) Defective or deteriorated flooring or floor supports.",
+      "verdict": "allowed",
+      "reason": "Defective flooring or floor supports are a section 17920.3 condition that the city may require be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 20,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(3) Flooring or floor supports of insufficient size to carry imposed loads with safety.",
+      "verdict": "allowed",
+      "reason": "Undersized floor supports are a section 17920.3 condition, and requiring framing details on plans is a way of showing the correction.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 21,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(4) Members of walls, partitions, or other vertical supports that split, lean, list, or buckle due to defective material or deterioration.",
+      "verdict": "allowed",
+      "reason": "Split or buckled vertical supports are a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 22,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(5) Members of walls, partitions, or other vertical supports that are of insufficient size to carry imposed loads with safety.",
+      "verdict": "allowed",
+      "reason": "Undersized vertical supports are a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 23,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(6) Members of ceilings, roofs, ceiling and roof supports, or other horizontal members that sag, split, or buckle due to defective material or deterioration.",
+      "verdict": "allowed",
+      "reason": "Sagging or split horizontal members are a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 24,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(7) Members of ceilings, roofs, ceiling and roof supports, or other horizontal members that are of insufficient size to carry imposed loads with safety.",
+      "verdict": "allowed",
+      "reason": "Undersized horizontal members are a section 17920.3 condition, and requiring span and spacing details on plans shows how the correction is made.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 25,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(8) Fireplaces or chimneys that list, bulge, or settle due to defective material or deterioration.",
+      "verdict": "allowed",
+      "reason": "A listing or bulging fireplace or chimney is a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 26,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(9) Fireplaces or chimneys that are of insufficient size or strength to carry imposed loads with safety.",
+      "verdict": "allowed",
+      "reason": "Insufficient chimney strength is a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 27,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(a) Any nuisance",
+      "verdict": "allowed",
+      "reason": "A nuisance is one of the conditions listed in section 17920.3 that the city may require be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 28,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(b) All wiring, except that which conformed with all applicable laws in effect at the time of installation if it is currently in good and safe condition and working properly.",
+      "verdict": "allowed",
+      "reason": "This is a section 17920.3 condition, and the statute's own exception for wiring that was legal when installed and is still safe is carried over.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 29,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(c) All plumbing, except plumbing that conformed with all applicable laws in effect at the time of installation and has been maintained in good condition, or that may not have conformed with all applicable laws in effect at the time of installation but is currently in good and safe condition and working properly, and that is free of cross connections and siphonage between fixtures.",
+      "verdict": "allowed",
+      "reason": "This is a section 17920.3 condition, and it keeps the statutory exceptions for plumbing that is currently safe and working.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 30,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(d) All mechanical equipment, including vents, except equipment that conformed with all applicable laws in effect at the time of installation and that has been maintained in good and safe condition, or that may not have conformed with all applicable laws in effect at the time of installation but is currently in good and safe condition and working properly.",
+      "verdict": "allowed",
+      "reason": "Mechanical equipment defects are a section 17920.3 condition, subject to the statutory exception the form reproduces.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 31,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(1) Deteriorated, crumbling, or loose plaster.",
+      "verdict": "allowed",
+      "reason": "Deteriorated plaster is a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 32,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(2) Deteriorated or ineffective waterproofing of exterior walls, roofs, foundations, or floors, including broken windows or doors.",
+      "verdict": "allowed",
+      "reason": "Ineffective waterproofing is a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 33,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(3) Defective or lack of weather protection for exterior wall coverings, including lack of paint, or weathering due to lack of paint or other approved protective covering",
+      "verdict": "allowed",
+      "reason": "Missing weather protection is a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 34,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(4) Broken, rotted, split, or buckled exterior wall coverings or roof coverings.",
+      "verdict": "allowed",
+      "reason": "Broken or rotted exterior or roof coverings are a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 35,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(h) Any building or portion thereof, device, apparatus, equipment, combustible waste, or vegetation that, in the opinion of the chief of the fire department or the chief’s deputy, is in such a condition as to cause a fire or explosion or provide a ready fuel to augment the spread and intensity of fire or explosion arising from any cause.",
+      "verdict": "allowed",
+      "reason": "This fire or explosion hazard is a section 17920.3 condition, and the statute itself assigns the judgment to the fire chief or deputy.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 36,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(i) All materials of construction, except those that are specifically allowed or approved by this code, and that have been adequately maintained in good and safe condition.",
+      "verdict": "allowed",
+      "reason": "Unapproved or badly maintained construction materials are a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 37,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(j) Those premises on which an accumulation of weeds, vegetation, junk, dead organic matter, debris, garbage, offal, rodent harborages, stagnant water, combustible materials, and similar materials or conditions constitute fire, health, or safety hazards.",
+      "verdict": "allowed",
+      "reason": "Accumulations creating fire, health or safety hazards are a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 38,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(k) Any building or portion thereof that is determined to be an unsafe building due to inadequate maintenance, in accordance with the latest edition of the Uniform Building Code.",
+      "verdict": "allowed",
+      "reason": "A building deemed substandard for inadequate maintenance falls within section 17920.3, which the statute allows the city to enforce through this permit process.",
+      "law_cite": "Gov. Code 66311.7(c)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "This section shall not apply to a building that is deemed substandard pursuant to Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 39,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(l) All buildings or portions thereof not provided with adequate exit facilities as required by this code, except those buildings or portions thereof whose exit facilities conformed with all applicable laws at the time of their construction and that have been adequately maintained and increased in relation to any increase in occupant load, alteration or addition, or any change in occupancy.",
+      "verdict": "allowed",
+      "reason": "Inadequate exits are a section 17920.3 condition that may be required to be corrected, subject to the statutory exception for exits that were legal and properly maintained.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 40,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(n) All buildings or portions thereof occupied for living, sleeping, cooking, or dining purposes that were not designed or intended to be used for those occupancies.",
+      "verdict": "allowed",
+      "reason": "Space occupied for purposes it was not designed for is a section 17920.3 condition that may be required to be corrected.",
+      "law_cite": "Gov. Code 66311.7(b)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding subdivision (a), a local agency may deny a permit for an accessory dwelling unit or junior accessory dwelling unit subject to subdivision (a) if the local agency makes a finding that correcting the violation is necessary to comply with the standards specified in Section 17920.3 of the Health and Safety Code.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": false,
+        "law_quote": true
+      }
+    },
+    {
+      "item": 41,
+      "heading": "AB 2533 Substandard Housing Checklist",
+      "item_quote": "(o) Inadequate structural resistance to horizontal forces.",
+      "verdict": "allowed",
+      "reason": "Inadequate lateral resistance is a section 17920.3 condition, and the statute directs the agency to approve the permits needed to correct health and safety noncompliance, which the engineered or braced-wall plan options serve.",
+      "law_cite": "Gov. Code 66311.7(f)",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "If the inspector finds noncompliance with health and safety standards, the local agency shall not penalize an applicant for having the unpermitted accessory dwelling unit or junior accessory dwelling unit and shall approve necessary permits to correct noncompliance with health and safety standards.",
+      "support": [],
+      "quote_checks": {
+        "item_quote": true,
+        "law_quote": true
+      }
+    }
+  ],
+  "prompt_tokens": 422030,
+  "cached_tokens": 0,
+  "completion_tokens": 20732,
+  "ttft_s": 27.87,
+  "total_s": 304.43,
+  "cost_usd": 0.0526
+}

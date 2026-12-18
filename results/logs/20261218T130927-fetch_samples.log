@@ -1,0 +1,3 @@
+  sample sacramento-ab2533-checklist: 9,761 chars
+  FAIL sample san-diego-county-pds607: ReadTimeout: HTTPSConnectionPool(host='www.sandiegocounty.gov', port=443): Read timed out. (read timeout=60)
+  sample dublin-adu-jadu-checklist: 10,823 chars

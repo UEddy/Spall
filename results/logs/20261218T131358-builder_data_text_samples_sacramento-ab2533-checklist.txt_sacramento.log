@@ -1,0 +1,10 @@
+  [sacramento-ab2533-checklist] prompt=422,030 cached=0 out=20,732 ttft=27.87s ttfa=213.68s total=304.43s
+{
+  "city": "Sacramento",
+  "prompt_tokens": 422030,
+  "cached_tokens": 0,
+  "completion_tokens": 20732,
+  "ttft_s": 27.87,
+  "total_s": 304.43,
+  "cost_usd": 0.0526
+}

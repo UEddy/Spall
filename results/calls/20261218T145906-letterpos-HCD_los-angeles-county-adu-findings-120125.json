@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "letterpos-HCD:los-angeles-county-adu-findings-120125",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 7239,
+    "corpus_sha": "spall-a8ef9dbcd037333ae5ac8a355815b0643f789861",
+    "question": "The loaded document is one HCD letter. List every position it takes on a kind of local ADU\nrule: a rule HCD accepts, a rule it rejects or asks the city to change, or a way it reads a statute\nor handbook passage. Skip greetings, boilerplate and the history of the review.\n\nReturn a JSON array:\n{\n  \"topic\": \"one of the topic names above\",\n  \"rule\": \"the kind of local rule, in a few plain words\",\n  \"position\": \"one sentence: what this letter says about it\",\n  \"quote\": \"verbatim words from the letter showing the position\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "letterpos-HCD:los-angeles-county-adu-findings-120125",
+    "text": "This HCD findings letter takes positions on five kinds of local ADU rules in Los Angeles County's Ordinance No. 2025-0029.\n\n```json\n[\n  {\n    \"topic\": \"unit_size_and_count\",\n    \"rule\": \"Unit allowance table (single-family and multifamily)\",\n    \"position\": \"HCD reads the Ordinance as reflecting only the units and formats allowed under Government Code section 66323(a), and says units created under section 66314 must also be reflected to enable maximum unit allowances.\",\n    \"quote\": \"The County must amend the Ordinance to specifically include units subject to Government Code section 66314.\"\n  },\n  {\n    \"topic\": \"unit_size_and_count\",\n    \"rule\": \"Detached ADUs on a lot with a multifamily dwelling\",\n    \"position\": \"HCD reads Government Code section 66323(a)(4)(A)(ii) as requiring ministerial approval of up to eight detached ADUs on a lot with an existing multifamily dwelling (capped by the number of existing units), so the Ordinance's two-ADU allowance is too low.\",\n    \"quote\": \"The County must amend the Ordinance to provide for up to eight ADUs on a lot with an existing multifamily dwelling.\"\n  },\n  {\n    \"topic\": \"height\",\n    \"rule\": \"Maximum height for attached ADUs\",\n    \"position\": \"HCD says the Ordinance's 16-, 18- and 20-foot height limits track subdivisions (b)(4)(A) through (C) of section 66321 but leave out the (b)(4)(D) allowance for attached ADUs.\",\n    \"quote\": \"However, the Ordinance omits reference to the conditions required by subdivision (b)(4)(D)\"\n  },\n  {\n    \"topic\": \"setbacks\",\n    \"rule\": \"Siting conditions and front-setback placement of ADUs\",\n    \"position\": \"HCD reads Government Code section 66321(b)(3) as protecting at least an 800-square-foot unit and barring setbacks and siting conditions that preclude it, so the Ordinance's rear-to-side-to-front-yard sequencing is inconsistent with State ADU Law.\",\n    \"quote\": \"The County\u2019s Ordinance restricting the location of ADUs is inconsistent with State ADU Law. Accordingly, the County must amend the Ordinance to remove this limiting language.\"\n  },\n  {\n    \"topic\": \"design_and_objective_standards\",\n    \"rule\": \"Preservation of character-defining features\",\n    \"position\": \"HCD reads Government Code section 66314(b)(1) as requiring only objective standards, and treats the term \\\"Character-defining features\\\" as subjective and inconsistent with State ADU Law.\",\n    \"quote\": \"The County must amend the Ordinance to remove subjective standards and apply only objective development standards.\"\n  }\n]\n```",
+    "reasoning_chars": 15309,
+    "prompt_tokens": 2369,
+    "cached_tokens": 384,
+    "completion_tokens": 3049,
+    "reasoning_tokens": 2458,
+    "ttft_s": 0.26,
+    "ttfa_s": 42.85,
+    "total_s": 51.28,
+    "cost_usd": 0.0017,
+    "cache_key": "spall-a8ef9dbcd037333ae5ac8a355815b0643f789861",
+    "approx_prompt_tokens": 1940,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "letterpos-HCD:fountain-valley-adu-findings-120624",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 6033,
+    "corpus_sha": "spall-17ea830c2e4e3d2ae0f24ada4bcc1e78bc59f1b2",
+    "question": "The loaded document is one HCD letter. List every position it takes on a kind of local ADU\nrule: a rule HCD accepts, a rule it rejects or asks the city to change, or a way it reads a statute\nor handbook passage. Skip greetings, boilerplate and the history of the review.\n\nReturn a JSON array:\n{\n  \"topic\": \"one of the topic names above\",\n  \"rule\": \"the kind of local rule, in a few plain words\",\n  \"position\": \"one sentence: what this letter says about it\",\n  \"quote\": \"verbatim words from the letter showing the position\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "letterpos-HCD:fountain-valley-adu-findings-120624",
+    "text": "```json\n[\n  {\n    \"topic\": \"unit_size_and_count\",\n    \"rule\": \"detached ADU cap on multifamily lots\",\n    \"position\": \"HCD notes that state law allows up to eight detached ADUs on an existing multifamily lot, capped at the number of existing units, and up to two on a proposed multifamily lot.\",\n    \"quote\": \"up to 8 detached ADUs to be created on a lot with an existing multifamily dwelling, provided that the number of ADUs does not exceed the number of existing units on the lot, and up to 2 detached ADUs on a lot with a proposed multifamily dwelling.\"\n  },\n  {\n    \"topic\": \"definitions_and_other\",\n    \"rule\": \"ordinance code references\",\n    \"position\": \"HCD asks the City to amend references to Government Code sections deleted by SB 477 and replaced by the 66310-66342 chapter.\",\n    \"quote\": \"The City must amend the Ordinance to refer to the correct code sections.\"\n  },\n  {\n    \"topic\": \"fire_safety_and_building_code\",\n    \"rule\": \"fire sprinkler trigger\",\n    \"position\": \"HCD asks the City to add the omitted allowance that building an ADU must not trigger sprinklers in the existing primary dwelling.\",\n    \"quote\": \"The construction of an accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing primary dwelling.\"\n  },\n  {\n    \"topic\": \"owner_occupancy_and_deed_restrictions\",\n    \"rule\": \"deed covenant and rental term\",\n    \"position\": \"HCD says the covenant is an additional standard that cannot be imposed and asks the City to remove it.\",\n    \"quote\": \"A deed restriction would be an \u201cadditional standard\u201d and thus cannot be imposed. The City must remove these unlawful provisions from the Ordinance.\"\n  }\n]\n```",
+    "reasoning_chars": 12026,
+    "prompt_tokens": 2328,
+    "cached_tokens": 0,
+    "completion_tokens": 2510,
+    "reasoning_tokens": 2111,
+    "ttft_s": 0.82,
+    "ttfa_s": 26.16,
+    "total_s": 28.72,
+    "cost_usd": 0.0015,
+    "cache_key": "spall-17ea830c2e4e3d2ae0f24ada4bcc1e78bc59f1b2",
+    "approx_prompt_tokens": 1639,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "letterpos-HCD:upland-adu-findings-070825",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 7762,
+    "corpus_sha": "spall-631e7afd896c92f64db947a5bc323b02815acc2f",
+    "question": "The loaded document is one HCD letter. List every position it takes on a kind of local ADU\nrule: a rule HCD accepts, a rule it rejects or asks the city to change, or a way it reads a statute\nor handbook passage. Skip greetings, boilerplate and the history of the review.\n\nReturn a JSON array:\n{\n  \"topic\": \"one of the topic names above\",\n  \"rule\": \"the kind of local rule, in a few plain words\",\n  \"position\": \"one sentence: what this letter says about it\",\n  \"quote\": \"verbatim words from the letter showing the position\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "letterpos-HCD:upland-adu-findings-070825",
+    "text": "```json\n[\n  {\n    \"topic\": \"definitions_and_other\",\n    \"rule\": \"severability clause\",\n    \"position\": \"HCD says the severability clause implies parts of the ordinance stay valid even when others do not, so the city must remove it and apply state standards when its ADU ordinance fails to meet the article's requirements.\",\n    \"quote\": \"The City must remove the Severability clause and apply the standards under Government Code sections 66310-66342 when the existing accessory dwelling unit ordinance fails to meet the requirements of this article.\"\n  },\n  {\n    \"topic\": \"definitions_and_other\",\n    \"rule\": \"definitions of \\\"attached\\\" and \\\"detached\\\" ADUs\",\n    \"position\": \"HCD reads the statute to allow attachment through a shared wall, floor or ceiling, and says defining \\\"attached\\\" only by a common wall unlawfully restricts what the statute permits.\",\n    \"quote\": \"The City must amend these definitions to remove the unlawful restriction and reflect State ADU Law.\"\n  },\n  {\n    \"topic\": \"definitions_and_other\",\n    \"rule\": \"definition of \\\"primary dwelling\\\"\",\n    \"position\": \"HCD reads the statutory ADU definition as covering lots with single-family or multifamily dwellings, so a definition limited to a single-family primary dwelling is inconsistent with state law.\",\n    \"quote\": \"The Ordinance fails to include multifamily dwellings and therefore is inconsistent with State ADU Law. The City must amend the Ordinance to include both single-family and multifamily dwellings.\"\n  },\n  {\n    \"topic\": \"owner_occupancy_and_deed_restrictions\",\n    \"rule\": \"deed restriction required for ADUs\",\n    \"position\": \"HCD treats a required deed restriction as an extra standard barred by Government Code section 66315 and asks the city to remove that section.\",\n    \"quote\": \"A deed restriction would be an unlawful restriction and additional standard. The City must remove this section.\"\n  },\n  {\n    \"topic\": \"review_process_and_timelines\",\n    \"rule\": \"completeness review of ADU applications\",\n    \"position\": \"HCD says the ordinance does not define a complete or incomplete submission and that the city must set objective criteria and process applications consistently with the Permit Streamlining Act's 30-day written completeness determination and exhaustive list of missing items.\",\n    \"quote\": \"The City must provide an objective set of criteria for the processing of ADU applications and process such applications consistently with the Permit Streamlining Act.\"\n  }\n]\n```",
+    "reasoning_chars": 6357,
+    "prompt_tokens": 2386,
+    "cached_tokens": 384,
+    "completion_tokens": 1603,
+    "reasoning_tokens": 1071,
+    "ttft_s": 0.22,
+    "ttfa_s": 17.46,
+    "total_s": 25.85,
+    "cost_usd": 0.001,
+    "cache_key": "spall-631e7afd896c92f64db947a5bc323b02815acc2f",
+    "approx_prompt_tokens": 2071,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

@@ -1,0 +1,264 @@
+  [letterpos-HCD:piedmont-adu-041023] prompt=1,951 cached=0 out=3,455 ttft=0.73s ttfa=38.5s total=40.86s
+  [letterpos-HCD:modesto-adu-11272023] prompt=2,949 cached=0 out=6,029 ttft=0.61s ttfa=62.8s total=69.38s
+  [letterpos-HCD:ross-adu-findings-053124] prompt=6,754 cached=384 out=6,132 ttft=0.48s ttfa=69.8s total=98.75s
+  [letterpos-HCD:santa-cruz-adu-findings-020624] prompt=5,248 cached=384 out=6,294 ttft=0.26s ttfa=70.98s total=109.56s
+  [letterpos-HCD:port-hueneme-adu-ta-012424] prompt=6,529 cached=0 out=7,894 ttft=0.48s ttfa=106.35s total=125.12s
+  [letterpos-HCD:burlingame-adu-findings-041124] prompt=6,347 cached=0 out=14,151 ttft=0.64s ttfa=110.78s total=127.68s
+  [letterpos-HCD:glendale-adu-findings-120723] prompt=5,615 cached=0 out=8,628 ttft=0.26s ttfa=118.19s total=152.7s
+  [letterpos-HCD:port-hueneme-adu-nov-070924] prompt=2,696 cached=0 out=9,052 ttft=1.87s ttfa=81.9s total=87.13s
+  [letterpos-HCD:santa-clarita-adu-03242023] prompt=5,399 cached=384 out=10,687 ttft=0.48s ttfa=135.38s total=167.03s
+map HCD:santa-clarita-adu-03242023: 22 of 22 positions kept
+map HCD:piedmont-adu-041023: 3 of 3 positions kept
+  [letterpos-HCD:kings-county-adu-findings-091624] prompt=4,617 cached=0 out=6,444 ttft=0.84s ttfa=45.06s total=52.49s
+  [letterpos-HCD:san-diego-county-adu-findings-092424] prompt=4,483 cached=0 out=4,859 ttft=0.84s ttfa=36.96s total=47.39s
+  [letterpos-HCD:rancho-cordova-adu-findings-102324] prompt=4,153 cached=0 out=6,078 ttft=0.89s ttfa=54.51s total=63.07s
+  [letterpos-HCD:fountain-valley-adu-findings-120624] prompt=2,328 cached=0 out=2,510 ttft=0.82s ttfa=26.16s total=28.72s
+  [letterpos-HCD:half-moon-bay-adu-findings-11062024] prompt=6,519 cached=0 out=9,440 ttft=0.71s ttfa=66.9s total=77.85s
+  [letterpos-HCD:santa-monica-adu-findings-022624] prompt=6,219 cached=384 out=16,000 ttft=0.34s ttfa=254.07s total=263.14s
+  [letterpos-HCD:oakland-adu-07052023] prompt=6,725 cached=0 out=16,000 ttft=0.35s ttfa=Nones total=263.23s
+  [letterpos-HCD:oakland-adu-07052023] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:needles-adu-findings-072224] prompt=6,425 cached=0 out=16,000 ttft=2.04s ttfa=152.77s total=167.58s
+  [letterpos-HCD:glendale-adu-nov-061924] prompt=4,946 cached=0 out=15,415 ttft=0.21s ttfa=234.38s total=248.8s
+  [letterpos-HCD:dana-point-adu-nov-121024] prompt=13,118 cached=0 out=7,633 ttft=0.74s ttfa=49.15s total=71.6s
+  [letterpos-HCD:napa-county-adu-findings-02182025] prompt=2,781 cached=0 out=5,654 ttft=1.93s ttfa=59.85s total=66.89s
+  [letterpos-HCD:contra-costa-county-adu-findings-122424] prompt=3,144 cached=0 out=8,401 ttft=0.82s ttfa=84.84s total=91.19s
+  [letterpos-HCD:san-marino-adu-findings-8262024] prompt=6,261 cached=0 out=16,000 ttft=0.27s ttfa=198.63s total=222.18s
+  [letterpos-HCD:irvine-adu-ta-032725] prompt=2,813 cached=0 out=8,179 ttft=1.53s ttfa=73.17s total=78.42s
+  [letterpos-HCD:upland-adu-findings-070825] prompt=2,386 cached=384 out=1,603 ttft=0.22s ttfa=17.46s total=25.85s
+  [letterpos-HCD:fort-bragg-adu-findings-090524] prompt=10,390 cached=384 out=16,000 ttft=0.58s ttfa=Nones total=244.96s
+  [letterpos-HCD:fort-bragg-adu-findings-090524] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:cupertino-adu-findings-04242025] prompt=3,196 cached=0 out=5,992 ttft=0.23s ttfa=74.82s total=92.29s
+  [letterpos-HCD:los-angeles-adu-findings-111924] prompt=6,469 cached=0 out=15,971 ttft=0.28s ttfa=199.68s total=233.52s
+  [letterpos-HCD:anaheim-adu-sb9-findings-032425] prompt=5,856 cached=0 out=10,021 ttft=0.35s ttfa=139.0s total=157.95s
+  [letterpos-HCD:menifee-adu-findings-063025] prompt=3,663 cached=0 out=10,246 ttft=3.85s ttfa=103.8s total=113.45s
+  [letterpos-HCD:ukiah-adu-findings-04242025] prompt=5,410 cached=0 out=8,943 ttft=0.25s ttfa=142.39s total=181.63s
+  [letterpos-HCD:carmel-adu-ta-100825] prompt=2,959 cached=0 out=9,474 ttft=0.51s ttfa=52.7s total=82.91s
+  [letterpos-HCD:oakland-adu-07052023] prompt=6,725 cached=6,656 out=16,000 ttft=0.16s ttfa=241.16s total=253.78s
+map HCD:oakland-adu-07052023: 4 of 5 positions kept
+map HCD:modesto-adu-11272023: 8 of 9 positions kept
+map HCD:glendale-adu-findings-120723: 14 of 16 positions kept
+map HCD:port-hueneme-adu-ta-012424: 12 of 12 positions kept
+map HCD:santa-cruz-adu-findings-020624: 17 of 17 positions kept
+map HCD:santa-monica-adu-findings-022624: 5 of 6 positions kept
+map HCD:burlingame-adu-findings-041124: 28 of 28 positions kept
+map HCD:ross-adu-findings-053124: 16 of 16 positions kept
+map HCD:glendale-adu-nov-061924: 7 of 9 positions kept
+map HCD:port-hueneme-adu-nov-070924: 7 of 7 positions kept
+map HCD:needles-adu-findings-072224: 22 of 23 positions kept
+map HCD:san-marino-adu-findings-8262024: 10 of 17 positions kept
+  [letterpos-HCD:bradbury-adu-ta-100825] prompt=2,954 cached=0 out=16,000 ttft=1.35s ttfa=147.57s total=158.14s
+  [letterpos-HCD:alameda-cou-adu-findings-043025] prompt=9,555 cached=384 out=16,000 ttft=0.26s ttfa=Nones total=236.1s
+  [letterpos-HCD:alameda-cou-adu-findings-043025] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:glendale-adu-follow-up-nov-081525] prompt=3,713 cached=384 out=15,540 ttft=0.22s ttfa=235.2s total=249.97s
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=0 out=16,000 ttft=0.37s ttfa=Nones total=263.37s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:merced-county-adu-ta-100825] prompt=2,963 cached=384 out=8,199 ttft=1.49s ttfa=53.32s total=71.86s
+  [letterpos-HCD:fort-bragg-adu-findings-090524] prompt=10,390 cached=10,368 out=16,000 ttft=0.25s ttfa=148.26s total=246.35s
+map HCD:fort-bragg-adu-findings-090524: 41 of 42 positions kept
+map HCD:kings-county-adu-findings-091624: 13 of 13 positions kept
+map HCD:san-diego-county-adu-findings-092424: 12 of 12 positions kept
+map HCD:rancho-cordova-adu-findings-102324: 12 of 13 positions kept
+map HCD:half-moon-bay-adu-findings-11062024: 18 of 19 positions kept
+map HCD:los-angeles-adu-findings-111924: 22 of 22 positions kept
+map HCD:fountain-valley-adu-findings-120624: 4 of 4 positions kept
+map HCD:dana-point-adu-nov-121024: 25 of 25 positions kept
+map HCD:contra-costa-county-adu-findings-122424: 9 of 9 positions kept
+map HCD:napa-county-adu-findings-02182025: 6 of 7 positions kept
+map HCD:anaheim-adu-sb9-findings-032425: 13 of 13 positions kept
+map HCD:irvine-adu-ta-032725: 7 of 7 positions kept
+map HCD:cupertino-adu-findings-04242025: 8 of 8 positions kept
+map HCD:ukiah-adu-findings-04242025: 17 of 18 positions kept
+  [letterpos-HCD:coachella-adu-ta-100825] prompt=2,961 cached=0 out=16,000 ttft=0.41s ttfa=Nones total=244.64s
+  [letterpos-HCD:coachella-adu-ta-100825] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:davis-adu-ta-100825] prompt=2,955 cached=0 out=16,000 ttft=0.29s ttfa=Nones total=259.28s
+  [letterpos-HCD:davis-adu-ta-100825] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:fairfield-adu-ta-100825] prompt=2,960 cached=384 out=16,000 ttft=0.2s ttfa=228.88s total=255.93s
+  [letterpos-HCD:norwalk-adu-ta-100825] prompt=2,966 cached=0 out=13,327 ttft=0.91s ttfa=107.41s total=132.42s
+  [letterpos-HCD:hayward-adu-ta-100825] prompt=2,970 cached=0 out=16,000 ttft=0.24s ttfa=Nones total=265.45s
+  [letterpos-HCD:hayward-adu-ta-100825] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:hemet-adu-ta-100825] prompt=2,984 cached=384 out=16,000 ttft=0.26s ttfa=Nones total=249.44s
+  [letterpos-HCD:hemet-adu-ta-100825] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:alameda-cou-adu-findings-043025] prompt=9,555 cached=384 out=16,000 ttft=0.36s ttfa=211.94s total=247.34s
+map HCD:alameda-cou-adu-findings-043025: 23 of 23 positions kept
+map HCD:menifee-adu-findings-063025: 12 of 12 positions kept
+map HCD:upland-adu-findings-070825: 5 of 5 positions kept
+  [letterpos-HCD:davis-adu-ta-100825] prompt=2,955 cached=0 out=16,000 ttft=1.87s ttfa=121.36s total=134.18s
+  [letterpos-HCD:ojai-adu-ta-100825] prompt=2,970 cached=0 out=16,000 ttft=0.2s ttfa=238.71s total=273.87s
+  [letterpos-HCD:los-angeles-county-adu-findings-120125] prompt=2,369 cached=384 out=3,049 ttft=0.26s ttfa=42.85s total=51.28s
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.24s ttfa=Nones total=274.61s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 2 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:oxnard-adu-ta-100825] prompt=2,963 cached=0 out=16,000 ttft=0.21s ttfa=Nones total=267.59s
+  [letterpos-HCD:oxnard-adu-ta-100825] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:simi-valley-adu-findings-102925] prompt=6,228 cached=0 out=10,085 ttft=1.29s ttfa=106.16s total=119.36s
+  [letterpos-HCD:coachella-adu-ta-100825] prompt=2,961 cached=384 out=15,344 ttft=0.19s ttfa=210.91s total=269.48s
+  [letterpos-HCD:poway-adu-ta-100825] prompt=2,964 cached=384 out=16,000 ttft=0.36s ttfa=Nones total=283.14s
+  [letterpos-HCD:poway-adu-ta-100825] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:hemet-adu-ta-100825] prompt=2,984 cached=2,944 out=16,000 ttft=0.15s ttfa=199.83s total=228.88s
+  [letterpos-HCD:vallejo-adu-ta-100825] prompt=2,968 cached=0 out=16,000 ttft=0.27s ttfa=265.03s total=285.5s
+  [letterpos-HCD:orange-county-adu-ta-12052025] prompt=4,122 cached=0 out=13,375 ttft=0.53s ttfa=111.14s total=140.86s
+  [letterpos-HCD:calabasas-adu-ta-12052025] prompt=4,123 cached=0 out=16,000 ttft=0.95s ttfa=Nones total=154.58s
+  [letterpos-HCD:calabasas-adu-ta-12052025] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:hayward-adu-ta-100825] prompt=2,970 cached=0 out=16,000 ttft=0.21s ttfa=Nones total=275.77s
+  [letterpos-HCD:hayward-adu-ta-100825] attempt 2 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:oakland-adu-findings-121025] prompt=2,030 cached=384 out=5,384 ttft=0.21s ttfa=75.84s total=87.67s
+  [letterpos-HCD:coronado-adu-findings-121025] prompt=10,500 cached=0 out=10,573 ttft=1.07s ttfa=91.53s total=116.5s
+  [letterpos-HCD:calabasas-adu-ta-12052025] prompt=4,123 cached=4,096 out=11,749 ttft=0.53s ttfa=69.43s total=111.76s
+  [letterpos-HCD:oxnard-adu-ta-100825] prompt=2,963 cached=384 out=14,331 ttft=0.24s ttfa=213.18s total=265.67s
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.23s ttfa=Nones total=276.77s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 3 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:stockton-adu-ta-12052025] prompt=4,123 cached=384 out=16,000 ttft=0.28s ttfa=Nones total=279.64s
+  [letterpos-HCD:stockton-adu-ta-12052025] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:santa-clarita-adu-sb9-findings-121025] prompt=5,762 cached=0 out=7,597 ttft=2.32s ttfa=85.21s total=94.28s
+  [letterpos-HCD:temple-city-adu-ta-12052025] prompt=4,125 cached=384 out=16,000 ttft=0.23s ttfa=253.69s total=281.41s
+  [letterpos-HCD:west-covina-adu-nopv-01122026] prompt=1,440 cached=0 out=5,995 ttft=1.2s ttfa=69.12s total=72.45s
+  [letterpos-HCD:hermosa-beach-adu-findings-122925] prompt=2,644 cached=384 out=5,561 ttft=0.2s ttfa=94.72s total=110.77s
+  [letterpos-HCD:yorba-linda-adu-ta-12052025] prompt=4,140 cached=0 out=16,000 ttft=0.31s ttfa=225.65s total=259.99s
+  [letterpos-HCD:poway-adu-ta-100825] prompt=2,964 cached=2,944 out=16,000 ttft=0.17s ttfa=262.12s total=266.8s
+  [letterpos-HCD:roseville-adu-findings-010626] prompt=2,954 cached=0 out=13,657 ttft=0.73s ttfa=151.9s total=157.85s
+  [letterpos-HCD:palmdale-adu-findings-021126] prompt=2,477 cached=0 out=6,529 ttft=0.25s ttfa=88.23s total=104.76s
+  [letterpos-HCD:hayward-adu-ta-100825] prompt=2,970 cached=2,944 out=15,597 ttft=0.18s ttfa=212.07s total=267.46s
+  [letterpos-HCD:tustin-adu-ta-02272026] prompt=3,017 cached=0 out=7,555 ttft=0.59s ttfa=58.09s total=79.85s
+  [letterpos-HCD:sacramento-adu-findings-012026] prompt=2,458 cached=384 out=13,563 ttft=0.23s ttfa=196.98s total=203.03s
+  [letterpos-HCD:south-pasadena-adu-ta-02272026] prompt=3,018 cached=0 out=16,000 ttft=1.84s ttfa=158.39s total=163.07s
+  [letterpos-HCD:west-covina-adu-findings-022426] prompt=7,479 cached=384 out=16,000 ttft=0.23s ttfa=Nones total=256.89s
+  [letterpos-HCD:west-covina-adu-findings-022426] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:stockton-adu-ta-12052025] prompt=4,123 cached=4,096 out=16,000 ttft=0.2s ttfa=Nones total=289.09s
+  [letterpos-HCD:stockton-adu-ta-12052025] attempt 2 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:los-angeles-adu-ta-3242026] prompt=2,746 cached=0 out=10,721 ttft=0.24s ttfa=148.16s total=170.64s
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.32s ttfa=Nones total=288.05s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 4 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:half-moon-bay-adu-ta-02272026] prompt=3,026 cached=384 out=16,000 ttft=0.23s ttfa=234.52s total=259.37s
+  [letterpos-HCD:oceanside-adu-ta-02272026] prompt=3,030 cached=384 out=16,000 ttft=0.21s ttfa=Nones total=257.34s
+  [letterpos-HCD:oceanside-adu-ta-02272026] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:san-clemente-adu-ta-02272026] prompt=3,046 cached=384 out=16,000 ttft=0.21s ttfa=Nones total=250.1s
+  [letterpos-HCD:san-clemente-adu-ta-02272026] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:calabasas-adu-findings-05042026] prompt=5,750 cached=0 out=7,030 ttft=1.39s ttfa=46.59s total=57.71s
+  [letterpos-HCD:san-bernardino-adu-findings-042226] prompt=5,821 cached=0 out=8,212 ttft=1.94s ttfa=80.56s total=92.29s
+  [letterpos-HCD:garden-grove-adu-findings-03302026] prompt=4,064 cached=0 out=9,883 ttft=0.68s ttfa=154.0s total=174.78s
+  [letterpos-HCD:hermosa-beach-sub-compliant-050826] prompt=1,022 cached=0 out=662 ttft=1.24s ttfa=4.25s total=6.28s
+  [letterpos-HCD:san-carlos-adu-findings-050626] prompt=9,491 cached=384 out=14,763 ttft=0.74s ttfa=88.39s total=102.55s
+  [letterpos-HCD:west-sacramento-adu-findings-04072026] prompt=6,239 cached=384 out=16,000 ttft=0.27s ttfa=Nones total=258.68s
+  [letterpos-HCD:west-sacramento-adu-findings-04072026] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:anaheim-adu-ta-05082026] prompt=2,963 cached=384 out=11,242 ttft=0.5s ttfa=111.45s total=119.3s
+  [letterpos-HCD:oceanside-adu-ta-02272026] prompt=3,030 cached=2,944 out=11,631 ttft=0.3s ttfa=136.11s total=175.61s
+  [letterpos-HCD:west-covina-adu-findings-022426] prompt=7,479 cached=7,424 out=16,000 ttft=0.17s ttfa=Nones total=256.25s
+  [letterpos-HCD:west-covina-adu-findings-022426] attempt 2 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:lakewood-adu-ta-05112026] prompt=2,815 cached=384 out=10,252 ttft=0.2s ttfa=111.46s total=158.9s
+  [letterpos-HCD:san-clemente-adu-ta-02272026] prompt=3,046 cached=2,944 out=16,000 ttft=0.17s ttfa=Nones total=226.61s
+  [letterpos-HCD:san-clemente-adu-ta-02272026] attempt 2 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:la-mesa-adu-ta-05112026] prompt=2,797 cached=384 out=11,908 ttft=0.25s ttfa=149.04s total=192.76s
+  [letterpos-HCD:stockton-adu-ta-12052025] prompt=4,123 cached=4,096 out=16,000 ttft=0.2s ttfa=265.62s total=278.49s
+  [letterpos-HCD:san-pablo-adu-findings-052026] prompt=3,224 cached=0 out=3,843 ttft=0.94s ttfa=28.7s total=41.84s
+  [letterpos-HCD:gardena-adu-findings-05082026] prompt=4,166 cached=384 out=16,000 ttft=0.21s ttfa=Nones total=251.09s
+  [letterpos-HCD:gardena-adu-findings-05082026] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.23s ttfa=Nones total=289.04s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 5 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:thousand-oaks-adu-findings-060126] prompt=2,503 cached=384 out=3,495 ttft=0.18s ttfa=51.21s total=62.17s
+  [letterpos-HCD:fremont-adu-ta-06122026] prompt=1,062 cached=384 out=826 ttft=0.98s ttfa=6.39s total=9.39s
+  [letterpos-HCD:covina-adu-findings-060226] prompt=3,022 cached=0 out=7,320 ttft=0.6s ttfa=58.68s total=62.96s
+  [letterpos-HCD:berkeley-adu-findings-061626] prompt=2,587 cached=384 out=4,451 ttft=0.53s ttfa=41.87s total=47.18s
+  [letterpos-HCD:west-sacramento-adu-findings-04072026] prompt=6,239 cached=6,144 out=16,000 ttft=0.21s ttfa=Nones total=241.89s
+  [letterpos-HCD:west-sacramento-adu-findings-04072026] attempt 2 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:monterey-adu-ta-05112026] prompt=2,814 cached=384 out=16,000 ttft=0.19s ttfa=Nones total=242.31s
+  [letterpos-HCD:monterey-adu-ta-05112026] attempt 1 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:mountain-view-adu-ta-05112026] prompt=2,809 cached=384 out=12,430 ttft=0.2s ttfa=178.68s total=217.1s
+  [letterpos-HCD:napa-county-adu-findings-060126] prompt=3,841 cached=384 out=10,037 ttft=0.24s ttfa=139.63s total=159.67s
+  [letterpos-HCD:la-quinta-adu-findings-062426] prompt=2,792 cached=0 out=2,901 ttft=0.51s ttfa=23.77s total=31.2s
+  [letterpos-HCD:oceanside-adu-findings-061726] prompt=7,458 cached=0 out=11,288 ttft=1.56s ttfa=74.73s total=96.34s
+  [letterpos-HCD:san-diego-county-adu-findings-070726] prompt=2,448 cached=0 out=2,956 ttft=3.4s ttfa=15.91s total=18.79s
+  [letterpos-HCD:los-altos-hills-adu-findings-071426] prompt=1,902 cached=0 out=1,360 ttft=0.58s ttfa=11.64s total=16.18s
+  [letterpos-HCD:el-monte-adu-findings-062426] prompt=5,091 cached=0 out=6,379 ttft=2.57s ttfa=53.08s total=72.61s
+  [letterpos-HCD:larkspur-adu-findings-070726] prompt=2,754 cached=384 out=4,093 ttft=0.27s ttfa=53.2s total=63.15s
+  [letterpos-HCD:san-juan-capistrano-adu-findings-081126] prompt=2,121 cached=384 out=2,063 ttft=0.34s ttfa=23.78s total=32.71s
+  [letterpos-HCD:gardena-adu-findings-05082026] prompt=4,166 cached=384 out=10,743 ttft=0.26s ttfa=169.83s total=193.66s
+  [letterpos-HCD:sacramento-adu-findings-081826] prompt=4,537 cached=0 out=4,444 ttft=1.54s ttfa=34.6s total=45.69s
+  [letterpos-HCD:martinez-adu-findings-071426] prompt=1,999 cached=0 out=5,724 ttft=1.01s ttfa=66.26s total=69.57s
+  [letterpos-HCD:west-covina-adu-findings-022426] prompt=7,479 cached=7,424 out=16,000 ttft=0.23s ttfa=286.32s total=289.0s
+  [letterpos-HCD:san-clemente-adu-ta-02272026] prompt=3,046 cached=384 out=16,000 ttft=0.25s ttfa=245.02s total=288.85s
+  [letterpos-HCD:colusa-adu-findings-072426] prompt=5,808 cached=384 out=6,625 ttft=0.42s ttfa=66.94s total=99.74s
+  [letterpos-HCD:west-sacramento-adu-findings-04072026] prompt=6,239 cached=6,144 out=13,156 ttft=0.19s ttfa=165.54s total=197.49s
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.25s ttfa=Nones total=276.47s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 6 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:lawndale-adu-findings-091526] prompt=3,605 cached=0 out=11,662 ttft=0.49s ttfa=110.35s total=119.24s
+  [letterpos-HCD:anaheim-adu-ta-09012026] prompt=2,188 cached=384 out=9,735 ttft=0.18s ttfa=147.26s total=165.74s
+  [letterpos-HCD:monterey-adu-ta-05112026] prompt=2,814 cached=2,688 out=16,000 ttft=0.27s ttfa=Nones total=267.65s
+  [letterpos-HCD:monterey-adu-ta-05112026] attempt 2 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:san-bruno-adu-findings-082826] prompt=5,571 cached=384 out=16,000 ttft=0.22s ttfa=254.71s total=267.97s
+  [letterpos-HCD:monterey-adu-ta-05112026] prompt=2,814 cached=384 out=13,517 ttft=0.22s ttfa=166.44s total=208.92s
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.25s ttfa=Nones total=297.24s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 7 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.23s ttfa=Nones total=267.08s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 8 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.22s ttfa=Nones total=277.28s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 9 failed: RuntimeError: empty answer (finish_reason=length)
+  [letterpos-HCD:dana-point-adu-nov-081325] prompt=18,839 cached=18,816 out=16,000 ttft=0.36s ttfa=Nones total=303.0s
+  [letterpos-HCD:dana-point-adu-nov-081325] attempt 10 failed: RuntimeError: empty answer (finish_reason=length)
+FAILED HCD:dana-point-adu-nov-081325: letterpos-HCD:dana-point-adu-nov-081325: all 10 attempts failed: empty answer (finish_reason=length)
+map HCD:glendale-adu-follow-up-nov-081525: 9 of 9 positions kept
+map HCD:bradbury-adu-ta-100825: 10 of 10 positions kept
+map HCD:carmel-adu-ta-100825: 29 of 29 positions kept
+map HCD:coachella-adu-ta-100825: 31 of 31 positions kept
+map HCD:davis-adu-ta-100825: 20 of 20 positions kept
+map HCD:fairfield-adu-ta-100825: 17 of 17 positions kept
+map HCD:hayward-adu-ta-100825: 31 of 31 positions kept
+map HCD:hemet-adu-ta-100825: 22 of 22 positions kept
+map HCD:merced-county-adu-ta-100825: 24 of 24 positions kept
+map HCD:norwalk-adu-ta-100825: 30 of 30 positions kept
+map HCD:ojai-adu-ta-100825: 15 of 15 positions kept
+map HCD:oxnard-adu-ta-100825: 30 of 30 positions kept
+map HCD:poway-adu-ta-100825: 3 of 3 positions kept
+map HCD:vallejo-adu-ta-100825: 11 of 11 positions kept
+map HCD:simi-valley-adu-findings-102925: 19 of 19 positions kept
+map HCD:los-angeles-county-adu-findings-120125: 5 of 5 positions kept
+map HCD:calabasas-adu-ta-12052025: 45 of 45 positions kept
+map HCD:orange-county-adu-ta-12052025: 42 of 42 positions kept
+map HCD:stockton-adu-ta-12052025: 5 of 5 positions kept
+map HCD:temple-city-adu-ta-12052025: 16 of 16 positions kept
+map HCD:yorba-linda-adu-ta-12052025: 20 of 20 positions kept
+map HCD:coronado-adu-findings-121025: 30 of 31 positions kept
+map HCD:oakland-adu-findings-121025: 7 of 7 positions kept
+map HCD:santa-clarita-adu-sb9-findings-121025: 14 of 14 positions kept
+map HCD:hermosa-beach-adu-findings-122925: 9 of 9 positions kept
+map HCD:roseville-adu-findings-010626: 9 of 9 positions kept
+map HCD:west-covina-adu-nopv-01122026: 5 of 5 positions kept
+map HCD:sacramento-adu-findings-012026: 6 of 6 positions kept
+map HCD:palmdale-adu-findings-021126: 9 of 9 positions kept
+map HCD:west-covina-adu-findings-022426: 2 of 2 positions kept
+map HCD:half-moon-bay-adu-ta-02272026: 14 of 14 positions kept
+map HCD:oceanside-adu-ta-02272026: 30 of 30 positions kept
+map HCD:san-clemente-adu-ta-02272026: 25 of 25 positions kept
+map HCD:south-pasadena-adu-ta-02272026: 6 of 6 positions kept
+map HCD:tustin-adu-ta-02272026: 30 of 30 positions kept
+map HCD:los-angeles-adu-ta-3242026: 9 of 9 positions kept
+map HCD:garden-grove-adu-findings-03302026: 12 of 12 positions kept
+map HCD:west-sacramento-adu-findings-04072026: 19 of 19 positions kept
+map HCD:san-bernardino-adu-findings-042226: 17 of 17 positions kept
+map HCD:calabasas-adu-findings-05042026: 20 of 20 positions kept
+map HCD:san-carlos-adu-findings-050626: 37 of 37 positions kept
+map HCD:anaheim-adu-ta-05082026: 8 of 9 positions kept
+map HCD:gardena-adu-findings-05082026: 10 of 11 positions kept
+map HCD:hermosa-beach-sub-compliant-050826: 2 of 2 positions kept
+map HCD:la-mesa-adu-ta-05112026: 26 of 26 positions kept
+map HCD:lakewood-adu-ta-05112026: 27 of 27 positions kept
+map HCD:monterey-adu-ta-05112026: 27 of 27 positions kept
+map HCD:mountain-view-adu-ta-05112026: 26 of 26 positions kept
+map HCD:san-pablo-adu-findings-052026: 11 of 12 positions kept
+map HCD:napa-county-adu-findings-060126: 11 of 12 positions kept
+map HCD:thousand-oaks-adu-findings-060126: 5 of 5 positions kept
+map HCD:covina-adu-findings-060226: 7 of 7 positions kept
+map HCD:fremont-adu-ta-06122026: 3 of 3 positions kept
+map HCD:berkeley-adu-findings-061626: 6 of 6 positions kept
+map HCD:oceanside-adu-findings-061726: 23 of 26 positions kept
+map HCD:el-monte-adu-findings-062426: 18 of 19 positions kept
+map HCD:la-quinta-adu-findings-062426: 7 of 7 positions kept
+map HCD:larkspur-adu-findings-070726: 7 of 7 positions kept
+map HCD:san-diego-county-adu-findings-070726: 5 of 5 positions kept
+map HCD:los-altos-hills-adu-findings-071426: 3 of 3 positions kept
+map HCD:martinez-adu-findings-071426: 4 of 5 positions kept
+map HCD:colusa-adu-findings-072426: 21 of 21 positions kept
+map HCD:san-juan-capistrano-adu-findings-081126: 5 of 5 positions kept
+map HCD:sacramento-adu-findings-081826: 10 of 11 positions kept
+map HCD:san-bruno-adu-findings-082826: 7 of 7 positions kept
+map HCD:anaheim-adu-ta-09012026: 10 of 10 positions kept
+map HCD:lawndale-adu-findings-091526: 13 of 15 positions kept
+98 letters mapped

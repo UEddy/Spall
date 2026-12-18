@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "letterpos-HCD:los-altos-hills-adu-findings-071426",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 5412,
+    "corpus_sha": "spall-b8fce45482193245019dcb42f808b01f2a62cfd4",
+    "question": "The loaded document is one HCD letter. List every position it takes on a kind of local ADU\nrule: a rule HCD accepts, a rule it rejects or asks the city to change, or a way it reads a statute\nor handbook passage. Skip greetings, boilerplate and the history of the review.\n\nReturn a JSON array:\n{\n  \"topic\": \"one of the topic names above\",\n  \"rule\": \"the kind of local rule, in a few plain words\",\n  \"position\": \"one sentence: what this letter says about it\",\n  \"quote\": \"verbatim words from the letter showing the position\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "letterpos-HCD:los-altos-hills-adu-findings-071426",
+    "text": "The letter takes the following positions on Los Altos Hills' ADU ordinance.\n\n```json\n[\n  {\n    \"topic\": \"unit_size_and_count\",\n    \"rule\": \"Unit allowances limited to the types described in Government Code section 66323\",\n    \"position\": \"HCD finds the ordinance's unit allowance recognizes only units created under section 66323 and thereby restricts units created under section 66314, so the Town must provide for all state-mandated combinations of both sections for single-family and multifamily primary dwellings.\",\n    \"quote\": \"The Ordinance provides a unit allowance that acknowledges only those units created pursuant to Government Code section 66323, subdivision (a)\"\n  },\n  {\n    \"topic\": \"unit_size_and_count\",\n    \"rule\": \"Counting an existing section 66314 unit against a later section 66323 application\",\n    \"position\": \"HCD says limiting units to the section 66323 types would impermissibly constrain a section 66323 application when a section 66314 unit already exists on the lot, giving the example of a 1,000 square foot detached unit blocking a later 800 square foot detached unit.\",\n    \"quote\": \"if a new construction detached unit with a size of 1,000 square feet is approved under section 66314, this provision in the Ordinance would preclude the subsequent ministerial approval\"\n  },\n  {\n    \"topic\": \"review_process_and_timelines\",\n    \"rule\": \"ADU application process: completeness review, timelines and appeals\",\n    \"position\": \"HCD finds the Town's application process lacks completeness evaluation, required timelines and an appeals process, and must be amended to cover all requirements of Government Code sections 66317 and 66335.\",\n    \"quote\": \"The Town provides a process for ADU applications that does not provide for the evaluation of completeness, required timelines, or the appeals process.\"\n  }\n]\n```",
+    "reasoning_chars": 5726,
+    "prompt_tokens": 1902,
+    "cached_tokens": 0,
+    "completion_tokens": 1360,
+    "reasoning_tokens": 965,
+    "ttft_s": 0.58,
+    "ttfa_s": 11.64,
+    "total_s": 16.18,
+    "cost_usd": 0.0009,
+    "cache_key": "spall-b8fce45482193245019dcb42f808b01f2a62cfd4",
+    "approx_prompt_tokens": 1484,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

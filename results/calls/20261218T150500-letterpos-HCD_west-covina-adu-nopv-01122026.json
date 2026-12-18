@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "letterpos-HCD:west-covina-adu-nopv-01122026",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 3316,
+    "corpus_sha": "spall-29a11eb6c0a02d3ed1e31a275131f4cb899cb3aa",
+    "question": "The loaded document is one HCD letter. List every position it takes on a kind of local ADU\nrule: a rule HCD accepts, a rule it rejects or asks the city to change, or a way it reads a statute\nor handbook passage. Skip greetings, boilerplate and the history of the review.\n\nReturn a JSON array:\n{\n  \"topic\": \"one of the topic names above\",\n  \"rule\": \"the kind of local rule, in a few plain words\",\n  \"position\": \"one sentence: what this letter says about it\",\n  \"quote\": \"verbatim words from the letter showing the position\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "letterpos-HCD:west-covina-adu-nopv-01122026",
+    "text": "```json\n[\n  {\n    \"topic\": \"definitions_and_other\",\n    \"rule\": \"Outdated local ADU ordinance\",\n    \"position\": \"HCD says West Covina\u2019s current ADU ordinance is likely noncompliant with State ADU Law because it predates many amendments, and that failing to repeal or amend it may be a violation.\",\n    \"quote\": \"Given how outdated the City\u2019s current ordinance on file is, and the number of bills amending the State ADU Law that have been signed into law since the City adopted its ordinance, the City\u2019s ordinance is likely noncompliant with State ADU Law.\"\n  },\n  {\n    \"topic\": \"review_process_and_timelines\",\n    \"rule\": \"City response and compliance plan\",\n    \"position\": \"HCD asks the city to either explain how its ordinance remains compliant or provide a plan and timeline to repeal or amend it and submit the result for HCD review.\",\n    \"quote\": \"provide a plan and timeline to either repeal the current ordinance or adopt an amended, compliant ordinance and submit it to HCD for review\"\n  },\n  {\n    \"topic\": \"review_process_and_timelines\",\n    \"rule\": \"Referral to the Attorney General\",\n    \"position\": \"HCD says it may notify the Attorney General that the city is in violation if the city does not justify compliance or provide a repeal or amendment plan.\",\n    \"quote\": \"HCD may notify the Attorney General that the City is in violation of State ADU Law.\"\n  },\n  {\n    \"topic\": \"review_process_and_timelines\",\n    \"rule\": \"Applications affected by the local ordinance\",\n    \"position\": \"HCD says applicants in the city appear to be affected by the outdated ordinance and its lack of compliance with current State ADU Law.\",\n    \"quote\": \"HCD has received requests for technical assistance from applicants within the City whose applications seem to be affected by the outdated ordinance and its lack of compliance with current State ADU Law.\"\n  },\n  {\n    \"topic\": \"review_process_and_timelines\",\n    \"rule\": \"HCD enforcement authority\",\n    \"position\": \"HCD reads State ADU Law as giving it enforcement authority over Government Code sections 66313 through 66342.\",\n    \"quote\": \"HCD has enforcement authority over Government Code sections 66313 66342.\"\n  }\n]\n```",
+    "reasoning_chars": 31410,
+    "prompt_tokens": 1440,
+    "cached_tokens": 0,
+    "completion_tokens": 5995,
+    "reasoning_tokens": 5494,
+    "ttft_s": 1.2,
+    "ttfa_s": 69.12,
+    "total_s": 72.45,
+    "cost_usd": 0.0031,
+    "cache_key": "spall-29a11eb6c0a02d3ed1e31a275131f4cb899cb3aa",
+    "approx_prompt_tokens": 960,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

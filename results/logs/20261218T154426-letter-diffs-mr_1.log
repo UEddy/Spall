@@ -1,0 +1,15 @@
+  [letterdiffs-mr-r1] prompt=206,050 cached=0 out=37,009 ttft=13.58s ttfa=602.92s total=626.67s
+{
+  "run": "1",
+  "pairs_returned": 8,
+  "prompt_tokens": 206050,
+  "cached_tokens": 0,
+  "completion_tokens": 37009,
+  "ttft_s": 13.58,
+  "total_s": 626.67,
+  "cost_usd": 0.0391,
+  "finish_reason": "stop",
+  "mode": "mapreduce",
+  "kept": 8,
+  "dropped": 0
+}

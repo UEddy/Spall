@@ -1,0 +1,77 @@
+{
+  "run": "2",
+  "pairs_returned": 4,
+  "kept": [
+    {
+      "topic": "rental_terms_and_sale",
+      "rule": "minimum rental term for JADUs",
+      "letter_a": "HCD:glendale-adu-findings-120723",
+      "quote_a": "This requirement applies only to ADUs. Government Code section 65852.22 does not have a similar provision of a minimum rental term that applies to JADUs.",
+      "position_a": "HCD says the minimum rental term in section 65852.2 applies only to ADUs, because section 65852.22 has no similar JADU provision.",
+      "letter_b": "HCD:la-mesa-adu-ta-05112026",
+      "quote_b": "Requires rental terms for JADUs for terms longer than 30 days",
+      "position_b": "HCD says JADU rentals must be for terms longer than 30 days under section 66333(g).",
+      "explained": "law_change",
+      "why": "AB 1154 (2025), effective January 1, 2026, added the JADU rental limit now codified at Government Code section 66333(g), which the handbook describes as barring short-term JADU rentals; the 2023 letter applied the earlier statute.",
+      "date_a": "2023-12-07",
+      "date_b": "2026-05-11",
+      "place_a": "Glendale",
+      "place_b": "La Mesa"
+    },
+    {
+      "topic": "unit_size_and_count",
+      "rule": "number of detached ADUs allowed on a lot with a multifamily dwelling",
+      "letter_a": "HCD:port-hueneme-adu-ta-012424",
+      "quote_a": "To clarify, the application of subdivision (e) would require the combination of converted units per subdivision (e)(1)(C), and two detached units pursuant to (e)(1)(D).",
+      "position_a": "HCD reads subdivision (e) to allow two detached ADUs on a multifamily lot.",
+      "letter_b": "HCD:napa-county-adu-findings-02182025",
+      "quote_b": "Subdivision (a)(4)(A)(ii), now allows for up to 8 detached ADUs to be created on a lot with an existing multifamily dwelling, provided that the number of ADUs does not exceed the number of existing units on the lot, and up to 2 detached ADUs on a lot with a proposed multifamily dwelling.",
+      "position_b": "HCD reads the amended statute to allow up to eight detached ADUs on an existing multifamily lot, capped by the existing unit count, and two on a proposed multifamily lot.",
+      "explained": "law_change",
+      "why": "SB 1211 (2024), effective January 1, 2025, amended Government Code section 66323(a)(4)(A)(ii) to raise the existing-multifamily allowance to eight, and the handbook lists that change.",
+      "date_a": "2024-01-24",
+      "date_b": "2025-02-18",
+      "place_a": "Port Hueneme",
+      "place_b": "Napa County"
+    },
+    {
+      "topic": "unit_size_and_count",
+      "rule": "maximum ADU size cap of 1,200 square feet",
+      "letter_a": "HCD:martinez-adu-findings-071426",
+      "quote_a": "This is the correct standard for ADUs created pursuant to Government Code section 66314.",
+      "position_a": "HCD says the 1,200-square-foot cap is the correct standard for ADUs created under section 66314.",
+      "letter_b": "HCD:ukiah-adu-findings-04242025",
+      "quote_b": "Detached ADUs on multifamily lots do not have a floor area restriction under Government Code, section 66323, subdivision (a)(4).",
+      "position_b": "HCD says detached ADUs on multifamily lots have no floor-area limit under section 66323(a)(4), so the 1,200-square-foot cap cannot apply to them.",
+      "explained": "different_facts",
+      "why": "The two statements concern different statutory categories: section 66314 permits a 1,200-square-foot cap for detached ADUs, while section 66323(a)(4) units are exempt from floor-area limits.",
+      "date_a": "2026-07-14",
+      "date_b": "2025-04-24",
+      "place_a": "Martinez",
+      "place_b": "Ukiah"
+    }
+  ],
+  "dropped": [
+    {
+      "topic": "rental_terms_and_sale",
+      "rule": "prohibition on selling an ADU separately from the primary dwelling",
+      "letter_a": "HCD:oceanside-adu-ta-02272026",
+      "quote_a": "While this is acceptable, the City may also permit ADUs to be sold separately as condominium units pursuant to Government Code section 66342.",
+      "position_a": "HCD accepts the ordinance's ban on selling an ADU apart from the primary dwelling.",
+      "letter_b": "HCD:coronado-adu-findings-121025",
+      "quote_b": "The Ordinance’s prohibition on separate sales is valid for JADUs only.",
+      "position_b": "HCD says a prohibition on separate sales is valid only for JADUs, because an ADU that meets section 66341 must be allowed to be sold separately.",
+      "explained": "not_explained",
+      "why": "The letters reach opposite conclusions about a separate-sale ban, and the documents do not say whether the Oceanside ordinance, unlike Coronado's, already includes the Article 4 exception.",
+      "dropped_because": "quote_a failed the word-for-word check"
+    }
+  ],
+  "prompt_tokens": 206050,
+  "cached_tokens": 205952,
+  "completion_tokens": 37235,
+  "ttft_s": 5.0,
+  "total_s": 619.65,
+  "cost_usd": 0.0207,
+  "finish_reason": "stop",
+  "mode": "mapreduce"
+}

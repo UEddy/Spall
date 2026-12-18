@@ -94,8 +94,10 @@ A city provision is a city text plus its normalised section number.
 | Whole library, run 1 | 16 | 8.9M (94% cached) | $0.32 | 1.6 h | 98 | 47 | 96 | 98 | 4 of 9 |
 | Whole library, run 2 | 16 | 8.9M (87% cached) | $0.38 | 2.1 h | 99 | 48 | 97 | 99 | 5 of 9 |
 | Whole library, run 3 | 16 | 8.9M (80% cached) | $0.46 | 1.8 h | 108 | 46 | 107 | 108 | 6 of 9 |
-| Per pair, run 1 | 1,579 | 100.6M (91% cached) | $13.26 | 67.0 h (7.2 h wall) | 3067 | 343 | 667 | 3057 | 9 of 9 |
+| Per pair, run 1 | 1,579 | 100.6M (91% cached) | $13.26 | 67.0 h (7.2 h wall) | 3067 | 343 | 666 | 3057 | 9 of 9 |
 | Whole library by topic, run 1 | 80 | 44.6M (99% cached) | $1.27 | 4.1 h | 241 | 91 | 202 | 225 | 5 of 9 |
+| Whole library by topic, run 2 | 80 | 44.6M (99% cached) | $1.22 | 4.3 h | 234 | 90 | 199 | 220 | 9 of 9 |
+| Whole library by topic, run 3 | 80 | 44.6M (100% cached) | $1.20 | 5.5 h | 232 | 80 | 199 | 223 | 6 of 9 |
 
 ### Precision: a random sample checked by reviewers
 
@@ -113,11 +115,22 @@ Two-sided Fisher exact tests, holds up against the rest:
 * topic run against per pair (added after the plan): p = 0.037
 * topic run against whole library (added after the plan): p = 0.100
 
+### Precision of the topic run, repeated (planned before the repeat runs)
+
+A fresh random 40 kept matches from the repeat topic run (whole library by topic, run 2) and a fresh random 40 from per-pair run 1, drawn by scripts/sample_third.py with seed 20261222 as BLIND_TEST_PLAN.md ("Topic sweep repeat") set out before the repeat runs. Four of the 80 matches had also been drawn in the earlier sample; the new reviewers agreed with the earlier verdict on three of them. The 80 matches were shuffled together and split into 8 batches; each batch went to a separate Claude reviewer who was not told which run any match came from and checked it against the full city text, the HCD letter and the statute with data/review/handcheck_rubric.md. Not checked by a lawyer.
+
+| Run | Checked | Holds up | Weak | Wrong |
+|---|---|---|---|---|
+| Per pair, run 1 (fresh sample) | 40 | 21 (52%) | 13 | 6 |
+| Whole library by topic, run 2 | 40 | 29 (72%) | 9 | 2 |
+
+Two-sided Fisher exact test, holds up against the rest: p = 0.105.
+
 ### Reach: provisions flagged times the sampled hold-up rate
 
 | Run | City provisions flagged | Sampled hold-up rate | Estimated provisions that hold up |
 |---|---|---|---|
-| Per pair, run 1 | 667 | 50% | about 334 |
+| Per pair, run 1 | 666 | 50% | about 333 |
 | Whole library, run 1 | 96 | 55% | about 53 |
 | Whole library by topic, run 1 | 202 | 75% | about 152 |
 
@@ -127,16 +140,21 @@ For each run, how many of its flagged provisions another run of the same mode fl
 
 | Run | Provisions flagged | Flagged again by another run of the same mode |
 |---|---|---|
-| Whole library, run 1 | 96 | 64 (67%) |
+| Whole library, run 1 | 96 | 65 (68%) |
 | Whole library, run 2 | 97 | 62 (64%) |
-| Whole library, run 3 | 107 | 63 (59%) |
+| Whole library, run 3 | 107 | 65 (61%) |
+| Whole library by topic, run 1 | 202 | 132 (65%) |
+| Whole library by topic, run 2 | 199 | 142 (71%) |
+| Whole library by topic, run 3 | 199 | 133 (67%) |
 
-Provisions flagged in at least two of the three whole-library runs: 84 (of 195 flagged by any).
+Provisions flagged in at least two of the three whole-library runs: 85 (of 193 flagged by any).
 
-Across all runs, 195 provisions were flagged by the whole library and 667 by
-per-pair calls; 158 by both.
+Provisions flagged in at least two of the three topic runs: 168 (of 361 flagged by any).
 
-The topic run flagged 202 provisions: 162 also flagged by per-pair calls and 98 also flagged by a one-question whole-library run.
+Across all runs, 193 provisions were flagged by the whole library and 666 by
+per-pair calls; 159 by both.
+
+The topic run flagged 202 provisions: 162 also flagged by per-pair calls and 96 also flagged by a one-question whole-library run.
 
 ## Blind test
 
@@ -681,7 +699,7 @@ Each run reads one city form against the whole library in one call. A form is a 
 
 ## Cost and speed
 
-* Savant calls logged: 2452
-* Prompt tokens: 279,697,570 (of which cached: 213,841,536); output tokens: 36,985,669
+* Savant calls logged: 2612
+* Prompt tokens: 368,940,108 (of which cached: 302,506,368); output tokens: 39,925,463
 * Largest single prompt: 2,165,767 tokens
-* Estimated cost of every call above: $27.22, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.
+* Estimated cost of every call above: $29.63, at Savant's launch prices as reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's own docs list no price, so treat dollar figures as estimates; token counts are from the API's own usage field.

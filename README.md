@@ -106,8 +106,9 @@ census, which asks which letters reject a kind of rule, one call over the whole 
 than a top-k search, which never loaded 30% of the right letters; reading each letter in its own
 call did better still. On the blind test, it came out even with a tuned search and ahead of a plain
 one. On the sweep, reading every city against every letter in its own call flagged the most rules
-that hold up, at about 40 times the cost; asking the whole library one topic at a time got about
-half that reach with fewer wrong matches, for a tenth of the cost.
+that hold up, at about 40 times the cost. Asking the whole library one topic at a time got about
+half that reach for a tenth of the cost, and in two blind samples more of its matches held up
+(29 and 30 of 40, against 20 and 21 of 40 per pair).
 
 ## Census: which letters reject each kind of rule
 
@@ -291,21 +292,22 @@ every city text against every letter, one pair per call: 1,579 calls. The measur
 [`BLIND_TEST_PLAN.md`](BLIND_TEST_PLAN.md) before the first per-pair call. Every call used the same
 question, model, effort and quote check. A provision is a city text plus its section number.
 
-| | Whole library, one question per city | Per pair | Whole library, one topic group per call |
-|---|---|---|---|
-| Calls | 16 | 1,579 | 80 |
-| Estimated cost | $0.32 | $13.26 | $1.27 |
-| Summed call time | 1.6 h | 67 h | 4.1 h |
-| City provisions flagged | 96 | 666 | 202 |
-| Sampled matches that hold up | 22 of 40 | 20 of 40 | 30 of 40 |
-| Sampled matches that are wrong | 4 of 40 | 9 of 40 | 0 of 40 |
-| Provisions that hold up (flagged times hold-up rate) | about 53 | about 333 | about 152 |
-| Estimated cost per provision that holds up | about $0.006 | about $0.04 | about $0.008 |
-| Texts with the 750 sq ft cutoff flagged | 4 of 9 | 9 of 9 | 5 of 9 |
+| | Whole library, one question per city | Per pair | Whole library by topic, run 1 | Whole library by topic, run 2 |
+|---|---|---|---|---|
+| Calls | 16 | 1,579 | 80 | 80 |
+| Estimated cost | $0.32 | $13.26 | $1.27 | $1.22 |
+| Summed call time | 1.6 h | 67 h | 4.1 h | 4.3 h |
+| City provisions flagged | 96 | 666 | 202 | 199 |
+| Sampled matches that hold up | 22 of 40 | 20 of 40, then 21 of 40 | 30 of 40 | 29 of 40 |
+| Sampled matches that are wrong | 4 of 40 | 9 of 40, then 6 of 40 | 0 of 40 | 2 of 40 |
+| Provisions that hold up (flagged times hold-up rate) | about 53 | about 333 | about 152 | about 144 |
+| Estimated cost per provision that holds up | about $0.006 | about $0.04 | about $0.008 | about $0.008 |
+| Texts with the 750 sq ft cutoff flagged | 4 of 9 | 9 of 9 | 5 of 9 | 9 of 9 |
 
-The 120 sampled matches were shuffled together and checked by eight Claude reviewers, 15 each, who
-were not told which run a match came from (`data/review/pairs_handcheck.json`). They are not
-lawyers.
+Each sample was shuffled together and checked by Claude reviewers who were not told which run a
+match came from: 120 matches by eight reviewers in the first round
+(`data/review/pairs_handcheck.json`), 80 by eight new reviewers in the second
+(`data/review/topics_repeat_handcheck.json`). They are not lawyers.
 
 What this shows:
 
@@ -314,19 +316,25 @@ What this shows:
   cost and 99 times the calls. On the planned precision test the two were even (p = 0.82). The plan
   said that if this happened we would report it plainly, and that the whole library's case would
   then rest on cost and call count.
-* **Asking the whole library narrower questions closes much of the gap.** The topic run was added
-  after we had seen half the per-pair results, so it is outside the plan. Each call still holds the
-  whole library but asks about one city and one of five topic groups. It flagged 202 provisions, 162
-  of them also flagged per pair, for a tenth of the cost. In the same blind sample 30 of its 40
-  matches held up and none was wrong, against 20 and 9 for per pair (Fisher p = 0.04; one of two
-  tests added after the plan, so treat it as a lead).
+* **Asking the whole library narrower questions closes much of the gap.** Each topic call still
+  holds the whole library but asks about one city and one of five topic groups. The first topic run
+  was added after we had seen half the per-pair results, so its test is outside the plan: 30 of its
+  40 sampled matches held up and none was wrong, against 20 and 9 per pair (Fisher p = 0.04).
+* **The repeat points the same way but is not conclusive alone.** Before running it we wrote a
+  repeat into the plan: two more topic runs, then a fresh blind sample of 40 from topic run 2 and 40
+  from per pair. Topic run 2 held 29 of 40 with 2 wrong; per pair held 21 of 40 with 6 wrong. That
+  planned test on its own gives p = 0.11, short of the usual 0.05 bar. Taken together, the two
+  samples give 59 of 80 against 41 of 80; we did not plan to pool them, so that figure is a summary,
+  not a test. The three topic runs caught the 750 cutoff in 5, 9 and 6 of nine texts.
 * **One run is a sample.** Each whole-library run's flags came back in another run 61% to 68% of
-  the time, and 85 of 193 provisions appear in at least two of three runs. The second per-pair run
+  the time, and each topic run's 65% to 71%. 85 of 193 provisions appear in at least two of three
+  whole-library runs, and 168 of 361 in at least two of three topic runs. The second per-pair run
   was dropped for lack of time, so per-pair repeatability is not known.
 
 Whole-library run 1 has now been sampled twice, once for the retrieval comparison (26 of 40 hold
 up) and once here (22 of 40). Across the 67 different matches the two samples cover, 39 hold up
-(58%). On the 13 matches both samples drew, the two sets of reviewers agreed on 10.
+(58%). On the 13 matches both samples drew, the two sets of reviewers agreed on 10. Four matches in
+the second round had also been drawn in the first, and the reviewers agreed on three.
 
 Full tables are in `results/SUMMARY.md` under "Third test".
 
@@ -365,8 +373,8 @@ Every verdict is on the forms page ([`docs/forms.html`](docs/forms.html)); both 
 
 ## Cost and speed
 
-Totals over all 2,452 Savant calls in this repo: 279,697,570 prompt tokens (213,841,536 of them
-served from cache) and 36,985,669 output tokens, about **$27.22** at Savant's launch prices as
+Totals over all 2,612 Savant calls in this repo: 368,940,108 prompt tokens (302,506,368 of them
+served from cache) and 39,925,463 output tokens, about **$29.63** at Savant's launch prices as
 reported by SiliconANGLE ($0.10 per million input tokens, $0.01 cached, $0.50 output). SubQ's
 own docs list no price, so dollar figures are estimates; token counts come from the API's usage
 field, and `SPALL_PRICE_*` in `.env` changes the prices.

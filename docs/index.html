@@ -242,21 +242,21 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 <section id="pairs" class="grid">
   <div class="main">
     <h2>Or one call for every city and letter?</h2>
-    <p>The strongest short-context way to run the sweep is to read every city text against every letter, one pair per call: 1,579 calls. We fixed the measures in the plan before the first one. Reviewers who weren't told which run a match came from checked 40 random matches from each.</p>
+    <p>The strongest short-context way to run the sweep is to read every city text against every letter, one pair per call: 1,579 calls. We fixed the measures in the plan before the first one. Reviewers who weren't told which run a match came from checked random matches from each, in two rounds.</p>
     <table class="cmp">
       <tr><th></th><th>Whole library</th><th>One call per pair</th><th>Whole library, by topic</th></tr>
       <tr><td>Calls</td><td>16</td><td>1,579</td><td>80</td></tr>
-      <tr><td>Estimated cost</td><td>$0.32</td><td>$13.26</td><td>$1.27</td></tr>
-      <tr><td>City provisions flagged</td><td>96</td><td>666</td><td>202</td></tr>
-      <tr><td>Sampled matches that hold up</td><td>22 of 40</td><td>20 of 40</td><td>30 of 40</td></tr>
-      <tr><td>Sampled matches that are wrong</td><td>4 of 40</td><td>9 of 40</td><td>0 of 40</td></tr>
+      <tr><td>Estimated cost</td><td>$0.32</td><td>$13.26</td><td>$1.27, then $1.22</td></tr>
+      <tr><td>City provisions flagged</td><td>96</td><td>666</td><td>202, then 199</td></tr>
+      <tr><td>Sampled matches that hold up</td><td>22 of 40</td><td>20 of 40, then 21 of 40</td><td>30 of 40, then 29 of 40</td></tr>
+      <tr><td>Sampled matches that are wrong</td><td>4 of 40</td><td>9 of 40, then 6 of 40</td><td>0 of 40, then 2 of 40</td></tr>
       <tr><td>Provisions that hold up, estimated</td><td>about 53</td><td>about 333</td><td>about 152</td></tr>
     </table>
-    <p>Reading every pair reached furthest: about six times as many provisions that hold up as one whole-library question per city, for 41 times the cost. Asking the whole library about one topic at a time closed much of that gap for a tenth of the per-pair cost, and none of its sampled matches was wrong.</p>
+    <p>Reading every pair reached furthest: about six times as many provisions that hold up as one whole-library question per city, for 41 times the cost. Asking the whole library about one topic at a time closed much of that gap for a tenth of the per-pair cost, and in both rounds more of its matches held up.</p>
   </div>
   <div class="aside">
     <p>The plan said that if per-pair calls flagged more that hold up, we would say so, and the whole library's case would rest on cost and call count. They did, so it does.</p>
-    <p>The topic run was added after we had seen half the per-pair results, so it sits outside the plan. Its precision lead over per-pair calls (Fisher p = 0.04) is a lead, not a result.</p>
+    <p>The first topic run came after we had seen half the per-pair results, so its lead (Fisher p = 0.04) sat outside the plan. We then planned a repeat before running it. It pointed the same way, 29 of 40 against 21 of 40, but on its own p = 0.11, so it is not yet proof.</p>
   </div>
 </section>
 
@@ -304,9 +304,9 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
   <div class="main">
     <h2>What it doesn't claim</h2>
     <ul>
-      <li>Sweep matches are leads for a person to check, not rulings. Claude reviewers, not lawyers, checked 40 random matches from each sweep, and every verdict is published.</li>
+      <li>Sweep matches are leads for a person to check, not rulings. Claude reviewers, not lawyers, checked random matches from each sweep, and every verdict is published.</li>
       <li>City texts are the rules as adopted in the loaded ordinance. A city may have changed them since.</li>
-      <li>Reading every city against every letter, one call each, flagged the most rules that hold up, at about 40 times the cost of one whole-library call per city.</li>
+      <li>Reading every city against every letter, one call each, flagged the most rules that hold up, at about 40 times the cost of one whole-library call per city. Topic calls held up more often in both samples, but the planned repeat alone gave p = 0.11, so that edge is not proven.</li>
       <li>On the planned blind test, the whole library tied with a tuned search. The census lead over search is not settled, and its truth comes from Savant reading one letter at a time, not from a lawyer.</li>
       <li>Spall reports what the documents show. It is not legal advice.</li>
     </ul>

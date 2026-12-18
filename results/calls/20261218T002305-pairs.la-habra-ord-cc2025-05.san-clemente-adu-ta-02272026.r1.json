@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "pairs.la-habra-ord-cc2025-05.san-clemente-adu-ta-02272026.r1",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 259286,
+    "corpus_sha": "spall-d04e2b396518ba2f55ab548add313693579b2369",
+    "question": "The city_code documents are ADU ordinances or code chapters of 1 California cities\nand counties, as published on their own websites. Many cities copy each other's ordinances, so a rule HCD has rejected in one\nplace may still be in force elsewhere.\n\nFor the cities listed here, and only these: La Habra (CITY:la-habra-ord-cc2025-05)\n\nfind every provision that is substantially the same as a rule HCD has told a DIFFERENT\njurisdiction violates State ADU Law in one of the loaded hcd_letter documents. \"Substantially\nthe same\" means it imposes the same requirement HCD rejected (wording may differ). Ignore\nrules HCD rejected only in a letter to the same jurisdiction.\n\nReturn a JSON array, one object per (city provision, HCD letter) pair:\n{\n  \"pattern\": \"short kebab-case name for the rejected rule, reused for the same rule across cities, e.g. owner-occupancy-for-adu\",\n  \"topic\": \"one topic from the list\",\n  \"city_doc\": \"id of the city_code document\",\n  \"city_section\": \"section number in that city's code\",\n  \"city_quote\": \"verbatim words of the city's provision\",\n  \"letter_doc\": \"id of the HCD letter to another jurisdiction\",\n  \"letter_jurisdiction\": \"who that letter was sent to\",\n  \"letter_quote\": \"verbatim words where HCD rejects the equivalent rule\",\n  \"law_cite\": \"e.g. Gov. Code 66315\",\n  \"law_doc\": \"id of the state_law or handbook document\",\n  \"law_quote\": \"verbatim words from that document\",\n  \"why_same\": \"one sentence on why the two rules impose the same requirement\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "pairs.la-habra-ord-cc2025-05.san-clemente-adu-ta-02272026.r1",
+    "text": "```json\n[\n  {\n    \"pattern\": \"jadu-owner-occupancy-without-shared-sanitation\",\n    \"topic\": \"owner_occupancy_and_deed_restrictions\",\n    \"city_doc\": \"CITY:la-habra-ord-cc2025-05\",\n    \"city_section\": \"18.12.150.M.8.d\",\n    \"city_quote\": \"A restriction that the owner must reside either in the primary dwelling or in the JADU. This restriction shall not apply if the owner of the single-family dwelling is a governmental agency, land trust, or housing organization.\",\n    \"letter_doc\": \"HCD:san-clemente-adu-ta-02272026\",\n    \"letter_jurisdiction\": \"San Clemente\",\n    \"letter_quote\": \"Specifies that if a JADU has shared sanitation facilities with the primary structure, owner-occupancy will be required. If the JADU does not have shared sanitation facilities, owner-occupancy will not be required (Gov. Code, \u00a7 66333, subd. (b)).\",\n    \"law_cite\": \"Gov. Code 66333(b)\",\n    \"law_doc\": \"LAW:gov-66333\",\n    \"law_quote\": \"Owner-occupancy shall not be required if the junior accessory dwelling unit has separate sanitation facilities, or if the owner is another governmental agency, land trust, or housing organization.\",\n    \"why_same\": \"La Habra requires owner-occupancy for every new JADU, including one with separate sanitation facilities, while HCD's letter states that owner-occupancy is not required when a JADU has separate sanitation facilities.\"\n  }\n]\n```",
+    "reasoning_chars": 96221,
+    "prompt_tokens": 60580,
+    "cached_tokens": 57728,
+    "completion_tokens": 18135,
+    "reasoning_tokens": 17771,
+    "ttft_s": 0.34,
+    "ttfa_s": 191.88,
+    "total_s": 196.58,
+    "cost_usd": 0.0099,
+    "cache_key": "spall-d04e2b396518ba2f55ab548add313693579b2369",
+    "approx_prompt_tokens": 65193,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

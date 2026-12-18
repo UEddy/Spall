@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "pairs.alameda-county-adu-2026.santa-clarita-adu-03242023.r1",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 287015,
+    "corpus_sha": "spall-98cb46eed63156f61e9617ce528976f360cf899f",
+    "question": "The city_code documents are ADU ordinances or code chapters of 1 California cities\nand counties, as published on their own websites. Many cities copy each other's ordinances, so a rule HCD has rejected in one\nplace may still be in force elsewhere.\n\nFor the cities listed here, and only these: Alameda County (CITY:alameda-county-adu-2026)\n\nfind every provision that is substantially the same as a rule HCD has told a DIFFERENT\njurisdiction violates State ADU Law in one of the loaded hcd_letter documents. \"Substantially\nthe same\" means it imposes the same requirement HCD rejected (wording may differ). Ignore\nrules HCD rejected only in a letter to the same jurisdiction.\n\nReturn a JSON array, one object per (city provision, HCD letter) pair:\n{\n  \"pattern\": \"short kebab-case name for the rejected rule, reused for the same rule across cities, e.g. owner-occupancy-for-adu\",\n  \"topic\": \"one topic from the list\",\n  \"city_doc\": \"id of the city_code document\",\n  \"city_section\": \"section number in that city's code\",\n  \"city_quote\": \"verbatim words of the city's provision\",\n  \"letter_doc\": \"id of the HCD letter to another jurisdiction\",\n  \"letter_jurisdiction\": \"who that letter was sent to\",\n  \"letter_quote\": \"verbatim words where HCD rejects the equivalent rule\",\n  \"law_cite\": \"e.g. Gov. Code 66315\",\n  \"law_doc\": \"id of the state_law or handbook document\",\n  \"law_quote\": \"verbatim words from that document\",\n  \"why_same\": \"one sentence on why the two rules impose the same requirement\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "pairs.alameda-county-adu-2026.santa-clarita-adu-03242023.r1",
+    "text": "```json\n[\n  {\n    \"pattern\": \"six-foot-separation-between-structures\",\n    \"topic\": \"setbacks\",\n    \"city_doc\": \"CITY:alameda-county-adu-2026\",\n    \"city_section\": \"17.55.070(2)\",\n    \"city_quote\": \"Distance Separation: Six-foot separation minimum from any other building for Accessory Dwelling Units measuring over 800 square feet in floor area, except for Accessory Dwelling Units to be developed pursuant to Government Code Section 66323.\",\n    \"letter_doc\": \"HCD:santa-clarita-adu-03242023\",\n    \"letter_jurisdiction\": \"Santa Clarita\",\n    \"letter_quote\": \"The Ordinance must be revised to include \u201cwhere feasible,\u201d which will give more flexibility in language to accommodate an ADU of at least 800 square feet.\",\n    \"law_cite\": \"Gov. Code 66321(b)(3)\",\n    \"law_doc\": \"LAW:gov-66321\",\n    \"law_quote\": \"limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks\",\n    \"why_same\": \"Both impose a six-foot separation from other structures on larger ADUs, which can preclude an ADU of at least 800 square feet with four-foot side and rear setbacks on a tight lot.\"\n  }\n]\n```",
+    "reasoning_chars": 50038,
+    "prompt_tokens": 66062,
+    "cached_tokens": 60800,
+    "completion_tokens": 9335,
+    "reasoning_tokens": 9002,
+    "ttft_s": 3.06,
+    "ttfa_s": 157.41,
+    "total_s": 161.73,
+    "cost_usd": 0.0058,
+    "cache_key": "spall-98cb46eed63156f61e9617ce528976f360cf899f",
+    "approx_prompt_tokens": 72127,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

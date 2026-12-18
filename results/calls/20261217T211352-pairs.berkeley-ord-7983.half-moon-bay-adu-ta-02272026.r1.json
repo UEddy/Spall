@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "pairs.berkeley-ord-7983.half-moon-bay-adu-ta-02272026.r1",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 249745,
+    "corpus_sha": "spall-cd885a3e849b68c7da153295aa071593c76e9c1c",
+    "question": "The city_code documents are ADU ordinances or code chapters of 1 California cities\nand counties, as published on their own websites. Many cities copy each other's ordinances, so a rule HCD has rejected in one\nplace may still be in force elsewhere.\n\nFor the cities listed here, and only these: Berkeley (CITY:berkeley-ord-7983)\n\nfind every provision that is substantially the same as a rule HCD has told a DIFFERENT\njurisdiction violates State ADU Law in one of the loaded hcd_letter documents. \"Substantially\nthe same\" means it imposes the same requirement HCD rejected (wording may differ). Ignore\nrules HCD rejected only in a letter to the same jurisdiction.\n\nReturn a JSON array, one object per (city provision, HCD letter) pair:\n{\n  \"pattern\": \"short kebab-case name for the rejected rule, reused for the same rule across cities, e.g. owner-occupancy-for-adu\",\n  \"topic\": \"one topic from the list\",\n  \"city_doc\": \"id of the city_code document\",\n  \"city_section\": \"section number in that city's code\",\n  \"city_quote\": \"verbatim words of the city's provision\",\n  \"letter_doc\": \"id of the HCD letter to another jurisdiction\",\n  \"letter_jurisdiction\": \"who that letter was sent to\",\n  \"letter_quote\": \"verbatim words where HCD rejects the equivalent rule\",\n  \"law_cite\": \"e.g. Gov. Code 66315\",\n  \"law_doc\": \"id of the state_law or handbook document\",\n  \"law_quote\": \"verbatim words from that document\",\n  \"why_same\": \"one sentence on why the two rules impose the same requirement\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "pairs.berkeley-ord-7983.half-moon-bay-adu-ta-02272026.r1",
+    "text": "```json\n[\n  {\n    \"pattern\": \"discretionary-review-delay-for-adu\",\n    \"topic\": \"review_process_and_timelines\",\n    \"city_doc\": \"CITY:berkeley-ord-7983\",\n    \"city_section\": \"23.306.040(A)(1)\",\n    \"city_quote\": \"If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.\",\n    \"letter_doc\": \"HCD:half-moon-bay-adu-ta-02272026\",\n    \"letter_jurisdiction\": \"Half Moon Bay\",\n    \"letter_quote\": \"No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, \u00a7 66317, subd. (c)).\",\n    \"law_cite\": \"Gov. Code 66317(c)\",\n    \"law_doc\": \"LAW:gov-66317\",\n    \"law_quote\": \"No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.\",\n    \"why_same\": \"Both treat a local discretionary review process as a basis for delaying an ADU permit, which HCD says may not be applied to ADU approvals.\"\n  }\n]\n```",
+    "reasoning_chars": 48618,
+    "prompt_tokens": 58385,
+    "cached_tokens": 55552,
+    "completion_tokens": 9024,
+    "reasoning_tokens": 8676,
+    "ttft_s": 0.76,
+    "ttfa_s": 93.82,
+    "total_s": 96.16,
+    "cost_usd": 0.0054,
+    "cache_key": "spall-cd885a3e849b68c7da153295aa071593c76e9c1c",
+    "approx_prompt_tokens": 62807,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

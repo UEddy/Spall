@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "pairs.arcadia-adu-code.anaheim-adu-ta-09012026.r1",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 256709,
+    "corpus_sha": "spall-41edabbc124ac9ca7f35d6a93dac3f1e775d4cca",
+    "question": "The city_code documents are ADU ordinances or code chapters of 1 California cities\nand counties, as published on their own websites. Many cities copy each other's ordinances, so a rule HCD has rejected in one\nplace may still be in force elsewhere.\n\nFor the cities listed here, and only these: Arcadia (CITY:arcadia-adu-code)\n\nfind every provision that is substantially the same as a rule HCD has told a DIFFERENT\njurisdiction violates State ADU Law in one of the loaded hcd_letter documents. \"Substantially\nthe same\" means it imposes the same requirement HCD rejected (wording may differ). Ignore\nrules HCD rejected only in a letter to the same jurisdiction.\n\nReturn a JSON array, one object per (city provision, HCD letter) pair:\n{\n  \"pattern\": \"short kebab-case name for the rejected rule, reused for the same rule across cities, e.g. owner-occupancy-for-adu\",\n  \"topic\": \"one topic from the list\",\n  \"city_doc\": \"id of the city_code document\",\n  \"city_section\": \"section number in that city's code\",\n  \"city_quote\": \"verbatim words of the city's provision\",\n  \"letter_doc\": \"id of the HCD letter to another jurisdiction\",\n  \"letter_jurisdiction\": \"who that letter was sent to\",\n  \"letter_quote\": \"verbatim words where HCD rejects the equivalent rule\",\n  \"law_cite\": \"e.g. Gov. Code 66315\",\n  \"law_doc\": \"id of the state_law or handbook document\",\n  \"law_quote\": \"verbatim words from that document\",\n  \"why_same\": \"one sentence on why the two rules impose the same requirement\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "pairs.arcadia-adu-code.anaheim-adu-ta-09012026.r1",
+    "text": "I loaded the single HCD letter (to Anaheim) and the Arcadia ADU code and read both in full.\n\nThe Anaheim letter rejects one rule: conditioning an ADU/JADU permit on **roadway dedication and construction (\"improvements\")**, and requiring the applicant to seek a discretionary **waiver/exemption** from that requirement. HCD grounds that in Gov. Code 66315 (no standards beyond 66314), 66319 (ADUs deemed consistent with the general plan), 66317(c) (no other local ordinance may delay or deny), and the ministerial-review requirements.\n\nI then checked Arcadia's ADU provisions (9102.01.060 and 9102.01.080) for anything imposing the same requirement:\n- Setbacks, height, FAR, lot coverage, open space, parking, architectural standards, stories, deed restriction, owner-occupancy (JADU), rental term, fees, utility connections, nonconforming/building-code handling, and the ministerial 60-day process are all addressed.\n- Nothing in the Arcadia text requires dedication of right-of-way, street improvements, or a waiver/exemption process for such requirements. The only street-related provisions are design rules (shared driveway for street access; attached-ADU entrance not visible from the right-of-way; historic-resource visibility), which are not the rule HCD rejected.\n\nSo there is no (city provision, HCD letter) pair that meets the \"substantially the same\" test.\n\n```json\n[]\n```",
+    "reasoning_chars": 5286,
+    "prompt_tokens": 59606,
+    "cached_tokens": 57600,
+    "completion_tokens": 1139,
+    "reasoning_tokens": 823,
+    "ttft_s": 0.95,
+    "ttfa_s": 10.4,
+    "total_s": 13.56,
+    "cost_usd": 0.0013,
+    "cache_key": "spall-41edabbc124ac9ca7f35d6a93dac3f1e775d4cca",
+    "approx_prompt_tokens": 64547,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

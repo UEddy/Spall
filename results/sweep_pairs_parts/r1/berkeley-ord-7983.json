@@ -1,0 +1,2431 @@
+{
+  "city": "CITY:berkeley-ord-7983",
+  "letters": 98,
+  "wall_s": 1167.8,
+  "calls": [
+    {
+      "name": "pairs.berkeley-ord-7983.santa-clarita-adu-03242023.r1",
+      "prompt_tokens": 60758,
+      "cached_tokens": 24448,
+      "completion_tokens": 14469,
+      "ttft_s": 3.19,
+      "total_s": 148.18,
+      "cost_usd": 0.0111,
+      "letter": "HCD:santa-clarita-adu-03242023"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.piedmont-adu-041023.r1",
+      "prompt_tokens": 57310,
+      "cached_tokens": 55552,
+      "completion_tokens": 1367,
+      "ttft_s": 3.21,
+      "total_s": 21.23,
+      "cost_usd": 0.0014,
+      "letter": "HCD:piedmont-adu-041023"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.oakland-adu-07052023.r1",
+      "prompt_tokens": 62084,
+      "cached_tokens": 0,
+      "completion_tokens": 14035,
+      "ttft_s": 3.7,
+      "total_s": 152.15,
+      "cost_usd": 0.0132,
+      "letter": "HCD:oakland-adu-07052023"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.modesto-adu-11272023.r1",
+      "prompt_tokens": 58308,
+      "cached_tokens": 32512,
+      "completion_tokens": 4949,
+      "ttft_s": 2.65,
+      "total_s": 58.42,
+      "cost_usd": 0.0054,
+      "letter": "HCD:modesto-adu-11272023"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.glendale-adu-findings-120723.r1",
+      "prompt_tokens": 60974,
+      "cached_tokens": 55552,
+      "completion_tokens": 6110,
+      "ttft_s": 4.31,
+      "total_s": 74.51,
+      "cost_usd": 0.0042,
+      "letter": "HCD:glendale-adu-findings-120723"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.port-hueneme-adu-ta-012424.r1",
+      "prompt_tokens": 61888,
+      "cached_tokens": 55552,
+      "completion_tokens": 2383,
+      "ttft_s": 3.23,
+      "total_s": 32.16,
+      "cost_usd": 0.0024,
+      "letter": "HCD:port-hueneme-adu-ta-012424"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.santa-cruz-adu-findings-020624.r1",
+      "prompt_tokens": 60607,
+      "cached_tokens": 55552,
+      "completion_tokens": 4934,
+      "ttft_s": 2.64,
+      "total_s": 55.37,
+      "cost_usd": 0.0035,
+      "letter": "HCD:santa-cruz-adu-findings-020624"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.santa-monica-adu-findings-022624.r1",
+      "prompt_tokens": 61578,
+      "cached_tokens": 55552,
+      "completion_tokens": 13220,
+      "ttft_s": 3.52,
+      "total_s": 134.08,
+      "cost_usd": 0.0078,
+      "letter": "HCD:santa-monica-adu-findings-022624"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.burlingame-adu-findings-041124.r1",
+      "prompt_tokens": 61706,
+      "cached_tokens": 8192,
+      "completion_tokens": 7157,
+      "ttft_s": 4.22,
+      "total_s": 83.66,
+      "cost_usd": 0.009,
+      "letter": "HCD:burlingame-adu-findings-041124"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.ross-adu-findings-053124.r1",
+      "prompt_tokens": 62113,
+      "cached_tokens": 55552,
+      "completion_tokens": 15104,
+      "ttft_s": 4.37,
+      "total_s": 168.63,
+      "cost_usd": 0.0088,
+      "letter": "HCD:ross-adu-findings-053124"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.glendale-adu-nov-061924.r1",
+      "prompt_tokens": 60305,
+      "cached_tokens": 55552,
+      "completion_tokens": 7350,
+      "ttft_s": 1.15,
+      "total_s": 83.33,
+      "cost_usd": 0.0047,
+      "letter": "HCD:glendale-adu-nov-061924"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.port-hueneme-adu-nov-070924.r1",
+      "prompt_tokens": 58055,
+      "cached_tokens": 55552,
+      "completion_tokens": 1345,
+      "ttft_s": 0.99,
+      "total_s": 15.27,
+      "cost_usd": 0.0015,
+      "letter": "HCD:port-hueneme-adu-nov-070924"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.needles-adu-findings-072224.r1",
+      "prompt_tokens": 61784,
+      "cached_tokens": 55552,
+      "completion_tokens": 15942,
+      "ttft_s": 1.19,
+      "total_s": 163.46,
+      "cost_usd": 0.0091,
+      "letter": "HCD:needles-adu-findings-072224"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-marino-adu-findings-8262024.r1",
+      "prompt_tokens": 61620,
+      "cached_tokens": 55552,
+      "completion_tokens": 6336,
+      "ttft_s": 1.36,
+      "total_s": 72.55,
+      "cost_usd": 0.0043,
+      "letter": "HCD:san-marino-adu-findings-8262024"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.fort-bragg-adu-findings-090524.r1",
+      "prompt_tokens": 65749,
+      "cached_tokens": 55552,
+      "completion_tokens": 13833,
+      "ttft_s": 1.64,
+      "total_s": 139.51,
+      "cost_usd": 0.0085,
+      "letter": "HCD:fort-bragg-adu-findings-090524"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.kings-county-adu-findings-091624.r1",
+      "prompt_tokens": 59976,
+      "cached_tokens": 55552,
+      "completion_tokens": 14038,
+      "ttft_s": 1.06,
+      "total_s": 138.4,
+      "cost_usd": 0.008,
+      "letter": "HCD:kings-county-adu-findings-091624"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-diego-county-adu-findings-092424.r1",
+      "prompt_tokens": 59842,
+      "cached_tokens": 55552,
+      "completion_tokens": 14198,
+      "ttft_s": 1.03,
+      "total_s": 135.79,
+      "cost_usd": 0.0081,
+      "letter": "HCD:san-diego-county-adu-findings-092424"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.rancho-cordova-adu-findings-102324.r1",
+      "prompt_tokens": 59512,
+      "cached_tokens": 55552,
+      "completion_tokens": 8946,
+      "ttft_s": 1.15,
+      "total_s": 96.4,
+      "cost_usd": 0.0054,
+      "letter": "HCD:rancho-cordova-adu-findings-102324"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.half-moon-bay-adu-findings-11062024.r1",
+      "prompt_tokens": 61878,
+      "cached_tokens": 55552,
+      "completion_tokens": 13243,
+      "ttft_s": 1.04,
+      "total_s": 138.14,
+      "cost_usd": 0.0078,
+      "letter": "HCD:half-moon-bay-adu-findings-11062024"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.los-angeles-adu-findings-111924.r1",
+      "prompt_tokens": 61828,
+      "cached_tokens": 55552,
+      "completion_tokens": 14940,
+      "ttft_s": 0.8,
+      "total_s": 161.17,
+      "cost_usd": 0.0087,
+      "letter": "HCD:los-angeles-adu-findings-111924"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.fountain-valley-adu-findings-120624.r1",
+      "prompt_tokens": 57687,
+      "cached_tokens": 55552,
+      "completion_tokens": 5667,
+      "ttft_s": 1.82,
+      "total_s": 53.91,
+      "cost_usd": 0.0036,
+      "letter": "HCD:fountain-valley-adu-findings-120624"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.dana-point-adu-nov-121024.r1",
+      "prompt_tokens": 68477,
+      "cached_tokens": 55552,
+      "completion_tokens": 18090,
+      "ttft_s": 1.08,
+      "total_s": 202.78,
+      "cost_usd": 0.0109,
+      "letter": "HCD:dana-point-adu-nov-121024"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.contra-costa-county-adu-findings-122424.r1",
+      "prompt_tokens": 58503,
+      "cached_tokens": 55552,
+      "completion_tokens": 4419,
+      "ttft_s": 0.93,
+      "total_s": 44.43,
+      "cost_usd": 0.0031,
+      "letter": "HCD:contra-costa-county-adu-findings-122424"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.napa-county-adu-findings-02182025.r1",
+      "prompt_tokens": 58140,
+      "cached_tokens": 55552,
+      "completion_tokens": 12821,
+      "ttft_s": 1.34,
+      "total_s": 152.06,
+      "cost_usd": 0.0072,
+      "letter": "HCD:napa-county-adu-findings-02182025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.anaheim-adu-sb9-findings-032425.r1",
+      "prompt_tokens": 61215,
+      "cached_tokens": 55552,
+      "completion_tokens": 4434,
+      "ttft_s": 0.77,
+      "total_s": 45.95,
+      "cost_usd": 0.0033,
+      "letter": "HCD:anaheim-adu-sb9-findings-032425"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.irvine-adu-ta-032725.r1",
+      "prompt_tokens": 58172,
+      "cached_tokens": 55552,
+      "completion_tokens": 2845,
+      "ttft_s": 0.99,
+      "total_s": 31.33,
+      "cost_usd": 0.0022,
+      "letter": "HCD:irvine-adu-ta-032725"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.cupertino-adu-findings-04242025.r1",
+      "prompt_tokens": 58555,
+      "cached_tokens": 55552,
+      "completion_tokens": 7786,
+      "ttft_s": 1.67,
+      "total_s": 88.5,
+      "cost_usd": 0.0047,
+      "letter": "HCD:cupertino-adu-findings-04242025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.ukiah-adu-findings-04242025.r1",
+      "prompt_tokens": 60769,
+      "cached_tokens": 55552,
+      "completion_tokens": 18466,
+      "ttft_s": 2.2,
+      "total_s": 213.82,
+      "cost_usd": 0.0103,
+      "letter": "HCD:ukiah-adu-findings-04242025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.alameda-cou-adu-findings-043025.r1",
+      "prompt_tokens": 64914,
+      "cached_tokens": 55552,
+      "completion_tokens": 12400,
+      "ttft_s": 1.99,
+      "total_s": 141.31,
+      "cost_usd": 0.0077,
+      "letter": "HCD:alameda-cou-adu-findings-043025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.menifee-adu-findings-063025.r1",
+      "prompt_tokens": 59022,
+      "cached_tokens": 55552,
+      "completion_tokens": 2054,
+      "ttft_s": 1.16,
+      "total_s": 21.42,
+      "cost_usd": 0.0019,
+      "letter": "HCD:menifee-adu-findings-063025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.upland-adu-findings-070825.r1",
+      "prompt_tokens": 57745,
+      "cached_tokens": 55552,
+      "completion_tokens": 8486,
+      "ttft_s": 1.48,
+      "total_s": 93.76,
+      "cost_usd": 0.005,
+      "letter": "HCD:upland-adu-findings-070825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.dana-point-adu-nov-081325.r1",
+      "prompt_tokens": 74198,
+      "cached_tokens": 55552,
+      "completion_tokens": 18615,
+      "ttft_s": 1.73,
+      "total_s": 210.36,
+      "cost_usd": 0.0117,
+      "letter": "HCD:dana-point-adu-nov-081325"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.glendale-adu-follow-up-nov-081525.r1",
+      "prompt_tokens": 59072,
+      "cached_tokens": 55552,
+      "completion_tokens": 9955,
+      "ttft_s": 1.21,
+      "total_s": 124.45,
+      "cost_usd": 0.0059,
+      "letter": "HCD:glendale-adu-follow-up-nov-081525"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.bradbury-adu-ta-100825.r1",
+      "prompt_tokens": 58313,
+      "cached_tokens": 55552,
+      "completion_tokens": 10895,
+      "ttft_s": 0.84,
+      "total_s": 128.46,
+      "cost_usd": 0.0063,
+      "letter": "HCD:bradbury-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.carmel-adu-ta-100825.r1",
+      "prompt_tokens": 58318,
+      "cached_tokens": 55552,
+      "completion_tokens": 9402,
+      "ttft_s": 3.14,
+      "total_s": 115.94,
+      "cost_usd": 0.0055,
+      "letter": "HCD:carmel-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.coachella-adu-ta-100825.r1",
+      "prompt_tokens": 58320,
+      "cached_tokens": 55552,
+      "completion_tokens": 17161,
+      "ttft_s": 1.51,
+      "total_s": 207.23,
+      "cost_usd": 0.0094,
+      "letter": "HCD:coachella-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.davis-adu-ta-100825.r1",
+      "prompt_tokens": 58314,
+      "cached_tokens": 55552,
+      "completion_tokens": 23432,
+      "ttft_s": 1.13,
+      "total_s": 267.6,
+      "cost_usd": 0.0125,
+      "letter": "HCD:davis-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.fairfield-adu-ta-100825.r1",
+      "prompt_tokens": 58319,
+      "cached_tokens": 55552,
+      "completion_tokens": 17543,
+      "ttft_s": 0.97,
+      "total_s": 204.41,
+      "cost_usd": 0.0096,
+      "letter": "HCD:fairfield-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.hayward-adu-ta-100825.r1",
+      "prompt_tokens": 58329,
+      "cached_tokens": 55552,
+      "completion_tokens": 15636,
+      "ttft_s": 0.91,
+      "total_s": 173.26,
+      "cost_usd": 0.0087,
+      "letter": "HCD:hayward-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.hemet-adu-ta-100825.r1",
+      "prompt_tokens": 58343,
+      "cached_tokens": 55552,
+      "completion_tokens": 15099,
+      "ttft_s": 0.8,
+      "total_s": 172.4,
+      "cost_usd": 0.0084,
+      "letter": "HCD:hemet-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.merced-county-adu-ta-100825.r1",
+      "prompt_tokens": 58322,
+      "cached_tokens": 55552,
+      "completion_tokens": 11209,
+      "ttft_s": 1.31,
+      "total_s": 131.81,
+      "cost_usd": 0.0064,
+      "letter": "HCD:merced-county-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.norwalk-adu-ta-100825.r1",
+      "prompt_tokens": 58325,
+      "cached_tokens": 55552,
+      "completion_tokens": 5183,
+      "ttft_s": 1.11,
+      "total_s": 60.38,
+      "cost_usd": 0.0034,
+      "letter": "HCD:norwalk-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.ojai-adu-ta-100825.r1",
+      "prompt_tokens": 58329,
+      "cached_tokens": 55552,
+      "completion_tokens": 4743,
+      "ttft_s": 1.55,
+      "total_s": 56.68,
+      "cost_usd": 0.0032,
+      "letter": "HCD:ojai-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.oxnard-adu-ta-100825.r1",
+      "prompt_tokens": 58322,
+      "cached_tokens": 55552,
+      "completion_tokens": 15427,
+      "ttft_s": 0.92,
+      "total_s": 168.85,
+      "cost_usd": 0.0085,
+      "letter": "HCD:oxnard-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.poway-adu-ta-100825.r1",
+      "prompt_tokens": 58323,
+      "cached_tokens": 55552,
+      "completion_tokens": 12839,
+      "ttft_s": 0.88,
+      "total_s": 149.76,
+      "cost_usd": 0.0073,
+      "letter": "HCD:poway-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.vallejo-adu-ta-100825.r1",
+      "prompt_tokens": 58327,
+      "cached_tokens": 55552,
+      "completion_tokens": 14238,
+      "ttft_s": 0.89,
+      "total_s": 158.81,
+      "cost_usd": 0.008,
+      "letter": "HCD:vallejo-adu-ta-100825"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.simi-valley-adu-findings-102925.r1",
+      "prompt_tokens": 61587,
+      "cached_tokens": 55552,
+      "completion_tokens": 13842,
+      "ttft_s": 1.52,
+      "total_s": 151.29,
+      "cost_usd": 0.0081,
+      "letter": "HCD:simi-valley-adu-findings-102925"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.los-angeles-county-adu-findings-120125.r1",
+      "prompt_tokens": 57728,
+      "cached_tokens": 55552,
+      "completion_tokens": 2855,
+      "ttft_s": 0.87,
+      "total_s": 31.74,
+      "cost_usd": 0.0022,
+      "letter": "HCD:los-angeles-county-adu-findings-120125"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.calabasas-adu-ta-12052025.r1",
+      "prompt_tokens": 59482,
+      "cached_tokens": 55552,
+      "completion_tokens": 35893,
+      "ttft_s": 0.87,
+      "total_s": 381.07,
+      "cost_usd": 0.0189,
+      "letter": "HCD:calabasas-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.orange-county-adu-ta-12052025.r1",
+      "prompt_tokens": 59481,
+      "cached_tokens": 55552,
+      "completion_tokens": 16261,
+      "ttft_s": 1.15,
+      "total_s": 179.23,
+      "cost_usd": 0.0091,
+      "letter": "HCD:orange-county-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.stockton-adu-ta-12052025.r1",
+      "prompt_tokens": 59482,
+      "cached_tokens": 55552,
+      "completion_tokens": 12081,
+      "ttft_s": 1.08,
+      "total_s": 143.9,
+      "cost_usd": 0.007,
+      "letter": "HCD:stockton-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.temple-city-adu-ta-12052025.r1",
+      "prompt_tokens": 59484,
+      "cached_tokens": 55552,
+      "completion_tokens": 4823,
+      "ttft_s": 0.9,
+      "total_s": 55.72,
+      "cost_usd": 0.0034,
+      "letter": "HCD:temple-city-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.yorba-linda-adu-ta-12052025.r1",
+      "prompt_tokens": 59499,
+      "cached_tokens": 55552,
+      "completion_tokens": 12034,
+      "ttft_s": 0.99,
+      "total_s": 133.47,
+      "cost_usd": 0.007,
+      "letter": "HCD:yorba-linda-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.coronado-adu-findings-121025.r1",
+      "prompt_tokens": 65859,
+      "cached_tokens": 50944,
+      "completion_tokens": 8866,
+      "ttft_s": 1.58,
+      "total_s": 102.85,
+      "cost_usd": 0.0064,
+      "letter": "HCD:coronado-adu-findings-121025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.oakland-adu-findings-121025.r1",
+      "prompt_tokens": 57389,
+      "cached_tokens": 55552,
+      "completion_tokens": 6190,
+      "ttft_s": 2.27,
+      "total_s": 71.06,
+      "cost_usd": 0.0038,
+      "letter": "HCD:oakland-adu-findings-121025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.santa-clarita-adu-sb9-findings-121025.r1",
+      "prompt_tokens": 61121,
+      "cached_tokens": 55552,
+      "completion_tokens": 11289,
+      "ttft_s": 2.11,
+      "total_s": 119.21,
+      "cost_usd": 0.0068,
+      "letter": "HCD:santa-clarita-adu-sb9-findings-121025"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.hermosa-beach-adu-findings-122925.r1",
+      "prompt_tokens": 58003,
+      "cached_tokens": 55552,
+      "completion_tokens": 5903,
+      "ttft_s": 1.54,
+      "total_s": 73.38,
+      "cost_usd": 0.0038,
+      "letter": "HCD:hermosa-beach-adu-findings-122925"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.roseville-adu-findings-010626.r1",
+      "prompt_tokens": 58313,
+      "cached_tokens": 55552,
+      "completion_tokens": 5056,
+      "ttft_s": 0.97,
+      "total_s": 55.5,
+      "cost_usd": 0.0034,
+      "letter": "HCD:roseville-adu-findings-010626"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.west-covina-adu-nopv-01122026.r1",
+      "prompt_tokens": 56799,
+      "cached_tokens": 55552,
+      "completion_tokens": 683,
+      "ttft_s": 0.86,
+      "total_s": 10.83,
+      "cost_usd": 0.001,
+      "letter": "HCD:west-covina-adu-nopv-01122026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.sacramento-adu-findings-012026.r1",
+      "prompt_tokens": 57817,
+      "cached_tokens": 55552,
+      "completion_tokens": 5276,
+      "ttft_s": 1.2,
+      "total_s": 55.61,
+      "cost_usd": 0.0034,
+      "letter": "HCD:sacramento-adu-findings-012026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.palmdale-adu-findings-021126.r1",
+      "prompt_tokens": 57836,
+      "cached_tokens": 55552,
+      "completion_tokens": 9989,
+      "ttft_s": 0.77,
+      "total_s": 113.09,
+      "cost_usd": 0.0058,
+      "letter": "HCD:palmdale-adu-findings-021126"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.west-covina-adu-findings-022426.r1",
+      "prompt_tokens": 62838,
+      "cached_tokens": 55552,
+      "completion_tokens": 17834,
+      "ttft_s": 1.07,
+      "total_s": 182.05,
+      "cost_usd": 0.0102,
+      "letter": "HCD:west-covina-adu-findings-022426"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.half-moon-bay-adu-ta-02272026.r1",
+      "prompt_tokens": 58385,
+      "cached_tokens": 55552,
+      "completion_tokens": 9024,
+      "ttft_s": 0.76,
+      "total_s": 96.16,
+      "cost_usd": 0.0054,
+      "letter": "HCD:half-moon-bay-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.oceanside-adu-ta-02272026.r1",
+      "prompt_tokens": 58389,
+      "cached_tokens": 55552,
+      "completion_tokens": 5475,
+      "ttft_s": 0.93,
+      "total_s": 63.78,
+      "cost_usd": 0.0036,
+      "letter": "HCD:oceanside-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-clemente-adu-ta-02272026.r1",
+      "prompt_tokens": 58405,
+      "cached_tokens": 55552,
+      "completion_tokens": 7355,
+      "ttft_s": 1.01,
+      "total_s": 79.72,
+      "cost_usd": 0.0045,
+      "letter": "HCD:san-clemente-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.south-pasadena-adu-ta-02272026.r1",
+      "prompt_tokens": 58377,
+      "cached_tokens": 55552,
+      "completion_tokens": 18555,
+      "ttft_s": 0.87,
+      "total_s": 204.89,
+      "cost_usd": 0.0101,
+      "letter": "HCD:south-pasadena-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.tustin-adu-ta-02272026.r1",
+      "prompt_tokens": 58376,
+      "cached_tokens": 55552,
+      "completion_tokens": 24118,
+      "ttft_s": 1.34,
+      "total_s": 255.12,
+      "cost_usd": 0.0129,
+      "letter": "HCD:tustin-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.los-angeles-adu-ta-3242026.r1",
+      "prompt_tokens": 58105,
+      "cached_tokens": 55552,
+      "completion_tokens": 1775,
+      "ttft_s": 0.87,
+      "total_s": 20.81,
+      "cost_usd": 0.0017,
+      "letter": "HCD:los-angeles-adu-ta-3242026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.garden-grove-adu-findings-03302026.r1",
+      "prompt_tokens": 59423,
+      "cached_tokens": 55552,
+      "completion_tokens": 15888,
+      "ttft_s": 1.31,
+      "total_s": 170.28,
+      "cost_usd": 0.0089,
+      "letter": "HCD:garden-grove-adu-findings-03302026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.west-sacramento-adu-findings-04072026.r1",
+      "prompt_tokens": 61598,
+      "cached_tokens": 55552,
+      "completion_tokens": 24514,
+      "ttft_s": 1.07,
+      "total_s": 257.88,
+      "cost_usd": 0.0134,
+      "letter": "HCD:west-sacramento-adu-findings-04072026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-bernardino-adu-findings-042226.r1",
+      "prompt_tokens": 61180,
+      "cached_tokens": 55552,
+      "completion_tokens": 9349,
+      "ttft_s": 0.77,
+      "total_s": 99.16,
+      "cost_usd": 0.0058,
+      "letter": "HCD:san-bernardino-adu-findings-042226"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.calabasas-adu-findings-05042026.r1",
+      "prompt_tokens": 61109,
+      "cached_tokens": 55552,
+      "completion_tokens": 6725,
+      "ttft_s": 1.31,
+      "total_s": 70.36,
+      "cost_usd": 0.0045,
+      "letter": "HCD:calabasas-adu-findings-05042026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-carlos-adu-findings-050626.r1",
+      "prompt_tokens": 64850,
+      "cached_tokens": 55552,
+      "completion_tokens": 8643,
+      "ttft_s": 1.52,
+      "total_s": 89.83,
+      "cost_usd": 0.0058,
+      "letter": "HCD:san-carlos-adu-findings-050626"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.anaheim-adu-ta-05082026.r1",
+      "prompt_tokens": 58322,
+      "cached_tokens": 55552,
+      "completion_tokens": 368,
+      "ttft_s": 1.12,
+      "total_s": 5.17,
+      "cost_usd": 0.001,
+      "letter": "HCD:anaheim-adu-ta-05082026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.gardena-adu-findings-05082026.r1",
+      "prompt_tokens": 59525,
+      "cached_tokens": 55552,
+      "completion_tokens": 11194,
+      "ttft_s": 2.23,
+      "total_s": 119.41,
+      "cost_usd": 0.0065,
+      "letter": "HCD:gardena-adu-findings-05082026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.hermosa-beach-sub-compliant-050826.r1",
+      "prompt_tokens": 56381,
+      "cached_tokens": 55552,
+      "completion_tokens": 178,
+      "ttft_s": 1.23,
+      "total_s": 3.71,
+      "cost_usd": 0.0007,
+      "letter": "HCD:hermosa-beach-sub-compliant-050826"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.la-mesa-adu-ta-05112026.r1",
+      "prompt_tokens": 58156,
+      "cached_tokens": 55552,
+      "completion_tokens": 10168,
+      "ttft_s": 1.56,
+      "total_s": 115.56,
+      "cost_usd": 0.0059,
+      "letter": "HCD:la-mesa-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.lakewood-adu-ta-05112026.r1",
+      "prompt_tokens": 58174,
+      "cached_tokens": 55552,
+      "completion_tokens": 2611,
+      "ttft_s": 1.28,
+      "total_s": 29.72,
+      "cost_usd": 0.0021,
+      "letter": "HCD:lakewood-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.monterey-adu-ta-05112026.r1",
+      "prompt_tokens": 58173,
+      "cached_tokens": 55552,
+      "completion_tokens": 19546,
+      "ttft_s": 1.72,
+      "total_s": 225.99,
+      "cost_usd": 0.0106,
+      "letter": "HCD:monterey-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.mountain-view-adu-ta-05112026.r1",
+      "prompt_tokens": 58168,
+      "cached_tokens": 55552,
+      "completion_tokens": 10017,
+      "ttft_s": 0.85,
+      "total_s": 117.19,
+      "cost_usd": 0.0058,
+      "letter": "HCD:mountain-view-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-pablo-adu-findings-052026.r1",
+      "prompt_tokens": 58583,
+      "cached_tokens": 55552,
+      "completion_tokens": 21951,
+      "ttft_s": 0.92,
+      "total_s": 255.59,
+      "cost_usd": 0.0118,
+      "letter": "HCD:san-pablo-adu-findings-052026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.napa-county-adu-findings-060126.r1",
+      "prompt_tokens": 59200,
+      "cached_tokens": 55552,
+      "completion_tokens": 13303,
+      "ttft_s": 1.64,
+      "total_s": 155.84,
+      "cost_usd": 0.0076,
+      "letter": "HCD:napa-county-adu-findings-060126"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.thousand-oaks-adu-findings-060126.r1",
+      "prompt_tokens": 57862,
+      "cached_tokens": 55552,
+      "completion_tokens": 5730,
+      "ttft_s": 1.08,
+      "total_s": 67.05,
+      "cost_usd": 0.0037,
+      "letter": "HCD:thousand-oaks-adu-findings-060126"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.covina-adu-findings-060226.r1",
+      "prompt_tokens": 58381,
+      "cached_tokens": 55552,
+      "completion_tokens": 10441,
+      "ttft_s": 0.84,
+      "total_s": 122.52,
+      "cost_usd": 0.0061,
+      "letter": "HCD:covina-adu-findings-060226"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.fremont-adu-ta-06122026.r1",
+      "prompt_tokens": 56421,
+      "cached_tokens": 55552,
+      "completion_tokens": 437,
+      "ttft_s": 0.87,
+      "total_s": 7.19,
+      "cost_usd": 0.0009,
+      "letter": "HCD:fremont-adu-ta-06122026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.oceanside-adu-findings-061726.r1",
+      "prompt_tokens": 62817,
+      "cached_tokens": 55552,
+      "completion_tokens": 10402,
+      "ttft_s": 1.33,
+      "total_s": 104.35,
+      "cost_usd": 0.0065,
+      "letter": "HCD:oceanside-adu-findings-061726"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.el-monte-adu-findings-062426.r1",
+      "prompt_tokens": 60450,
+      "cached_tokens": 55552,
+      "completion_tokens": 11515,
+      "ttft_s": 2.07,
+      "total_s": 122.05,
+      "cost_usd": 0.0068,
+      "letter": "HCD:el-monte-adu-findings-062426"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.la-quinta-adu-findings-062426.r1",
+      "prompt_tokens": 58151,
+      "cached_tokens": 55552,
+      "completion_tokens": 7018,
+      "ttft_s": 0.84,
+      "total_s": 74.26,
+      "cost_usd": 0.0043,
+      "letter": "HCD:la-quinta-adu-findings-062426"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.larkspur-adu-findings-070726.r1",
+      "prompt_tokens": 58113,
+      "cached_tokens": 55552,
+      "completion_tokens": 10258,
+      "ttft_s": 0.75,
+      "total_s": 113.3,
+      "cost_usd": 0.0059,
+      "letter": "HCD:larkspur-adu-findings-070726"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-diego-county-adu-findings-070726.r1",
+      "prompt_tokens": 57807,
+      "cached_tokens": 55552,
+      "completion_tokens": 11925,
+      "ttft_s": 2.53,
+      "total_s": 124.76,
+      "cost_usd": 0.0067,
+      "letter": "HCD:san-diego-county-adu-findings-070726"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.los-altos-hills-adu-findings-071426.r1",
+      "prompt_tokens": 57261,
+      "cached_tokens": 55552,
+      "completion_tokens": 12327,
+      "ttft_s": 1.47,
+      "total_s": 141.03,
+      "cost_usd": 0.0069,
+      "letter": "HCD:los-altos-hills-adu-findings-071426"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.martinez-adu-findings-071426.r1",
+      "prompt_tokens": 57358,
+      "cached_tokens": 55552,
+      "completion_tokens": 4855,
+      "ttft_s": 1.69,
+      "total_s": 55.04,
+      "cost_usd": 0.0032,
+      "letter": "HCD:martinez-adu-findings-071426"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.colusa-adu-findings-072426.r1",
+      "prompt_tokens": 61167,
+      "cached_tokens": 55552,
+      "completion_tokens": 12144,
+      "ttft_s": 1.72,
+      "total_s": 131.73,
+      "cost_usd": 0.0072,
+      "letter": "HCD:colusa-adu-findings-072426"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-juan-capistrano-adu-findings-081126.r1",
+      "prompt_tokens": 57480,
+      "cached_tokens": 55552,
+      "completion_tokens": 6830,
+      "ttft_s": 1.42,
+      "total_s": 71.52,
+      "cost_usd": 0.0042,
+      "letter": "HCD:san-juan-capistrano-adu-findings-081126"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.sacramento-adu-findings-081826.r1",
+      "prompt_tokens": 59896,
+      "cached_tokens": 55552,
+      "completion_tokens": 8283,
+      "ttft_s": 1.38,
+      "total_s": 99.35,
+      "cost_usd": 0.0051,
+      "letter": "HCD:sacramento-adu-findings-081826"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.san-bruno-adu-findings-082826.r1",
+      "prompt_tokens": 60930,
+      "cached_tokens": 55552,
+      "completion_tokens": 4494,
+      "ttft_s": 0.87,
+      "total_s": 45.65,
+      "cost_usd": 0.0033,
+      "letter": "HCD:san-bruno-adu-findings-082826"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.anaheim-adu-ta-09012026.r1",
+      "prompt_tokens": 57547,
+      "cached_tokens": 55552,
+      "completion_tokens": 1647,
+      "ttft_s": 0.72,
+      "total_s": 22.96,
+      "cost_usd": 0.0016,
+      "letter": "HCD:anaheim-adu-ta-09012026"
+    },
+    {
+      "name": "pairs.berkeley-ord-7983.lawndale-adu-findings-091526.r1",
+      "prompt_tokens": 58964,
+      "cached_tokens": 55552,
+      "completion_tokens": 8592,
+      "ttft_s": 0.9,
+      "total_s": 97.12,
+      "cost_usd": 0.0052,
+      "letter": "HCD:lawndale-adu-findings-091526"
+    }
+  ],
+  "kept": [
+    {
+      "pattern": "adu-size-cap-on-66323-units",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030)",
+      "city_quote": "Gross Floor Area, Maximum ... Outside Hillside Overlay 1,200 sf ... Within Hillside Overlay 850 sf",
+      "letter_doc": "HCD:oakland-adu-07052023",
+      "letter_jurisdiction": "Oakland",
+      "letter_quote": "Therefore, the City must amend the tables to note that no size maximums apply to any converted unit or any detached unit with a multifamily primary dwelling.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply a maximum square footage to ADUs that qualify under Government Code section 66323, including converted units and detached units on multifamily lots, which HCD says may not be subject to unauthorized size limits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:santa-cruz-adu-findings-020624",
+      "letter_jurisdiction": "Santa Cruz",
+      "letter_quote": "As this section references no other ordinance sections regulating variances or special permits, ADUs may not be subject to discretionary review under any circumstances.",
+      "law_cite": "Gov. Code 66317",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "why_same": "Berkeley withholds the ADU building permit until discretionary approvals for the larger project are granted, which makes the ADU subject to discretionary review just as Santa Cruz's ordinance did.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-conversion-residential-portions-only",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(A)(2)",
+      "city_quote": "Interior ADU(s) must be created entirely through non-habitable residential portions of the existing multi-family dwelling structures that are not within the living space of a dwelling unit",
+      "letter_doc": "HCD:santa-monica-adu-findings-022624",
+      "letter_jurisdiction": "Santa Monica",
+      "letter_quote": "As written, the restriction of conversion only to residential portions of an existing multiple-unit dwellings and only for spaces enclosed on at least three sides is inconsistent with State ADU Law.",
+      "law_cite": "Gov. Code 66323(a)(3)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space, including, but not limited to, storage rooms, boiler rooms, passageways, attics, basements, or garages, if each unit complies with state building standards for dwellings.",
+      "why_same": "Both provisions confine ADU conversions in an existing multifamily building to its 'residential portions' that are not livable space, the same narrowing HCD found inconsistent with the statutory allowance for any non-livable portion of an existing multifamily structure.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-adu-nonhabitable-space-only",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.030(A)(2)",
+      "city_quote": "Interior ADU(s) must be created entirely through non-habitable residential portions of the existing multi-family dwelling structures that are not within the living space of a dwelling unit (e.g. basements, attics, garages, storage rooms, boiler rooms, passageways).",
+      "letter_doc": "HCD:burlingame-adu-findings-041124",
+      "letter_jurisdiction": "Burlingame",
+      "letter_quote": "In addition to conversion of non-habitable space, the “located within” language allows for ADUs to be developed within habitable areas of multi-family structures.",
+      "law_cite": "Gov. Code 66314(d)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Both provisions limit ADUs in multifamily structures to non-habitable space, whereas state law also permits an ADU located within the habitable portions of the primary dwelling.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "single-family-lot-one-adu-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1 (BMC 23.306.020)",
+      "city_quote": "Single Family Dwelling, more than one unit 1 ADU",
+      "letter_doc": "HCD:fort-bragg-adu-findings-090524",
+      "letter_jurisdiction": "Fort Bragg",
+      "letter_quote": "Limiting single-family lots to one ADU would prevent property owners from creating ADUs by-right under subdivision (a).",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Berkeley's table caps a lot with more than one single-family dwelling at one ADU, the same one-ADU ceiling HCD said blocks the by-right combinations required by section 66323(a).",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "denial-only-for-nonconforming-zoning",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.040(A)(3)",
+      "city_quote": "Issuance of a Zoning Certificate for the construction or conversion of an ADU or Junior ADU shall not be denied based on the failure of an applicant to correct a nonconforming zoning condition.",
+      "letter_doc": "HCD:fort-bragg-adu-findings-090524",
+      "letter_jurisdiction": "Fort Bragg",
+      "letter_quote": "The Ordinance is missing the prohibition against denying approval of an ADU application for the two reasons in bold above.",
+      "law_cite": "Gov. Code 66322(b)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "The local agency shall not deny an application for a permit to create an accessory dwelling unit due to the correction of nonconforming zoning conditions, building code violations, or unpermitted structures that do not present a threat to public health and safety and are not affected by the construction of the accessory dwelling unit.",
+      "why_same": "Berkeley's rule bars denial only for an uncorrected nonconforming zoning condition, the same incomplete protection HCD found missing the building-code-violation and unpermitted-structure limits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "four-foot-setbacks-for-conversion-adus",
+      "topic": "setbacks",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030)",
+      "city_quote": "Lot Line Setbacks, Minimum\nRear\n\n4 ft.\n\nInterior Side\n\n4 ft.\n\nStreet Side\n\n4 ft.",
+      "letter_doc": "HCD:kings-county-adu-findings-091624",
+      "letter_jurisdiction": "Kings County",
+      "letter_quote": "The Ordinance requires four-foot side and rear setbacks for all attached or detached ADUs, but State ADU Law does not require setbacks for conversion ADUs.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "why_same": "Berkeley's table sets a four-foot minimum rear and side setback for ADUs, the same blanket setback HCD rejected for conversion ADUs.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "one-adu-cap-on-single-family-lots",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1 (BMC 23.306.020)",
+      "city_quote": "Single Family Dwelling, more than one unit 1 ADU",
+      "letter_doc": "HCD:kings-county-adu-findings-091624",
+      "letter_jurisdiction": "Kings County",
+      "letter_quote": "Limiting single-family lots to one ADU or one JADU would prevent property owners from creating ADUs by-right under subdivision (a).",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Berkeley caps a single-family lot with more than one unit at one ADU, the same one-ADU limit HCD rejected for single-family lots.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-1200-sf-maximum",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030(A)(1))",
+      "city_quote": "Gross Floor Area, Maximum ... Outside Hillside Overlay ... 1,200 sf",
+      "letter_doc": "HCD:san-diego-county-adu-findings-092424",
+      "letter_jurisdiction": "San Diego County",
+      "letter_quote": "The introduction to this section creates confusion and incorrectly restricts detached accessory structures to no more than 1,200 square feet, which is inconsistent with State ADU Law.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both impose a 1,200-square-foot floor-area cap on detached ADUs even though local size standards cannot be applied to units approved under section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-before-adu-permit",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:half-moon-bay-adu-findings-11062024",
+      "letter_jurisdiction": "Half Moon Bay",
+      "letter_quote": "If the applicant makes this election, the streamlining procedures described in Section 18.33.020 would apply to the accessory dwelling unit or junior accessory dwelling unit proposal after the applicant obtains city approval for the other proposal(s).",
+      "law_cite": "Gov. Code 66317(a)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "Both provisions require the ADU permit to wait until the other project or proposal has received approval, instead of allowing concurrent ministerial review.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "hillside-high-fire-hazard-adu-restriction",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Section 3.D (Hillside Overlay findings); Table 23.306-2",
+      "city_quote": "All of these conditions necessitate reasonable limitations on ADUs within the Hillside Overlay in order to reduce exposure to hazardous conditions.",
+      "letter_doc": "HCD:los-angeles-adu-findings-111924",
+      "letter_jurisdiction": "Los Angeles",
+      "letter_quote": "No ADU is permitted on any lot that is located in both a Very High Fire Hazard Severity Zone [VHFHSZ] designated by the City of Los Angeles Fire Department pursuant to Government Code Section 51178 and a Hillside Area as defined by the Hillside Area Map pursuant to Section 12.03 of this Code",
+      "law_cite": "Gov. Code 66314(a)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The designation of areas may be based on the adequacy of water and sewer services and the impact of accessory dwelling units on traffic flow and public safety.",
+      "why_same": "Both rules restrict ADU development in hillside areas mapped as very-high fire hazard zones for wildfire-safety reasons, the justification HCD found insufficient for Los Angeles.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-sale-and-rental-term-restriction",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.040(C)(2)-(3)",
+      "city_quote": "The ADU shall not be sold separately from the main building unless the conditions of BMC 23.306.040(D) -- ADUs Developed by a Qualified Nonprofit Developer are met, or as otherwise permitted by state law",
+      "letter_doc": "HCD:fountain-valley-adu-findings-120624",
+      "letter_jurisdiction": "Fountain Valley",
+      "letter_quote": "the accessory dwelling unit shall not be sold separately from the main dwelling unit, unless qualified as a sale or conveyance of accessory dwelling unit separate from primary residence under Government Code Section 65852.26, and the rental term of the accessory dwelling unit shall not be less than thirty days",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "why_same": "Both provisions bar selling the ADU separately from the main dwelling (apart from the narrow statutory exceptions) and set a 30-day minimum rental term for the ADU.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "overlay-zone-standards-on-66323-adus",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030)",
+      "city_quote": "Outside Hillside Overlay 1,200 sf Within Hillside Overlay 850 sf",
+      "letter_doc": "HCD:dana-point-adu-nov-121024",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "standards including but not limited to overlay zones, additional parking requirements",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply an overlay-zone ADU size limit to units that section 66323 exempts from local development standards.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-cap-on-single-family-lot",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1 (BMC 23.306.020)",
+      "city_quote": "Single Family Dwelling, more than one unit 1 ADU",
+      "letter_doc": "HCD:dana-point-adu-nov-121024",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "The City’s Ordinance limits ADUs to one ADU and one JADU per lot zoned for such uses.",
+      "law_cite": "Gov. Code 66323(a)(1)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply:",
+      "why_same": "Both cap development on a single-family lot at one ADU, below the state-mandated ADU/JADU combination.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-before-adu-permit",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted",
+      "letter_doc": "HCD:dana-point-adu-nov-121024",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "The City diverts ADU and JADU applications through discretionary review, contrary to State ADU Law.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing",
+      "why_same": "Both make issuance of an ADU permit contingent on a discretionary approval process.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "thirty-day-minimum-rental-term",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.040(C)(3)",
+      "city_quote": "The ADU shall not be rented for a term that is shorter than 30 days",
+      "letter_doc": "HCD:napa-county-adu-findings-02182025",
+      "letter_jurisdiction": "Napa County",
+      "letter_quote": "However, a deed restriction cannot be imposed on an ADU.",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "why_same": "Both provisions bar renting the ADU for fewer than 30 days, and HCD treated that restriction as an impermissible additional standard when it was enforced through a recorded covenant.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "maximum-size-cap-for-66323-adus",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030(A)(1))",
+      "city_quote": "Gross Floor Area, Maximum ... Outside Hillside Overlay ... 1,200 sf ... Within Hillside Overlay ... 850 sf",
+      "letter_doc": "HCD:cupertino-adu-findings-04242025",
+      "letter_jurisdiction": "Cupertino",
+      "letter_quote": "The City must amend the ordinance to remove the restriction on maximum size for detached ADUs on lots with existing or proposed multifamily dwellings.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Berkeley's table caps ADU floor area at 1,200 square feet outside the Hillside Overlay (and lower inside), which imposes the same kind of maximum-size limit on 66323 units that HCD rejected for Cupertino.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "detached-adu-floor-area-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.030, Table 23.306-2",
+      "city_quote": "Gross Floor Area, Maximum ... Outside Hillside Overlay ... 1,200 sf",
+      "letter_doc": "HCD:ukiah-adu-findings-04242025",
+      "letter_jurisdiction": "Ukiah",
+      "letter_quote": "Detached ADUs on multifamily lots do not have a floor area restriction under Government Code, section 66323, subdivision (a)(4). The City must remove this restriction from the Ordinance.",
+      "law_cite": "Gov. Code 66323(a)(4), (b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Berkeley's table sets a 1,200-square-foot maximum for ADUs outside the Hillside Overlay, so a detached ADU on a multifamily lot is subject to the same maximum-size requirement that HCD told Ukiah to remove.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "floor-area-limit-on-conversion-adu",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(A)(3)",
+      "city_quote": "Any physical additions to the existing accessory building or accessory structure shall comply with the development standards in Table 23.306-2 ADU Development Standards.",
+      "letter_doc": "HCD:alameda-cou-adu-findings-043025",
+      "letter_jurisdiction": "Alameda County",
+      "letter_quote": "However, conversion ADUs are not subject to floor area limits.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply floor-area development standards to ADUs created by conversion, which HCD says are not subject to floor area limits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "separate-utility-connection-on-request",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(D)(8)",
+      "city_quote": "If requested by a utility providing service to the primary residence, the ADU shall have a separate water, sewer, or electrical connection to that utility.",
+      "letter_doc": "HCD:menifee-adu-findings-063025",
+      "letter_jurisdiction": "Menifee",
+      "letter_quote": "Government Code section 66324, subdivision (d) provides that ADUs and JADUs created on lots with proposed or existing single family dwellings, cannot be required to install a new or separate connection unless the ADU is constructed concurrently with a new single-family dwelling, or upon a separate conveyance of the ADU.",
+      "law_cite": "Gov. Code 66311.5",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "a local agency, special district, or water corporation shall not require the applicant to install a new or separate utility connection directly between the unit and the utility or impose a related connection fee or capacity charge",
+      "why_same": "Both provisions require a separate utility connection for an ADU when the utility requests it, the same requirement HCD rejected as contrary to the state limit on separate connections.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-common-wall-definition",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(A)(4)",
+      "city_quote": "An ADU shall be considered attached if sharing a common wall with a primary dwelling.",
+      "letter_doc": "HCD:upland-adu-findings-070825",
+      "letter_jurisdiction": "Upland",
+      "letter_quote": "However, attachment to a primary dwelling may also occur with a shared floor or ceiling. The City must amend these definitions to remove the unlawful restriction and reflect State ADU Law.",
+      "law_cite": "Gov. Code 66314(d)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Both measures treat an ADU as 'attached' only when it shares a common wall, excluding attachment through a shared floor or ceiling that state law recognizes.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-floor-area-cap-on-66323-units",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (23.306.030)",
+      "city_quote": "Gross Floor Area, Maximum 23.306.030(A)(1) Outside Hillside Overlay 1,200 sf",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "However, ADUs approved pursuant to Government Code section 66323, subdivisions (a)(1), (a)(3), and (a)(4) are not subject to maximum floor areas.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply a maximum floor area to ADUs that qualify under section 66323, which HCD treats as an unauthorized development standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "four-foot-side-and-rear-setbacks-without-conversion-exception",
+      "topic": "setbacks",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (23.306.030)",
+      "city_quote": "Lot Line Setbacks, Minimum Rear 4 ft. Interior Side 4 ft. Street Side 4 ft.",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "This provision conflicts with Government Code section 66314, subdivision (d)(7)",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "why_same": "Both impose a four-foot side and rear setback on ADUs, and Berkeley's table lacks the state-required exception for conversions of existing living area.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "completeness-review-includes-compliance",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)",
+      "city_quote": "A completed application must include evidence of compliance with this Chapter, including development standards.",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "Here the Ordinance confuses completeness review with compliance review.",
+      "law_cite": "Gov. Code 66317(a)(2)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "why_same": "Both make completeness of an ADU application depend on a compliance review, rather than a checklist-based completeness determination.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "development-standards-applied-to-66323-conversion-additions",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.030(A)(3)",
+      "city_quote": "Any physical additions to the existing accessory building or accessory structure shall comply with the development standards in Table 23.306-2 ADU Development Standards.",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "However, ADUs approved pursuant to Government Code section 66323 are only subject to the standards stated or referenced in section 66323.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply local development standards to ADUs that qualify under section 66323, which HCD says may only be subject to standards in that section.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-mix-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1 (Berkeley Municipal Code Section 23.306.020)",
+      "city_quote": "Single Family Dwelling, more than one unit 1 ADU\non lot",
+      "letter_doc": "HCD:glendale-adu-follow-up-nov-081525",
+      "letter_jurisdiction": "Glendale",
+      "letter_quote": "However, these provisions require ministerial approval of a total of two ADUs and one\nJADU, in addition to the primary dwelling, for each applicant in a single-family zone.",
+      "law_cite": "Gov. Code 66323(a)(1)-(2)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply:",
+      "why_same": "Berkeley's table allows only one ADU on a single-family lot with more than one unit, so it likewise prevents the combined conversion ADU/JADU and new-construction ADU that HCD says must be approved together.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "single-family-adu-jadu-limit",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1 (BMC 23.306.020)",
+      "city_quote": "Single Family Dwelling, more than one unit 1 ADU\non lot",
+      "letter_doc": "HCD:carmel-adu-ta-100825",
+      "letter_jurisdiction": "City of Carmel",
+      "letter_quote": "to create one ADU and one JADU per lot (not one or the other), within the proposed or existing single-family dwelling",
+      "law_cite": "Gov. Code 66323(a)(1)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply:",
+      "why_same": "Berkeley's table allows only one ADU on a lot with more than one single-family unit, while HCD's letter states state law requires one ADU and one JADU per lot, not one or the other.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-prerequisite",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:hayward-adu-ta-100825",
+      "letter_jurisdiction": "Hayward",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "Both provisions require the ADU permit to be subjected to a local discretionary process rather than ministerial approval.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "one-adu-and-one-jadu-per-lot",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1",
+      "city_quote": "Single Family Dwelling, more than one unit 1 ADU\non lot",
+      "letter_doc": "HCD:hayward-adu-ta-100825",
+      "letter_jurisdiction": "Hayward",
+      "letter_quote": "Requires ministerial approval of an application for a building permit within a residential or mixed-use zone to create one ADU and one JADU per lot (not one or the other), within the proposed or existing single-family dwelling, if certain conditions are met (Gov. Code, § 66323, subd. (a)(1)(A)).",
+      "law_cite": "Gov. Code 66323(a)(1)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply:",
+      "why_same": "Both provisions address the number of ADUs and JADUs allowed on a single-family lot, while Berkeley's table allows only 1 ADU when the lot has more than one unit.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-gating-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:merced-county-adu-ta-100825",
+      "letter_jurisdiction": "Merced County",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both make a separate local discretionary process a precondition to issuing an ADU permit, rather than reviewing the ADU application ministerially on its own.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-before-adu-permit",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:oxnard-adu-ta-100825",
+      "letter_jurisdiction": "Oxnard",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both make an ADU permit subject to a separate discretionary local review before it can issue.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "undifferentiated-66323-development-standards",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030, Table 23.306-2",
+      "city_quote": "Table 23.306-2 ADU DEVELOPMENT STANDARDS BASIC STANDARDS SUPPLEMENTAL STANDARDS",
+      "letter_doc": "HCD:simi-valley-adu-findings-102925",
+      "letter_jurisdiction": "Simi Valley",
+      "letter_quote": "The City must amend the Ordinance so that Table 4-5 makes a clear distinction between the development standards that apply to ADUs that fall under Government Code section 66314, and the streamlined development standards that apply to 66323 units.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Berkeley's table presents a single set of ADU development standards without separating 66323 units from section 66314 units, the same undifferentiated structure HCD rejected in Simi Valley.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "affordable-housing-deed-restriction-on-adu",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(D)(7)",
+      "city_quote": "Affordability restrictions on the sale and conveyance of the ADU or primary dwelling that ensure the ADU and primary dwelling will be preserved for low-income housing for 45 years for owner-occupied housing units and will be sold or resold to a qualified buyer.",
+      "letter_doc": "HCD:orange-county-adu-ta-12052025",
+      "letter_jurisdiction": "Orange County",
+      "letter_quote": "Clarifies that ADU Law prohibits deed restrictions on ADUs. A deed restriction would be an “additional standard” and thus cannot be imposed on ADUs (Gov. Code, § 66315).",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "why_same": "Berkeley requires a recorded affordability restriction running with an ADU, which is the kind of deed restriction HCD says cannot be imposed on ADUs as an additional standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "max-floor-area-cap-on-66323-adus",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030, Table 23.306-2 (Gross Floor Area, Maximum)",
+      "city_quote": "Within Hillside Overlay 850 sf (studio or 1 23.306.030(A)(2) 23.306.030(A)(3) bedroom) 1,000 sf (2+ bedrooms)",
+      "letter_doc": "HCD:coronado-adu-findings-121025",
+      "letter_jurisdiction": "Coronado",
+      "letter_quote": "they are not valid for three of the four types enumerated in Government Code section 66323: a single-family conversion ADU, a multifamily conversion ADU or ADUs detached from a multifamily dwelling.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Berkeley's table caps ADU gross floor area at 850 square feet for a studio or one bedroom and 1,000 square feet for two or more bedrooms, the same caps Coronado applied to all ADUs, which HCD found cannot be imposed on § 66323 conversion and multifamily units.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "corner-street-side-setback",
+      "topic": "setbacks",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (23.306.030(A))",
+      "city_quote": "Lot Line Setbacks, Minimum\nRear\n\n4 ft.\n\nInterior Side\n\n4 ft.\n\nStreet Side\n\n4 ft.",
+      "letter_doc": "HCD:santa-clarita-adu-sb9-findings-121025",
+      "letter_jurisdiction": "Santa Clarita",
+      "letter_quote": "These development standards reference only side and rear setbacks; the terms “corner setback” and “reverse corner setback” do not appear in State ADU Law and these terms may not be applied as a development standard. The City must remove these terms from the Ordinance.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "and a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "why_same": "Berkeley's street-side setback adds a third lot-line setback beyond the side and rear setbacks, just as Santa Clarita's corner setbacks were rejected because State ADU Law recognizes only side and rear setbacks.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-square-footage-cap-850-1000",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (ADU Development Standards), Berkeley Municipal Code 23.306.030(A)",
+      "city_quote": "Within Hillside Overlay 850 sf (studio or 1 ... bedroom) 1,000 sf (2+ bedrooms)",
+      "letter_doc": "HCD:roseville-adu-findings-010626",
+      "letter_jurisdiction": "Roseville",
+      "letter_quote": "An accessory dwelling unit shall not be more than 850 square feet for a studio or one-bedroom or more than 1,000 square feet for an accessory dwelling unit that provides more than one bedroom.",
+      "law_cite": "Gov. Code 66323(a), (b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Berkeley's Hillside Overlay column applies the identical 850 square-foot cap for studio or one-bedroom ADUs and 1,000 square-foot cap for ADUs with more than one bedroom, without the exceptions for units permitted under section 66323 that HCD said Roseville's cap lacked.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "street-side-setback",
+      "topic": "setbacks",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030, Table 23.306-2",
+      "city_quote": "Interior Side\n\n4 ft.\n\nStreet Side\n\n4 ft.",
+      "letter_doc": "HCD:sacramento-adu-findings-012026",
+      "letter_jurisdiction": "Sacramento",
+      "letter_quote": "However, “Street side-yard” is not a term that appears in State ADU Law. The City must adopt an ordinance that applies only “front”, “side” and “rear” yard setbacks.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "and a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "why_same": "Both provisions impose a street side-yard setback on ADUs, which HCD found is not a category authorized by State ADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "delay-adu-until-discretionary-approval",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:west-covina-adu-findings-022426",
+      "letter_jurisdiction": "West Covina",
+      "letter_quote": "Government Code section 66317, subdivision (c) states that “No local ordinance, policy, or regulation shall be the basis for the delay or denial of a building permit or a use permit under this section.”",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both rules make an ADU permit wait on other local review, so they impose the same delay on ADU approval.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "maximum-floor-area-for-66323-adus",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030(A)(1))",
+      "city_quote": "Gross Floor Area, Maximum\n23.306.030(A)(1)\n\nOutside Hillside Overlay\n\n1,200 sf\n\nWithin Hillside Overlay\n\n850 sf (studio or 1",
+      "letter_doc": "HCD:west-covina-adu-findings-022426",
+      "letter_jurisdiction": "West Covina",
+      "letter_quote": "These ADUs do not have a minimum or maximum square footage, but they must have side and rear side setbacks of no more than four feet and comply with the height requirements of Government Code section 66321, subdivision (b)(4).",
+      "law_cite": "Gov. Code 66323(a)(4), (b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both rules impose a maximum size on ADUs that must be approved under section 66323, even though HCD says those units have no maximum square footage.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-delay-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:half-moon-bay-adu-ta-02272026",
+      "letter_jurisdiction": "Half Moon Bay",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both treat a local discretionary review process as a basis for delaying an ADU permit, which HCD says may not be applied to ADU approvals.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-30-day-rental-minimum",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(C)(3)",
+      "city_quote": "The ADU shall not be rented for a term that is shorter than 30 days",
+      "letter_doc": "HCD:south-pasadena-adu-ta-02272026",
+      "letter_jurisdiction": "South Pasadena",
+      "letter_quote": "Requires rental terms for JADUs for terms longer than 30 days (Gov. Code, § 66333, subd. (g)).",
+      "law_cite": "Gov. Code 66333(g)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "Berkeley's 30-day minimum permits the same 30-day rental term that HCD's letter says is not allowed for JADUs.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-delay-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:tustin-adu-ta-02272026",
+      "letter_jurisdiction": "Tustin",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "Berkeley makes issuance of the ADU permit contingent on completion of a separate discretionary local review, which is the same as applying another local ordinance or process to the ADU permit that HCD says must be handled ministerially.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "deed-restriction-on-adu",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(D)(7)",
+      "city_quote": "Affordability restrictions on the sale and conveyance of the ADU or primary dwelling that ensure the ADU and primary dwelling will be preserved for low-income housing for 45 years for owner-occupied housing units and will be sold or resold to a qualified buyer.",
+      "letter_doc": "HCD:tustin-adu-ta-02272026",
+      "letter_jurisdiction": "Tustin",
+      "letter_quote": "Clarifies that ADU Law prohibits deed restrictions on ADUs. A deed restriction would be an “additional standard” and thus cannot be imposed on ADUs (Gov. Code, § 66315).",
+      "law_cite": "Gov. Code 66315",
+      "law_doc": "LAW:gov-66315",
+      "law_quote": "No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.",
+      "why_same": "Berkeley requires a recorded affordability restriction on the ADU as a condition of separate sale, which is the same kind of recorded deed restriction on an ADU that HCD says ADU Law prohibits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "discretionary-review-gate-on-adu-permit",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(1)",
+      "city_quote": "If an application to create an ADU or Junior ADU is submitted as part of a project that requires discretionary review, a Zoning Certificate for a building permit shall not be issued for the ADU or Junior ADU until the discretionary approval(s) has/have been granted and any applicable appeal periods have expired.",
+      "letter_doc": "HCD:west-sacramento-adu-findings-04072026",
+      "letter_jurisdiction": "West Sacramento",
+      "letter_quote": "The City must amend the Ordinance to establish a process to approve or deny an ADU application that includes only ministerial provisions for the approval of ADUs.",
+      "law_cite": "Gov. Code 66317(a)(1)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permit application for an accessory dwelling unit shall be considered and approved ministerially without discretionary review or a hearing, notwithstanding Section 65901 or 65906 or any local ordinance regulating the issuance of variances or special use permits.",
+      "why_same": "Both make issuance of an ADU permit contingent on a discretionary process rather than approving the ADU ministerially.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "floor-area-max-applied-to-66323-adus",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.030 (Table 23.306-2)",
+      "city_quote": "Gross Floor Area, Maximum ... Outside Hillside Overlay ... 1,200 sf",
+      "letter_doc": "HCD:west-sacramento-adu-findings-04072026",
+      "letter_jurisdiction": "West Sacramento",
+      "letter_quote": "These floor area maximums shall not apply to ADUs created pursuant to Government Code section 66323.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply a local maximum floor area cap to ADUs generally, including units created under Government Code section 66323, which HCD says may not be subject to such caps.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-size-measured-by-floor-area",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(B)(1)",
+      "city_quote": "A Junior ADU shall be contained entirely within an existing or proposed single family dwelling (including basements, attics, storage rooms, boiler rooms, and passageways) or its attached garage, and have no more than 500 square feet in floor area.",
+      "letter_doc": "HCD:calabasas-adu-findings-05042026",
+      "letter_jurisdiction": "Calabasas",
+      "letter_quote": "The Ordinance fails to specify ‘interior livable space’ for the size of a JADU. Therefore, the City must amend the Ordinance to include ‘interior livable space’ in defining the size of a JADU.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "means a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "why_same": "Both provisions cap the JADU at 500 square feet measured as generic floor area, rather than the 500 square feet of interior livable space the statute defines.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-size-not-interior-livable-space",
+      "topic": "jadu",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.030(B)(1) (Ordinance Section 7)",
+      "city_quote": "or its attached garage, and have no more than 500 square feet in floor area",
+      "letter_doc": "HCD:san-carlos-adu-findings-050626",
+      "letter_jurisdiction": "San Carlos",
+      "letter_quote": "Therefore, the City must amend the Ordinance to include “interior livable space” in the definition of a JADU.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "means a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence",
+      "why_same": "Both provisions cap a JADU at 500 square feet without measuring that cap as 'interior livable space,' which is the defect HCD identified in the San Carlos ordinance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "60-day-review-without-completeness-appeal",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)",
+      "city_quote": "The review must be completed, and the application approved or denied, within 60 days of receipt of a completed application.",
+      "letter_doc": "HCD:gardena-adu-findings-05082026",
+      "letter_jurisdiction": "Gardena",
+      "letter_quote": "The City must amend the application section of the Ordinance to incorporate the required timelines for both ADUs and JADUs pursuant to sections 66317 and 66335, respectively.",
+      "law_cite": "Gov. Code 66317",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "why_same": "Both provisions rely on a 60-day review after a completed application without the required 15-business-day completeness notice and appeal process.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "floor-area-based-unit-size-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.030(B)(1)",
+      "city_quote": "A Junior ADU shall be contained entirely within an existing or proposed single family dwelling (including basements, attics, storage rooms, boiler rooms, and passageways) or its attached garage, and have no more than 500 square feet in floor area.",
+      "letter_doc": "HCD:gardena-adu-findings-05082026",
+      "letter_jurisdiction": "Gardena",
+      "letter_quote": "The Ordinance’s use of “floor area” must be removed and the Ordinance amended to include interior livable space.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Junior accessory dwelling unit” means a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "why_same": "Both measure the unit-size cap by “floor area” instead of the state’s “interior livable space” metric.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-format-count-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.020, Table 23.306-1 (single-family lot)",
+      "city_quote": "1 Conversion ADU, 1 New Construction ADU1, and 1 Junior ADU. All are permitted.",
+      "letter_doc": "HCD:san-pablo-adu-findings-052026",
+      "letter_jurisdiction": "San Pablo",
+      "letter_quote": "This caps the number of developable units by the numbers and formats specifically described in Government Code section 66323. However, this restricts units created subject to Government Code section 66314.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "why_same": "Berkeley's table limits a single-family lot to the same fixed set of 66323 unit formats that HCD found improperly caps the section 66314 units San Pablo had to allow.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-conversion-adu-prohibition",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(A)(2)",
+      "city_quote": "Interior ADU(s) must be created entirely through non-habitable residential portions of the existing multi-family dwelling structures that are not within the living space of a dwelling unit (e.g. basements, attics, garages, storage rooms, boiler rooms, passageways).",
+      "letter_doc": "HCD:oceanside-adu-findings-061726",
+      "letter_jurisdiction": "Oceanside",
+      "letter_quote": "Under Government Code section 66314, it is possible for an applicant to permit an ADU within the livable space of a multifamily primary dwelling. The Ordinance may limit the number of ADUs permitted under Government Code section 66314 to one per qualifying lot, but cannot preclude ADUs within the existing primary dwelling.",
+      "law_cite": "Gov. Code 66314(d)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Both rules bar creating an ADU inside the existing livable space of a multifamily dwelling, while state law allows an ADU to be located within the existing primary dwelling.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "partial-site-condition-exemption",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)(3)",
+      "city_quote": "Issuance of a Zoning Certificate for the construction or conversion of an ADU or Junior ADU shall not be denied based on the failure of an applicant to correct a nonconforming zoning condition.",
+      "letter_doc": "HCD:el-monte-adu-findings-062426",
+      "letter_jurisdiction": "El Monte",
+      "letter_quote": "The City’s ordinance restricts units whose protection is specifically provided for by statute by not allowing for the full scope of site condition exemptions.",
+      "law_cite": "Gov. Code 66322(b)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "The local agency shall not deny an application for a permit to create an accessory dwelling unit due to the correction of nonconforming zoning conditions, building code violations, or unpermitted structures that do not present a threat to public health and safety and are not affected by the construction of the accessory dwelling unit.",
+      "why_same": "Both provisions shield applicants only from nonconforming zoning conditions while omitting building code violations and unpermitted structures, which is the partial exemption HCD found inconsistent with the statutory denial limits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "no-15-day-completeness-determination",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)",
+      "city_quote": "An application for an ADU or Junior ADU shall be allowed with a Zoning Certificate. The review must be completed, and the application approved or denied, within 60 days of receipt of a completed application.",
+      "letter_doc": "HCD:la-quinta-adu-findings-062426",
+      "letter_jurisdiction": "La Quinta",
+      "letter_quote": "The director, or his/her designee, shall either approve or deny the application within sixty (60) days from the date City receives a complete application if there is an existing single-family or multifamily dwelling on the lot.",
+      "law_cite": "Gov. Code 66317(a)(2)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "why_same": "Both ordinances provide only a 60-day approval or denial clock running from a completed application and omit the 15-business-day written completeness determination (with a list of incomplete items) that HCD found La Quinta's ordinance lacked.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "missing-15-day-completeness-timeline",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)",
+      "city_quote": "The review must be completed, and the application approved or denied, within 60 days of receipt of a completed application.",
+      "letter_doc": "HCD:larkspur-adu-findings-070726",
+      "letter_jurisdiction": "Larkspur",
+      "letter_quote": "However, the Ordinance fails to provide the precise timelines that the City is obligated to meet in its determination of a permit application for an ADU set forth in Government Code section 66317, subdivisions (a)(2)(A) through (a)(2)(F).",
+      "law_cite": "Gov. Code 66317(a)(2)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "why_same": "Both the Berkeley and Larkspur provisions state only a 60-day deadline to review and approve or deny a completed ADU application, without the 15-business-day completeness determination, the itemized incomplete-items notice, or the related cure and appeal provisions HCD found missing in Larkspur.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-size-not-interior-livable-space",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(B)(1)",
+      "city_quote": "A Junior ADU shall be contained entirely within an existing or proposed single family dwelling (including basements, attics, storage rooms, boiler rooms, and passageways) or its attached garage, and have no more than 500 square feet in floor area.",
+      "letter_doc": "HCD:san-diego-county-adu-findings-070726",
+      "letter_jurisdiction": "San Diego County",
+      "letter_quote": "The County must amend the Ordinance to refer to “square feet of interior livable space.”",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Junior accessory dwelling unit” means a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "why_same": "Both provisions measure the JADU size limit in ordinary square footage/floor area rather than the statutory measure of interior livable space.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-allowance-limits-combinations",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1 (BMC 23.306.020)",
+      "city_quote": "Single Family Dwelling, one unit on lot 1 Conversion ADU, 1 New Construction ADU1, and 1 Junior ADU. All are permitted.",
+      "letter_doc": "HCD:san-diego-county-adu-findings-070726",
+      "letter_jurisdiction": "San Diego County",
+      "letter_quote": "Therefore, the County must amend the Ordinance to allow for at least one unit subject to section 66314 to be combined, in any order, with any unit subject to Government Code section 66323.",
+      "law_cite": "Gov. Code 66314(d)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Both provisions cap the number and categories of ADUs per lot, which can prevent a section 66314 unit and a section 66323 unit from being approved together.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-allowance-limited-to-66323-types",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.020, Table 23.306-1",
+      "city_quote": "1 Conversion ADU, 1 New Construction ADU1, and 1 Junior ADU. All are permitted.",
+      "letter_doc": "HCD:los-altos-hills-adu-findings-071426",
+      "letter_jurisdiction": "Los Altos Hills",
+      "letter_quote": "The Ordinance provides a unit allowance that acknowledges only those units created pursuant to Government Code section 66323, subdivision (a)",
+      "law_cite": "Gov. Code 66314",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Both provisions cap single-family ADU creation at the converted-ADU, one-new-construction-ADU, and JADU set, so once a section 66314 unit occupies the new-construction slot a section 66323 unit cannot be approved.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "single-family-adu-unit-combination-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1 (BMC 23.306.020)",
+      "city_quote": "1 Conversion ADU, 1 New Construction ADU1, and 1 Junior ADU. All are permitted.",
+      "letter_doc": "HCD:martinez-adu-findings-071426",
+      "letter_jurisdiction": "Martinez",
+      "letter_quote": "However, this restricts the number of allowable units to no more than two ADUs and one JADU.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "The local agency must allow the four categories of ADUs listed above to be combined.",
+      "why_same": "Both provisions cap a single-family lot at two ADUs plus one JADU instead of allowing all applicable section 66323 units to be combined.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-size-cap-applies-to-66323-units",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030)",
+      "city_quote": "Gross Floor Area, Maximum 23.306.030(A)(1) Outside Hillside Overlay 1,200 sf",
+      "letter_doc": "HCD:martinez-adu-findings-071426",
+      "letter_jurisdiction": "Martinez",
+      "letter_quote": "However, the Ordinance does not specify that this applies to 66314 units only and not 66323 units.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply a maximum ADU floor-area limit without excluding units permitted under section 66323, which may not be subjected to unauthorized local standards.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "sixty-day-review-without-completeness-appeal",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.040(A)",
+      "city_quote": "The review must be completed, and the application approved or denied, within 60 days of receipt of a completed application.",
+      "letter_doc": "HCD:colusa-adu-findings-072426",
+      "letter_jurisdiction": "Colusa",
+      "letter_quote": "The City must amend the application section of the Ordinance to incorporate the current requirements under Government Code section 66317.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "why_same": "Both provisions rely on a 60-day review clock without the required 15-business-day completeness notice and appeal process.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-size-measured-as-floor-area",
+      "topic": "jadu",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(B)(1)",
+      "city_quote": "A Junior ADU shall be contained entirely within an existing or proposed single family dwelling (including basements, attics, storage rooms, boiler rooms, and passageways) or its attached garage, and have no more than 500 square feet in floor area.",
+      "letter_doc": "HCD:colusa-adu-findings-072426",
+      "letter_jurisdiction": "Colusa",
+      "letter_quote": "The City must update the outdated sections of the Ordinance to instead impose such standards on ADUs and JADUs based on interior livable space.",
+      "law_cite": "Gov. Code 66313(e)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Livable space” means a space in a dwelling intended for human habitation, including living, sleeping, eating, cooking, or sanitation.",
+      "why_same": "Both provisions measure JADU size by generic floor area rather than the statutory interior livable space.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "unit-size-in-square-feet-not-interior-livable-space",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(B)(1)",
+      "city_quote": "A Junior ADU shall be contained entirely within an existing or proposed single family dwelling (including basements, attics, storage rooms, boiler rooms, and passageways) or its attached garage, and have no more than 500 square feet in floor area.",
+      "letter_doc": "HCD:san-juan-capistrano-adu-findings-081126",
+      "letter_jurisdiction": "San Juan Capistrano",
+      "letter_quote": "The Ordinance provides for size maximums in terms of square footage. However, current State ADU Law requires size maximums to be in terms of “square feet of interior livable space” in many sections.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Junior accessory dwelling unit” means a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "why_same": "Both the Berkeley JADU limit and the San Juan Capistrano size limits measure unit size in square feet of floor area rather than square feet of interior livable space.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-approval-without-completeness-determination",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.040(A)",
+      "city_quote": "The review must be completed, and the application approved or denied, within 60 days of receipt of a completed application. A completed application must include evidence of compliance with this Chapter, including development standards.",
+      "letter_doc": "HCD:san-juan-capistrano-adu-findings-081126",
+      "letter_jurisdiction": "San Juan Capistrano",
+      "letter_quote": "The Ordinance provides approval processes that do not account for completeness determinations as required by Government Code sections 66317 and 66335. The City must amend the Ordinance to provide for all the procedural steps listed in sections 66317 and 66335.",
+      "law_cite": "Gov. Code 66317(a)(2)(A)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "A permitting agency shall determine whether an application to create or serve an accessory dwelling unit is complete and provide written notice of this determination to the applicant not later than 15 business days after the permitting agency received the application.",
+      "why_same": "Berkeley’s 60-day review starts from a completed application without the required 15-business-day completeness determination and incomplete-items notice that HCD found missing in San Juan Capistrano.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-size-measured-by-floor-area",
+      "topic": "jadu",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(B)(1)",
+      "city_quote": "have no more than 500 square feet in floor area",
+      "letter_doc": "HCD:san-bruno-adu-findings-082826",
+      "letter_jurisdiction": "San Bruno",
+      "letter_quote": "Therefore, the City must amend the Ordinance to provide that JADU size shall be calculated by measuring the square footage of interior livable space.",
+      "law_cite": "Gov. Code 66313(d)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "means a unit that is no more than 500 square feet of interior livable space in size and contained entirely within a single-family residence.",
+      "why_same": "Both provisions cap a JADU at 500 square feet measured by a metric other than \"interior livable space,\" which is the measure HCD found the statute requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    }
+  ],
+  "dropped": [
+    {
+      "pattern": "fire-hazard-zone-adu-restrictions",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306 (Ordinance No. 7,983-N.S., § 3.D)",
+      "city_quote": "All of these conditions necessitate reasonable limitations on ADUs within the Hillside Overlay in order to reduce exposure to hazardous conditions.",
+      "letter_doc": "HCD:santa-clarita-adu-03242023",
+      "letter_jurisdiction": "Santa Clarita",
+      "letter_quote": "the City may not restrict ADUs that fall under subdivision (e), as local development standards (such as an area restriction based on high fire hazard severity designation) provided by the Ordinance pursuant to Government Code section 65852.2, subdivisions (a) through (d), cannot preclude ADUs created under Government Code section 65852.2, subdivision (e).",
+      "law_cite": "HCD ADU Handbook (Zoning, Development, and Other Standards); Gov. Code 66314(a)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "The presence of a High Fire Hazard Severity Zone is not a conclusive rationale to warrant restricting ADUs.",
+      "why_same": "Both the Berkeley Hillside Overlay limits and the Santa Clarita HFHSZ restriction use fire-hazard concerns to restrict ADU development in high fire risk areas.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": false
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "one-adu-per-multi-sfd-lot",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1 (BMC 23.306.020)",
+      "city_quote": "Single Family Dwelling, more than one unit on lot 1 ADU",
+      "letter_doc": "HCD:san-diego-county-adu-findings-092424",
+      "letter_jurisdiction": "San Diego County",
+      "letter_quote": "limiting the development of ADUs to one per single-family lot or single-family primary dwelling and to one format of ADU on a multifamily lot is inconsistent with State ADU Law.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both provisions cap a lot with single-family dwelling(s) at a single ADU instead of allowing the combinations of converted ADU, detached ADU, and JADU that section 66323 requires.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "floor-area-cap-on-66323-multifamily-adu",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030)",
+      "city_quote": "Gross Floor Area, Maximum\n23.306.030(A)(1)\n\nOutside Hillside Overlay\n\n1,200 sf\n\nWithin Hillside Overlay\n\n850 sf (studio or 1\nbedroom)\n1,000 sf (2+ bedrooms)",
+      "letter_doc": "HCD:alameda-cou-adu-findings-043025",
+      "letter_jurisdiction": "Alameda County",
+      "letter_quote": "However, the ADUs described by Government Code section 66323, subdivision (a)(4) have no floor area limit. The Ordinance does not note the exception and thus limits the floor area of an ADU type it may not limit.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both provisions cap the floor area of ADUs that may include section 66323(a)(4) multifamily detached units, which HCD says are not subject to floor area limits.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-maximum-size",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030, Table 23.306-2 (Gross Floor Area, Maximum)",
+      "city_quote": "Gross Floor Area, Maximum 23.306.030(A)(1) Outside Hillside Overlay 1,200 sf",
+      "letter_doc": "HCD:simi-valley-adu-findings-102925",
+      "letter_jurisdiction": "Simi Valley",
+      "letter_quote": "In State ADU Law, detached ADUs on multifamily lots that comply with Government Code section 66323, subdivision (a)(4) do not have maximum sizes. The City must amend the Ordinance to include this exception.",
+      "law_cite": "Gov. Code 66323(a)(4), (b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Berkeley's table caps ADU floor area, including detached multifamily ADUs that HCD says have no maximum size under section 66323(a)(4).",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multiple-single-family-dwellings-one-adu-no-jadu",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-1",
+      "city_quote": "Single Family Dwelling, more than one unit 1 ADU\non lot",
+      "letter_doc": "HCD:santa-clarita-adu-sb9-findings-121025",
+      "letter_jurisdiction": "Santa Clarita",
+      "letter_quote": "Multiple detached dwelling units (e.g., detached condominiums) on a lot shall be treated as single-family residences for purposes of ADUs and shall be permitted one (1) ADU per lot, as described in this subsection (L)(3). Lots with multiple detached single-family dwellings are not eligible to have JADUs.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Berkeley's table allows only one ADU and no JADU on a lot with more than one single-family dwelling, matching Santa Clarita's rejected one-ADU/no-JADU treatment of multiple detached dwellings.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "objective-standards-on-66323-units",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "BMC 23.306.030(A), Table 23.306-2",
+      "city_quote": "Within Hillside Overlay\n\n850 sf (studio or 1\n\nbedroom)\n1,000 sf (2+ bedrooms)",
+      "letter_doc": "HCD:mountain-view-adu-ta-05112026",
+      "letter_jurisdiction": "Mountain View",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a) (Gov. Code, § 66323, subd. (b)).",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The Berkeley Hillside Overlay maximum-floor-area rule is an objective development standard applied to ADUs that can qualify as 66323 units, which is the kind of local standard the HCD letter says section 66323 does not authorize.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "zoning-clearance-for-adu",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "23.306.040(A)",
+      "city_quote": "An application for an ADU or Junior ADU shall be allowed with a Zoning Certificate.",
+      "letter_doc": "HCD:el-monte-adu-findings-062426",
+      "letter_jurisdiction": "El Monte",
+      "letter_quote": "ADUs/Junior ADUs shall be subject to the requirements of this section and approval of a Staff Level Zoning Clearance.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "Any requirement for a zoning clearance or separate zoning review ... for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards.",
+      "why_same": "Both provisions condition an ADU or JADU permit on passing a separate zoning-level clearance, the kind of requirement HCD found unlawful where it is not waived for an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "floor-area-cap-on-conversion-adu",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:berkeley-ord-7983",
+      "city_section": "Table 23.306-2 (BMC 23.306.030(A)(1))",
+      "city_quote": "Gross Floor Area, Maximum 23.306.030(A)(1) Outside Hillside Overlay 1,200 sf Within Hillside Overlay 850 sf (studio or 1 bedroom) 1,000 sf (2+ bedrooms)",
+      "letter_doc": "HCD:colusa-adu-findings-072426",
+      "letter_jurisdiction": "Colusa",
+      "letter_quote": "Because the Ordinance imposes floor area limits on conversion ADUs created within existing or proposed single-family dwelling space or an existing accessory structure, the City must amend the Ordinance to remove these caps",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both provisions impose a local maximum floor area on ADUs that can include conversion units HCD says are governed only by section 66323.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    }
+  ]
+}

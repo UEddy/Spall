@@ -1,0 +1,29 @@
+{
+  "request": {
+    "name": "pairs.arcadia-adu-code.santa-monica-adu-findings-022624.r1",
+    "model": "subq-savant-1.4",
+    "effort": "high",
+    "corpus_chars": 273821,
+    "corpus_sha": "spall-41edabbc124ac9ca7f35d6a93dac3f1e775d4cca",
+    "question": "The city_code documents are ADU ordinances or code chapters of 1 California cities\nand counties, as published on their own websites. Many cities copy each other's ordinances, so a rule HCD has rejected in one\nplace may still be in force elsewhere.\n\nFor the cities listed here, and only these: Arcadia (CITY:arcadia-adu-code)\n\nfind every provision that is substantially the same as a rule HCD has told a DIFFERENT\njurisdiction violates State ADU Law in one of the loaded hcd_letter documents. \"Substantially\nthe same\" means it imposes the same requirement HCD rejected (wording may differ). Ignore\nrules HCD rejected only in a letter to the same jurisdiction.\n\nReturn a JSON array, one object per (city provision, HCD letter) pair:\n{\n  \"pattern\": \"short kebab-case name for the rejected rule, reused for the same rule across cities, e.g. owner-occupancy-for-adu\",\n  \"topic\": \"one topic from the list\",\n  \"city_doc\": \"id of the city_code document\",\n  \"city_section\": \"section number in that city's code\",\n  \"city_quote\": \"verbatim words of the city's provision\",\n  \"letter_doc\": \"id of the HCD letter to another jurisdiction\",\n  \"letter_jurisdiction\": \"who that letter was sent to\",\n  \"letter_quote\": \"verbatim words where HCD rejects the equivalent rule\",\n  \"law_cite\": \"e.g. Gov. Code 66315\",\n  \"law_doc\": \"id of the state_law or handbook document\",\n  \"law_quote\": \"verbatim words from that document\",\n  \"why_same\": \"one sentence on why the two rules impose the same requirement\"\n}",
+    "instructions": "You are Spall, an analyst of California accessory dwelling unit (ADU) law.\n\nThe user message starts with a library of documents, each wrapped in\n<document id=\"...\" kind=\"...\"> tags:\n  kind=\"state_law\"  California Government Code sections 66310-66342 (State ADU Law)\n  kind=\"handbook\"   the HCD ADU Handbook (updated March 2026, with its addendum)\n  kind=\"hcd_letter\" letters the California Department of Housing and Community\n                    Development (HCD) sent to cities and counties about their ADU rules\n  kind=\"city_code\"  a city's or county's ADU regulations: an adopted ordinance or a\n                    code chapter, as published on the city's or county's own website\n\nRules for every answer:\n1. Base every statement only on the loaded documents. Read all of them; the point of\n   loading the whole library is that the deciding passage may be anywhere in it.\n2. Every quote must be copied character for character from the document you cite,\n   8 to 60 words long, with no paraphrase inside the quote marks. Use \"...\" only to\n   skip words. A script checks every quote against the source and discards your item\n   if a quote does not match.\n3. Cite documents by their exact id attribute.\n4. topic must be one of: zones_and_lot_eligibility, unit_size_and_count, height, setbacks, lot_coverage_far_open_space, parking, fees_and_utility_connections, owner_occupancy_and_deed_restrictions, design_and_objective_standards, review_process_and_timelines, jadu, rental_terms_and_sale, conversions_and_nonconforming, fire_safety_and_building_code, definitions_and_other.\n5. Describe what the documents show. Do not accuse anyone of acting in bad faith and do\n   not give legal advice.\n6. Finish with exactly one fenced ```json block holding the requested JSON and nothing\n   after it.\n"
+  },
+  "result": {
+    "name": "pairs.arcadia-adu-code.santa-monica-adu-findings-022624.r1",
+    "text": "I reviewed the Arcadia ADU code (CITY:arcadia-adu-code) against the only loaded HCD findings letter, the one sent to Santa Monica (HCD:santa-monica-adu-findings-022624), and found one provision imposing substantially the same requirement HCD rejected there: Arcadia's minimum rental term applied to JADUs.\n\n```json\n[\n  {\n    \"pattern\": \"jadu-rental-term-restriction\",\n    \"topic\": \"rental_terms_and_sale\",\n    \"city_doc\": \"CITY:arcadia-adu-code\",\n    \"city_section\": \"9102.01.080(E)(4)\",\n    \"city_quote\": \"No ADU or JADU may be rented for a term that is shorter than 28 days. This prohibition applies regardless of when the ADU or JADU was created.\",\n    \"letter_doc\": \"HCD:santa-monica-adu-findings-022624\",\n    \"letter_jurisdiction\": \"Santa Monica\",\n    \"letter_quote\": \"However, this requirement applies only to ADUs and not to JADUs.\",\n    \"law_cite\": \"Gov. Code 66315\",\n    \"law_doc\": \"LAW:gov-66315\",\n    \"law_quote\": \"No additional standards, other than those provided in Section 66314, shall be used or imposed, including an owner-occupant requirement, except that a local agency may require that the property may be used for rentals of terms 30 days or longer.\",\n    \"why_same\": \"Both provisions impose a minimum rental term on a JADU, which is the kind of rental-term restriction HCD found could be applied only to ADUs and not to JADUs.\"\n  }\n]\n```",
+    "reasoning_chars": 53126,
+    "prompt_tokens": 63637,
+    "cached_tokens": 57600,
+    "completion_tokens": 10335,
+    "reasoning_tokens": 9956,
+    "ttft_s": 2.26,
+    "ttfa_s": 100.94,
+    "total_s": 103.64,
+    "cost_usd": 0.0063,
+    "cache_key": "spall-41edabbc124ac9ca7f35d6a93dac3f1e775d4cca",
+    "approx_prompt_tokens": 68825,
+    "model": "subq-savant-1.4",
+    "finish_reason": "stop",
+    "extra": {}
+  }
+}

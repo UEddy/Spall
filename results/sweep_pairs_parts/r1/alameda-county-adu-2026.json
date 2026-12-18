@@ -1,0 +1,2731 @@
+{
+  "city": "CITY:alameda-county-adu-2026",
+  "letters": 98,
+  "wall_s": 2109.8,
+  "calls": [
+    {
+      "name": "pairs.alameda-county-adu-2026.santa-clarita-adu-03242023.r1",
+      "prompt_tokens": 66062,
+      "cached_tokens": 60800,
+      "completion_tokens": 9335,
+      "ttft_s": 3.06,
+      "total_s": 161.73,
+      "cost_usd": 0.0058,
+      "letter": "HCD:santa-clarita-adu-03242023"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.piedmont-adu-041023.r1",
+      "prompt_tokens": 62614,
+      "cached_tokens": 8192,
+      "completion_tokens": 6100,
+      "ttft_s": 2.93,
+      "total_s": 76.18,
+      "cost_usd": 0.0086,
+      "letter": "HCD:piedmont-adu-041023"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.oakland-adu-07052023.r1",
+      "prompt_tokens": 67388,
+      "cached_tokens": 60800,
+      "completion_tokens": 25912,
+      "ttft_s": 3.37,
+      "total_s": 504.5,
+      "cost_usd": 0.0142,
+      "letter": "HCD:oakland-adu-07052023"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.modesto-adu-11272023.r1",
+      "prompt_tokens": 63612,
+      "cached_tokens": 0,
+      "completion_tokens": 8287,
+      "ttft_s": 3.18,
+      "total_s": 96.96,
+      "cost_usd": 0.0105,
+      "letter": "HCD:modesto-adu-11272023"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.glendale-adu-findings-120723.r1",
+      "prompt_tokens": 66278,
+      "cached_tokens": 60800,
+      "completion_tokens": 21598,
+      "ttft_s": 3.69,
+      "total_s": 382.41,
+      "cost_usd": 0.012,
+      "letter": "HCD:glendale-adu-findings-120723"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.port-hueneme-adu-ta-012424.r1",
+      "prompt_tokens": 67192,
+      "cached_tokens": 60800,
+      "completion_tokens": 4353,
+      "ttft_s": 3.87,
+      "total_s": 81.16,
+      "cost_usd": 0.0034,
+      "letter": "HCD:port-hueneme-adu-ta-012424"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.santa-cruz-adu-findings-020624.r1",
+      "prompt_tokens": 65911,
+      "cached_tokens": 50944,
+      "completion_tokens": 25859,
+      "ttft_s": 3.48,
+      "total_s": 438.06,
+      "cost_usd": 0.0149,
+      "letter": "HCD:santa-cruz-adu-findings-020624"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.santa-monica-adu-findings-022624.r1",
+      "prompt_tokens": 66882,
+      "cached_tokens": 59008,
+      "completion_tokens": 26047,
+      "ttft_s": 3.9,
+      "total_s": 450.96,
+      "cost_usd": 0.0144,
+      "letter": "HCD:santa-monica-adu-findings-022624"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.burlingame-adu-findings-041124.r1",
+      "prompt_tokens": 67010,
+      "cached_tokens": 60800,
+      "completion_tokens": 23685,
+      "ttft_s": 4.52,
+      "total_s": 391.61,
+      "cost_usd": 0.0131,
+      "letter": "HCD:burlingame-adu-findings-041124"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.ross-adu-findings-053124.r1",
+      "prompt_tokens": 67417,
+      "cached_tokens": 60800,
+      "completion_tokens": 8335,
+      "ttft_s": 3.79,
+      "total_s": 160.84,
+      "cost_usd": 0.0054,
+      "letter": "HCD:ross-adu-findings-053124"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.glendale-adu-nov-061924.r1",
+      "prompt_tokens": 65609,
+      "cached_tokens": 60800,
+      "completion_tokens": 7019,
+      "ttft_s": 4.53,
+      "total_s": 140.23,
+      "cost_usd": 0.0046,
+      "letter": "HCD:glendale-adu-nov-061924"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.port-hueneme-adu-nov-070924.r1",
+      "prompt_tokens": 63359,
+      "cached_tokens": 60800,
+      "completion_tokens": 6601,
+      "ttft_s": 0.8,
+      "total_s": 80.16,
+      "cost_usd": 0.0042,
+      "letter": "HCD:port-hueneme-adu-nov-070924"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.needles-adu-findings-072224.r1",
+      "prompt_tokens": 67088,
+      "cached_tokens": 60800,
+      "completion_tokens": 22433,
+      "ttft_s": 2.52,
+      "total_s": 416.97,
+      "cost_usd": 0.0125,
+      "letter": "HCD:needles-adu-findings-072224"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-marino-adu-findings-8262024.r1",
+      "prompt_tokens": 66924,
+      "cached_tokens": 60800,
+      "completion_tokens": 26223,
+      "ttft_s": 4.08,
+      "total_s": 480.26,
+      "cost_usd": 0.0143,
+      "letter": "HCD:san-marino-adu-findings-8262024"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.fort-bragg-adu-findings-090524.r1",
+      "prompt_tokens": 71053,
+      "cached_tokens": 60800,
+      "completion_tokens": 25828,
+      "ttft_s": 3.17,
+      "total_s": 433.88,
+      "cost_usd": 0.0145,
+      "letter": "HCD:fort-bragg-adu-findings-090524"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.kings-county-adu-findings-091624.r1",
+      "prompt_tokens": 65280,
+      "cached_tokens": 60800,
+      "completion_tokens": 7845,
+      "ttft_s": 0.81,
+      "total_s": 95.83,
+      "cost_usd": 0.005,
+      "letter": "HCD:kings-county-adu-findings-091624"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-diego-county-adu-findings-092424.r1",
+      "prompt_tokens": 65146,
+      "cached_tokens": 60800,
+      "completion_tokens": 20206,
+      "ttft_s": 1.42,
+      "total_s": 229.29,
+      "cost_usd": 0.0111,
+      "letter": "HCD:san-diego-county-adu-findings-092424"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.rancho-cordova-adu-findings-102324.r1",
+      "prompt_tokens": 64816,
+      "cached_tokens": 60800,
+      "completion_tokens": 26540,
+      "ttft_s": 1.94,
+      "total_s": 280.34,
+      "cost_usd": 0.0143,
+      "letter": "HCD:rancho-cordova-adu-findings-102324"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.half-moon-bay-adu-findings-11062024.r1",
+      "prompt_tokens": 67182,
+      "cached_tokens": 60800,
+      "completion_tokens": 15091,
+      "ttft_s": 5.04,
+      "total_s": 285.87,
+      "cost_usd": 0.0088,
+      "letter": "HCD:half-moon-bay-adu-findings-11062024"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.los-angeles-adu-findings-111924.r1",
+      "prompt_tokens": 67132,
+      "cached_tokens": 60800,
+      "completion_tokens": 15688,
+      "ttft_s": 4.58,
+      "total_s": 268.07,
+      "cost_usd": 0.0091,
+      "letter": "HCD:los-angeles-adu-findings-111924"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.fountain-valley-adu-findings-120624.r1",
+      "prompt_tokens": 62991,
+      "cached_tokens": 60800,
+      "completion_tokens": 5854,
+      "ttft_s": 0.96,
+      "total_s": 62.45,
+      "cost_usd": 0.0038,
+      "letter": "HCD:fountain-valley-adu-findings-120624"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.dana-point-adu-nov-121024.r1",
+      "prompt_tokens": 73781,
+      "cached_tokens": 60800,
+      "completion_tokens": 17166,
+      "ttft_s": 3.19,
+      "total_s": 335.27,
+      "cost_usd": 0.0105,
+      "letter": "HCD:dana-point-adu-nov-121024"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.contra-costa-county-adu-findings-122424.r1",
+      "prompt_tokens": 63807,
+      "cached_tokens": 60800,
+      "completion_tokens": 8487,
+      "ttft_s": 0.81,
+      "total_s": 89.72,
+      "cost_usd": 0.0052,
+      "letter": "HCD:contra-costa-county-adu-findings-122424"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.napa-county-adu-findings-02182025.r1",
+      "prompt_tokens": 63444,
+      "cached_tokens": 60800,
+      "completion_tokens": 10885,
+      "ttft_s": 0.71,
+      "total_s": 116.92,
+      "cost_usd": 0.0063,
+      "letter": "HCD:napa-county-adu-findings-02182025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.anaheim-adu-sb9-findings-032425.r1",
+      "prompt_tokens": 66519,
+      "cached_tokens": 60800,
+      "completion_tokens": 17193,
+      "ttft_s": 3.39,
+      "total_s": 331.79,
+      "cost_usd": 0.0098,
+      "letter": "HCD:anaheim-adu-sb9-findings-032425"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.irvine-adu-ta-032725.r1",
+      "prompt_tokens": 63476,
+      "cached_tokens": 60800,
+      "completion_tokens": 7227,
+      "ttft_s": 0.79,
+      "total_s": 79.75,
+      "cost_usd": 0.0045,
+      "letter": "HCD:irvine-adu-ta-032725"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.cupertino-adu-findings-04242025.r1",
+      "prompt_tokens": 63859,
+      "cached_tokens": 60800,
+      "completion_tokens": 22734,
+      "ttft_s": 0.67,
+      "total_s": 227.82,
+      "cost_usd": 0.0123,
+      "letter": "HCD:cupertino-adu-findings-04242025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.ukiah-adu-findings-04242025.r1",
+      "prompt_tokens": 66073,
+      "cached_tokens": 60800,
+      "completion_tokens": 7905,
+      "ttft_s": 3.06,
+      "total_s": 148.72,
+      "cost_usd": 0.0051,
+      "letter": "HCD:ukiah-adu-findings-04242025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.menifee-adu-findings-063025.r1",
+      "prompt_tokens": 64326,
+      "cached_tokens": 60800,
+      "completion_tokens": 6504,
+      "ttft_s": 0.72,
+      "total_s": 75.41,
+      "cost_usd": 0.0042,
+      "letter": "HCD:menifee-adu-findings-063025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.upland-adu-findings-070825.r1",
+      "prompt_tokens": 63049,
+      "cached_tokens": 60800,
+      "completion_tokens": 5943,
+      "ttft_s": 0.79,
+      "total_s": 73.29,
+      "cost_usd": 0.0038,
+      "letter": "HCD:upland-adu-findings-070825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.dana-point-adu-nov-081325.r1",
+      "prompt_tokens": 79502,
+      "cached_tokens": 60800,
+      "completion_tokens": 27654,
+      "ttft_s": 1.99,
+      "total_s": 512.3,
+      "cost_usd": 0.0163,
+      "letter": "HCD:dana-point-adu-nov-081325"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.glendale-adu-follow-up-nov-081525.r1",
+      "prompt_tokens": 64376,
+      "cached_tokens": 60800,
+      "completion_tokens": 30172,
+      "ttft_s": 2.08,
+      "total_s": 303.62,
+      "cost_usd": 0.0161,
+      "letter": "HCD:glendale-adu-follow-up-nov-081525"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.bradbury-adu-ta-100825.r1",
+      "prompt_tokens": 63617,
+      "cached_tokens": 60800,
+      "completion_tokens": 7730,
+      "ttft_s": 0.72,
+      "total_s": 78.33,
+      "cost_usd": 0.0048,
+      "letter": "HCD:bradbury-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.carmel-adu-ta-100825.r1",
+      "prompt_tokens": 63622,
+      "cached_tokens": 60800,
+      "completion_tokens": 14355,
+      "ttft_s": 1.51,
+      "total_s": 149.11,
+      "cost_usd": 0.0081,
+      "letter": "HCD:carmel-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.coachella-adu-ta-100825.r1",
+      "prompt_tokens": 63624,
+      "cached_tokens": 60800,
+      "completion_tokens": 5655,
+      "ttft_s": 1.8,
+      "total_s": 59.61,
+      "cost_usd": 0.0037,
+      "letter": "HCD:coachella-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.davis-adu-ta-100825.r1",
+      "prompt_tokens": 63618,
+      "cached_tokens": 60800,
+      "completion_tokens": 12467,
+      "ttft_s": 1.2,
+      "total_s": 122.12,
+      "cost_usd": 0.0071,
+      "letter": "HCD:davis-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.fairfield-adu-ta-100825.r1",
+      "prompt_tokens": 63623,
+      "cached_tokens": 60800,
+      "completion_tokens": 15377,
+      "ttft_s": 1.0,
+      "total_s": 151.19,
+      "cost_usd": 0.0086,
+      "letter": "HCD:fairfield-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.hayward-adu-ta-100825.r1",
+      "prompt_tokens": 63633,
+      "cached_tokens": 60800,
+      "completion_tokens": 16596,
+      "ttft_s": 0.73,
+      "total_s": 165.39,
+      "cost_usd": 0.0092,
+      "letter": "HCD:hayward-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.hemet-adu-ta-100825.r1",
+      "prompt_tokens": 63647,
+      "cached_tokens": 60800,
+      "completion_tokens": 6600,
+      "ttft_s": 0.69,
+      "total_s": 67.9,
+      "cost_usd": 0.0042,
+      "letter": "HCD:hemet-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.merced-county-adu-ta-100825.r1",
+      "prompt_tokens": 63626,
+      "cached_tokens": 60800,
+      "completion_tokens": 5475,
+      "ttft_s": 0.98,
+      "total_s": 56.63,
+      "cost_usd": 0.0036,
+      "letter": "HCD:merced-county-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.norwalk-adu-ta-100825.r1",
+      "prompt_tokens": 63629,
+      "cached_tokens": 60800,
+      "completion_tokens": 16840,
+      "ttft_s": 0.74,
+      "total_s": 176.88,
+      "cost_usd": 0.0093,
+      "letter": "HCD:norwalk-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.ojai-adu-ta-100825.r1",
+      "prompt_tokens": 63633,
+      "cached_tokens": 60800,
+      "completion_tokens": 16923,
+      "ttft_s": 0.72,
+      "total_s": 163.65,
+      "cost_usd": 0.0094,
+      "letter": "HCD:ojai-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.oxnard-adu-ta-100825.r1",
+      "prompt_tokens": 63626,
+      "cached_tokens": 60800,
+      "completion_tokens": 26547,
+      "ttft_s": 0.76,
+      "total_s": 260.0,
+      "cost_usd": 0.0142,
+      "letter": "HCD:oxnard-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.poway-adu-ta-100825.r1",
+      "prompt_tokens": 63627,
+      "cached_tokens": 60800,
+      "completion_tokens": 29993,
+      "ttft_s": 0.71,
+      "total_s": 289.54,
+      "cost_usd": 0.0159,
+      "letter": "HCD:poway-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.vallejo-adu-ta-100825.r1",
+      "prompt_tokens": 63631,
+      "cached_tokens": 60800,
+      "completion_tokens": 32484,
+      "ttft_s": 0.7,
+      "total_s": 327.8,
+      "cost_usd": 0.0171,
+      "letter": "HCD:vallejo-adu-ta-100825"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.simi-valley-adu-findings-102925.r1",
+      "prompt_tokens": 66891,
+      "cached_tokens": 60800,
+      "completion_tokens": 35124,
+      "ttft_s": 2.1,
+      "total_s": 607.38,
+      "cost_usd": 0.0188,
+      "letter": "HCD:simi-valley-adu-findings-102925"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.los-angeles-county-adu-findings-120125.r1",
+      "prompt_tokens": 63032,
+      "cached_tokens": 60800,
+      "completion_tokens": 9496,
+      "ttft_s": 0.8,
+      "total_s": 97.6,
+      "cost_usd": 0.0056,
+      "letter": "HCD:los-angeles-county-adu-findings-120125"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.calabasas-adu-ta-12052025.r1",
+      "prompt_tokens": 64786,
+      "cached_tokens": 60800,
+      "completion_tokens": 15819,
+      "ttft_s": 0.77,
+      "total_s": 158.22,
+      "cost_usd": 0.0089,
+      "letter": "HCD:calabasas-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.orange-county-adu-ta-12052025.r1",
+      "prompt_tokens": 64785,
+      "cached_tokens": 60800,
+      "completion_tokens": 13814,
+      "ttft_s": 0.76,
+      "total_s": 138.62,
+      "cost_usd": 0.0079,
+      "letter": "HCD:orange-county-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.stockton-adu-ta-12052025.r1",
+      "prompt_tokens": 64786,
+      "cached_tokens": 60800,
+      "completion_tokens": 22107,
+      "ttft_s": 0.76,
+      "total_s": 214.52,
+      "cost_usd": 0.0121,
+      "letter": "HCD:stockton-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.temple-city-adu-ta-12052025.r1",
+      "prompt_tokens": 64788,
+      "cached_tokens": 60800,
+      "completion_tokens": 24580,
+      "ttft_s": 1.62,
+      "total_s": 239.77,
+      "cost_usd": 0.0133,
+      "letter": "HCD:temple-city-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.yorba-linda-adu-ta-12052025.r1",
+      "prompt_tokens": 64803,
+      "cached_tokens": 60800,
+      "completion_tokens": 15080,
+      "ttft_s": 0.74,
+      "total_s": 150.76,
+      "cost_usd": 0.0085,
+      "letter": "HCD:yorba-linda-adu-ta-12052025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.coronado-adu-findings-121025.r1",
+      "prompt_tokens": 71163,
+      "cached_tokens": 60800,
+      "completion_tokens": 41696,
+      "ttft_s": 2.39,
+      "total_s": 724.06,
+      "cost_usd": 0.0225,
+      "letter": "HCD:coronado-adu-findings-121025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.oakland-adu-findings-121025.r1",
+      "prompt_tokens": 62693,
+      "cached_tokens": 60800,
+      "completion_tokens": 5575,
+      "ttft_s": 1.52,
+      "total_s": 62.84,
+      "cost_usd": 0.0036,
+      "letter": "HCD:oakland-adu-findings-121025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.santa-clarita-adu-sb9-findings-121025.r1",
+      "prompt_tokens": 66425,
+      "cached_tokens": 60800,
+      "completion_tokens": 12009,
+      "ttft_s": 4.05,
+      "total_s": 241.09,
+      "cost_usd": 0.0072,
+      "letter": "HCD:santa-clarita-adu-sb9-findings-121025"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.hermosa-beach-adu-findings-122925.r1",
+      "prompt_tokens": 63307,
+      "cached_tokens": 60800,
+      "completion_tokens": 21250,
+      "ttft_s": 0.94,
+      "total_s": 220.04,
+      "cost_usd": 0.0115,
+      "letter": "HCD:hermosa-beach-adu-findings-122925"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.roseville-adu-findings-010626.r1",
+      "prompt_tokens": 63617,
+      "cached_tokens": 60800,
+      "completion_tokens": 8803,
+      "ttft_s": 1.45,
+      "total_s": 80.3,
+      "cost_usd": 0.0053,
+      "letter": "HCD:roseville-adu-findings-010626"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.west-covina-adu-nopv-01122026.r1",
+      "prompt_tokens": 62103,
+      "cached_tokens": 60800,
+      "completion_tokens": 322,
+      "ttft_s": 0.75,
+      "total_s": 3.91,
+      "cost_usd": 0.0009,
+      "letter": "HCD:west-covina-adu-nopv-01122026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.sacramento-adu-findings-012026.r1",
+      "prompt_tokens": 63121,
+      "cached_tokens": 60800,
+      "completion_tokens": 9903,
+      "ttft_s": 0.69,
+      "total_s": 89.45,
+      "cost_usd": 0.0058,
+      "letter": "HCD:sacramento-adu-findings-012026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.palmdale-adu-findings-021126.r1",
+      "prompt_tokens": 63140,
+      "cached_tokens": 60800,
+      "completion_tokens": 6310,
+      "ttft_s": 0.73,
+      "total_s": 60.91,
+      "cost_usd": 0.004,
+      "letter": "HCD:palmdale-adu-findings-021126"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.west-covina-adu-findings-022426.r1",
+      "prompt_tokens": 68142,
+      "cached_tokens": 60800,
+      "completion_tokens": 14604,
+      "ttft_s": 2.75,
+      "total_s": 264.21,
+      "cost_usd": 0.0086,
+      "letter": "HCD:west-covina-adu-findings-022426"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.half-moon-bay-adu-ta-02272026.r1",
+      "prompt_tokens": 63689,
+      "cached_tokens": 60800,
+      "completion_tokens": 25049,
+      "ttft_s": 1.67,
+      "total_s": 265.26,
+      "cost_usd": 0.0134,
+      "letter": "HCD:half-moon-bay-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.oceanside-adu-ta-02272026.r1",
+      "prompt_tokens": 63693,
+      "cached_tokens": 60800,
+      "completion_tokens": 33832,
+      "ttft_s": 0.82,
+      "total_s": 335.93,
+      "cost_usd": 0.0178,
+      "letter": "HCD:oceanside-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-clemente-adu-ta-02272026.r1",
+      "prompt_tokens": 63709,
+      "cached_tokens": 0,
+      "completion_tokens": 10412,
+      "ttft_s": 8.86,
+      "total_s": 65.34,
+      "cost_usd": 0.0116,
+      "letter": "HCD:san-clemente-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.south-pasadena-adu-ta-02272026.r1",
+      "prompt_tokens": 63681,
+      "cached_tokens": 8192,
+      "completion_tokens": 13643,
+      "ttft_s": 7.75,
+      "total_s": 81.48,
+      "cost_usd": 0.0125,
+      "letter": "HCD:south-pasadena-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.tustin-adu-ta-02272026.r1",
+      "prompt_tokens": 63680,
+      "cached_tokens": 60800,
+      "completion_tokens": 32767,
+      "ttft_s": 43.29,
+      "total_s": 342.09,
+      "cost_usd": 0.0173,
+      "letter": "HCD:tustin-adu-ta-02272026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.los-angeles-adu-ta-3242026.r1",
+      "prompt_tokens": 63409,
+      "cached_tokens": 60800,
+      "completion_tokens": 10401,
+      "ttft_s": 47.03,
+      "total_s": 139.18,
+      "cost_usd": 0.0061,
+      "letter": "HCD:los-angeles-adu-ta-3242026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.garden-grove-adu-findings-03302026.r1",
+      "prompt_tokens": 64727,
+      "cached_tokens": 60800,
+      "completion_tokens": 9093,
+      "ttft_s": 42.44,
+      "total_s": 123.83,
+      "cost_usd": 0.0055,
+      "letter": "HCD:garden-grove-adu-findings-03302026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.west-sacramento-adu-findings-04072026.r1",
+      "prompt_tokens": 66902,
+      "cached_tokens": 60800,
+      "completion_tokens": 33114,
+      "ttft_s": 2.82,
+      "total_s": 578.1,
+      "cost_usd": 0.0178,
+      "letter": "HCD:west-sacramento-adu-findings-04072026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-bernardino-adu-findings-042226.r1",
+      "prompt_tokens": 66484,
+      "cached_tokens": 60800,
+      "completion_tokens": 7776,
+      "ttft_s": 4.83,
+      "total_s": 141.99,
+      "cost_usd": 0.0051,
+      "letter": "HCD:san-bernardino-adu-findings-042226"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.calabasas-adu-findings-05042026.r1",
+      "prompt_tokens": 66413,
+      "cached_tokens": 60800,
+      "completion_tokens": 9145,
+      "ttft_s": 3.4,
+      "total_s": 157.76,
+      "cost_usd": 0.0057,
+      "letter": "HCD:calabasas-adu-findings-05042026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-carlos-adu-findings-050626.r1",
+      "prompt_tokens": 70154,
+      "cached_tokens": 60800,
+      "completion_tokens": 22201,
+      "ttft_s": 4.37,
+      "total_s": 424.54,
+      "cost_usd": 0.0126,
+      "letter": "HCD:san-carlos-adu-findings-050626"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.anaheim-adu-ta-05082026.r1",
+      "prompt_tokens": 63626,
+      "cached_tokens": 60800,
+      "completion_tokens": 556,
+      "ttft_s": 0.84,
+      "total_s": 6.89,
+      "cost_usd": 0.0012,
+      "letter": "HCD:anaheim-adu-ta-05082026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.gardena-adu-findings-05082026.r1",
+      "prompt_tokens": 64829,
+      "cached_tokens": 60800,
+      "completion_tokens": 18454,
+      "ttft_s": 1.7,
+      "total_s": 180.06,
+      "cost_usd": 0.0102,
+      "letter": "HCD:gardena-adu-findings-05082026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.hermosa-beach-sub-compliant-050826.r1",
+      "prompt_tokens": 61685,
+      "cached_tokens": 60800,
+      "completion_tokens": 253,
+      "ttft_s": 1.78,
+      "total_s": 4.12,
+      "cost_usd": 0.0008,
+      "letter": "HCD:hermosa-beach-sub-compliant-050826"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.la-mesa-adu-ta-05112026.r1",
+      "prompt_tokens": 63460,
+      "cached_tokens": 60800,
+      "completion_tokens": 22085,
+      "ttft_s": 3.4,
+      "total_s": 217.21,
+      "cost_usd": 0.0119,
+      "letter": "HCD:la-mesa-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.lakewood-adu-ta-05112026.r1",
+      "prompt_tokens": 63478,
+      "cached_tokens": 60800,
+      "completion_tokens": 12118,
+      "ttft_s": 0.81,
+      "total_s": 127.33,
+      "cost_usd": 0.0069,
+      "letter": "HCD:lakewood-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.monterey-adu-ta-05112026.r1",
+      "prompt_tokens": 63477,
+      "cached_tokens": 60800,
+      "completion_tokens": 9357,
+      "ttft_s": 1.75,
+      "total_s": 98.62,
+      "cost_usd": 0.0056,
+      "letter": "HCD:monterey-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.mountain-view-adu-ta-05112026.r1",
+      "prompt_tokens": 63472,
+      "cached_tokens": 60800,
+      "completion_tokens": 25118,
+      "ttft_s": 1.6,
+      "total_s": 256.13,
+      "cost_usd": 0.0134,
+      "letter": "HCD:mountain-view-adu-ta-05112026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-pablo-adu-findings-052026.r1",
+      "prompt_tokens": 63887,
+      "cached_tokens": 60800,
+      "completion_tokens": 12874,
+      "ttft_s": 1.6,
+      "total_s": 128.05,
+      "cost_usd": 0.0074,
+      "letter": "HCD:san-pablo-adu-findings-052026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.napa-county-adu-findings-060126.r1",
+      "prompt_tokens": 64504,
+      "cached_tokens": 60800,
+      "completion_tokens": 27195,
+      "ttft_s": 1.43,
+      "total_s": 282.02,
+      "cost_usd": 0.0146,
+      "letter": "HCD:napa-county-adu-findings-060126"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.thousand-oaks-adu-findings-060126.r1",
+      "prompt_tokens": 63166,
+      "cached_tokens": 60800,
+      "completion_tokens": 22658,
+      "ttft_s": 2.9,
+      "total_s": 221.35,
+      "cost_usd": 0.0122,
+      "letter": "HCD:thousand-oaks-adu-findings-060126"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.covina-adu-findings-060226.r1",
+      "prompt_tokens": 63685,
+      "cached_tokens": 60800,
+      "completion_tokens": 8476,
+      "ttft_s": 1.7,
+      "total_s": 83.28,
+      "cost_usd": 0.0051,
+      "letter": "HCD:covina-adu-findings-060226"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.fremont-adu-ta-06122026.r1",
+      "prompt_tokens": 61725,
+      "cached_tokens": 60800,
+      "completion_tokens": 306,
+      "ttft_s": 2.38,
+      "total_s": 5.23,
+      "cost_usd": 0.0009,
+      "letter": "HCD:fremont-adu-ta-06122026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.berkeley-adu-findings-061626.r1",
+      "prompt_tokens": 63250,
+      "cached_tokens": 60800,
+      "completion_tokens": 10435,
+      "ttft_s": 1.8,
+      "total_s": 92.22,
+      "cost_usd": 0.0061,
+      "letter": "HCD:berkeley-adu-findings-061626"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.oceanside-adu-findings-061726.r1",
+      "prompt_tokens": 68121,
+      "cached_tokens": 60800,
+      "completion_tokens": 18462,
+      "ttft_s": 1.44,
+      "total_s": 325.49,
+      "cost_usd": 0.0106,
+      "letter": "HCD:oceanside-adu-findings-061726"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.el-monte-adu-findings-062426.r1",
+      "prompt_tokens": 65754,
+      "cached_tokens": 60800,
+      "completion_tokens": 7111,
+      "ttft_s": 1.98,
+      "total_s": 142.9,
+      "cost_usd": 0.0047,
+      "letter": "HCD:el-monte-adu-findings-062426"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.la-quinta-adu-findings-062426.r1",
+      "prompt_tokens": 63455,
+      "cached_tokens": 60800,
+      "completion_tokens": 15643,
+      "ttft_s": 1.09,
+      "total_s": 153.94,
+      "cost_usd": 0.0087,
+      "letter": "HCD:la-quinta-adu-findings-062426"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.larkspur-adu-findings-070726.r1",
+      "prompt_tokens": 63417,
+      "cached_tokens": 60800,
+      "completion_tokens": 12942,
+      "ttft_s": 1.09,
+      "total_s": 127.4,
+      "cost_usd": 0.0073,
+      "letter": "HCD:larkspur-adu-findings-070726"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-diego-county-adu-findings-070726.r1",
+      "prompt_tokens": 63111,
+      "cached_tokens": 60800,
+      "completion_tokens": 13191,
+      "ttft_s": 1.22,
+      "total_s": 126.94,
+      "cost_usd": 0.0074,
+      "letter": "HCD:san-diego-county-adu-findings-070726"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.los-altos-hills-adu-findings-071426.r1",
+      "prompt_tokens": 62565,
+      "cached_tokens": 60800,
+      "completion_tokens": 6074,
+      "ttft_s": 1.48,
+      "total_s": 61.25,
+      "cost_usd": 0.0038,
+      "letter": "HCD:los-altos-hills-adu-findings-071426"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.martinez-adu-findings-071426.r1",
+      "prompt_tokens": 62662,
+      "cached_tokens": 60800,
+      "completion_tokens": 5399,
+      "ttft_s": 0.8,
+      "total_s": 48.88,
+      "cost_usd": 0.0035,
+      "letter": "HCD:martinez-adu-findings-071426"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.colusa-adu-findings-072426.r1",
+      "prompt_tokens": 66471,
+      "cached_tokens": 60800,
+      "completion_tokens": 19281,
+      "ttft_s": 1.34,
+      "total_s": 312.38,
+      "cost_usd": 0.0108,
+      "letter": "HCD:colusa-adu-findings-072426"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-juan-capistrano-adu-findings-081126.r1",
+      "prompt_tokens": 62784,
+      "cached_tokens": 60800,
+      "completion_tokens": 13149,
+      "ttft_s": 1.37,
+      "total_s": 130.02,
+      "cost_usd": 0.0074,
+      "letter": "HCD:san-juan-capistrano-adu-findings-081126"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.sacramento-adu-findings-081826.r1",
+      "prompt_tokens": 65200,
+      "cached_tokens": 60800,
+      "completion_tokens": 7492,
+      "ttft_s": 1.11,
+      "total_s": 76.52,
+      "cost_usd": 0.0048,
+      "letter": "HCD:sacramento-adu-findings-081826"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.san-bruno-adu-findings-082826.r1",
+      "prompt_tokens": 66234,
+      "cached_tokens": 60800,
+      "completion_tokens": 6428,
+      "ttft_s": 1.73,
+      "total_s": 121.18,
+      "cost_usd": 0.0044,
+      "letter": "HCD:san-bruno-adu-findings-082826"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.anaheim-adu-ta-09012026.r1",
+      "prompt_tokens": 62851,
+      "cached_tokens": 60800,
+      "completion_tokens": 1117,
+      "ttft_s": 0.81,
+      "total_s": 13.15,
+      "cost_usd": 0.0014,
+      "letter": "HCD:anaheim-adu-ta-09012026"
+    },
+    {
+      "name": "pairs.alameda-county-adu-2026.lawndale-adu-findings-091526.r1",
+      "prompt_tokens": 64268,
+      "cached_tokens": 60800,
+      "completion_tokens": 10940,
+      "ttft_s": 0.82,
+      "total_s": 99.44,
+      "cost_usd": 0.0064,
+      "letter": "HCD:lawndale-adu-findings-091526"
+    }
+  ],
+  "kept": [
+    {
+      "pattern": "six-foot-separation-between-structures",
+      "topic": "setbacks",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070(2)",
+      "city_quote": "Distance Separation: Six-foot separation minimum from any other building for Accessory Dwelling Units measuring over 800 square feet in floor area, except for Accessory Dwelling Units to be developed pursuant to Government Code Section 66323.",
+      "letter_doc": "HCD:santa-clarita-adu-03242023",
+      "letter_jurisdiction": "Santa Clarita",
+      "letter_quote": "The Ordinance must be revised to include “where feasible,” which will give more flexibility in language to accommodate an ADU of at least 800 square feet.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks",
+      "why_same": "Both impose a six-foot separation from other structures on larger ADUs, which can preclude an ADU of at least 800 square feet with four-foot side and rear setbacks on a tight lot.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "design-standards-on-66323-units",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070(5)",
+      "city_quote": "Accessory Dwelling Units measuring over 800 square feet in floor area are subject to the \"Residential Design Standards and Guidelines for the Unincorporated Communities of West Alameda County,\" as amended, as incorporated in Title 17, except for Accessory Dwelling Units to be developed pursuant to Government Code Section 66323",
+      "letter_doc": "HCD:oakland-adu-07052023",
+      "letter_jurisdiction": "Oakland",
+      "letter_quote": "Moreover, local development standards provided by the Ordinance pursuant to Government Code section 65852.2, subdivisions (a) through (d), do not apply to ADUs created under Government Code section 65852.2, subdivision (e).",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply local design or development standards to state-mandated ADUs that HCD says are exempt from such local standards.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "subjective-fire-and-safety-setbacks",
+      "topic": "setbacks",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.160",
+      "city_quote": "Provide side and rear setbacks that are sufficient for fire and safety; and",
+      "letter_doc": "HCD:port-hueneme-adu-ta-012424",
+      "letter_jurisdiction": "Port Hueneme",
+      "letter_quote": "Additionally, Government Code section 65852.2, subdivision (a)(1)(D)(vii), states that a setback of no more than four feet from side and rear lot lines shall be required for an ADU.",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "Impose objective standards on accessory dwelling units that include, but are not limited to, parking, height, setback, landscape, architectural review, maximum size of a unit",
+      "why_same": "Both provisions make the acceptability of an ADU's side and rear setbacks turn on the undefined judgment of what is \"sufficient for fire and safety\" instead of the objective four-foot standard HCD says must apply.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "percentage-of-primary-dwelling-size-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.080(2)(b)(i)",
+      "city_quote": "Maximum of 50% floor area of the existing Primary Dwelling Unit, with a cap of 850 square feet for Accessory Dwelling Units with up to one bedroom and a cap of 1,000 square feet for Accessory Dwelling Units with two or more bedrooms.",
+      "letter_doc": "HCD:santa-cruz-adu-findings-020624",
+      "letter_jurisdiction": "Santa Cruz",
+      "letter_quote": "the City appears to be limiting the size of ADUs based on lot coverage requirements and floor area ratio. However, local agencies may not establish any maximum size for an ADU based upon limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following",
+      "why_same": "Both rules tie the maximum permitted ADU floor area to a percentage of the existing primary dwelling rather than to the statewide minimums, so a large primary dwelling is required before a multi-bedroom ADU can reach the statutory floor.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "separate-sale-prohibition",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.130(1)(a)",
+      "city_quote": "The units shall not be sold, transferred or owned separately from the Primary Dwelling Unit on the property, except an Accessory Dwelling Unit may be sold, transferred or owned separately when owned by certain nonprofit corporations pursuant to California Government Code Section 66341",
+      "letter_doc": "HCD:santa-cruz-adu-findings-020624",
+      "letter_jurisdiction": "Santa Cruz",
+      "letter_quote": "Government Code section 65852.26 and Government Code section 65852.2, subdivision (a)(10) provide for the separate sale of ADUs from the primary dwelling unit when certain conditions are met.",
+      "law_cite": "Gov. Code 66341",
+      "law_doc": "LAW:gov-66341",
+      "law_quote": "A local agency shall allow an accessory dwelling unit to be sold or conveyed separately from the primary residence to a qualified buyer if all of the following apply",
+      "why_same": "Both provisions flatly bar conveying an ADU separately from the primary residence, leaving only the narrow nonprofit-corporation route HCD identified as one of the statutory sale exceptions.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "150-sq-ft-expansion-for-primary-dwelling-conversions",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.120",
+      "city_quote": "An Accessory Dwelling Unit or Junior Accessory Dwelling Unit located within a Single-family dwelling or accessory structure may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing structure.",
+      "letter_doc": "HCD:santa-monica-adu-findings-022624",
+      "letter_jurisdiction": "Santa Monica",
+      "letter_quote": "Subdivision (e)(1)(A) allows for an expansion of 150 square feet for ingress and egress only for an existing accessory structure. The subdivision does not permit an expansion to apply to the existing single-family dwelling unit.",
+      "law_cite": "Gov. Code 66323(a)(1)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "The accessory dwelling unit or junior accessory dwelling unit is within the proposed space of a single-family dwelling or existing space of a single-family dwelling or accessory structure and may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure.",
+      "why_same": "Both apply the 150-square-foot ingress-and-egress expansion to a unit created inside the existing single-family dwelling, while HCD read the statute as allowing that expansion only for an existing accessory structure.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-cap-two",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050.2",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:needles-adu-findings-072224",
+      "letter_jurisdiction": "Needles",
+      "letter_quote": "On lots zoned for multi-family residential use, a maximum of two ADUs detached from the multifamily structure are permitted.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "Both cap detached ADUs on a multifamily lot at two, below the eight that section 66323 requires for existing multifamily dwellings.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-below-750-sf",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space",
+      "letter_doc": "HCD:fort-bragg-adu-findings-090524",
+      "letter_jurisdiction": "Fort Bragg",
+      "letter_quote": "The Ordinance creates confusion and does not state whether an ADU of exactly 750 square feet owes capacity fees, whereas in State ADU Law such an ADU may be subject to impact fees.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "Both provisions make the fee exemption apply only to ADUs under 750 square feet, so an ADU of exactly 750 square feet is treated as fee-paying rather than exempt as State ADU Law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "local-development-standards-on-66323-units",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.060(4)(a)",
+      "city_quote": "For all projects. ... Shall have at least an efficiency kitchen including a cooking facility with appliances, a food preparation counter, and storage cabinets of reasonable size in relation to the unit",
+      "letter_doc": "HCD:san-diego-county-adu-findings-092424",
+      "letter_jurisdiction": "San Diego County",
+      "letter_quote": "units created subject to section 66323 must be ministerially approved without reference to local development standards.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Alameda County applies its efficiency-kitchen standard to all projects, including 66323 units, while HCD found that 66323 units must be approved without local development standards.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-expansion-beyond-existing-walls",
+      "topic": "jadu",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.120",
+      "city_quote": "An Accessory Dwelling Unit or Junior Accessory Dwelling Unit located within a Single-family dwelling or accessory structure may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing structure. This expansion shall be limited to accommodate ingress and egress (for example, a covered front porch).",
+      "letter_doc": "HCD:rancho-cordova-adu-findings-102324",
+      "letter_jurisdiction": "Rancho Cordova",
+      "letter_quote": "Therefore, JADUs may only be created in existing space, not as new construction attached or expansion of the primary dwelling, other than an attached garage.",
+      "law_cite": "Gov. Code 66333(d)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence. For purposes of this subdivision, enclosed uses within the residence, such as attached garages, are considered a part of the proposed or existing single-family residence.",
+      "why_same": "Both allow a JADU to add new square footage beyond the walls of the existing single-family residence, which HCD's letter says is not permitted because a JADU must be created in existing space.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "setbacks-for-converted-adu",
+      "topic": "setbacks",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.160(2)",
+      "city_quote": "Provide side and rear setbacks that are sufficient for fire and safety; and",
+      "letter_doc": "HCD:half-moon-bay-adu-findings-11062024",
+      "letter_jurisdiction": "Half Moon Bay",
+      "letter_quote": "Requiring setbacks for ADUs created from converted space violates State ADU Law.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "why_same": "Both require side and rear setbacks for ADUs or JADUs created by converting existing space, which HCD treats as imposing setbacks on conversions.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "two-story-cap-on-adus",
+      "topic": "height",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070(4)",
+      "city_quote": "Up to 25 feet or the height limitation in the applicable zoning district that applies to the Primary Dwelling Unit, whichever is lower, for an attached Accessory Dwelling Unit. ... Stories: Maximum of two stories.",
+      "letter_doc": "HCD:los-angeles-adu-findings-111924",
+      "letter_jurisdiction": "Los Angeles",
+      "letter_quote": "Additionally, local agencies may not prevent ADUs from being constructed above detached garages or accessory structures if they meet height requirements stipulated by Government Code section 66321, subdivision (b)(4). Therefore, the City must remove this language from the Ordinance.",
+      "law_cite": "Gov. Code 66321(b)(4)(D)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "There is no limit on the number of stories contained in State ADU Law. A local agency must allow at least two stories, if this can be accommodated under the applicable height limit while complying with all applicable building standards",
+      "why_same": "Both provisions impose a hard two-story maximum on ADUs, the same cap HCD told Los Angeles to strike from its ordinance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "local-policy-outside-adu-ordinance",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.040",
+      "city_quote": "Approvals for ADUs measuring up to 1,200 square feet in floor area in Agricultural areas are subject to the Policy for Secondary Units in Rural Residential and Agricultural Areas.",
+      "letter_doc": "HCD:dana-point-adu-nov-121024",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "Disapproves, delays, and denies ADU and JADU applications based on local policies and regulations other than a compliant ADU and JADU ordinance.",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both make ADU approval subject to a local policy or regulation outside the compliant ADU ordinance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "local-policy-outside-adu-ordinance",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.06.030",
+      "city_quote": "Any Accessory Dwelling Unit that does not meet floor area regulations of Chapter 17.55 and that is proposed to have a floor area or configuration not conforming to paragraph 2 or paragraph 3 above shall instead be reviewed under the “Policy for Secondary Units in Rural Residential and Agricultural Areas”",
+      "letter_doc": "HCD:dana-point-adu-nov-121024",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "Disapproves, delays, and denies ADU and JADU applications based on local policies and regulations other than a compliant ADU and JADU ordinance.",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both route an ADU application through a local policy rather than only the compliant ADU ordinance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "local-policy-outside-adu-ordinance",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.04.010",
+      "city_quote": "A Secondary Unit is governed by the “Policy for Secondary Units in Rural Residential and Agricultural Areas”, adopted by the County Board of Supervisors on May 18, 1998, and revised on October 1, 2001, as amended.",
+      "letter_doc": "HCD:dana-point-adu-nov-121024",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "Disapproves, delays, and denies ADU and JADU applications based on local policies and regulations other than a compliant ADU and JADU ordinance.",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both make an accessory/secondary unit governed by a local policy outside the compliant ADU ordinance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "secondary-unit-local-policy",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.04.010",
+      "city_quote": "A Secondary Unit is governed by the “Policy for Secondary Units in Rural Residential and Agricultural Areas”, adopted by the County Board of Supervisors on May 18, 1998, and revised on October 1, 2001, as amended.",
+      "letter_doc": "HCD:anaheim-adu-sb9-findings-032425",
+      "letter_jurisdiction": "Anaheim",
+      "letter_quote": "However, any dwelling unit that meets the definition of an accessory dwelling unit under Government Code section 66313, subdivision (a) is an accessory dwelling unit",
+      "law_cite": "Gov. Code 66313(a)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Accessory dwelling unit” means an attached or a detached residential dwelling unit that provides complete independent living facilities for one or more persons and is located on a lot with a proposed or existing primary residence.",
+      "why_same": "Both treat a unit that meets the state ADU definition as governed by a local secondary-unit policy rather than State ADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "secondary-unit-local-policy",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.06.030(L)(5)",
+      "city_quote": "Any Accessory Dwelling Unit that does not meet floor area regulations of Chapter 17.55 and that is proposed to have a floor area or configuration not conforming to paragraph 2 or paragraph 3 above shall instead be reviewed under the “Policy for Secondary Units in Rural Residential and Agricultural Areas”",
+      "letter_doc": "HCD:anaheim-adu-sb9-findings-032425",
+      "letter_jurisdiction": "Anaheim",
+      "letter_quote": "However, any dwelling unit that meets the definition of an accessory dwelling unit under Government Code section 66313, subdivision (a) is an accessory dwelling unit",
+      "law_cite": "Gov. Code 66313(a)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Accessory dwelling unit” means an attached or a detached residential dwelling unit that provides complete independent living facilities for one or more persons and is located on a lot with a proposed or existing primary residence.",
+      "why_same": "Both subject an ADU to a local secondary-unit policy instead of the state ADU standards.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "secondary-unit-local-policy",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.040",
+      "city_quote": "Approvals for ADUs measuring up to 1,200 square feet in floor area in Agricultural areas are subject to the Policy for Secondary Units in Rural Residential and Agricultural Areas.",
+      "letter_doc": "HCD:anaheim-adu-sb9-findings-032425",
+      "letter_jurisdiction": "Anaheim",
+      "letter_quote": "However, any dwelling unit that meets the definition of an accessory dwelling unit under Government Code section 66313, subdivision (a) is an accessory dwelling unit",
+      "law_cite": "Gov. Code 66313(a)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Accessory dwelling unit” means an attached or a detached residential dwelling unit that provides complete independent living facilities for one or more persons and is located on a lot with a proposed or existing primary residence.",
+      "why_same": "Both require an ADU to go through a local secondary-unit policy rather than being approved under State ADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-adu-numerical-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(2)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:cupertino-adu-findings-04242025",
+      "letter_jurisdiction": "Cupertino",
+      "letter_quote": "The Ordinance as written limits the number of ADUs that can be created on lots with existing or proposed duplexes. Therefore, the City must amend the Ordinance to provide for the appropriate number of ADUs allowable on a lot with proposed or existing multifamily dwelling structures.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "Both provisions put a numerical ceiling of two on the ADUs allowed on a multifamily lot, which is the same kind of limit on 66323 units that HCD rejected for Cupertino, although Alameda County's subsection (b) elsewhere allows up to eight detached ADUs.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "size-limit-applied-to-66323-units",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.06.030(L)(3)",
+      "city_quote": "If only one accessory dwelling unit is proposed, then the Accessory Dwelling Unit that is not subject to floor area regulations of Chapter 17.55 shall be subject to maximum floor area of one thousand two hundred (1,200) square feet of interior livable space, unless converted from a previous use.",
+      "letter_doc": "HCD:cupertino-adu-findings-04242025",
+      "letter_jurisdiction": "Cupertino",
+      "letter_quote": "Therefore, the maximum sizes stated in this section may not apply to any unit created subject to Government Code section 66323, subdivision (a)(4). The City must amend the ordinance to remove the restriction on maximum size for detached ADUs on lots with existing or proposed multifamily dwellings.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both provisions apply a 1,200-square-foot maximum to ADUs that are otherwise exempt from the local size rules, which HCD rejected as an unauthorized standard on units created under section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-cap-two",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(2)",
+      "city_quote": "Multifamily dwellings: The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:menifee-adu-findings-063025",
+      "letter_jurisdiction": "Menifee",
+      "letter_quote": "Restricting detached ADUs for existing multifamily dwellings to two units and limiting the approval of detached ADUS to only existing multifamily dwellings rather than existing and proposed multifamily dwellings, violates State ADU Law.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "The quoted Alameda provision sets a maximum of two detached ADUs for multifamily sites, which is the same two-unit cap HCD rejected for Menifee.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "floor-area-limit-on-66323-attached-adu",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.080.2.b",
+      "city_quote": "Maximum of 50% floor area of the existing Primary Dwelling Unit, with a cap of 850 square feet for Accessory Dwelling Units with up to one bedroom and a cap of 1,000 square feet for Accessory Dwelling Units with two or more bedrooms.",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "However, this standard is not applicable to 66323 units, because it is not contained or referenced in Government Code section 66323.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply a maximum floor-area cap to attached ADUs that qualify as 66323 units, even though section 66323 does not authorize that standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "design-standards-applied-to-66323-adus",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070.5",
+      "city_quote": "except for Accessory Dwelling Units to be developed pursuant to Government Code Section 66323 when the “Residential Design Standards and Guidelines for the Unincorporated Communities of West Alameda County,” as amended, as incorporated in Title 17, conflict with Government Code Sections 66314, 66321, 66323, and any other State Accessory Dwelling Unit law.",
+      "letter_doc": "HCD:dana-point-adu-nov-081325",
+      "letter_jurisdiction": "Dana Point",
+      "letter_quote": "However, ADUs approved pursuant to Government Code section 66323 are only subject to the standards stated or referenced in section 66323.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Both apply local design standards to 66323 ADUs unless a conflict is shown, while section 66323 permits no design standard beyond those it lists.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "minimum-lot-size-for-adu",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.04.010",
+      "city_quote": "means a an accessory, second or secondary unit that is an attached or detached residential dwelling unit ... located on parcels in the R-1 (Single-Family Residence) District requiring a 40,000 square foot or large parcel size and parcels in the A (Agriculture) District that are twenty-five (25) acres or less in size.",
+      "letter_doc": "HCD:davis-adu-ta-100825",
+      "letter_jurisdiction": "Davis",
+      "letter_quote": "Prohibits local agencies from including requirements on minimum lot size in development standards for ADUs (Gov. Code, § 66314, subd. (b)(1)).",
+      "law_cite": "Gov. Code 66314",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "These standards shall not include requirements on minimum lot size.",
+      "why_same": "Both make a minimum parcel size a condition of ADU eligibility, which state law prohibits as a development standard.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "minimum-lot-size-for-adu",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.04.010",
+      "city_quote": "located on parcels in the R-1 (Single-Family Residence) District requiring a 40,000 square foot or large parcel size and parcels in the A (Agriculture) District that are twenty-five (25) acres or less in size.",
+      "letter_doc": "HCD:fairfield-adu-ta-100825",
+      "letter_jurisdiction": "Fairfield",
+      "letter_quote": "Prohibits local agencies from including requirements on minimum lot size in development standards for ADUs (Gov. Code, § 66314, subd. (b)(1)).",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "These standards shall not include requirements on minimum lot size.",
+      "why_same": "Both provisions make lot size a condition of placing an ADU/secondary unit on a property, which is the minimum-lot-size requirement state law prohibits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "attached-adu-size-cap-below-1000",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.080.2.b",
+      "city_quote": "Maximum of 50% floor area of the existing Primary Dwelling Unit, with a cap of 850 square feet for Accessory Dwelling Units with up to one bedroom and a cap of 1,000 square feet for Accessory Dwelling Units with two or more bedrooms.",
+      "letter_doc": "HCD:ojai-adu-ta-100825",
+      "letter_jurisdiction": "Ojai",
+      "letter_quote": "Prohibits a local agency from establishing a maximum size of an ADU of less than 850 square feet, or 1,000 square feet if the ADU contains more than one bedroom",
+      "law_cite": "Gov. Code 66321(b)(2)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "The 50% floor-area cap can limit a two-bedroom attached ADU below the 1,000 square feet HCD says must be allowed, even though the sentence also states a 1,000-square-foot cap.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-impact-fee-750-threshold",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space and no Park Dedication impact fees shall be required for all Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:ojai-adu-ta-100825",
+      "letter_jurisdiction": "Ojai",
+      "letter_quote": "ADUs up to 750 square feet are exempt from impact fees",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "By exempting only units under 750 square feet, the county would charge impact fees on a 750-square-foot ADU, which HCD says is exempt.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-cap-below-eight",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050.2",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:ojai-adu-ta-100825",
+      "letter_jurisdiction": "Ojai",
+      "letter_quote": "Changes the allowable number of detached ADUs on a lot with an existing multifamily dwelling to eight detached ADUs, provided that the number of ADUs does not exceed the number of existing units on the lot",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units.",
+      "why_same": "The maximum-number sentence caps detached ADUs at two, while HCD explains that an existing multifamily lot must be allowed up to eight detached ADUs, subject to the existing-unit count.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "minimum-lot-size-for-adu",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.04.010",
+      "city_quote": "located on parcels in the R-1 (Single-Family Residence) District requiring a 40,000 square foot or large parcel size and parcels in the A (Agriculture) District that are twenty-five (25) acres or less in size",
+      "letter_doc": "HCD:oxnard-adu-ta-100825",
+      "letter_jurisdiction": "Oxnard",
+      "letter_quote": "Prohibits local agencies from including requirements on minimum lot size in development standards for ADUs (Gov. Code, § 66314, subd. (b)(1)).",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "These standards shall not include requirements on minimum lot size.",
+      "why_same": "The county limits this type of accessory dwelling unit to parcels meeting a minimum size, which is the same kind of minimum lot size requirement HCD says State ADU Law prohibits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-at-750-square-feet",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space and no Park Dedication impact fees shall be required for all Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:poway-adu-ta-100825",
+      "letter_jurisdiction": "Poway",
+      "letter_quote": "ADUs up to 750 square feet are exempt from impact fees",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "The city exempts only ADUs under 750 square feet, so an ADU of exactly 750 square feet can still be charged the Park Dedication impact fee that HCD says is exempt.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "unauthorized-standard-on-66323-unit",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.060.4.a",
+      "city_quote": "Shall have at least an efficiency kitchen including a cooking facility with appliances, a food preparation counter, and storage cabinets of reasonable size in relation to the unit",
+      "letter_doc": "HCD:poway-adu-ta-100825",
+      "letter_jurisdiction": "Poway",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a)",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The city requires an efficiency kitchen for all ADUs, including 66323 Units, which is an objective design standard not listed in section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "unauthorized-standard-on-66323-unit",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.060.4.b",
+      "city_quote": "Shall have a separate entrance from the Primary Dwelling Unit. Access to the public right-of-way may be provided through the rear yard of the Primary residence or dedicated pathway.",
+      "letter_doc": "HCD:poway-adu-ta-100825",
+      "letter_jurisdiction": "Poway",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a)",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The city requires a separate entrance for all ADUs, including 66323 Units, which is an objective design standard not listed in section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050.2",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:poway-adu-ta-100825",
+      "letter_jurisdiction": "Poway",
+      "letter_quote": "Changes the allowable number of detached ADUs on a lot with an existing multifamily dwelling to eight detached ADUs, provided that the number of ADUs does not exceed the number of existing units on the lot (Gov. Code, § 66323, subd. (a)(4)(A)(ii)).",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "The city's maximum formula states two detached ADUs for existing multifamily lots, which is the same two-unit cap HCD says state law raises to eight.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "minimum-lot-size-for-adu",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.04.010",
+      "city_quote": "is located on parcels in the R-1 (Single-Family Residence) District requiring a 40,000 square foot or large parcel size",
+      "letter_doc": "HCD:vallejo-adu-ta-100825",
+      "letter_jurisdiction": "Vallejo",
+      "letter_quote": "Prohibits local agencies from including requirements on minimum lot size in development standards for ADUs (Gov. Code, § 66314, subd. (b)(1)).",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "These standards shall not include requirements on minimum lot size.",
+      "why_same": "The county's Secondary (accessory dwelling) Unit definition makes R-1 parcels eligible only if they are at least 40,000 square feet, which is the same kind of minimum-lot-size condition on ADUs that HCD's letter says state law prohibits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-allowance-capped-at-66323-units",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(1)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:los-angeles-county-adu-findings-120125",
+      "letter_jurisdiction": "Los Angeles County",
+      "letter_quote": "These allowances reflect only the units and formats described in Government Code section 66323, subdivision (a). Units created subject to Government Code section 66314 must also be reflected in the Ordinance to enable maximum unit allowances.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "In addition to the units described in Government Code section 66323, a local agency must allow at least one unit described in Section 66314 and may impose objective development and design standards on such units.",
+      "why_same": "Both the Alameda County cap (one converted plus one new-construction ADU) and the Los Angeles County table limit ADU allowances to the units already mandated by Government Code section 66323, leaving no allowance for an additional unit under Government Code section 66314.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-square-feet",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space",
+      "letter_doc": "HCD:orange-county-adu-ta-12052025",
+      "letter_jurisdiction": "Orange County",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "The county exempts ADUs only below 750 square feet, so an ADU of exactly 750 square feet can still be charged the park impact fee that HCD says is prohibited at that size.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "objective-design-standards-on-66323-units",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070.5",
+      "city_quote": "Accessory Dwelling Units measuring over 800 square feet in floor area are subject to the ... except for Accessory Dwelling Units to be developed pursuant to Government Code Section 66323 when the ... conflict with Government Code Sections 66314, 66321, 66323...",
+      "letter_doc": "HCD:stockton-adu-ta-12052025",
+      "letter_jurisdiction": "City of Stockton",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a) (Gov. Code, § 66323, subd. (b)).",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The city applies its design guidelines to 66323 ADUs unless they conflict with state law, while HCD says 66323 units may be subject only to standards expressly authorized by section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "minimum-lot-size-for-secondary-adu",
+      "topic": "zones_and_lot_eligibility",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.04.010",
+      "city_quote": "located on parcels in the R-1 (Single-Family Residence) District requiring a 40,000 square foot or large parcel size and parcels in the A (Agriculture) District that are twenty-five (25) acres or less in size.",
+      "letter_doc": "HCD:temple-city-adu-ta-12052025",
+      "letter_jurisdiction": "Temple City",
+      "letter_quote": "Prohibits a local agency from including requirements on minimum lot size in development standards for ADUs (Gov. Code, § 66314, subd. (b)(1)).",
+      "law_cite": "Gov. Code 66314(b)(1)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "These standards shall not include requirements on minimum lot size.",
+      "why_same": "The county's secondary/accessory unit definition, which 17.06.030.L.5 applies to certain ADUs, conditions eligibility on parcel size, the same kind of minimum lot size requirement HCD says cannot be imposed on ADUs.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-at-750-square-foot-adu",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space and no Park Dedication impact fees shall be required for all Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:temple-city-adu-ta-12052025",
+      "letter_jurisdiction": "Temple City",
+      "letter_quote": "Revises the limitations on impact fees to, instead, prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "The county exempts park dedication impact fees only for ADUs under 750 square feet, leaving an ADU of exactly 750 square feet subject to a fee that HCD says is prohibited at 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-threshold",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space",
+      "letter_doc": "HCD:coronado-adu-findings-121025",
+      "letter_jurisdiction": "Coronado",
+      "letter_quote": "No impact fees may be imposed on a junior or accessory dwelling unit that is less than 750 square feet in size.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both provisions exempt ADUs from impact fees only below 750 square feet, so an ADU of exactly 750 square feet would still be charged a fee, which is the same threshold error HCD identified in Coronado's ordinance.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "street-side-setback",
+      "topic": "setbacks",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070(1)(a)",
+      "city_quote": "Side, street side, and rear: Minimum required 4-foot side and rear yard for both attached and detached Accessory Dwelling Units.",
+      "letter_doc": "HCD:santa-clarita-adu-sb9-findings-121025",
+      "letter_jurisdiction": "Santa Clarita",
+      "letter_quote": "These development standards reference only side and rear setbacks; the terms “corner setback” and “reverse corner setback” do not appear in State ADU Law and these terms may not be applied as a development standard.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "and a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "why_same": "Alameda County requires a four-foot street side yard setback for ADUs, an additional setback category beyond the side and rear setbacks HCD said may not be applied.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050",
+      "city_quote": "one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units",
+      "letter_doc": "HCD:roseville-adu-findings-010626",
+      "letter_jurisdiction": "Roseville",
+      "letter_quote": "The City must amend the Ordinance to provide for the distinction and allowances for units on lots with existing multifamily dwellings and proposed multifamily dwellings, respectively.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "Both the Roseville rule HCD rejected and the Alameda County provision cap detached ADUs on a lot with an existing multifamily dwelling at two, while state law requires allowing up to eight (not exceeding the number of existing units).",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "street-side-setback",
+      "topic": "setbacks",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070(1)(a)",
+      "city_quote": "Side, street side, and rear: Minimum required 4-foot side and rear yard for both attached and detached Accessory Dwelling Units.",
+      "letter_doc": "HCD:sacramento-adu-findings-012026",
+      "letter_jurisdiction": "City of Sacramento",
+      "letter_quote": "However, “Street side-yard” is not a term that appears in State ADU Law. The City must adopt an ordinance that applies only “front”, “side” and “rear” yard setbacks.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "a setback of no more than four feet from the side and rear lot lines shall be required for an accessory dwelling unit that is not converted from an existing structure",
+      "why_same": "Both provisions impose a street side-yard setback on ADUs, a category HCD says is not recognized in State ADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050.2",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:west-covina-adu-findings-022426",
+      "letter_jurisdiction": "West Covina",
+      "letter_quote": "However, Government Code section 66323, subdivision (a)(4) provides that up to eight detached ADUs may be constructed on a lot with an existing multifamily dwelling, not to exceed the number of existing units on the lot, and on a lot with a proposed multifamily dwelling, up to two detached ADUs.",
+      "law_cite": "Gov. Code 66323(a)(4)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "The maximum-number sentence imposes a two-detached-ADU cap for multifamily sites, matching the cap HCD rejected, even though a later subsection also states an eight-unit limit.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-threshold-750",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space",
+      "letter_doc": "HCD:half-moon-bay-adu-ta-02272026",
+      "letter_jurisdiction": "Half Moon Bay",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "The county's fee exemption stops just below 750 square feet, so an ADU of exactly 750 square feet remains subject to the impact fee that the letter states may not be charged.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fees-at-750-square-feet",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space and no Park Dedication impact fees shall be required for all Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:oceanside-adu-ta-02272026",
+      "letter_jurisdiction": "Oceanside",
+      "letter_quote": "prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both set the impact-fee exemption boundary at 750 square feet, but Alameda’s “less than 750” wording would charge fees on an ADU of exactly 750 square feet, which HCD says must be exempt.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-cap-two",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(2)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:oceanside-adu-ta-02272026",
+      "letter_jurisdiction": "Oceanside",
+      "letter_quote": "Changes the allowable number of detached ADUs on a lot with an existing multifamily dwelling to eight detached ADUs, provided that the number of ADUs does not exceed the number of existing units on the lot (Gov. Code, § 66323, subd. (a)(4)(A)(ii)).",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "The quoted maximum sentence caps detached ADUs on an existing multifamily lot at two, while HCD and section 66323 require allowing up to eight (not exceeding the existing unit count).",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "outside-policy-applied-to-adu-approval",
+      "topic": "review_process_and_timelines",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.040",
+      "city_quote": "Approvals for ADUs measuring up to 1,200 square feet in floor area in Agricultural areas are subject to the Policy for Secondary Units in Rural Residential and Agricultural Areas.",
+      "letter_doc": "HCD:oceanside-adu-ta-02272026",
+      "letter_jurisdiction": "Oceanside",
+      "letter_quote": "No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)).",
+      "law_cite": "Gov. Code 66317(c)",
+      "law_doc": "LAW:gov-66317",
+      "law_quote": "No local ordinance, policy, or regulation, other than an accessory dwelling unit ordinance consistent with this article shall be the basis for the delay or denial of a building permit or a use permit under this section.",
+      "why_same": "Both make ADU approval subject to a local policy outside the state-compliant ADU ordinance, which HCD says may not be applied.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-adu-max-count-capped-by-66323-formula",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050.2",
+      "city_quote": "Multifamily dwellings: The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:los-angeles-adu-ta-3242026",
+      "letter_jurisdiction": "City of Los Angeles",
+      "letter_quote": "units that must be legalized under section 66311.7 cannot be limited by the maximum unit counts in section 66323. A unit legalized through section 66311.7 may count toward the totals in section 66323, but section 66323 cannot be used to prevent a unit from being legalized under section 66311.7.",
+      "law_cite": "Gov. Code 66311.7",
+      "law_doc": "LAW:gov-66311.7",
+      "law_quote": "Notwithstanding any other law, and except as otherwise provided in subdivision (b), a local agency shall not deny a permit for an unpermitted accessory dwelling unit or an unpermitted junior accessory dwelling unit that was constructed before January 1, 2020, due to either of the following:",
+      "why_same": "Both treat the section 66323 multifamily counts (the 25-percent formula plus the detached unit limits) as a fixed ceiling on how many ADUs may exist on a site, which HCD said cannot be used to prevent legalization of pre-2020 unpermitted units.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "converted-adu-limited-to-existing-space",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.04.010",
+      "city_quote": "“Conversion” means the modification to the occupancy of a legally existing space within the existing volume of a building or covered structure without expansion, except up to 150 sq. ft. of expansion as allowed for ingress and egress.",
+      "letter_doc": "HCD:garden-grove-adu-findings-03302026",
+      "letter_jurisdiction": "Garden Grove",
+      "letter_quote": "The Ordinance fails to provide for the creation of converted ADUs within a proposed single-family dwelling as required by State ADU Law.",
+      "law_cite": "Gov. Code 66314(d)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Alameda County's definition limits a conversion to legally existing space, just as Garden Grove's definition limited converted ADUs to permitted existing interior space and omitted proposed single-family dwellings.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-count-cap-per-lot",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(1)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:west-sacramento-adu-findings-04072026",
+      "letter_jurisdiction": "West Sacramento",
+      "letter_quote": "No more than one accessory dwelling unit and one junior accessory unit shall be permitted on any one lot.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both provisions cap the number of ADUs and JADUs allowed on a single-family lot below the combination of units that Government Code section 66323 requires a local agency to approve ministerially.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "detached-adu-cap-on-multifamily-lot",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(2)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:west-sacramento-adu-findings-04072026",
+      "letter_jurisdiction": "West Sacramento",
+      "letter_quote": "Government Code section 66323, subdivision (a)(4) allows up to eight detached ADUs, not to exceed the number of existing multifamily units, on a lot that has an existing multifamily dwelling",
+      "law_cite": "Gov. Code 66323(a)(4)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "Both provisions set two detached ADUs as the ceiling for a lot with an existing multifamily dwelling, the same two-unit limit HCD rejected because section 66323(a)(4) requires allowing up to eight.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-below-750-sq-ft",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space and no Park Dedication impact fees shall be required for all Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:san-bernardino-adu-findings-042226",
+      "letter_jurisdiction": "San Bernardino",
+      "letter_quote": "The Ordinance allows for impact fees on an ADU with exactly 750 square feet of interior livable space, but State ADU Law does not authorize this limitation.",
+      "law_cite": "Gov. Code 66311.5",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "Both exempt impact fees only for units under 750 square feet, so an ADU of exactly 750 square feet is still charged a fee that State ADU Law exempts.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-exemption-below-750-sq-ft",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space",
+      "letter_doc": "HCD:calabasas-adu-findings-05042026",
+      "letter_jurisdiction": "Calabasas",
+      "letter_quote": "Also, the Ordinance fails to exempt ADUs with exactly 750 interior livable space from impact fees.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less",
+      "why_same": "Both provisions exempt fees only for ADUs strictly under 750 square feet of interior livable space, so an ADU of exactly 750 square feet is still charged a fee that state law prohibits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-threshold-750",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space and no Park Dedication impact fees shall be required for all Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:san-carlos-adu-findings-050626",
+      "letter_jurisdiction": "San Carlos",
+      "letter_quote": "The City must amend the Ordinance to exempt ADUs with 750 square feet of interior livable space or less from impact fees, as well as JADUs with 500 square feet of interior livable space or less.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both the County's fee provision and the San Carlos provision HCD rejected exempt only ADUs under 750 square feet, while State ADU Law exempts ADUs of 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-combination-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(1)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:san-carlos-adu-findings-050626",
+      "letter_jurisdiction": "San Carlos",
+      "letter_quote": "the City must amend its Ordinance to allow the full allotment and combination of 66323 units and at least one unit described under Section 66314.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both provisions cap how many ADUs may coexist on a single-family lot, preventing the full 66323 combination plus the additional 66314 unit that State ADU Law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "legally-established-structure-for-conversion",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.060(1)(a)",
+      "city_quote": "Accessory Dwelling Units may be attached to the Single-family dwelling, detached from the Single-family dwelling, or may involve the conversion of floor area of an existing legal structure.",
+      "letter_doc": "HCD:san-carlos-adu-findings-050626",
+      "letter_jurisdiction": "San Carlos",
+      "letter_quote": "Therefore, the City must remove the requirement that a detached garage be “legally established”.",
+      "law_cite": "Gov. Code 66322(b)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "The local agency shall not deny an application for a permit to create an accessory dwelling unit due to the correction of nonconforming zoning conditions, building code violations, or unpermitted structures that do not present a threat to public health and safety and are not affected by the construction of the accessory dwelling unit.",
+      "why_same": "Both require an existing structure to have legal permit status before it can be converted to an ADU, even though State ADU Law bars denial for unpermitted structures that are safe and unaffected.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fee-threshold-750",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space and no Park Dedication impact fees shall be required for all Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:gardena-adu-findings-05082026",
+      "letter_jurisdiction": "Gardena",
+      "letter_quote": "State ADU Law measures impact-fee exemptions by interior livable space, and provides that a local agency, special district, or water corporation shall not impose any impact fee on an ADU with 750 square feet of interior livable space or less or a JADU with 500 square feet of interior livable space or less.",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "(1)A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "Both provisions treat the 750-square-foot threshold as a boundary at which an ADU can still be charged an impact fee, while state law exempts ADUs of 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "floor-area-instead-of-interior-livable-space",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.080.1",
+      "city_quote": "The size of the unit shall be measured as the floor area within the inside perimeter of the exterior walls of the unit",
+      "letter_doc": "HCD:gardena-adu-findings-05082026",
+      "letter_jurisdiction": "Gardena",
+      "letter_quote": "The Ordinance’s use of “floor area” must be removed and the Ordinance amended to include interior livable space.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "A maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than either of the following: (A) Eight hundred fifty square feet of interior livable space.",
+      "why_same": "Both use “floor area” rather than the statutory measure of “interior livable space” for ADU size.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "design-standards-on-66323-units",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070.5",
+      "city_quote": "Accessory Dwelling Units measuring over 800 square feet in floor area are subject to the \"Residential Design Standards and Guidelines for the Unincorporated Communities of West Alameda County,\" as amended, as incorporated in Title 17",
+      "letter_doc": "HCD:gardena-adu-findings-05082026",
+      "letter_jurisdiction": "Gardena",
+      "letter_quote": "the City must amend Section 18.13.060 to include clarity that no local development or design standard shall be imposed on units approved under that section except those standards expressly authorized by Government Code section 66323.",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "Alameda applies its design guidelines to 66323 units unless they conflict with state law, which is the same unauthorized-standard approach HCD rejected for Gardena’s 66323 approvals.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "impact-fees-adu-750-sf",
+      "topic": "fees_and_utility_connections",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.140",
+      "city_quote": "No Park Dedication impact fees are required for Accessory Dwelling Units measuring less than 750 square feet in interior livable space",
+      "letter_doc": "HCD:la-mesa-adu-ta-05112026",
+      "letter_jurisdiction": "La Mesa",
+      "letter_quote": "Revises the limitations on impact fees to, instead, prohibit impact fees upon the development of an ADU that has 750 square feet of interior livable space or less or a JADU that has 500 square feet of interior livable space or less",
+      "law_cite": "Gov. Code 66311.5(c)(1)",
+      "law_doc": "LAW:gov-66311.5",
+      "law_quote": "A local agency, special district, or water corporation shall not impose any impact fee upon the development of an accessory dwelling unit that has 750 square feet of interior livable space or less or a junior accessory dwelling unit that has 500 square feet of interior livable space or less.",
+      "why_same": "The county exempts only ADUs under 750 square feet from park impact fees, while state law and HCD exempt ADUs of 750 square feet or less.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "objective-standards-on-66323-units",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.060(4)(a)",
+      "city_quote": "Shall have at least an efficiency kitchen including a cooking facility with appliances, a food preparation counter, and storage cabinets of reasonable size in relation to the unit",
+      "letter_doc": "HCD:la-mesa-adu-ta-05112026",
+      "letter_jurisdiction": "La Mesa",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a) (Gov. Code, § 66323, subd. (b)).",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The county applies an efficiency-kitchen standard to every ADU, including 66323 units, while HCD says only standards listed in section 66323 may be imposed on those units.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "objective-standards-on-66323-units",
+      "topic": "design_and_objective_standards",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.060(4)(b)",
+      "city_quote": "Shall have a separate entrance from the Primary Dwelling Unit.",
+      "letter_doc": "HCD:la-mesa-adu-ta-05112026",
+      "letter_jurisdiction": "La Mesa",
+      "letter_quote": "Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a) (Gov. Code, § 66323, subd. (b)).",
+      "law_cite": "Gov. Code 66323(b)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+      "why_same": "The county requires a separate entrance for every ADU, including 66323 units, while HCD says 66323 units are subject only to the standards listed in section 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-combination-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050.1",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:san-pablo-adu-findings-052026",
+      "letter_jurisdiction": "San Pablo",
+      "letter_quote": "the City must amend its Ordinance to allow the full allotment and combination of both 66314 and 66323 for lots with both single-family and multifamily primary dwelling units.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both provisions cap the number and format of ADUs on a lot, which can exclude units that must be allowed under the combined 66314 and 66323 standards.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-count-cap-below-66314-allotment",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(1)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:napa-county-adu-findings-060126",
+      "letter_jurisdiction": "Napa County",
+      "letter_quote": "the County must amend its Ordinance to allow the full allotment of 66323 units, and at least one unit described under section 66314 for both existing or proposed single-family and/or multifamily primary dwellings.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both provisions cap how many ADUs a lot may have in a way that leaves no room for the unit HCD reads section 66323 as requiring alongside the full 66323 combination, namely at least one unit approved under section 66314.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "owner-occupancy-for-jadu",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.130(3)(a)",
+      "city_quote": "The property owner shall reside on the property in either the Primary Dwelling Unit or the Junior Accessory Dwelling Unit if the Junior Accessory Dwelling has shared sanitation facilities with the existing structure.",
+      "letter_doc": "HCD:thousand-oaks-adu-findings-060126",
+      "letter_jurisdiction": "Thousand Oaks",
+      "letter_quote": "The property owner shall be required to occupy either the primary dwelling or the JADU only if the JADU shares sanitation facilities with the primary dwelling.",
+      "law_cite": "Gov. Code 66333(b)-(c)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "(1) A prohibition on the sale of the junior accessory dwelling unit separate from the sale of the single-family residence, including a statement that the deed restriction may be enforced against future purchasers. (2) A restriction on the size and attributes of the junior accessory dwelling unit that conforms with this article.",
+      "why_same": "Both provisions impose the same conditional owner-occupancy requirement on a JADU with shared sanitation, and HCD rejected treating that requirement as an additional JADU deed-restriction term beyond the two statutory terms.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-cap-single-family",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050 (Density Calculation), subd. 1",
+      "city_quote": "The maximum number of Junior Accessory Dwelling Units on a Building Site shall be one. The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion",
+      "letter_doc": "HCD:berkeley-adu-findings-061626",
+      "letter_jurisdiction": "Berkeley",
+      "letter_quote": "the City must amend its Municipal Code to allow the full allotment of units described under section 66323 and at least one unit described under section 66314.",
+      "law_cite": "Gov. Code 66314, 66323",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "In addition to the units described in Government Code section 66323, a local agency must allow at least one unit described in Section 66314 and may impose objective development and design standards on such units.",
+      "why_same": "Both codes cap a single-family lot at one converted ADU plus one new-construction ADU plus one JADU, leaving no room for the additional section 66314 unit that state law requires in addition to the full section 66323 allotment.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-cap-multifamily",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050 (Density Calculation), subd. 2",
+      "city_quote": "Multifamily dwellings: The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:berkeley-adu-findings-061626",
+      "letter_jurisdiction": "Berkeley",
+      "letter_quote": "This section does not differentiate between single-family primary dwellings and multifamily primary dwellings; thus, a multifamily primary dwelling must be allowed at least one unit subject to section 66314.",
+      "law_cite": "Gov. Code 66314",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Both codes limit a multifamily lot to the section 66323 unit allowances (conversions within existing space plus detached ADUs) without providing the additional section 66314 ADU that HCD says must also be permitted.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-50-percent-floor-area-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.080.2.b.i",
+      "city_quote": "Maximum of 50% floor area of the existing Primary Dwelling Unit, with a cap of 850 square feet for Accessory Dwelling Units with up to one bedroom and a cap of 1,000 square feet for Accessory Dwelling Units with two or more bedrooms.",
+      "letter_doc": "HCD:oceanside-adu-findings-061726",
+      "letter_jurisdiction": "Oceanside",
+      "letter_quote": "The City must amend the Ordinance to remove the arbitrary 50 percent rule, or qualify that the percentage does not limit an ADU’s floor area to less than 850 square feet or less than 1,000 square feet of interior livable space, depending on the number of bedrooms in the ADU.",
+      "law_cite": "Gov. Code 66321(b)(2)",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "maximum unit size requirements must allow an ADU of at least 850 square feet of interior livable space, or 1,000 square feet of interior livable space for ADUs with more than one bedroom.",
+      "why_same": "Both provisions impose a maximum ADU size tied to a percentage of the primary dwelling, which can limit a multi-bedroom ADU below the 1,000 square feet State ADU Law requires.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "undefined-interior-livable-space",
+      "topic": "definitions_and_other",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.080.2.a.i",
+      "city_quote": "If the detached Accessory Dwelling Unit is to contain 0 or 1 bedrooms, then limited to 850 square feet maximum of interior livable space",
+      "letter_doc": "HCD:oceanside-adu-findings-061726",
+      "letter_jurisdiction": "Oceanside",
+      "letter_quote": "The Ordinance refers to interior livable space without defining it.",
+      "law_cite": "Gov. Code 66313(e)",
+      "law_doc": "LAW:gov-66313",
+      "law_quote": "“Livable space” means a space in a dwelling intended for human habitation, including living, sleeping, eating, cooking, or sanitation.",
+      "why_same": "Both ordinances use the undefined term “interior livable space” to set ADU or JADU size limits instead of defining it consistently with State ADU Law.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-size-percentage-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.080(2)(b)(i)",
+      "city_quote": "Maximum of 50% floor area of the existing Primary Dwelling Unit, with a cap of 850 square feet for Accessory Dwelling Units with up to one bedroom and a cap of 1,000 square feet for Accessory Dwelling Units with two or more bedrooms.",
+      "letter_doc": "HCD:la-quinta-adu-findings-062426",
+      "letter_jurisdiction": "La Quinta",
+      "letter_quote": "In addition, Government Code section 66321, subdivision (b)(2) prohibits a local agency from establishing via ordinance a maximum square footage requirement for either an attached or detached accessory dwelling unit that is less than 850 square feet of interior livable space or 1,000 square feet of interior livable space for an ADU that provides more than one bedroom.",
+      "law_cite": "Gov. Code 66321(b)(2)(B)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "One thousand square feet of interior livable space for an accessory dwelling unit that provides more than one bedroom.",
+      "why_same": "Both provisions impose a 50% of primary floor area cap with an 850/1,000 square-foot ceiling on attached ADUs, which can still limit a multi-bedroom ADU below the statutory 1,000 square feet.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-count-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.06.030(L)(1)",
+      "city_quote": "A maximum of two Accessory Dwelling Units may be allowed that are subject to this Chapter. Additionally, a Junior Accessory Dwelling Unit may be allowed within an existing or proposed single family dwelling subject the requirements for JADUs under Chapter 17.55.",
+      "letter_doc": "HCD:larkspur-adu-findings-070726",
+      "letter_jurisdiction": "Larkspur",
+      "letter_quote": "These restrictions are inconsistent with State ADU Law. ... These two allowances are not mutually exclusive and must be authorized and combined to result in a cumulative maximum.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units",
+      "why_same": "Both rules cap a lot at two ADUs plus one JADU, which HCD treated as unlawfully limiting the cumulative combination of section 66323 units with at least one unit authorized under section 66314.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-cap-precluding-66314-66323-combination",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(1)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:san-diego-county-adu-findings-070726",
+      "letter_jurisdiction": "San Diego County",
+      "letter_quote": "if a new construction detached unit with a size of 1,000 square feet is approved under section 66314, this provision of the Ordinance would preclude the subsequent ministerial approval of a new construction 800 square foot detached unit subject to section 66323, subdivision (a)(2).",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both rules cap the total number of ADUs so that an approved section 66314 unit of one construction type blocks a later section 66323 unit of the same type, instead of allowing the 66314 unit to be combined in any order with the 66323 units.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-allowance-limited-to-66323",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:los-altos-hills-adu-findings-071426",
+      "letter_jurisdiction": "Los Altos Hills",
+      "letter_quote": "limiting the number of units to the types described in section 66323 would impermissibly constrain an application for a unit subject to section 66323 if a unit subject to section 66314 already exists on the lot.",
+      "law_cite": "Gov. Code 66314; Gov. Code 66323",
+      "law_doc": "LAW:handbook-2026",
+      "law_quote": "In addition to the units described in Government Code section 66323, a local agency must allow at least one unit described in Section 66314 and may impose objective development and design standards on such units.",
+      "why_same": "Both provisions confine the ADUs allowed on a single-family lot to the section 66323 bundle (one new-construction, one conversion, one JADU), so a unit approved under section 66314 would consume the allowance and block a later ministerial 66323 unit.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-count-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:martinez-adu-findings-071426",
+      "letter_jurisdiction": "Martinez",
+      "letter_quote": "However, this restricts the number of allowable units to no more than two ADUs and one JADU.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both ordinances cap a single-family lot at two ADUs plus one JADU, the same ceiling HCD found too restrictive because sections 66314 and 66323 require more units to be allowed.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-count-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.06.030 L.1",
+      "city_quote": "A maximum of two Accessory Dwelling Units may be allowed that are subject to this Chapter.",
+      "letter_doc": "HCD:martinez-adu-findings-071426",
+      "letter_jurisdiction": "Martinez",
+      "letter_quote": "However, this restricts the number of allowable units to no more than two ADUs and one JADU.",
+      "law_cite": "Gov. Code 66323",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "The agricultural-district provision repeats the two-ADU ceiling (with one JADU) that HCD rejected as a cap on the units required by sections 66314 and 66323.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "front-setback-for-adu",
+      "topic": "setbacks",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070(1)(b)",
+      "city_quote": "Front: Minimum is the same as for Primary Dwelling Unit for Accessory Dwelling Units which measure over 800 square feet in floor area, except for Accessory Dwelling Units to be developed pursuant to Government Code Section 66323.",
+      "letter_doc": "HCD:colusa-adu-findings-072426",
+      "letter_jurisdiction": "Colusa",
+      "letter_quote": "Government Code section 66321, subdivision (b)(3) does not permit front setback requirements that prevent an ADU with at least 800 square feet of interior livable space and four-foot side and rear yard setbacks from being constructed in compliance with all other local development standards.",
+      "law_cite": "Gov. Code 66321(b)(3)",
+      "law_doc": "LAW:gov-66321",
+      "law_quote": "limits on lot coverage, floor area ratio, open space, front setbacks, and minimum lot size, for either attached or detached dwellings that does not permit an accessory dwelling unit with at least 800 square feet of interior livable space and with four-foot side and rear yard setbacks to be constructed in compliance with all other local development standards.",
+      "why_same": "Both provisions impose the primary dwelling's front setback on ADUs, the kind of front-setback limit HCD rejected because it can preclude an 800-square-foot ADU with four-foot side and rear setbacks.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-in-accessory-structure-expansion",
+      "topic": "jadu",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.120",
+      "city_quote": "An Accessory Dwelling Unit or Junior Accessory Dwelling Unit located within a Single-family dwelling or accessory structure may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing structure.",
+      "letter_doc": "HCD:san-bruno-adu-findings-082826",
+      "letter_jurisdiction": "San Bruno",
+      "letter_quote": "As written, this provision of the Ordinance suggests that JADUs may be created in an accessory structure and may include an expansion of up to one hundred fifty square feet for ingress and egress.",
+      "law_cite": "Gov. Code 66333(d)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require a permitted junior accessory dwelling unit to be constructed within the walls of the proposed or existing single-family residence. For purposes of this subdivision, enclosed uses within the residence, such as attached garages, are considered a part of the proposed or existing single-family residence.",
+      "why_same": "Both provisions would allow a JADU to be located in an accessory structure and to expand there for ingress and egress, rather than requiring it to remain within the single-family residence.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    }
+  ],
+  "dropped": [
+    {
+      "pattern": "jadu-thirty-day-rental-term",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.130(3)(c)",
+      "city_quote": "The rental term of a Junior Accessory Dwelling Unit shall be for a term longer than 30 days.",
+      "letter_doc": "HCD:glendale-adu-findings-120723",
+      "letter_jurisdiction": "Glendale",
+      "letter_quote": "This requirement applies only to ADUs. Government Code section 65852.22 does not have a similar provision of a minimum rental term that applies to JADUs. Therefore, the City must amend the Ordinance to comply with State ADU Law.",
+      "law_cite": "Gov. Code 66333(g)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "Both provisions require JADU rentals to be for terms longer than 30 days, the identical requirement HCD rejected for Glendale.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-30-day-rental-term",
+      "topic": "jadu",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.130(3)(c)",
+      "city_quote": "The rental term of a Junior Accessory Dwelling Unit shall be for a term longer than 30 days.",
+      "letter_doc": "HCD:burlingame-adu-findings-041124",
+      "letter_jurisdiction": "Burlingame",
+      "letter_quote": "As a result, JADUs need not be rented for more than 30 days to gain ministerial approval. Therefore, the City must amend the Ordinance to remove this condition for JADU approval.",
+      "law_cite": "Gov. Code 66323(a)(1)(D)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "The junior accessory dwelling unit complies with the requirements of Article 3 (commencing with Section 66333).",
+      "why_same": "Both provisions impose a 30-day minimum rental term on JADUs, the condition HCD asked Burlingame to remove as an extra requirement on ministerial JADU approval (the Legislature later made such a term a state requirement in Gov. Code 66333(g)).",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-30-day-rental-minimum",
+      "topic": "rental_terms_and_sale",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.130.3.c",
+      "city_quote": "The rental term of a Junior Accessory Dwelling Unit shall be for a term longer than 30 days.",
+      "letter_doc": "HCD:needles-adu-findings-072224",
+      "letter_jurisdiction": "Needles",
+      "letter_quote": "However, Government Code section 66333 does not require rental term minimums for JADUs and therefore such a requirement would be inconsistent with State JADU Law.",
+      "law_cite": "Gov. Code 66333(g)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "Require that a rental of a junior accessory dwelling unit be for a term longer than 30 days.",
+      "why_same": "Both impose a 30-day minimum rental term on JADUs, the rule HCD rejected in 2024 though section 66333(g) now requires it.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "jadu-owner-occupancy-parcel-owner",
+      "topic": "owner_occupancy_and_deed_restrictions",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.130(3)(a)",
+      "city_quote": "The property owner shall reside on the property in either the Primary Dwelling Unit or the Junior Accessory Dwelling Unit if the Junior Accessory Dwelling has shared sanitation facilities with the existing structure.",
+      "letter_doc": "HCD:san-marino-adu-findings-8262024",
+      "letter_jurisdiction": "San Marino",
+      "letter_quote": "However, owner-occupancy is required for the owner of the single-family residence which will contain the JADU, rather than the owner of the parcel on which the residence sits.",
+      "law_cite": "Gov. Code 66333(b)",
+      "law_doc": "LAW:gov-66333",
+      "law_quote": "If the junior accessory dwelling unit has shared sanitation facilities with the existing structure, require owner-occupancy in the single family residence in which the junior accessory dwelling unit will be permitted.",
+      "why_same": "Both provisions impose owner-occupancy on the owner of the property or parcel rather than on the owner of the single-family residence that contains the JADU.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "require-correction-of-unaffected-building-code-violations",
+      "topic": "conversions_and_nonconforming",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.150(1)",
+      "city_quote": "except to comply with the California Building Code where the structure is not in compliance with current California Building Code standards, and that are not affected by the construction of the Accessory Dwelling Unit or Junior Accessory Dwelling Unit.",
+      "letter_doc": "HCD:hayward-adu-ta-100825",
+      "letter_jurisdiction": "Hayward",
+      "letter_quote": "Prohibits local agencies from denying an ADU permit due to the correction of “nonconforming zoning conditions, building code violations, or unpermitted structures that do not present a threat to public health and safety and are not affected by the construction of the accessory dwelling unit.”",
+      "law_cite": "Gov. Code 66322(b)",
+      "law_doc": "LAW:gov-66322",
+      "law_quote": "The local agency shall not deny an application for a permit to create an accessory dwelling unit due to the correction of nonconforming zoning conditions, building code violations, or unpermitted structures that do not present a threat to public health and safety and are not affected by the construction of the accessory dwelling unit.",
+      "why_same": "The county’s exception allows it to require correction of California Building Code violations as an ADU permit condition even when the structure is unaffected, which is the same requirement HCD says section 66322(b) prohibits.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "no-setback-limited-to-legally-existing-conversions",
+      "topic": "setbacks",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.070.1.a (with 17.04.010 definition of “Conversion”)",
+      "city_quote": "This shall not apply to development of Accessory Dwelling Units by conversion of existing structures.",
+      "letter_doc": "HCD:gardena-adu-findings-05082026",
+      "letter_jurisdiction": "Gardena",
+      "letter_quote": "The Ordinance’s limitation to “legally existing accessory structures” is more restrictive than State ADU Law and is therefore unlawful.",
+      "law_cite": "Gov. Code 66314(d)(7)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "No setback shall be required for an existing living area or accessory structure or a structure constructed in the same location and to the same dimensions as an existing structure that is converted to an accessory dwelling unit or to a portion of an accessory dwelling unit",
+      "why_same": "Alameda defines “Conversion” as modification of a “legally existing space,” so its no-setback exception is limited to legally existing structures just as Gardena’s was.",
+      "quote_checks": {
+        "city_quote": false,
+        "letter_quote": true,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "multifamily-detached-adu-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050.2",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be as follows: one for every four existing Multifamily dwelling units (rounded down with a minimum of one) and two detached Accessory Dwelling Units and no Junior Accessory Dwelling Units.",
+      "letter_doc": "HCD:san-pablo-adu-findings-052026",
+      "letter_jurisdiction": "San Pablo",
+      "letter_quote": "The City must amend its Ordinance to provide existing multifamily primaries up to eight detached ADUs, not to exceed the number of primary dwellings on the lot.",
+      "law_cite": "Gov. Code 66323(a)(4)(A)(ii)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+      "why_same": "Both rules limit detached ADUs on an existing multifamily lot to two, while state law requires allowance of up to eight.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "66314-unit-counted-toward-66323-allowance",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(1)",
+      "city_quote": "The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:thousand-oaks-adu-findings-060126",
+      "letter_jurisdiction": "Thousand Oaks",
+      "letter_quote": "[e]ach lot may have one ADU that complies with the standards in Sections 9-4.4509 and 9-4.4510, which shall be counted as an ADU pursuant to Section 9-4.4511.",
+      "law_cite": "Gov. Code 66323(a)",
+      "law_doc": "LAW:gov-66323",
+      "law_quote": "Notwithstanding Section 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or any combination of the following units:",
+      "why_same": "Both provisions cap a single-family lot at the 66323 unit allowance, leaving no room for the additional 66314 unit that HCD says must also be approved.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    },
+    {
+      "pattern": "adu-unit-allowance-cap",
+      "topic": "unit_size_and_count",
+      "city_doc": "CITY:alameda-county-adu-2026",
+      "city_section": "17.55.050(1)",
+      "city_quote": "The maximum number of Junior Accessory Dwelling Units on a Building Site shall be one. The maximum number of Accessory Dwelling Units on a Building Site shall be one by new construction and one by conversion; this applies to each Single-family dwelling on a property.",
+      "letter_doc": "HCD:la-quinta-adu-findings-062426",
+      "letter_jurisdiction": "La Quinta",
+      "letter_quote": "However, restricting the number and format of ADUs to only this section is inconsistent with the allowance of ADUs under Government Code section 66314.",
+      "law_cite": "Gov. Code 66314(d)(3)",
+      "law_doc": "LAW:gov-66314",
+      "law_quote": "The accessory dwelling unit is either attached to, or located within, the proposed or existing primary dwelling, including attached garages, storage areas or similar uses, or an accessory structure or detached from the proposed or existing primary dwelling and located on the same lot as the proposed or existing primary dwelling, including detached garages.",
+      "why_same": "Both provisions cap the number and format of ADUs on a single-family lot instead of allowing the full section 66323 combinations plus at least one section 66314 unit.",
+      "quote_checks": {
+        "city_quote": true,
+        "letter_quote": false,
+        "law_quote": true
+      },
+      "same_jurisdiction": false
+    }
+  ]
+}

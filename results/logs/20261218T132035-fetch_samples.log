@@ -1,0 +1,1 @@
+  FAIL sample san-diego-county-pds607: ReadTimeout: HTTPSConnectionPool(host='www.sandiegocounty.gov', port=443): Read timed out. (read timeout=60)

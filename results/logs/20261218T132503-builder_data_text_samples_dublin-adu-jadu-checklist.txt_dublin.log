@@ -1,0 +1,90 @@
+  [dublin-adu-jadu-checklist] attempt 1 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 2 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 3 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 4 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 5 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 6 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 7 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 8 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 9 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+  [dublin-adu-jadu-checklist] attempt 10 failed: RuntimeError: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/Spall/Spall/spall/__main__.py", line 3, in <module>
+    main()
+  File "/home/runner/work/Spall/Spall/spall/cli.py", line 265, in main
+    r = tasks.builder(lib, text, city=" ".join(rest).title() if rest else None, name=name, from_log=log)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Spall/Spall/spall/tasks.py", line 489, in builder
+    res = savant.ask(name, corpus, q, instructions=prompts.INSTRUCTIONS)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Spall/Spall/spall/savant.py", line 138, in ask
+    raise RuntimeError(f"{name}: all {retries} attempts failed: {last_err}")
+RuntimeError: dublin-adu-jadu-checklist: all 10 attempts failed: HTTP 403: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+

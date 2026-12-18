@@ -1,0 +1,327 @@
+{
+ "what": "Check of builder mode on the City of Burbank plan check correction list (01/2026), third run, after the builder prompt was changed to cover every item on the form. Output in results/builder/burbank-plan-check-corrections-2026-v3.json (209 items). Checked: every item the run marked not_allowed or unclear, plus 30 items marked allowed drawn at random (seed 20261220). Two reviewers checked each one separately, without seeing each other's notes or which items were drawn at random. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_burbank.md",
+ "result_file": "results/builder/burbank-plan-check-corrections-2026-v3.json",
+ "summary": {
+  "flagged": "5 items. Reviewer 1: 2 hold, 3 weak, 0 wrong. Reviewer 2: 3 hold, 2 weak, 0 wrong. Both say holds for 2; both say wrong for 0.",
+  "allowed_sample": "30 items. Reviewer 1: 30 hold, 0 weak, 0 wrong. Reviewer 2: 30 hold, 0 weak, 0 wrong. Both say holds for 30; both say wrong for 0."
+ },
+ "items": [
+  {
+   "item": 4,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Sits under APPLICATION as a plain submittal-format request; nothing in State ADU Law bars asking for a reduced copy of the site plan, and it adds no discretionary step.",
+   "check_2": "holds",
+   "note_2": "Sits under APPLICATION as stated. A one-page reduced site plan is a submittal format item, not a standard on the ADU; the ministerial-approval quote doesn't directly address it but nothing in ADU law bars it."
+  },
+  {
+   "item": 7,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under ADDITIONAL FEES, paired with an hourly plan check fee after the third review; 66317(a)(3) allows cost-reimbursement fees and HCD's handbook says an agency may charge a fee to process a resubmitted application.",
+   "check_2": "holds",
+   "note_2": "Under ADDITIONAL FEES, read with the next line (hourly plan check fee after the third review). 66317(a)(3) allows cost-reimbursement fees and the HCD handbook says an agency may charge a fee to process a resubmitted application."
+  },
+  {
+   "item": 9,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "The blank Community Development Fee under ADDITIONAL FEES does not say what it funds; if it is an impact fee it is barred for ADUs of 750 sq ft or less and must be proportional above that (66311.5(c)), so unclear is fair. The cover sheet's separate DIF block shows the city does charge impact fees to ADUs.",
+   "check_2": "holds",
+   "note_2": "Sits under ADDITIONAL FEES after the page number. The form does not say what the Community Development Fee is, so whether 66311.5(c)(1)'s bar on impact fees for ADUs of 750 sq ft or less applies cannot be decided from the item."
+  },
+  {
+   "item": 20,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "FRAMING PLANS sits under PLAN REQUIREMENTS with a scale that must match the floor plan; a framing plan is ordinary building-code plan content under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Under PLAN REQUIREMENTS. A drawing-scale requirement for framing plans is an ordinary building plan-check item consistent with 66314(d)(8)."
+  },
+  {
+   "item": 24,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under PLAN REVIEW; 66317(a)(2) expressly provides for a completeness determination, so requiring complete sets is consistent, provided the 15-business-day notice and list of missing items are given.",
+   "check_2": "holds",
+   "note_2": "Under PLAN REVIEW. Completeness review is part of 66317(a)(2)(A), though the city must give written notice within 15 business days or the application is deemed complete."
+  },
+  {
+   "item": 26,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under PLAN REVIEW; requiring revised plans to address the plan checker's comments is part of the correction process that 66317(b) contemplates.",
+   "check_2": "holds",
+   "note_2": "Under PLAN REVIEW. Requiring resubmittals to address the listed comments fits the correction process; the more apt cite is 66317(a)(2)(B)-(C) rather than (b), which concerns denials, but the verdict is right."
+  },
+  {
+   "item": 33,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under PLAN REVIEW, tied to incomplete submittals; a resubmitted application gets a fresh determination under 66317(a)(2)(E), and the verdict rightly conditions this on the statutory timelines.",
+   "check_2": "holds",
+   "note_2": "Sits under PLAN REVIEW after a page break. A warning that resubmittals need review is permissible as long as the 15-business-day and 60-day clocks in 66317 still run, which the reason acknowledges."
+  },
+  {
+   "item": 43,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Attic access size under DESIGN REQUIREMENTS cites CRC R807.1; it is a building-code requirement that applies to detached dwellings under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Under DESIGN REQUIREMENTS (Floor Plan). Attic access under CRC R807.1 is a building code requirement that applies to detached dwellings under 66314(d)(8)."
+  },
+  {
+   "item": 45,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Water closet clearance under DESIGN REQUIREMENTS cites CPC 402.5, a Title 24 code standard that applies to any dwelling, so 66314(d)(8) covers it.",
+   "check_2": "holds",
+   "note_2": "Under DESIGN REQUIREMENTS. Fixture clearances under CPC 402.5 are plumbing code requirements applicable to any dwelling under 66314(d)(8)."
+  },
+  {
+   "item": 47,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Nonabsorbent shower surfaces (CRC R327.2, CBC 1210.2.4) under DESIGN REQUIREMENTS are building-code requirements applied to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Under DESIGN REQUIREMENTS. Nonabsorbent shower surfaces (CRC R327.2) are building code requirements under 66314(d)(8)."
+  },
+  {
+   "item": 58,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Unclear is defensible because the form does not say whether Planning's approval of changed elevations is discretionary design review (barred by 66316/66317(a)(1)). But the reason misses that HCD's handbook expressly contemplates planning departments reviewing ADUs ministerially by checklist against objective standards (66314(b)(1) even allows architectural review standards), so ministerial planning sign-off is allowed and only discretionary review would not be.",
+   "check_2": "holds",
+   "note_2": "Under DESIGN REQUIREMENTS (Elevations note). Ministerial planning review of objective standards is permitted, but the item does not say the review is ministerial or limited to objective standards, and 66316, 66317(a)(1) and 66323(b) would bar discretionary design approval, so unclear is fair; the claim that no design standards apply to 66323 units overstates 66323(b) slightly."
+  },
+  {
+   "item": 60,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under the Elevations part of DESIGN REQUIREMENTS; dimensioning eave-to-property-line distance supports the fire-separation and setback checks the city may apply under 66314(d)(7) and (d)(8).",
+   "check_2": "holds",
+   "note_2": "Under DESIGN REQUIREMENTS. Dimensioning eave-to-property-line distance is information needed to check the 4-foot setback in 66314(d)(7) and fire separation; it imposes no new standard."
+  },
+  {
+   "item": 61,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Weep screed detail (CRC R703.7.2.1) under DESIGN REQUIREMENTS is a building-code requirement under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Under DESIGN REQUIREMENTS. Weep screed detailing (CRC R703.7.2.1) is a building code requirement under 66314(d)(8)."
+  },
+  {
+   "item": 63,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under FIRE-RESISTANCE RATED CONSTRUCTION, Sprinklered Construction; it applies CRC Table R302.1 wall ratings and does not require sprinklers, so 66314(d)(8) covers it and (d)(12) is not engaged.",
+   "check_2": "holds",
+   "note_2": "Under FIRE-RESISTANCE RATED CONSTRUCTION. Fire separation ratings from CRC Table R302.1 are building code requirements; the item does not require sprinklers, so 66314(d)(12) is not implicated."
+  },
+  {
+   "item": 66,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Listed under the Non-Sprinklered Construction subheading of FIRE-RESISTANCE RATED CONSTRUCTION; the 1-hour rating and 25% opening limit come from CRC Table R302.1 and apply to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Under FIRE-RESISTANCE RATED CONSTRUCTION (Non-Sprinklered). Wall rating and opening limits from CRC Table R302.1 are building code requirements under 66314(d)(8)."
+  },
+  {
+   "item": 68,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under FIRE-RESISTANCE RATED CONSTRUCTION; it is a building-code allowance (CRC R302.1 exception) for detached garages and restricts nothing ADU law protects.",
+   "check_2": "holds",
+   "note_2": "Under FIRE-RESISTANCE RATED CONSTRUCTION. This is a CRC R302.1 exception that relaxes a requirement; it restricts nothing beyond the building code."
+  },
+  {
+   "item": 77,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under DOORS & WINDOWS SCHEDULES; the schedule data and egress-window notes come from the building and energy codes (CRC R319), covered by 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Under DOORS & WINDOWS SCHEDULES. Window schedules with energy values and egress dimensions reflect CRC and Title 24 energy requirements that apply to detached dwellings."
+  },
+  {
+   "item": 78,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A code definition of glazed door under DOORS & WINDOWS SCHEDULES; it imposes nothing beyond building-code glazing rules.",
+   "check_2": "holds",
+   "note_2": "Under DOORS & WINDOWS SCHEDULES. A definition used for glazing and energy rules imposes no standard of its own."
+  },
+  {
+   "item": 81,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Natural light calculation (CRC R325.1.1) under DOORS & WINDOWS SCHEDULES is a building-code requirement for habitable rooms in any dwelling.",
+   "check_2": "holds",
+   "note_2": "Under DOORS & WINDOWS SCHEDULES. The 8% natural light requirement (CRC R325.1.1) is a building code requirement under 66314(d)(8)."
+  },
+  {
+   "item": 93,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under STAIRS / GUARDRAILS / BALCONIES, Exterior Balcony Moisture Protection; cross-ventilation of enclosed balcony framing (CRC R304.1.3) is a building-code requirement.",
+   "check_2": "holds",
+   "note_2": "Under STAIRS / GUARDRAILS / BALCONIES. Ventilation of enclosed balcony framing (CRC R304.1.3) is a building code requirement."
+  },
+  {
+   "item": 101,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under GARAGE; protection of garage/dwelling penetrations per CRC R302.5.3 is a building-code fire-separation requirement.",
+   "check_2": "holds",
+   "note_2": "Under GARAGE. Penetration protection under CRC R302.5.3 is a building code requirement for any attached garage, including one adjoining an ADU."
+  },
+  {
+   "item": 123,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under FIRE HAZARD SEVERITY ZONE REQUIREMENTS; exterior door construction comes from the Title 24 Wildland-Urban Interface Code, which applies to detached dwellings in those zones.",
+   "check_2": "holds",
+   "note_2": "Under FIRE HAZARD SEVERITY ZONE REQUIREMENTS. Wildland-urban interface door standards are part of the state building standards that apply to detached dwellings in those zones."
+  },
+  {
+   "item": 126,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under FIRE HAZARD SEVERITY ZONE REQUIREMENTS; CWUI 504.11 sets ignition-resistant materials for accessory buildings within 3 ft of a building, a code standard covered by 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Under FIRE HAZARD SEVERITY ZONE REQUIREMENTS. Material rules for accessory buildings within 3 feet of a dwelling are WUI code requirements, so they fall under 66314(d)(8)."
+  },
+  {
+   "item": 139,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under STRUCTURAL; retaining wall design by a registered professional (CRC R404.4, CBC 1807.2) is a building-code requirement.",
+   "check_2": "holds",
+   "note_2": "Sits under STRUCTURAL after a page break. Engineered retaining walls over 24 inches of unbalanced fill (CRC R404.4) are a building code requirement."
+  },
+  {
+   "item": 140,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under CONCRETE AND FOUNDATIONS; typical foundation section details are ordinary construction-document content for building-code review.",
+   "check_2": "holds",
+   "note_2": "Under CONCRETE AND FOUNDATIONS. Typical foundation section details are ordinary building plan-check content."
+  },
+  {
+   "item": 142,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Capillary break (CRC R506.3.3.1) under CONCRETE AND FOUNDATIONS is a building-code requirement.",
+   "check_2": "holds",
+   "note_2": "Under CONCRETE AND FOUNDATIONS. Capillary break under CRC R506.3.3.1 is a building code requirement."
+  },
+  {
+   "item": 144,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Minimum footing size under CONCRETE AND FOUNDATIONS cites CRC R403.1; as a building-code (or locally amended code) requirement applying to detached dwellings it is allowed under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Under CONCRETE AND FOUNDATIONS. Minimum footing size cites CRC R403.1; it is a building code requirement applicable to detached dwellings."
+  },
+  {
+   "item": 146,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Anchor bolt size and spacing under CONCRETE AND FOUNDATIONS reflects the city's structural code (repeated in its Foundation Notes); a local building-code requirement that applies to detached dwellings is allowed.",
+   "check_2": "holds",
+   "note_2": "Under CONCRETE AND FOUNDATIONS. The anchor bolt spec exceeds the CRC prescriptive minimum, but as a local building code requirement that applies equally to detached dwellings it is allowed under 66314(d)(8)."
+  },
+  {
+   "item": 156,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under FRAMING; showing beam size, spacing and grade is standard structural plan content for building-code review.",
+   "check_2": "holds",
+   "note_2": "Under FRAMING. Beam size, spacing and grade are structural plan information."
+  },
+  {
+   "item": 157,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under FRAMING; rafter size, spacing, direction and grade are standard structural plan content for building-code review.",
+   "check_2": "holds",
+   "note_2": "Under FRAMING. Rafter size, spacing and grade are structural plan information."
+  },
+  {
+   "item": 180,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "The reason says the documents do not settle whether later comments are allowed, but HCD's handbook says a full set of comments includes all comments from all reviewers, HCD's Dana Point letter calls for an exhaustive, complete list, and 66317(a)(2)(D) bars adding items not on the original incomplete list. That points toward not_allowed for a blanket reservation of later comments; unclear survives only because revised plans can raise new issues.",
+   "check_2": "weak",
+   "note_2": "Under ADDITIONAL CORRECTIONS. The reasoning misses 66317(a)(2)(D), which bars requiring new items on resubmittal of an incomplete application. It also misses the HCD handbook, which says a full set of comments includes all comments from all reviewers and that the 60-day clock runs until it is given. Both lean against a reservation to add comments later, so the verdict understates the conflict."
+  },
+  {
+   "item": 181,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "Under ADDITIONAL CORRECTIONS; a public-notice sign for the pending application conflicts with ministerial approval without a hearing (66317(a)(1)). The West Covina findings letter exists and quotes accurately that public notification and hearing requirements exceed what ADU law authorizes (HCD paired notice with a hearing there).",
+   "check_2": "holds",
+   "note_2": "Under ADDITIONAL CORRECTIONS. 66317(a)(1) requires ministerial approval without a hearing, and the West Covina letter (Feb 2026) exists and says public notification and hearing requirements exceed what ADU law authorizes. 66314(f) also bars placards for garage demolitions."
+  },
+  {
+   "item": 190,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under GENERAL NOTES; temporary toilet facilities during construction come from the city's building code (BMC 9-1-2-3305.1, CBC chapter 33) and apply to any dwelling's construction.",
+   "check_2": "holds",
+   "note_2": "Under GENERAL NOTES. Temporary sanitary facilities during construction come from the city's building code amendments (CBC 3305), which apply to detached dwellings too."
+  },
+  {
+   "item": 195,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The Coronado letter exists and the quote is accurate, but HCD's finding there concerned surveys to verify legally existing structures in no-setback conversions, where the city already had records. Burbank's note is a building-code provision (BMC 9-1-1-107) applied to all new construction, which 66314(d)(8) may cover, and HCD's handbook treats property surveys as a normal ADU predevelopment cost; unclear would be fairer, with not_allowed strongest only for conversions.",
+   "check_2": "weak",
+   "note_2": "Under GENERAL NOTES. The Coronado letter exists and calls pre- and post-construction surveys beyond 66314, but it stressed legally approved existing structures. This item is a building code (BMC 9-1-1-107) verification step for all new construction, so it arguably falls under 66314(d)(8) as a way to check a permitted setback; unclear would be fairer."
+  },
+  {
+   "item": 208,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under the ELECTRICAL NOTES block; hard-wired primary power for smoke alarms in new construction (CRC R314.4) is a building-code life-safety requirement.",
+   "check_2": "holds",
+   "note_2": "Under ELECTRICAL NOTES per 2025 California Electrical Code (letter F, separated from its text by the PDF layout). Hard-wired smoke alarm power (CRC R314.4) is a building code requirement."
+  }
+ ]
+}

@@ -1,0 +1,633 @@
+{
+ "what": "Check of builder mode on the Los Angeles ADU, JADU and Movable Tiny House correction sheet (Rev. 1/1/2023), third run, after the builder prompt was changed to cover every item on the form, repeats included. Output in results/builder/la-adu-correction-sheet-2023-v3.json (198 items). Checked: every item the run marked not_allowed or unclear, plus 30 items marked allowed drawn at random (seed 20261220). Two reviewers checked each one separately, without seeing each other's notes or which items were drawn at random. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_la_columns.md",
+ "result_file": "results/builder/la-adu-correction-sheet-2023-v3.json",
+ "summary": {
+  "flagged": "39 items. Reviewer 1: 20 hold, 16 weak, 3 wrong. Reviewer 2: 17 hold, 11 weak, 11 wrong. Both say holds for 14; both say wrong for 3.",
+  "allowed_sample": "30 items. Reviewer 1: 28 hold, 2 weak, 0 wrong. Reviewer 2: 26 hold, 4 weak, 0 wrong. Both say holds for 26; both say wrong for 0."
+ },
+ "items": [
+  {
+   "item": 4,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Owner/contractor/agent signature and authorization documents are ordinary permit administration that State ADU Law does not limit. The cited 66317(a)(1) (ministerial review) does not really speak to it, but the verdict is right.",
+   "check_2": "holds",
+   "note_2": "Heading A. Permit Application is right. Signature, authorization, workers' comp and license proof are ordinary permit administration that the ministerial-approval rule in 66317(a)(1) does not bar."
+  },
+  {
+   "item": 5,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "The worksheet's contents are not on the sheet, so unclear is fair; building, fire and utility clearances are fine, but a zoning clearance or separate zoning review that blocks an 800 sf ADU is barred by 66321(b)(3), and imposing discretionary 'conditions given under approval' would conflict with 66317(a)(1).",
+   "check_2": "holds",
+   "note_2": "Heading B. Clearances is right. The worksheet's contents aren't shown, so unclear is fair. The reason could also have cited 66321(b)(3), which bars a separate zoning clearance or zoning review that keeps out an 800 sf ADU, and the 60-day deadline in 66317(a)(3)."
+  },
+  {
+   "item": 6,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "The item does more than ask for a records check: it says lots divided after 6-1-46 must meet the zone's lot area and width, which is a minimum-lot-size standard that 66314(b)(1) and 66321(b)(3) bar for ADUs (and 66323 units can't be subject to it at all). The Certificate of Compliance part (legal-lot status under the Subdivision Map Act) is arguably outside ADU law, so unclear is defensible, but the reasoning misses this. The broader 66322(b) wording on code violations and unpermitted structures came with AB 2533, effective 2025.",
+   "check_2": "weak",
+   "note_2": "Heading B is right, but the sheet does settle the content: lots divided after 6-1-46 'shall comply with lot area and width requirements of the zone', which is a minimum-lot-size rule barred by 66314(b)(1) and 66321(b)(3), and for 66323 units also by 66323(c). Only the Certificate of Compliance (legal-lot) part is plausibly allowed, so the reason misses the main problem."
+  },
+  {
+   "item": 7,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "The document list is blank, so the requirement can't be assessed. Unclear is fair. 66315 applies only to lots with a single-family dwelling.",
+   "check_2": "holds",
+   "note_2": "Heading B is right, and the item is a blank, so its content can't be judged. Worth noting that the handbook says a deed restriction can't be imposed on an ADU (66315) but must be required for a JADU (66333(c))."
+  },
+  {
+   "item": 8,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "The affidavit's subject is blank. A JADU deed restriction is expressly required by 66333(c), but HCD's handbook says ADUs cannot be made subject to deed restrictions such as affordability covenants, so unclear fits. The reasoning could have noted the JADU allowance.",
+   "check_2": "holds",
+   "note_2": "Heading B is right, and the affidavit's subject is blank. The sheet's affidavit list mixes allowed items (JADU deed restriction, PC/STR/Aff.45, required by 66333(c)) with others, such as a covenant restricting an ADU, that the handbook says are not allowed, so unclear fits."
+  },
+  {
+   "item": 11,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Fire Department access under LAMC 57.09.03 is a fire-code requirement, and ADUs, 66323 units included, must meet building and fire codes (66314(d)(8); the handbook allows distance rules that are building or fire code requirements). The verdict is right, but the cite to 66314(a) (designating areas) is off point.",
+   "check_2": "holds",
+   "note_2": "Heading B is right, and fire access under the LA Fire Code (LAMC 57) is a fire/life-safety requirement that ADUs must meet (66314(d)(8); the handbook says 66323 units still follow building and safety codes). The cited 66314(a) (designating areas) is an off-point citation, but the conclusion stands."
+  },
+  {
+   "item": 23,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under A.2, the local-ordinance detached path, a 1,200 sf cap matches 66314(d)(5), and 66321(b)(2) floors (850/1,000 sf) sit well below it.",
+   "check_2": "holds",
+   "note_2": "Heading A.2 (detached ADU under the local LAMC path, i.e. 66314) is right. A 1,200 sf maximum matches 66314(d)(5)."
+  },
+  {
+   "item": 25,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "HCD's 11/19/2024 findings (item 4) directly hold that LAMC 12.22 A.33(c)(4)'s VHFHSZ-plus-Hillside ban fails 66314(a) unless the City adopts specific findings by resolution, and the handbook agrees. Note that the HCD finding postdates the Jan 2023 sheet, and that the City could in principle cure the ban with specific evidence.",
+   "check_2": "holds",
+   "note_2": "Heading A.2 (local path) is right. 66314(a) does let a city designate areas based on public safety, but HCD's 11/19/2024 findings say LA hadn't shown ADUs would affect safety in the VHFHSZ and must remove the rule or adopt evidence by resolution, so the rule is not allowed as adopted. That letter postdates the 2023 sheet, though the statutory text is unchanged."
+  },
+  {
+   "item": 28,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under A.2, side and rear setbacks of 4 ft for new construction or additions match the 66314(d)(7) maximum; conversions are not covered by this item.",
+   "check_2": "holds",
+   "note_2": "Heading A.2 is right. The item is limited to new construction or additions, so 4-ft side and rear setbacks are exactly the cap in 66314(d)(7)."
+  },
+  {
+   "item": 29,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "For the A.2 local path (ADUs up to 1,200 sf), a front-half location rule is allowed except where it would block an 800 sf ADU with 4-ft side and rear setbacks (66321(b)(3); HCD 11/19/24 finding 2). The handbook says a city may require backyard placement unless an 800 sf unit can't fit there. So the reasoning's claim that placement can't depend on whether alternatives exist is wrong, and a flat not_allowed overstates; the rule is only barred as applied.",
+   "check_2": "weak",
+   "note_2": "Heading A.2 (local 66314 path, no waiver note here) is right. 66321(b)(3) only stops front-setback-type rules where they would prevent an 800 sf ADU with 4-ft side and rear setbacks. The handbook says a city may require a 66314 ADU to go in the back of the lot and must allow the front only when 800 sf can't fit behind, so the reason's claim that placement can't depend on whether there's an alternative contradicts HCD. The rule is lawful when it doesn't prevent such an ADU; 'unclear' or 'conditionally allowed' would be fairer."
+  },
+  {
+   "item": 30,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "HCD's 11/19/24 finding 7 targets LAMC 12.22 A.33(d)(3) and tells the City to remove it, since front setbacks can't block an 800 sf ADU with 4-ft setbacks. The reasoning tracks that, though under A.2 the rule could still lawfully apply to units over 800 sf, or where an 800 sf unit fits elsewhere.",
+   "check_2": "weak",
+   "note_2": "Heading A.2 is right. HCD's 2024 findings (item 7) told LA to amend 12.22 A.33(d)(3), but under 66321(b)(3) and the handbook a front-location limit on a 66314 ADU is lawful unless it prevents an 800 sf ADU with 4-ft setbacks. An outright not_allowed overstates it."
+  },
+  {
+   "item": 32,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66323(a)(2) is limited to a lot with a proposed or existing single-family dwelling, so this eligibility condition under A.3 is right. The sheet's 65852.2(e)(1)(B) cite is the pre-2024 numbering.",
+   "check_2": "holds",
+   "note_2": "Heading A.3 (detached new construction under 66323(a)(2)) is right. 66323(a)(2) applies to 'a lot with a proposed or existing single-family dwelling'."
+  },
+  {
+   "item": 33,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "HCD's finding 4 expressly covers LAMC 12.22 A.33(g)(2) for 66323 units. The stronger ground under this A.3 heading is that 66323(a) applies 'notwithstanding' 66314-66322, so area designations under 66314(a) don't reach these units at all, and the item's 'unless it meets an exception' softening doesn't cure that. (Per the handbook, only a 66300 moratorium with HCD approval would.)",
+   "check_2": "weak",
+   "note_2": "Heading A.3 is right, and the verdict is correct, but the reason misses a key point. 66323 applies 'notwithstanding' 66314-66322, and the handbook says designated areas 'cannot preclude units described in Government Code section 66323' (only an HCD-approved moratorium under 66300 can). So evidence of a safety impact would not rescue the rule for these units. The sheet also notes exceptions under 12.22 A.33(c)(4), so 'blanket' is inexact."
+  },
+  {
+   "item": 35,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "wrong",
+   "note_1": "Under A.3, the 66323(a)(2) path is limited by statute to a 'detached, new construction' ADU. Saying that an ADU added to an existing accessory building may occupy only the new floor area just keeps the unit within that category, rather than adding an unauthorized design standard; the existing structure's space can be converted under 66323(a)(1) or the 66314 path. The item doesn't block an ADU above or beside an accessory building, so not_allowed under 66323(b) is mistaken; allowed, or at most unclear, fits.",
+   "check_2": "wrong",
+   "note_2": "Heading A.3 is right, but the item isn't a design standard. It follows 66323(a)(2), which covers a 'detached, new construction' ADU, so only the new floor area can be that unit, and existing accessory space falls under the conversion path in (a)(1), which allows a 150 sf expansion. The verdict cites no statutory text, and 'allowed' (or at most 'unclear') fits better."
+  },
+  {
+   "item": 39,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "For a 66323(a)(2) unit under A.3, 66323(b) bars local location standards, and the handbook says such units can't be subject to front setbacks or pushed to another spot. HCD's finding 7 agrees. The sheet's note that the rule 'may potentially be waived' doesn't cure this, since the standard can't be imposed at all.",
+   "check_2": "holds",
+   "note_2": "Heading A.3 is right. The handbook says 66323 units can't be subject to front setbacks or be required to go elsewhere, and HCD's 2024 LA findings (item 7) say the same, so the sheet's *** waiver note (only when the rule would prevent the ADU) doesn't cure it. The explicit bar in 66323(b) came with SB 1211, effective 1/1/2025, after the sheet's date."
+  },
+  {
+   "item": 40,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "HCD's 11/19/24 finding 7 says front-setback-type limits can't be imposed on 66323 units at all and asks the City to remove 12.22 A.33(d)(3); the optional waiver note on the sheet doesn't change that.",
+   "check_2": "holds",
+   "note_2": "Heading A.3 is right, and the reasoning is the same as item 39. HCD's 2024 findings say front-setback limits can't be imposed on 66323(a) units at all, and the waiver note doesn't change that. The explicit 66323(b) text dates from 2025."
+  },
+  {
+   "item": 42,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "As current law, a flat two-detached-ADU cap is wrong for a lot with an existing multifamily dwelling, which gets up to eight, capped at its existing unit count (66323(a)(4)(A)(ii)). The item reflects pre-2025 law, before SB 1211; for a proposed multifamily dwelling, two is still the cap (clause (iii)), which the reasoning doesn't mention.",
+   "check_2": "weak",
+   "note_2": "Heading A.4 covers a lot with an existing or proposed multifamily dwelling. A cap of two was the law in January 2023 (65852.2(e)(1)(D)), and SB 1211 (eff. 1/1/2025) raised it to eight for existing multifamily, capped at the number of existing units. Two is still correct for a proposed multifamily lot (66323(a)(4)(A)(iii)) and for an existing duplex, so the item is only partly not allowed now, and the reason ignores the proposed-dwelling case and the change in law."
+  },
+  {
+   "item": 43,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "This is the same ban as item 33, applied to 66323(a)(4) multifamily detached units, and HCD's finding 4 covers 12.22 A.33(g)(2) expressly. The 'notwithstanding 66314-66322' language in 66323(a) is the stronger ground, and the exceptions language doesn't cure it.",
+   "check_2": "weak",
+   "note_2": "Heading A.4 (66323(a)(4) units) is right, and the verdict is correct, but as with item 33 the reason rests on missing safety evidence. Under the handbook, area designations under 66314(a) can't preclude 66323 units even with evidence. The sheet's exceptions under 12.22 A.33(c)(4) also make 'blanket' inexact."
+  },
+  {
+   "item": 45,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "As written, the item requires 4-ft setbacks even for conversions, which 66314(d)(7) and HCD's handbook exempt from setbacks (66323(a)(4)(B) also bars changes to an existing multifamily dwelling's setbacks). For new construction or additions, 4 ft is the permitted maximum, so the blanket item is overbroad, as the reasoning says.",
+   "check_2": "weak",
+   "note_2": "Heading A.4 (detached 66323(a)(4) units) is right. The item is fine for new construction and additions, and 66323(a)(4)(A)(i) itself allows side and rear setbacks of no more than four feet for these units, applying 'notwithstanding' 66314. The handbook even applies 4-ft setbacks to a leasing office converted to detached ADUs, so relying on the no-setback rule for conversions in 66314(d)(7) is contestable. 'Unclear' as to conversions would be fairer than not_allowed for the whole item."
+  },
+  {
+   "item": 46,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "For 66323(a)(4) units, 66323(b) and the handbook bar local front-setback or location rules, and HCD's finding 7 agrees. The optional waiver note doesn't make the rule allowed.",
+   "check_2": "holds",
+   "note_2": "Heading A.4 is right. Under 66323(b) and the handbook, front setbacks or forcing a different location can't be applied to 66323 units, and the *** waiver note doesn't cure that. In 2023 the explicit 66323(b) bar didn't exist yet (SB 1211, 2025), and former 65852.2(e)(3)/66323(g), repealed in 2025, let cities with a pre-July-2018 ordinance set standards for ADUs in multifamily structures."
+  },
+  {
+   "item": 47,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "Same as item 40, for multifamily detached 66323 units: HCD's finding 7 asks the City to remove 12.22 A.33(d)(3), and 66323(b) bars it for these units.",
+   "check_2": "holds",
+   "note_2": "Heading A.4 is right, and the reasoning is the same as item 46: this location limit isn't authorized for 66323(a)(4) units, and the waiver note doesn't cure it. Note that the explicit bar dates from 2025."
+  },
+  {
+   "item": 48,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66323(a)(1) also covers a proposed single-family dwelling, but this heading (B.1) is limited to converting part of an existing SFD, and B.2 covers new SFDs, so requiring an existing SFD here is a sorting rule, not a restriction. The verdict holds, though the reasoning blurs existing and proposed.",
+   "check_2": "holds",
+   "note_2": "Heading B.1 (conversion of part of an existing SFD only) is right. The item just sorts applications by path, since proposed SFDs are handled under B.2, and 66323(a)(1) needs a proposed or existing SFD."
+  },
+  {
+   "item": 50,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under B.2, an ADU within the proposed space of a new SFD is a 66323(a)(1)(A) unit, so requiring a proposed SFD on the lot is correct.",
+   "check_2": "holds",
+   "note_2": "Heading B.2 (new SFD only) is right, and 66323(a)(1)(A) covers an ADU 'within the proposed space of a single-family dwelling'."
+  },
+  {
+   "item": 51,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "Under B.2, the ADU sits inside a new single-family house, and the Residential Floor Area and grading limits govern that new primary dwelling, which is not itself a 66323 unit. 66323(b) bars standards on the ADU, but whether the city may count the ADU's space toward the house's RFA is unsettled, so unclear would be fairer than a flat not_allowed. The reasoning misses that the standard targets the main dwelling.",
+   "check_2": "weak",
+   "note_2": "Heading B.2 is an ADU inside a new SFD, and the Residential Floor Area and grading limits apply to the 'proposed project', meaning the new primary dwelling, which State ADU Law doesn't exempt from zoning. Whether the ADU's own area may count toward RFA is arguable under 66323(b) and 66321(b)(3), so 'unclear' is fairer than a flat not_allowed treating it as a standard on the 66323 unit."
+  },
+  {
+   "item": 52,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The zone height limit here applies to the new SFD building, which the city may regulate; the ADU only occupies space inside it, and even under 66321(b)(4)(D) an attached ADU takes the zone height. Treating this as a standard on the 66323 unit misses the B.2 heading, so unclear, or allowed as to the house, is fairer.",
+   "check_2": "wrong",
+   "note_2": "Under heading B.2 this is the zone height limit for the new single-family building, and the ADU just sits inside that building's proposed space under 66323(a)(1). The primary dwelling's height is ordinary zoning that state ADU law doesn't reach, so the item is allowed."
+  },
+  {
+   "item": 53,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "A prevailing front-yard setback is set for the new single-family house under B.2. HCD's handbook bars front setbacks on 66323 units, but whether that frees the host house when the ADU is carved from its proposed space is open, so unclear would be fairer; the reasoning ignores that the setback governs the new main dwelling.",
+   "check_2": "wrong",
+   "note_2": "Under heading B.2 the prevailing front setback applies to the new SFD whose space contains the ADU. Front-setback limits on 66323 units mean the ADU can't be pushed elsewhere, not that a new primary dwelling is exempt from its own front yard, so the item is allowed."
+  },
+  {
+   "item": 54,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "wrong",
+   "note_1": "The item says on its face that the yards are those required by the zone 'for the main dwelling'. Under B.2 the main dwelling is a new single-family house, not an ADU, and nothing in 66323 exempts a new primary dwelling from its zone's yards. Calling this a standard imposed on a 66323 unit misreads the item.",
+   "check_2": "wrong",
+   "note_2": "The item says outright that the yards are required 'for the main dwelling' (heading B.2, new SFD). State ADU Law doesn't exempt a new primary dwelling from its zone's yards, and the ADU is within that dwelling's proposed space, so the item is allowed."
+  },
+  {
+   "item": 55,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The 10-ft separation (LAMC 12.21C5(d)) regulates the new dwelling, which contains the ADU, relative to other accessory buildings. HCD's handbook says State ADU Law doesn't address separation, and distance rules can't unreasonably restrict ADUs unless they come from the building or fire code. Unclear fits better than not_allowed, since the rule targets the main dwelling, not the ADU itself.",
+   "check_2": "wrong",
+   "note_2": "Under heading B.2 the ADU is inside the new SFD, and the 10-ft separation (12.21C5(d)) governs where the new dwelling sits relative to accessory buildings, which is ordinary zoning for the primary dwelling. The handbook's limit on distance rules concerns rules applied to the ADU itself, so 'allowed', or at most 'unclear', fits better."
+  },
+  {
+   "item": 57,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "This is the same VHFHSZ-plus-Hillside ban (12.22 A.33(c)(4)) for attached ADUs on the local path, which HCD's 11/19/24 finding 4 holds noncompliant absent specific findings. The exceptions language and the City's ability to cure with evidence are worth noting, and the HCD finding postdates the sheet.",
+   "check_2": "holds",
+   "note_2": "Heading B.3 (attached ADU under the local LAMC path, i.e. 66314) is right. As with item 25, HCD's 2024 findings say LA hasn't shown a VHFHSZ safety impact under 66314(a) and must remove the rule or adopt evidence. The sheet lists exceptions under 12.22 A.33(c)(4), so 'blanket' is inexact, and HCD's letter postdates the sheet."
+  },
+  {
+   "item": 64,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "This matches 66323(a)(3)(B): at least one and up to 25% of the existing units. HCD's finding 15 adds that the count uses existing, not just permitted, units, and the sheet's wording ('existing dwelling units') is consistent. HCD's 3/24/2026 letter says units legalized under 66311.7 may count toward the 25% but can't be blocked by it.",
+   "check_2": "holds",
+   "note_2": "Heading B.4 (66323(a)(3) conversion in an existing multifamily) is right, and at least one unit up to 25% tracks 66323(a)(3)(B). Per HCD's LA letters, the base is all existing units, not just permitted ones, and units legalized under 66311.7 can't be limited by this cap."
+  },
+  {
+   "item": 66,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Under B.4 (66323(a)(3)), conversions must be in non-livable portions of the existing multifamily structure, as the statute says. The definition of 'livable space' (66313) was added later, by SB 1211 effective 2025.",
+   "check_2": "holds",
+   "note_2": "Heading B.4 is right. 'Existing non-livable space' restates 66323(a)(3)(A), and 'livable space' was later defined in 66313(e) (2025)."
+  },
+  {
+   "item": 67,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Unclear is defensible, but the reasoning skips guidance that leans against the city. 66323(a) applies in residential or mixed-use zones; (a)(3)(A) lists non-livable spaces as 'including, but not limited to'; the handbook allows converting a leasing office within a multifamily structure; and 66314(d)(8) contemplates converting space permitted only for nonresidential use.",
+   "check_2": "weak",
+   "note_2": "Heading B.4 is right, and unclear is defensible, but the documents lean against the city. 66323(a) applies in 'residential or mixed-use' zones, and (a)(3)(A) covers non-livable space 'including, but not limited to' listed examples. The handbook treats a building with two or more attached units as a multifamily structure and allows converting a leasing office, so the reason misses this guidance."
+  },
+  {
+   "item": 69,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66333's preamble and (a) tie JADUs to single-family residential zones, and the handbook says JADUs can't be built on multifamily sites. There is some tension with 66323(a)(1), which covers a JADU on a lot with a single-family dwelling in any residential or mixed-use zone, but the verdict follows HCD's reading.",
+   "check_2": "holds",
+   "note_2": "Heading C (JADU) is right. 66333 (opening text and (a)) and the handbook limit JADUs to sites zoned for single-family residences. There is some tension with 66323(a)(1)'s 'residential or mixed-use zone', but (a)(1)(D) brings in the Article 3 requirements."
+  },
+  {
+   "item": 75,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "HCD's letters (Coronado, Piedmont, Needles) object to specifying appliance types or utility specs, not counts. 'At least two appliances' is a plausible reading of the statute's plural 'a cooking facility with appliances' (66333(f)(1)), and the counter and cabinet part is allowed, as the reasoning concedes, so unclear would be fairer than not_allowed for the whole item.",
+   "check_2": "wrong",
+   "note_2": "Heading C is right, but the item mostly restates 66333(f), which requires an efficiency kitchen with 'a cooking facility with appliances' and a counter and cabinets, and the plural 'appliances' fairly supports 'at least two'. The handbook only bars specifying appliance types, sizes and connections, so the item is allowed, or at most unclear for subpart (a), and the tool's own reason concedes the rest is allowed."
+  },
+  {
+   "item": 76,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "Under the JADU heading this RFA check (copied from B.2) bites only when the single-family house itself is new or enlarged, and nothing in JADU law exempts the main house from ordinary zoning; a JADU inside existing walls adds no floor area and cannot be denied for existing overages (66323(c), 66336). Unclear, or allowed as to the main dwelling only, would be fairer than a flat not_allowed.",
+   "check_2": "wrong",
+   "note_2": "Under the JADU heading, item C.4 already bars added floor area when a JADU is carved from an existing house, so C.9 can only bite on a new single-family dwelling built with a JADU, and the RFA limit applies to that house, not to the JADU. Nothing in Gov. Code 66333 or 66323 exempts the primary dwelling from ordinary floor-area zoning, so the item is allowed. (The heading still cites pre-2024 section numbers 65852.2/65852.22.)"
+  },
+  {
+   "item": 77,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The zone height check applies to the main house, which is still subject to ordinary zoning; the JADU itself sits within the house's walls and changes no height. Not_allowed is right only if the check is used to block a JADU in an existing house, so unclear or allowed-for-the-main-dwelling is fairer.",
+   "check_2": "wrong",
+   "note_2": "The zone height limit applies to the single-family dwelling that contains the JADU, which in this context is new construction (C.4 bars added area for conversions). 66333(d) only requires the JADU to be within the house's walls and does not exempt the house from zoning height, so the item is allowed."
+  },
+  {
+   "item": 78,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "Prevailing front setback is a standard on the main house (the sheet repeats the new-SFD item), not on the JADU, and JADU law does not stop the city from applying it to a newly built house. It cannot be used to deny a JADU within an existing house (66336), so the verdict is too broad; unclear is fairer.",
+   "check_2": "wrong",
+   "note_2": "A prevailing front-yard setback governs the new main dwelling, not a separate JADU standard. The JADU sits inside that house's walls, and nothing in the JADU article bars ordinary front-setback zoning for the house."
+  },
+  {
+   "item": 79,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "wrong",
+   "note_1": "The item says plainly that the yards are for the new construction of a main dwelling with a JADU, and the tool's own reason admits they may apply to the main dwelling. JADU law (66333, 66323(b)) limits standards on the JADU unit, not the zoning of a new house, so not_allowed is wrong for this item.",
+   "check_2": "wrong",
+   "note_2": "The item says in so many words that it applies 'for the new construction of a main dwelling with JADU'. The tool's own reason admits that yard standards may apply to the main dwelling. The item imposes nothing on the JADU itself, so it is allowed."
+  },
+  {
+   "item": 80,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Page 2 of the sheet identifies the affidavit as the Junior Accessory Dwelling Unit form (PC/STR/Aff.45), and 66333(c), which the tool itself quotes, requires a recorded deed restriction for JADUs, as HCD's handbook confirms. Requiring it is allowed; only content beyond 66333(c)(1)-(2) would be a problem. Note that the 2023 form may carry the owner-occupancy covenant that applied to every JADU before the 2025 change (66333(b) now requires it only with shared sanitation).",
+   "check_2": "wrong",
+   "note_2": "Gov. Code 66333(c) requires a recorded deed restriction for a JADU, and the sheet's page 2 lists the JADU affidavit form (PC/STR/Aff.45), so requiring a recorded affidavit is allowed. Per HCD's handbook, the only open question is content, which must be limited to the no-separate-sale term and size/attributes. If the form also imposes an owner-occupancy covenant whatever the sanitation set-up, that reflects law before AB 1154 (2026), which now requires owner-occupancy only when sanitation is shared."
+  },
+  {
+   "item": 81,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Unclear is defensible, but the reason misses HCD's Nov. 2024 findings letter to Los Angeles, which says MTHs may not meet the ADU definition and may be more like recreational vehicles. Read that way, the MTH program is a local option beyond state law (66325(b)), and the city can set conditions for it, though a 430 sf cap could not be applied to a unit that does qualify as an ADU (66321).",
+   "check_2": "holds",
+   "note_2": "HCD's handbook says tiny homes are ADUs only if they meet the 66313(a) definition. A DMV-registered unit on a chassis is neither a manufactured home under 66313(a)(2) nor clearly a 'permanent' unit, so LA's MTH path looks like a local option beyond state law. Unclear is fair."
+  },
+  {
+   "item": 83,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "weak",
+   "note_1": "The verdict assumes the MTH is an ADU, which HCD's 2024 letter to Los Angeles doubts; a cap on MTHs does not stop an owner from building the 66323 combination in other forms. It conflicts only if an MTH qualifies as a 66323 detached unit, so unclear is fairer.",
+   "check_2": "weak",
+   "note_2": "The verdict rests on the MTH being a state-law ADU, which the tool itself treated as unclear in item 81. The cap also limits only MTHs, not ADUs. On a single-family lot, 66323(a)(2) guarantees only one detached new-construction ADU anyway, so the cap may not conflict at all, and unclear would be fairer."
+  },
+  {
+   "item": 85,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Unclear is fair given the MTH's uncertain status, but the reason misdescribes the list: none of the sub-items are building-code items; all are zoning (stories, parking, front yard, setbacks, location). If an MTH is an ADU, several would fail, since the parking exemptions are narrower than 66322(a), and HCD's 2024 LA letter rejected the bar on siting between the dwelling and the street.",
+   "check_2": "holds",
+   "note_2": "Unclear fits because whether an MTH is an ADU is unsettled, and the sub-items are mixed: 4-ft side/rear setbacks fit 66314(d)(7), but the parking list omits several 66322(a) exemptions. The reason wrongly calls these zoning items 'building-code items', and no statute text is quoted."
+  },
+  {
+   "item": 87,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "Unclear is reasonable: these are objective design standards that 66314(b)(1) allows on ordinary ADUs but 66323(b) bars on 66323 units, and HCD's 2024 LA letter questions whether MTHs are ADUs at all. Naming the 66314 versus 66323 split would have sharpened the reason.",
+   "check_2": "holds",
+   "note_2": "Objective design standards are allowed for 66314 ADUs under 66314(b)(1). But if an MTH qualified as a 66323(a)(2) unit, 66323(b) (added by SB 1211, effective 2025) would bar them. Since the MTH's status is itself unsettled, unclear is fair."
+  },
+  {
+   "item": 89,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "Unclear fits: asking for records is not barred, but the item seeks proof of legal status for all buildings, and 66322(b) bars denying an ADU over unpermitted structures that pose no threat. HCD's 2024 LA letter also faulted the city's reliance on 'lawfully existing' and 'permitted' units. The 66311.7 protection for unpermitted pre-2020 units came in later (AB 2533, effective 2025).",
+   "check_2": "holds",
+   "note_2": "Asking for records is not itself barred. But 66322(b) and 66323(c) forbid denying an ADU over unpermitted structures or nonconforming conditions, and 66314(d)(11) means parking records cannot support replacement parking, so unclear is reasonable."
+  },
+  {
+   "item": 90,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "Correct: 66314(a)/(d)(2) and 66323(a) require ADUs only in zones that allow residential use (and residential or mixed-use zones for 66323 units), and area limits must rest on water, sewer, traffic or safety findings. With the zone blank, unclear is right.",
+   "check_2": "holds",
+   "note_2": "The zone is left blank. Barring ADUs from a non-residential zone is consistent with 66314 and 66323(a) (residential or mixed-use zones), but barring them from a residential or mixed-use zone would conflict with 66323(a), so unclear is right."
+  },
+  {
+   "item": 92,
+   "group": "flagged",
+   "verdict_given": "not_allowed",
+   "check_1": "holds",
+   "note_1": "The listed exemptions omit 66322(a)(4) (on-street permits not offered) and (a)(6) (ADU filed with a new single-family or multifamily dwelling), both in force in 2023. They also narrow (a)(3) to conversions, and the item ignores the bar on parking for 66323 units and JADUs (66334). A single space for a non-exempt 66314 ADU is allowed (66314(d)(10)(A)), so the item fails only in part, which the reason implicitly concedes.",
+   "check_2": "weak",
+   "note_2": "A one-space requirement is within the 66314(d)(10)(A) cap for 66314 ADUs, and the listed exemptions track most of 66322(a). The real defect is that the list omits the on-street-permit exemption (66322(a)(4)) and the exemption for an ADU submitted with a new dwelling (66322(a)(6)), and that the item cannot apply to 66323 units. 'Not allowed' overstates it; allowed-with-gaps or unclear would be fairer."
+  },
+  {
+   "item": 94,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "66314(d)(10)(B) lets the city choose where parking goes in setback areas, so confining front-yard parking to an existing driveway is allowed. It matters only for 66314 ADUs where parking may be required at all; under 66314(d)(10)(C) it does not reach 66322-exempt units or 66323 units.",
+   "check_2": "holds",
+   "note_2": "E.6 sits under General Zoning. Under 66314(d)(10)(B), the city determines where parking goes in setback areas, and keeping front-yard parking on the existing driveway still allows tandem driveway parking. It cannot apply to 66323 units or to parking-exempt ADUs."
+  },
+  {
+   "item": 95,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Barring driveway widening in the front yard is a location choice that 66314(d)(10)(B) leaves to the city, and tandem parking on the existing driveway remains available. As with item 94, it applies only where parking may be required.",
+   "check_2": "holds",
+   "note_2": "Barring driveway widening in the front yard is a location rule the city may set under 66314(d)(10)(B), since tandem parking on the existing driveway remains available. The same caveat applies for 66323 units and 66322(a) exemptions."
+  },
+  {
+   "item": 96,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "The cite is off: 66314(a) concerns designating areas, not parking standards. More importantly, 66314(d)(10)(A) guarantees that required spaces may be tandem on a driveway, which usually means backing onto the street, so this rule can conflict with state law. It also cannot apply to 66322-exempt or 66323 units, so unclear is fairer.",
+   "check_2": "weak",
+   "note_2": "The cited 66314(a) language is about designating areas where ADUs are permitted, not about parking design, so the authority is wrong; 66314(b)(1) objective parking standards would be the basis. The reason also misses that a ban on backing onto the street could defeat the tandem driveway parking that 66314(d)(10)(A) expressly allows."
+  },
+  {
+   "item": 97,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A backup-aisle dimension is an objective parking design standard for 66314 ADUs where parking may be required, within the one-space cap. The reason should add that it cannot apply to exempt or 66323 units and cannot defeat tandem driveway parking under 66314(d)(10).",
+   "check_2": "holds",
+   "note_2": "Backup-aisle dimensions are an objective parking design standard under 66314(b)(1) where ADU parking may be required. They cannot be imposed on 66323 units or parking-exempt ADUs."
+  },
+  {
+   "item": 100,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Front, side and rear yards are objective standards for 66314 ADUs, limited by 66321(b)(3) (800 sf with 4-ft side and rear yards, front setbacks included since 2023) and 66314(d)(7), as the reason says. It could have added that 66323 units and conversions get no front or zone setbacks (66323(b), 66314(d)(7)); HCD's 2024 LA letter makes the same point.",
+   "check_2": "weak",
+   "note_2": "Side and rear yards set by zone (often over 4 ft) cannot be applied to a new ADU at all under 66314(d)(7), and no setback can be applied to a conversion. Front setbacks are limited by 66321(b)(3). The item is fine for the main dwelling, but as applied to ADUs the reason's own caveats make 'allowed' too broad, and unclear or a split verdict would be fairer."
+  },
+  {
+   "item": 101,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "Unclear is fair: this is a zoning clearance rule (LAMC 12.22 C20), not a building code rule. 66314(d)(7) bars setbacks for conversions, 66314(d)(6) bars requiring a passageway, and 66323(a)(1)(C) allows only fire-and-safety setbacks for conversion units.",
+   "check_2": "holds",
+   "note_2": "Unclear is fair: a 30-inch clearance fits inside a 4-ft setback, but it could conflict with the no-setback rule for conversions (66314(d)(7)). The reason misses the 66314(d)(6) ban on requiring a passageway, which bears on clear-access rules around an ADU."
+  },
+  {
+   "item": 103,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "The reason mislabels this: LAMC 12.21C1(l) and 12.21.1A8 are zoning-code rules for yards and height districts, not building code, so 66314(d)(8) does not support it. Using a habitable basement to raise required side or rear yards for an ADU would clash with the 4-ft cap (66314(d)(7)) and the 66323 limits, so allowed holds only for the main dwelling; unclear is fairer.",
+   "check_2": "weak",
+   "note_2": "This is a Zoning Code rule (LAMC 12.21C1(l), 12.21.1), not a building-code rule, so 66314(d)(8) is the wrong basis. Counting a basement as a story to enlarge side and rear yards cannot apply to an ADU beyond the 4-ft cap in 66314(d)(7). The rule is fine for the main dwelling only."
+  },
+  {
+   "item": 107,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "Unclear is fair: a street-type determination is a process step, and substandard-street hillside limits might rest on traffic or safety grounds under 66314(a). But a separate zoning review cannot block an 800 sf ADU (66321(b)(3)), and hillside limits cannot be applied to 66323 units.",
+   "check_2": "holds",
+   "note_2": "A street-type determination is an information step. 66314(a) lets a city designate areas by traffic and public safety for 66314 ADUs, but not to block 66323 units, and 66321(b)(3) bars a separate zoning review that would prevent an 800-sf ADU, so unclear fits."
+  },
+  {
+   "item": 108,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "Unclear is defensible, but the reason misses that the Joint Referral Form from City Planning is the kind of separate zoning review 66321(b)(3) forbids where it would block an 800 sf ADU with 4-ft yards. It also misses that floor-area limits cannot touch 66323 units at all (66323(b); HCD handbook).",
+   "check_2": "holds",
+   "note_2": "Correctly flags that hillside RFA limits cannot stop an 800-sf ADU with 4-ft side/rear setbacks (66321(b)(3)). The same subsection also bars a separate zoning review that would do so, which bears on the Planning referral."
+  },
+  {
+   "item": 114,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A garage-to-dwelling door rating is a building code requirement (R302.5.1), and every ADU must meet the building code (66314(d)(8); the handbook says 66323 units must too).",
+   "check_2": "holds",
+   "note_2": "This item sits under Part III.A's attached garage/carport requirements (R302.5.1). It is a local building-code requirement allowed by 66314(d)(8)."
+  },
+  {
+   "item": 115,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Fire-resistance of a detached U occupancy's walls near a property line is a building code rule (Table R302.1), which ADU law leaves in place.",
+   "check_2": "holds",
+   "note_2": "Fire-resistance of walls near property lines is a building-code rule (Table R302.1), and it governs the detached garage (U occupancy), not the ADU's setback. It is consistent with 66314(d)(8) and 66323(a)(1)(C)."
+  },
+  {
+   "item": 118,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Grade-plane calculation under Section 202 is a building code measurement, allowed under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Grade-plane calculation under CBC Section 202 is a building-code measurement under Part III.B, allowed by 66314(d)(8)."
+  },
+  {
+   "item": 130,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Smoke alarms (R314) are building code life-safety requirements that apply to ADUs.",
+   "check_2": "holds",
+   "note_2": "Smoke alarm placement is a building-code life-safety rule under Part III.E, allowed by 66314(d)(8)."
+  },
+  {
+   "item": 139,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "One-hour protection of enclosed space under stairs (R302.7) is a building code requirement.",
+   "check_2": "holds",
+   "note_2": "Fire protection for enclosed space under stairs is a building-code rule (Part III.F), allowed by 66314(d)(8)."
+  },
+  {
+   "item": 161,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Minimum sill height for openable windows (R312.2.1) is a building code fall-protection rule.",
+   "check_2": "holds",
+   "note_2": "Minimum window-sill height for fall protection is a building-code requirement under Part III.H, allowed by 66314(d)(8)."
+  },
+  {
+   "item": 164,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Listing and certification of factory-built fireplaces (with the Green Building Code note) are building code requirements that apply to ADUs.",
+   "check_2": "holds",
+   "note_2": "Listing data for a factory-built fireplace is a building-code product-approval requirement, allowed by 66314(d)(8)."
+  },
+  {
+   "item": 177,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Requiring an LA City Research Report number shows approval of products under the local building code, which ADU law leaves in place under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "A Los Angeles Research Report number for an approved product or system is part of the local building-code approval process that 66314(d)(8) preserves."
+  },
+  {
+   "item": 178,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Wet-stamping engineered sheets and calculations is a building and licensing requirement that ADU law does not restrict. Strictly, the professional-licensing rules, not 66314(d)(8), are its source.",
+   "check_2": "weak",
+   "note_2": "ADU law does not bar this, but the stamping duty comes from state professional licensing law, which the building code defers to, not from the building code itself. That licensing law generally exempts conventional wood-frame dwellings, so applying the item to all ADU plan sheets could overreach; it holds where calculations or engineered design are actually submitted."
+  },
+  {
+   "item": 182,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Engineered design of the vertical and lateral force-resisting system is a building code structural requirement.",
+   "check_2": "holds",
+   "note_2": "Engineered design of the lateral-force-resisting system, where the design is not conventional, is a structural building-code requirement allowed by 66314(d)(8)."
+  },
+  {
+   "item": 184,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Showing framing member sizes, spacing and direction is a building code plan requirement.",
+   "check_2": "holds",
+   "note_2": "Framing member size and spacing is a basic structural building-code plan requirement under Part III.J, allowed by 66314(d)(8)."
+  },
+  {
+   "item": 185,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Shear wall elevations and load-path details are structural building code requirements.",
+   "check_2": "holds",
+   "note_2": "Shear-wall elevations and load-path details are structural building-code requirements, allowed by 66314(d)(8)."
+  },
+  {
+   "item": 189,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Special inspection under Section 1704 is a building code requirement.",
+   "check_2": "holds",
+   "note_2": "Special inspection under CBC 1704 is a building-code requirement, allowed by 66314(d)(8)."
+  },
+  {
+   "item": 195,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A note requiring compliance with the Wood Frame Prescriptive Provisions is a building code requirement.",
+   "check_2": "holds",
+   "note_2": "A plan note requiring compliance with LA's Wood Frame Prescriptive Provisions under Part III.K is a local building-code requirement, allowed by 66314(d)(8)."
+  }
+ ]
+}

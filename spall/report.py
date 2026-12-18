@@ -274,12 +274,15 @@ def third_md() -> list[str]:
             n = sum(c.values())
             rate[m] = c["holds"] / n if n else 0
             prow.append([lab, str(n), f"{c['holds']} ({_pct(c['holds'], n)})", str(c["weak"]), str(c["wrong"])])
-        a, b = cnt["pairs"]["holds"], sum(cnt["pairs"].values()) - cnt["pairs"]["holds"]
-        c_, d = cnt["full"]["holds"], sum(cnt["full"].values()) - cnt["full"]["holds"]
+        hr = lambda m: (cnt[m]["holds"], sum(cnt[m].values()) - cnt[m]["holds"])
+        tests = [("per pair against whole library (planned)", "pairs", "full"),
+                 ("topic run against per pair", "topics", "pairs"),
+                 ("topic run against whole library", "topics", "full")]
+        lines = [f"* {lab}: p = {_fmt_p(_fisher_p(*hr(x), *hr(y)))}" for lab, x, y in tests if cnt[x] and cnt[y]]
         md += ["### Precision: a random sample checked by reviewers", "",
                meta.get("what", ""), "",
                _md_table(["Run", "Checked", "Holds up", "Weak", "Wrong"], prow), "",
-               f"Two-sided Fisher exact test, holds up against the rest: p = {_fmt_p(_fisher_p(a, b, c_, d))}.", ""]
+               "Two-sided Fisher exact tests, holds up against the rest:", ""] + lines + [""]
     # reach
     if rate:
         mk = {"Per pair, run 1": "pairs", "Whole library, run 1": "full", "Whole library by topic, run 1": "topics"}

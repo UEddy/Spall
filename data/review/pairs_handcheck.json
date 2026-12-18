@@ -1,0 +1,1210 @@
+{
+ "what": "40 kept matches drawn at random from each of three sweep runs (per pair run 1, whole library run 1, whole library by topic run 1; scripts/sample_third.py, seed 20261219, as BLIND_TEST_PLAN.md sets out). The 120 matches were shuffled together and split into 8 batches; each batch went to a separate Claude reviewer who was not told which run any match came from and checked it against the full city text, the HCD letter and the statute with data/review/handcheck_rubric.md. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "sample": {
+  "seed": 20261219,
+  "per_mode": 40
+ },
+ "items": [
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "9-3.501.1(f)(7)(D)",
+   "letter_doc": "thousand-oaks-adu-findings-060126",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "San Juan Capistrano's JADU deed restriction carries the two statutory items plus a clause letting the owner remove it once the JADU is eliminated, and an enforcement clause. HCD struck Thousand Oaks' owner-occupancy term as an extra burden; a removal mechanism is also beyond the two items, but it relieves the owner rather than adding a requirement, so HCD's objection fits only loosely."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.030",
+   "letter_doc": "menifee-adu-findings-063025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Canyon Lake permits ADUs only in single-family and multifamily residential zones and says nothing about mixed-use zones, the same omission HCD found in Menifee. Section 9.32.150(b) names mixed-use zones only for 66323 by-right units, so other ADUs are still left out."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.100(b)",
+   "letter_doc": "simi-valley-adu-findings-102925",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Canyon Lake requires any separate entrance to be on the side or rear, bars it from the front, and adds 'whenever possible' toward interior yards, with no limit to 66314 units. That matches the Simi Valley rule HCD rejected as an added standard on 66323 units with subjective exception language."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.14(a)",
+   "letter_doc": "modesto-adu-11272023",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "Colusa allows a JADU on any lot allowing single-family or multifamily dwellings, but only where the lot holds one single-family detached dwelling. That is close to Modesto's rule, but 66323(a)(1) now requires ministerial approval of a JADU on any lot with a single-family dwelling in a residential or mixed-use zone, so HCD's single-family-zone-only reasoning may not apply in the same way."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050 H.9.d",
+   "letter_doc": "oakland-adu-findings-121025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "Pleasant Hill requires matching the 'dominant roof slope' but defines it as the slope shared by the largest portion of the roof, which is measurable. HCD rejected Oakland's undefined 'predominant' and 'visually similar' as subjective; Pleasant Hill's defined term is objective."
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "18.48.150(f)(1)(B)-(C)",
+   "letter_doc": "oceanside-adu-findings-061726",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Colton caps attached ADUs at 75 percent of the primary dwelling's floor area and only guarantees 800 square feet, so the cap can push a unit below 850 or 1,000 square feet. That is the percentage rule HCD told Oceanside to remove or qualify under 66321(b)(2)."
+  },
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080(E)(2)(E)",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Arcadia's height-measurement sentence is word for word the San Bernardino text HCD rejected for not using the CBSC grade-plane definition of building height."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040.D.1",
+   "letter_doc": "glendale-adu-findings-120723",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Santa Barbara allows only one ADU or JADU per lot. Its subsection L exception lets a single-unit lot choose one of four configurations, the only combination being a JADU plus a detached ADU, so a converted ADU plus a detached ADU plus a JADU is barred. That is the one-category limit HCD rejected in Glendale."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050 G.9.a",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Pleasant Hill exempts only ADUs under 750 square feet, not measured as interior livable space, and G.9.c charges fees on ADUs of 750 square feet or more. HCD rejected San Bernardino's same 'less than 750' threshold because it leaves units of exactly 750 square feet exposed."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.080(a)",
+   "letter_doc": "ross-adu-findings-053124",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Canyon Lake limits attached ADUs to 16 feet, and the rest of the section gives no 25-foot or primary-dwelling-height allowance for attached units. HCD told Ross a 16-foot limit for all ADUs violates 66321(b)(4)(D)."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "SMC 30.185.040.N",
+   "letter_doc": "oceanside-adu-findings-061726",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Before a building permit, Santa Barbara requires a recorded agreement for every ADU and JADU covering sale, rental and owner occupancy under subsection E. HCD found Oceanside's covenant to be a barred added standard for ordinary ADUs and too broad for JADUs."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "18.13.050 F.1",
+   "letter_doc": "alameda-cou-adu-findings-043025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "Gardena limits the conversion setback exemption to a 'legally existing' accessory structure, while 66314(d)(7) has no such qualifier. HCD's Alameda County finding struck 'legal' from a different rule, the eligibility of structures for conversion ADUs. The reasoning carries over by analogy, but it is not the same rule."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.K.8.a",
+   "letter_doc": "dana-point-adu-nov-081325",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "La Habra requires one parking space per ADU with bedrooms in its general ADU standards, and K.8.b.iii already exempts ADUs within a residence or accessory structure. Subsection N approves 66323 units 'notwithstanding any other provision of this section' and does not refer to parking, unlike Dana Point, whose 66323 paragraph cross-referenced the parking rule. HCD's objection applies only partly."
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.060 G.5",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Winters' 10-foot minimum interior dimension and 7-foot wall height rule is word for word the San Bernardino text HCD said was a local zoning rule stricter than the Residential Code."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "(g)(8)",
+   "letter_doc": "santa-clarita-adu-03242023",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "San Juan Capistrano bars ADUs within 200 feet of a General Plan ridgeline, a no-ADU area not tied to water, sewer, traffic or safety findings. HCD rejected the same kind of designation in Santa Clarita. Subsection (g) applies only to Type 2 (66314) ADUs, so HCD's point about 66323 units does not apply, but its main objection does."
+  },
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080 C.5.a",
+   "letter_doc": "san-bruno-adu-findings-082826",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Arcadia's JADU definition caps the unit at 'no more than 500 square feet in size' without tying the measure to interior livable space, the same wording HCD told San Bruno to change to match Gov. Code 66313(d). Arcadia defines 'livable space' elsewhere but does not use it in the JADU size limit."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040.L.1.b",
+   "letter_doc": "cupertino-adu-findings-04242025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Subsection L covers the 'special' ADUs and JADUs (the 66323-type converted, detached and combination units), and L.1.b makes them otherwise comply with the base-zone development standards. That is the subjection of 66323 units to underlying zoning that HCD rejected in Cupertino; the 'except as otherwise specified' carve-out covers only the size, height and open-yard items listed in L."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.050.N",
+   "letter_doc": "sacramento-adu-findings-081826",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "East Palo Alto applies the Secretary of the Interior's Standards to any ADU 'within a historic site', but the chapter never defines 'historic site', and its purpose clause ties historic protection to the California Register. It may reach locally designated sites as Sacramento's resolution did, but the text does not show that clearly."
+  },
+  {
+   "city_doc": "downey-ord-26-1544",
+   "city_section": "9414.10 c)2)i",
+   "letter_doc": "santa-cruz-adu-findings-020624",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Downey bars ADUs from the front setback and allows an 800 sq ft ADU there only after the applicant proves, with plans and a City inspection, that it is physically infeasible elsewhere on the lot. That is the feasibility condition HCD told Santa Cruz the statute does not allow."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "18.13.050.F.3",
+   "letter_doc": "simi-valley-adu-findings-102925",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "Gardena's general development regulations require six feet between an ADU and all other buildings, but 18.13.060.A requires ministerial approval of the 66323 unit types 'notwithstanding any other provision of this chapter', with only fire-and-safety setbacks or four-foot setbacks. So the separation rule likely does not reach the 66323 units HCD's Simi Valley finding was about."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.K.5.b",
+   "letter_doc": "needles-adu-findings-072224",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "La Habra requires every ADU to have kitchen and bathroom facilities separate from the primary dwelling, the same effect as Needles' 'separate kitchen and bathroom' rule that HCD said wrongly excludes efficiency units with partial facilities. La Habra's definition names efficiency units as ADUs but gives this standard no exception for them."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.060 E",
+   "letter_doc": "dana-point-adu-nov-081325",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto requires the applicant to replace the house's off-street parking when a JADU is created in an attached garage. HCD told Dana Point that Gov. Code 66334(a) forbids exactly that replacement parking."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.07(c)",
+   "letter_doc": "oakland-adu-07052023",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Colusa caps an internal-conversion ADU at 45 percent of the house's habitable space and 1,200 sq ft, and a converted accessory structure at 1,200 sq ft, with no exception for 66323 conversion units. HCD told Oakland that size maximums do not apply to converted units under the by-right provision."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.090(h)",
+   "letter_doc": "oceanside-adu-findings-061726",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "Canyon Lake imposes a uniform four-foot side and rear setback on staircases and landings for new or existing second-story ADUs, like Oceanside's rule. But 9.32.150 lets 66323 units skip this chapter's permit and get building-permit-only approval with setbacks 'sufficient for fire and safety', so HCD's objection about conversion ADUs may not apply the same way."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050.D.4.c",
+   "letter_doc": "san-carlos-adu-findings-050626",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "Pleasant Hill's efficiency-kitchen definition adds a removable, six-lineal-foot kitchen with at least 30 sq ft of shelf space, which goes beyond 66333(f)'s 'reasonable size'. HCD's San Carlos finding names 'JADU kitchen requirements' only in general terms and does not say what San Carlos required, so the match is related but not shown to be the same rule."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "18.13.050.H.1",
+   "letter_doc": "dana-point-adu-nov-081325",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "Gardena's general parking rule requires one space per ADU with a bedroom. Conversions are exempt under H.6.c, and 18.13.060.A approves 66323 units 'notwithstanding any other provision of this chapter'. Dana Point, by contrast, put parking inside its 66323 subsection, so the overlap is uncertain."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040.D.1",
+   "letter_doc": "port-hueneme-adu-ta-012424",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "D.1 allows only one ADU or JADU per lot. Its 'however' sentence allows more under subsection L, but L.2 still limits a single-unit lot to one of four options, at most a JADU plus one detached ADU. That still bars the converted ADU + detached ADU + JADU combination HCD told Port Hueneme the statute requires."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.K.2",
+   "letter_doc": "coronado-adu-findings-121025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "La Habra requires every ADU to use the primary unit's roof style. But 18.12.150.N.1 requires ministerial approval of 66323 units 'notwithstanding any other provision of this section', and Coronado's finding turned mainly on its standard being subjective (same architectural style and material quality), so the rules are related but not the same."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.M.8.c",
+   "letter_doc": "napa-county-adu-findings-02182025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "La Habra's rental-term clause is part of the deed restriction for JADUs, which Gov. Code 66333(c) requires (for no separate sale and the unit's size and attributes). Napa's finding applied 66315's bar on extra standards to an ADU covenant, a different unit type under a different statute. Adding a rental term to a JADU deed restriction may still go beyond 66333(c), but HCD's reasoning does not carry over directly."
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.060 G.6",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Winters' text is word for word the same as San Bernardino's direct-line-of-sight ban on ADU windows and doors, with the same fencing, landscaping or privacy-glass screening option. HCD found that standard ambiguous, not objective and unreasonable."
+  },
+  {
+   "city_doc": "san-diego-o-21989",
+   "city_section": "§141.0302(b)(8)(C)",
+   "letter_doc": "calabasas-adu-findings-05042026",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "San Diego makes ADUs follow the base and overlay zone's overall height limit and sets no flat ADU cap. Calabasas was faulted for a flat 16-ft detached cap that left out the higher transit and multistory allowances. San Diego's rule would only conflict where a zone's limit falls below 16–20 ft, and the text doesn't show that."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.K.6.c",
+   "letter_doc": "dana-point-adu-nov-081325",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "wrong",
+   "note": "La Habra does cap a new attached ADU at 50% of the primary dwelling. But section 18.12.150.L waives size standards, including 'size based on a percentage of the primary dwelling', as needed to allow an 800 sq ft ADU. So the city already gives the protection HCD asked Dana Point to add."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "9-3.501.1(g)(6)(F)",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "San Juan Capistrano requires fencing, landscaping or privacy glass to block a 'direct line of sight' from ADU windows to neighboring homes. That is the same undefined screening standard HCD found subjective and unreasonable in San Bernardino's ordinance."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "E.3.b",
+   "letter_doc": "santa-cruz-adu-findings-020624",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "Santa Barbara requires owner occupancy for RS-zone ADUs submitted on or after Jan 1, 2025, like the Santa Cruz rule HCD rejected. But it adds 'unless otherwise prohibited by state law', and state law (66315) does prohibit it, so the clause may never take effect. HCD's objection doesn't apply in quite the same way."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.C.6",
+   "letter_doc": "san-carlos-adu-findings-050626",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "wrong",
+   "note": "La Habra's pathway for unpermitted ADUs built before 2020 (C.1–C.5) has no end date. The 'until January 1, 2030' in C.6 only covers a separate statement issued with a notice to correct, which delays enforcement by five years. San Carlos was faulted for putting a sunset on the 66311.7 pathway itself, which La Habra does not do."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050 G.8.d",
+   "letter_doc": "san-juan-capistrano-adu-findings-081126",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Pleasant Hill's required JADU deed restriction must state that it can be removed if the JADU is eliminated, and it adds an enforcement term. This is the same extra wording HCD told San Juan Capistrano to take out, because 66333(c) allows only the two listed items."
+  },
+  {
+   "city_doc": "san-diego-o-21989",
+   "city_section": "§141.0302(c)(4)(B)",
+   "letter_doc": "san-juan-capistrano-adu-findings-081126",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Under a 'Gross Floor Area' heading, San Diego caps JADUs at 500 square feet, and the ordinance never uses 'interior livable space'. That is the square-footage wording HCD told San Juan Capistrano to change to 'square feet of interior livable space'."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "H.8.b.ii",
+   "letter_doc": "oakland-adu-findings-121025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "A new detached ADU in Santa Barbara's front yard must be screened 'in a manner designed to blend into the surrounding architecture or landscape, so as to minimize visibility ... to the casual observer as viewed from the street.' Like Oakland's rules based on visibility from the right of way, this is a subjective visibility test that HCD found non-objective."
+  },
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080(E)(6)(A)",
+   "letter_doc": "san-juan-capistrano-adu-findings-081126",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Arcadia's text is word for word the San Juan Capistrano provision HCD rejected: ADUs created on or after Jan 1, 2020 are exempt from owner occupancy. This implies older ADUs may be subject to it, which 66315 prohibits."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "18.13.050.G.1",
+   "letter_doc": "coronado-adu-findings-121025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "wrong",
+   "note": "G.1 is only the 16-ft baseline. The next items, G.2 and G.3, allow 18 ft within half a mile of transit (plus 2 ft for roof pitch) and 18 ft on multistory multifamily lots. Gardena includes the transit height allowance that Coronado was told to add."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040.H",
+   "letter_doc": "hermosa-beach-adu-findings-122925",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Santa Barbara applies its architectural design criteria to 'all accessory dwelling units or junior accessory dwelling units', and the special (66323-type) ADU subsection does not exempt them. HCD faulted Hermosa Beach for exactly this: design requirements that did not exempt 66323 units."
+  },
+  {
+   "city_doc": "alameda-county-adu-2026",
+   "city_section": "17.55.080.2.b",
+   "letter_doc": "ojai-adu-ta-100825",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "Alameda County caps attached ADUs at 50% of the primary dwelling and guarantees at least 850 sq ft but not 1,000 sq ft for units with two or more bedrooms. The handbook says that is inconsistent with 66321(b)(2). But the Ojai letter is a general technical-assistance summary of the law, not a finding against a similar percentage cap."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.070 A.3",
+   "letter_doc": "calabasas-adu-findings-05042026",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto says outright that ADU review has no appeal process, and its review-authority table also lists no appeal. Calabasas was faulted for leaving out the written appeal of incompleteness or denial decisions that 66317(d)(1) requires."
+  },
+  {
+   "city_doc": "downey-ord-26-1544",
+   "city_section": "9414.14(a)(1)",
+   "letter_doc": "alameda-cou-adu-findings-043025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Downey requires one off-street space for every ADU, with only the listed location-based exemptions and none for studios or zero-bedroom units. HCD told Alameda County this conflicts with the cap of one space per unit or per bedroom, whichever is less."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.050 J.1",
+   "letter_doc": "coronado-adu-findings-121025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto requires attached ADUs to use the same architectural style as the primary dwelling and materials of the same or better quality. That is nearly word for word the Coronado standard HCD called subjective, and the 'unless it would prevent the ADU' caveat doesn't make it objective."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "9-3.501.1(g)(2)(B)",
+   "letter_doc": "oakland-adu-findings-121025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "San Juan Capistrano lets a Type 2 ADU encroach into the 30-foot front setback only if the front yard is the only lawful location on the lot. That is the same 'no other placement option' prerequisite HCD told Oakland section 66321(b)(3) does not allow; the general statement in (g)(1)(C) does not remove it."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050 H.8.c",
+   "letter_doc": "menifee-adu-findings-063025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "The no-replacement rule covers only a garage, carport or covered parking structure and leaves out uncovered parking spaces. No other part of the ordinance fills that gap. This is the same omission HCD told Menifee to fix under 66314(d)(11)."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.090(d)",
+   "letter_doc": "simi-valley-adu-findings-102925",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "Canyon Lake sets a fixed 5-foot building separation and a 4-foot eave separation for new ADUs, the same kind of rule as Simi Valley's 6-foot separation. But HCD's objection covers only 66323 units, and section 9.32.150 gives those units a building-permit-only path that lists its own standards. That path may keep 9.32.090(d) from applying to them."
+  },
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080(E)(6)(B)",
+   "letter_doc": "coronado-adu-findings-121025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Arcadia requires owner occupancy for all JADUs, with an exception only for government agency, land trust or housing organization owners. Like Coronado, it requires owner occupancy even when the JADU has its own sanitation facilities, which 66333(b) exempts."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "Ordinance Section 7",
+   "letter_doc": "upland-adu-findings-070825",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "This is a standard severability clause that keeps the rest of the ADU ordinance valid if part of it is held invalid. That is the same kind of clause HCD told Upland to remove under 66316's null-and-void rule."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "18.13.025.F",
+   "letter_doc": "san-carlos-adu-findings-050626",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "Gardena's 2030 date applies only to the notice offering a five-year delay of enforcement, which looks like San Carlos's sunset provision. But Gardena's 66311.7 protections for pre-2020 unpermitted ADUs (subsections A-E) have no sunset. So the claim that the legalization protections carry a 2030 sunset overstates the problem."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "Ordinance No. 983, Section 4",
+   "letter_doc": "dana-point-adu-nov-081325",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Section 4 is a severability clause that keeps the remaining portions of the ADU ordinance in force if any part is invalidated. This is the same kind of clause HCD told Dana Point to delete as conflicting with 66316."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040.H.8.b.i",
+   "letter_doc": "dana-point-adu-nov-081325",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "The one-story, under-17-foot cap applies only to a new detached ADU placed in the front yard that is not built over a garage. Elsewhere, ADU height follows the primary dwelling's height or stories, or 17 feet, whichever is greater. Dana Point's rule limited all detached ADUs to one story, so this is a narrower, location-based limit, and the cited attached-ADU height clause does not fit a detached unit."
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.060 I",
+   "letter_doc": "burlingame-adu-findings-041124",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Winters limits every non-attached ADU under 17.98.060 (non-66323 units) to one story, though the detached height limits are 16 to 20 feet. This matches Burlingame's one-story limit on detached ADUs, which HCD rejected because 66321(b)(4) contemplates two-story ADUs."
+  },
+  {
+   "city_doc": "san-diego-o-21989",
+   "city_section": "141.0302(d)(9)(A)",
+   "letter_doc": "san-clemente-adu-ta-02272026",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "The quoted text is one condition for waiving a fee in San Diego's optional ADU Home Density Bonus program: affordable ADUs that are deed restricted are left out of the fee calculation. It does not impose a deed restriction on ADUs as a standard, which is what HCD's note to San Clemente addresses."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "Section 8",
+   "letter_doc": "upland-adu-findings-070825",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Section 8 of the ADU ordinance is a standard severability clause that keeps the remaining portions valid if any part is held invalid. That is the same kind of clause HCD told Upland to remove under 66316."
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "18.48.150(i)",
+   "letter_doc": "glendale-adu-nov-061924",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "The Glendale letter is a procedural notice that the city's response did not address HCD's findings. It does not reject any conditional use permit rule. Colton's CUP is also an optional extra path for ADUs that do not meet the objective standards, not a discretionary step required for compliant ADUs."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.20(b)",
+   "letter_doc": "south-pasadena-adu-ta-02272026",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Colusa's required deed restriction makes owner occupancy a condition of every JADU, with an exception only for government, land trust or nonprofit owners. It requires owner occupancy even when the JADU has separate sanitation, which 66333(b) and HCD's South Pasadena note exclude."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "18.13.060(A)(1)",
+   "letter_doc": "san-bruno-adu-findings-082826",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "Gardena repeats the same 'single-family dwelling or accessory structure' wording, with a 150-square-foot expansion, that HCD said wrongly suggested San Bruno JADUs could be built in accessory structures. However, (A)(1)(d) sends JADUs to 18.13.070, which allows them only in a single-family dwelling, including an attached garage. That cross-reference reduces the conflict."
+  },
+  {
+   "city_doc": "morro-bay-doc-21222",
+   "city_section": "17.30.040.D.1.a",
+   "letter_doc": "alameda-cou-adu-findings-043025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Morro Bay caps all detached ADUs at 1,000 or 1,200 square feet and makes no exception for the up-to-eight detached ADUs on multifamily lots that it allows in C.2.a. This is the same omission of the 66323(a)(4) no-size-limit exception that HCD found in Alameda County."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050.H.9.c",
+   "letter_doc": "burlingame-adu-findings-041124",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "Pleasant Hill bars an ADU entrance on the same side as the main entrance unless screened, but subsection H applies only to locally regulated (Class 2) ADUs and guarantees an 800 sf unit with 4-ft setbacks. HCD's Burlingame finding was about JADU entrances (which State JADU law requires) and units under 66323, so the reasoning carries over only loosely, and the screening option softens the limit."
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "Colton Mun. Code § 18.48.150(e)(2)(E) (Accessory Dwelling Units)",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Colton measures ADU height from existing legal grade to the peak of the structure. HCD told San Bernardino to replace this kind of grade-to-peak definition with the CBSC definition (grade plane to the average height of the highest roof surface)."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050 D.4",
+   "letter_doc": "piedmont-adu-041023",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "Pleasant Hill's efficiency kitchen sets a fixed minimum of 30 sq ft of shelf space on top of the statute's 'reasonable size' cabinets, which is an add-on to the statutory list. HCD's Piedmont objection was to extra appliances (a cooktop and space for a refrigerator), so this is a different component, and the statute does mention cabinets."
+  },
+  {
+   "city_doc": "berkeley-ord-7983",
+   "city_section": "Table 23.306-1",
+   "letter_doc": "santa-clarita-adu-sb9-findings-121025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Berkeley's table allows only 1 ADU on a lot with more than one single-family dwelling. HCD told Santa Clarita that such lots must get one converted ADU, one 800 sf detached ADU and one JADU."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "9-3.501.1(f)(1)(A)(iv)",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "San Juan Capistrano requires JADU compliance with 'sections 66333 – 66339', the same range HCD told San Bernardino to widen to all of Article 3, which now includes 66339.5."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050 J.2.a",
+   "letter_doc": "colusa-adu-findings-072426",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Pleasant Hill protects unpermitted ADUs and JADUs only if they were built before January 1, 2018, not 2020 as 66311.7 requires. That wrong date is one of HCD's grounds against Colusa. Pleasant Hill does cover JADUs and uses the 17920.3 denial standard, so only the date ground carries over."
+  },
+  {
+   "city_doc": "downey-ord-26-1544",
+   "city_section": "9414.08(b)(2)",
+   "letter_doc": "alameda-cou-adu-findings-043025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Downey caps an attached ADU at 800 sf or 50% of the existing primary dwelling, whichever is more, which allows a cap of 800 sf, below the 850/1,000 sf floor in 66321(b)(2). That is the same 800 sf ground HCD raised against Alameda County. Downey applies the 50% only to existing dwellings, so HCD's other ground (applying the 50% to proposed dwellings) does not carry over."
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "18.48.150(e)(8)(D)",
+   "letter_doc": "san-juan-capistrano-adu-findings-081126",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Colton's deed restriction for ADUs and JADUs has the same removal clause (and the same enforcement clause in (E)) that HCD told San Juan Capistrano to drop from JADU deed restrictions under 66333(c)."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040.E.2",
+   "letter_doc": "coronado-adu-findings-121025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "Santa Barbara requires rentals of at least 31 days, which is the 'longer than 30 days' the statute requires for JADUs and 66323 ADUs. It is only one day stricter than 66315 allows for other ADUs. HCD's Coronado objection was to a six-month minimum, so the overlap is marginal."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.150(b)(1)",
+   "letter_doc": "coronado-adu-findings-121025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Canyon Lake's ministerial list allows 'One ADU or JADU' in existing or proposed space. Only the detached ADU may be added to a JADU, so a converted ADU and a JADU together are barred. This is the same either/or limit HCD told Coronado to replace with all 66323 combinations."
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "Section 17.98.060 H",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Winters has word for word the rule that an ADU within 600 feet of a California Register property must not be visible from any public right-of-way. HCD called this arbitrary and burdensome in San Bernardino's ordinance. In both ordinances it applies only to locally regulated ADUs."
+  },
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080(F)(10)",
+   "letter_doc": "lawndale-adu-findings-091526",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Arcadia limits non-66323 ADUs (other than attached ones) to one story, although its height rules allow detached ADUs of 18 to 20 ft. HCD told Lawndale it may not cap ADUs at one story where two stories fit within the height limit and the building code."
+  },
+  {
+   "city_doc": "berkeley-ord-7983",
+   "city_section": "Table 23.306-2 (ADU Development Standards), Berkeley Municipal Code 23.306.030(A)",
+   "letter_doc": "roseville-adu-findings-010626",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "Berkeley's Hillside Overlay sets the same 850/1,000 sf caps with no exception in the table. But 23.306.040(A)(2) says a Zoning Certificate shall not be denied for an ADU or JADU that complies with Gov. Code 66323, which serves as the 66323 carve-out HCD said Roseville lacked."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050.D.1",
+   "letter_doc": "san-marino-adu-findings-8262024",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Pleasant Hill's ADU definition requires the unit to be 'on the same parcel as the single-family primary dwelling unit', which is the same wording HCD told San Marino to widen to multifamily dwellings. San Marino's ordinance also had multifamily ADU sections, as Pleasant Hill's does, and HCD still flagged the definition."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "G.4",
+   "letter_doc": "la-mesa-adu-ta-05112026",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "Pleasant Hill allows ADU and JADU rentals of '30 days or longer', which conflicts with 66333(g)'s 'longer than 30 days' for JADUs. However, the La Mesa letter is general technical assistance listing changes in the law, not a finding that rejected a matching La Mesa rule."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.06(a)",
+   "letter_doc": "napa-county-adu-findings-060126",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "Colusa's 800 sq ft guarantee does say 16 feet and 'all other local development standards' without interior livable space, like Napa's text. But Colusa's own height section 49.08 separately allows 18 feet near transit or with a multistory multifamily dwelling and 25 feet for attached ADUs, so the 16-foot cap HCD objected to is not the city's actual height limit."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.090(a)",
+   "letter_doc": "needles-adu-findings-072224",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Canyon Lake requires a five-foot side and rear setback for ADUs on top of a garage, and nothing in the section cuts it back to four feet. HCD told Needles that a five-foot setback for ADUs above a garage violates the four-foot cap in 66314(d)(7)."
+  },
+  {
+   "city_doc": "downey-ord-26-1544",
+   "city_section": "Section 9414.08 c)3)",
+   "letter_doc": "alameda-cou-adu-findings-043025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "c)3) gives the existing-setback exemption to conversions of 'permitted structures', but the next item c)4) lets unpermitted accessory structures keep their nonconforming setbacks in an ADU conversion unless they threaten health and safety. So Downey largely does not make permitting a prerequisite, and HCD's Alameda objection (to a 'legal structure' requirement in the ADU definition) only partly applies."
+  },
+  {
+   "city_doc": "alameda-county-adu-2026",
+   "city_section": "17.55.080.2.b",
+   "letter_doc": "oceanside-adu-findings-061726",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Alameda County caps attached ADUs at 50% of the primary dwelling and guarantees only 850 sq ft of interior livable space when 50% is smaller, with no 1,000 sq ft guarantee for two or more bedrooms. HCD told Oceanside the 50 percent rule must not limit an ADU below 850 or 1,000 sq ft by bedroom count, so the two-bedroom gap is the same defect."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040 L.3.b",
+   "letter_doc": "napa-county-adu-findings-02182025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "On lots with two or more existing units, Santa Barbara's special-ADU rules allow 'no more than two' new detached ADUs. HCD told Napa that 66323(a)(4)(A)(ii) now allows up to eight on lots with existing multifamily dwellings. The 2020 ordinance predates SB 1211 but still conflicts with current law."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.06(d)",
+   "letter_doc": "anaheim-adu-ta-05082026",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "Colusa measures ADU setbacks from the future street width in its circulation element. That is a setback standard, a type HCD's Anaheim letter lists as allowed under 66314, not a requirement to dedicate land or build improvements. It shares the road-widening goal, but HCD's prohibition does not apply directly."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.080.B.1",
+   "letter_doc": "coronado-adu-findings-121025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto exempts from impact fees only ADUs 'less than 750 square feet in size' and charges units of 750 or more, with no interior livable space measure and no JADU exemption. This is the same wording HCD told Coronado to change to '750 sq ft or less of interior livable space' (and 500 for JADUs). The only qualifier is a general clause saying state law supersedes."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "18.13.050.F.1",
+   "letter_doc": "west-sacramento-adu-findings-04072026",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Gardena gives the conversion setback exemption only to a 'legally existing' accessory structure. HCD told West Sacramento the exemption must cover any accessory structure and must allow conversion of unpermitted structures. Gardena's general no-denial rule for unrelated unpermitted structures does not cure this."
+  },
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080(E)(7)(D)",
+   "letter_doc": "san-juan-capistrano-adu-findings-081126",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Arcadia's required JADU deed restriction must state that it may be removed if the JADU is eliminated, and must include an enforcement clause. This is the same wording HCD told San Juan Capistrano to remove, because 66333(c) limits the deed restriction to the sale prohibition and the size and attributes restriction."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.090(a)",
+   "letter_doc": "covina-adu-findings-060226",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Canyon Lake requires five feet, not four, for ADUs on top of a garage, which is an upper-story ADU. HCD told Covina that 66314(d)(7) allows no larger setbacks or stepbacks above the first floor. Covina's rule covered all two-story ADUs, but the defect and the legal reason are the same."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "Section 5",
+   "letter_doc": "san-carlos-adu-findings-050626",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Section 5 defines 'local building codes' by reference to Gov. Code 65852.2, and the ordinance cites 65852.2 and 65852.22 elsewhere too. HCD told San Carlos these sections were repealed and renumbered by SB 477 and the references must be corrected. The 2020 ordinance was correct when adopted but is now out of date in the same way."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.010",
+   "letter_doc": "san-carlos-adu-findings-050626",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto defines a JADU as 'no more than 500 square feet in size', and 18.96.060.B repeats this, with no interior livable space measure. HCD told San Carlos to add 'interior livable space' to the same definition under amended 66313(d). (The match's why_same wrongly says the statute also uses raw size, but the match itself holds.)"
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "Ordinance Section 8",
+   "letter_doc": "ukiah-adu-findings-04242025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto's ADU ordinance has a standard severability clause that keeps the rest of the ordinance in force if part is held invalid. HCD told Ukiah to remove the same kind of clause as inconsistent with 66316's rule that a noncompliant ordinance is null and void."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "D.1",
+   "letter_doc": "burlingame-adu-findings-041124",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "The quote leaves out D.1's next sentence, which allows multiple units under subsection L's special-ADU rules. The remaining problem is in L.2: single-unit lots get only 'one of' the listed options, at most a JADU plus one detached ADU, not the converted ADU plus detached ADU plus JADU that HCD told Burlingame are required. The issue is related but sits mainly in another section."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "F.2",
+   "letter_doc": "glendale-adu-findings-120723",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "wrong",
+   "note": "Santa Barbara's minimums expressly allow an efficiency unit at 150 sq ft (and 150 sq ft for conversions), and set 220 and 400 sq ft only for studio and other units. HCD's Glendale objection was to general 600-1,000 sq ft dwelling minimums that would rule out efficiency units, and 66321(b)(1) only bars minimums that prohibit an efficiency unit. So the city text complies on this point."
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "Section 6 (Severability)",
+   "letter_doc": "ukiah-adu-findings-04242025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Winters' ADU ordinance has a standard severability clause that keeps the remaining portions in force if any part is held invalid. That is the same clause HCD told Ukiah to remove because Gov. Code 66316 makes a non-compliant ADU ordinance void as a whole."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "Section 9-3.501.1(h)(1)(A)",
+   "letter_doc": "san-carlos-adu-findings-050626",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "San Juan Capistrano exempts only ADUs 'less than 750' square feet of interior livable space, and a later subsection charges proportional fees for ADUs '750 square feet or larger'. So a 750 sq ft ADU pays fees, which is the same less-than versus or-less defect HCD found in San Carlos under 66311.5(c)(1)."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "18.15.050.H.1.b",
+   "letter_doc": "temple-city-adu-ta-12052025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "Pleasant Hill limits an attached ADU to 50 percent of an existing primary dwelling, which restates Gov. Code 66314(d)(4). The section also guarantees an 800 sq ft ADU with 4-foot setbacks, as 66321(b)(3) requires. The Temple City letter is a general summary of the law and makes no finding against such a cap."
+  },
+  {
+   "city_doc": "arcadia-adu-code",
+   "city_section": "9102.01.080(F)(9)",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "weak",
+   "note": "Arcadia's no-visibility rule applies only to an ADU on a property that is itself on the California Register, a case that 66314(b)(1) lets cities regulate. HCD's objection in San Bernardino rested on the 600-foot radius reaching properties with no historic resource, and Arcadia has no such radius."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "(g)(1)(C)",
+   "letter_doc": "alameda-cou-adu-findings-043025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "San Juan Capistrano sets the maximum at 850/1,000 sq ft, applies the 50 percent cap only with an existing primary dwelling, and guarantees 800 sq ft as 66321(b)(3) provides. Alameda County's finding also turned on applying 50 percent to proposed dwellings. The only overlap is HCD's view that the 50 percent cap may not cut a unit below 850/1,000."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040.E.4",
+   "letter_doc": "oxnard-adu-ta-100825",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "E.4 applies only 'if owner occupancy is required' under E.3. That covers JADU lots, which 66333 allows in part, and RS-zone ADUs submitted after 2025, which E.3.b qualifies with 'unless otherwise prohibited by state law'. The Oxnard letter is a general technical-assistance summary of 66315, not a finding on a comparable clause."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.M.3",
+   "letter_doc": "gardena-adu-findings-05082026",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "La Habra requires the JADU's separate entrance to be on a different side of the residence than the primary front door, nearly word for word the Gardena rule. HCD said 66333(e) requires only a separate entrance and does not allow the location requirement."
+  },
+  {
+   "city_doc": "morro-bay-doc-21222",
+   "city_section": "17.30.040 H",
+   "letter_doc": "needles-adu-findings-072224",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "Morro Bay's sale limitation still allows separate conveyance only 'pursuant to Government Code Section 65852.2', which SB 477 repealed. That is the same outdated statutory reference HCD told Needles to update to the 66310-66342 sections."
+  },
+  {
+   "city_doc": "colton-ord-o-01-25",
+   "city_section": "Exhibit A-1, Section 3 (Severability)",
+   "letter_doc": "menifee-adu-findings-063025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Colton's ADU ordinance has a severability clause, with a 'would have adopted' declaration, that keeps the remaining portions in effect if any part is held invalid. It is essentially identical to the Menifee clause that HCD said conflicts with 66316 and must be removed."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "9-3.501.1(g)(2)(D)",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "For Type 2 ADUs, San Juan Capistrano waives setbacks only for an ADU built in the same location and to the same dimensions as an existing structure. Like San Bernardino's identical text, it omits the 66314(d)(7) exemption for converted existing living area or accessory structures, while (g) otherwise imposes 30-foot front and 4-foot side and rear setbacks."
+  },
+  {
+   "city_doc": "santa-barbara-ord-5974",
+   "city_section": "30.185.040.E.3.b",
+   "letter_doc": "santa-clarita-adu-sb9-findings-121025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "Santa Barbara imposes owner occupancy on RS-zone ADUs submitted on or after January 1, 2025, as Santa Clarita did, based on the sunset that AB 976 removed. However, Santa Barbara's clause adds 'unless otherwise prohibited by state law', and 66315 now prohibits it, so the provision may be inoperative by its own terms."
+  },
+  {
+   "city_doc": "pleasant-hill-ord-983",
+   "city_section": "F.1",
+   "letter_doc": "gardena-adu-findings-05082026",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "Pleasant Hill subjects Class 1 (66323) units to subsection G. That subsection contains the 66321(b)(4) heights, sprinkler and 30-day rental rules, the percolation test 66323 allows, JADU rules from 66333, and building code. Gardena's defect was referring 66323 units to a list of unauthorized local standards, which Pleasant Hill does not do."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.030.E.3",
+   "letter_doc": "los-angeles-adu-findings-111924",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto bases the 25 percent multifamily conversion allowance on 'existing, legally permitted units'. That is the same 'permitted units' basis HCD told Los Angeles to change to the total number of existing units under 66323(a)(3)."
+  },
+  {
+   "city_doc": "alameda-county-adu-2026",
+   "city_section": "17.55.140",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Alameda County exempts from park dedication impact fees only ADUs 'less than 750' sq ft of interior livable space, so a 750 sq ft ADU can be charged. That is the exact-750 defect HCD found in San Bernardino under 66311.5(c)(1)."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.K.4 (height cap repeated in 18.12.150.N.1.b, N.1.d and N.1.e)",
+   "letter_doc": "half-moon-bay-adu-findings-11062024",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "La Habra lets ADUs reach the zone's height limit for primary dwellings, which is normally above the 16-18 foot minimums and matches 66321(b)(4)(D) for attached ADUs. HCD's Half Moon Bay finding was against a flat 16-foot cap on 66323 units, a different and more restrictive rule."
+  },
+  {
+   "city_doc": "gardena-ord-1883",
+   "city_section": "18.13.040(E)(1)(d)",
+   "letter_doc": "fountain-valley-adu-findings-120624",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Gardena defines impact fee by reference to Gov. Code 66324, which the 2025 legislation renumbered to 66311.5, so the citation points to a section that is no longer part of ADU Law. That is the same stale-citation defect HCD told Fountain Valley to fix, though there the stale numbers came from SB 477 rather than the 2025 renumbering."
+  },
+  {
+   "city_doc": "canyon-lake-adu-ord-2026",
+   "city_section": "9.32.070(e)",
+   "letter_doc": "la-mesa-adu-ta-05112026",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "Canyon Lake's 9.32.070(e) is a size-counting rule under 66321 that counts landings, balconies and porches toward an ADU's square footage. It does not single out 66323 units. The La Mesa line is only the letter's summary of the 2024 changes to 66323(b), not a finding against a La Mesa rule."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "9-3.501.1(d)(3)(C)(ii)",
+   "letter_doc": "san-bernardino-adu-findings-042226",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "San Juan Capistrano uses word for word the language HCD rejected in San Bernardino: the city 'may delay acting on' the ADU application until it 'acts on' the new dwelling application. HCD wants this replaced with 'approving or denying' as in 66317(a)(3)."
+  },
+  {
+   "city_doc": "winters-ord-2026-03",
+   "city_section": "17.98.080 B.1",
+   "letter_doc": "colusa-adu-findings-072426",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "Winters uses the correct January 1, 2020 date and covers JADUs. In B.2 it allows denial only on a 17920.3 finding or for a substandard building. B.1's 'unless denial is based on' wording reverses the statute and reads as if code violations could be grounds for denial, but that is a drafting flaw, not Colusa's wrong date and health-and-safety standard."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.03(a)",
+   "letter_doc": "san-juan-capistrano-adu-findings-081126",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Colusa's 49.03 and 49.04 set only a 60-day approve-or-deny and deemed-approved process. Nothing in the ordinance provides for the 15-business-day completeness determination, written notice, the cure process or appeals. That is the same gap HCD found in San Juan Capistrano under 66317."
+  },
+  {
+   "city_doc": "downey-ord-26-1544",
+   "city_section": "9414.10(b)(5)",
+   "letter_doc": "alameda-cou-adu-findings-043025",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "Downey limits only the exemption from maximum ADU size to conversions of permitted spaces; unpermitted spaces can still be converted, subject to size limits. Alameda County made conversion itself depend on an 'existing legal structure'. The two are related, but Downey's rule is a size benefit, not a bar on conversion."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.060.E",
+   "letter_doc": "kings-county-adu-findings-091624",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto requires the applicant to replace off-street parking when a JADU is created in an attached garage. That is the JADU replacement-parking rule HCD struck in Kings County under 66334(a), and East Palo Alto makes it mandatory where Kings County's was discretionary."
+  },
+  {
+   "city_doc": "san-diego-o-21989",
+   "city_section": "141.0302(b)(9)(A)",
+   "letter_doc": "san-pablo-adu-findings-052026",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "San Diego applies the base-zone front setback, but its 141.0302(b)(4) exempts an 800-square-foot ADU from the front setback. Its interior side and rear setbacks are 4 feet or less. San Pablo applied base-zone front, side and rear yards with no such exception, so HCD's objection does not apply to San Diego."
+  },
+  {
+   "city_doc": "east-palo-alto-adu-2024",
+   "city_section": "18.96.090",
+   "letter_doc": "colusa-adu-findings-072426",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "East Palo Alto ties legalization of unpermitted ADUs to construction before January 1, 2018 and does not mention JADUs (also in 18.96.050). HCD found the same wrong date in Colusa, where 66311.7 uses January 1, 2020. A general clause saying state law supersedes does not cure this."
+  },
+  {
+   "city_doc": "la-habra-ord-cc2025-05",
+   "city_section": "18.12.150.B.1.a",
+   "letter_doc": "half-moon-bay-adu-findings-11062024",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "weak",
+   "note": "La Habra bars any decision on the ADU until the new dwelling is approved. 66317(a)(3) expressly lets an agency delay its decision until it approves or denies the new dwelling, so HCD's concurrent-review reasoning for Half Moon Bay's election-based sequential streamlining does not carry over cleanly. La Habra's real flaw differs: the delay is mandatory and keyed to approval only."
+  },
+  {
+   "city_doc": "alameda-county-adu-2026",
+   "city_section": "17.55.120",
+   "letter_doc": "san-bruno-adu-findings-082826",
+   "sampled_from": [
+    "topics"
+   ],
+   "verdict": "weak",
+   "note": "The quoted sentence mirrors San Bruno's wording that HCD said implies JADUs may be in accessory structures. But Alameda's sentence just before it states that a JADU must be located within a single-family dwelling, which largely answers that concern. What remains is only a JADU expansion allowance."
+  },
+  {
+   "city_doc": "alameda-county-adu-2026",
+   "city_section": "17.55.040",
+   "letter_doc": "dana-point-adu-nov-121024",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Alameda County subjects agricultural-area ADU approvals to a separate 'Policy for Secondary Units' outside the ADU ordinance. That is a local policy as a basis for review, which 66317(c) bars, the same ground HCD cited against Dana Point's off-ordinance requirements. HCD's own Alameda letter flagged this same clause."
+  },
+  {
+   "city_doc": "san-juan-capistrano-ord-1136",
+   "city_section": "Section 9-3.501.1(e)(1)(A)(iii)",
+   "letter_doc": "port-hueneme-adu-ta-012424",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "wrong",
+   "note": "The clause applies to conversion units under 66323(a)(1). There the statute itself uses 'sufficient for fire and safety', and the 4-foot maximum in 66314(d)(7) does not apply to converted structures. San Juan Capistrano also adds 'as dictated by applicable building and fire codes', which is the objective benchmark HCD asked Port Hueneme to supply."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.14(c)",
+   "letter_doc": "calabasas-adu-ta-12052025",
+   "sampled_from": [
+    "pairs"
+   ],
+   "verdict": "holds",
+   "note": "Colusa bars JADU rentals of less than 30 days, which still allows a 30-day term. 66333(g) requires a JADU rental term longer than 30 days. The Calabasas line is a technical-assistance summary of the requirement rather than a rejected rule, but Colusa falls short of it."
+  },
+  {
+   "city_doc": "colusa-ord-568",
+   "city_section": "SEC 49.06(b)(a)(i)",
+   "letter_doc": "oakland-adu-findings-121025",
+   "sampled_from": [
+    "full"
+   ],
+   "verdict": "holds",
+   "note": "Colusa lets an 800-square-foot ADU into the front setback only if it is otherwise physically infeasible to build elsewhere on the lot. That is the same no-other-placement prerequisite HCD rejected in Oakland under 66321(b)(3), and Colusa's general 800-square-foot clause in 49.06(a) does not remove it."
+  }
+ ]
+}

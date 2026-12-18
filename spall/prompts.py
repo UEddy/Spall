@@ -155,6 +155,12 @@ heading; judge it against the law for that path. Say "unclear" when the document
 open, and do not stretch an HCD letter about a different rule to cover the item. When the reason
 says HCD told a city something, put that letter in "support".
 
+State ADU Law limits what a city may require of the ADU or JADU and of a project because it adds
+one. When an item sets a rule for a new or enlarged main house (its floor area, height, setbacks or
+other zoning standards), that is ordinary zoning for the house and is "allowed" unless the law
+names it; judge it as a limit on the ADU only if the item applies it to the ADU itself, or counts
+the ADU against it.
+
 Cover every correction item on the form, in order, from the first to the last. An item that repeats
 under another heading is a separate item: judge it again under that heading. Do not skip or merge
 items; on a long form keep each reason to one sentence.

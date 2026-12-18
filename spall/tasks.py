@@ -342,7 +342,11 @@ def sweep(lib: Library, batch: int = 5, mode: str = "full", workers: int = 1, on
 
     def ask_one(job):
         tag, corpus, q, picked = job
-        res = savant.ask(tag, corpus, q, instructions=prompts.INSTRUCTIONS)
+        res = savant.logged(tag, corpus, q) if mode == "topics" else None  # resume a stopped run
+        if res is None:
+            res = savant.ask(tag, corpus, q, instructions=prompts.INSTRUCTIONS)
+        else:
+            print(f"  [{tag}] reusing the finished call {res.extra['reused_from']}")
         try:
             got = savant.parse_json(res.text)
         except ValueError:

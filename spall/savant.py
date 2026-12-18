@@ -57,6 +57,30 @@ def _log(res: CallResult, request_summary: dict) -> Path:
     return p
 
 
+def logged(name: str, corpus: str, question: str) -> CallResult | None:
+    """A finished call already in results/calls with this name, corpus and question, or None.
+
+    Lets a run that stopped partway pick up where it left off without paying for (or re-rolling)
+    the calls that already came back. Only a call that finished normally is reused.
+    """
+    key = "spall-" + hashlib.sha256(corpus.encode()).hexdigest()[:40]
+    safe = re.sub(r'[^a-zA-Z0-9_.-]+', '_', name)
+    d = config.RESULTS / "calls"
+    for p in sorted(d.glob(f"*-{safe}.json"), reverse=True) if d.exists() else []:
+        try:
+            got = json.loads(p.read_text())
+        except ValueError:
+            continue
+        req, res = got.get("request", {}), got.get("result", {})
+        if (req.get("corpus_sha") == key and req.get("question") == question[:4000]
+                and res.get("finish_reason") == "stop" and res.get("text")):
+            fields = {k: v for k, v in res.items() if k in CallResult.__dataclass_fields__}
+            out = CallResult(**fields)
+            out.extra = dict(out.extra or {}, reused_from=p.name)
+            return out
+    return None
+
+
 def _mock(name: str, question: str) -> CallResult:
     """Offline mode for tests and dry runs: SPALL_MOCK_DIR/<name>.txt is the answer."""
     d = Path(os.environ["SPALL_MOCK_DIR"])

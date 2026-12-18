@@ -125,7 +125,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
 <main>
 <div class="hero">
   <h1>Find city rules the state has already rejected somewhere else.</h1>
-  <p class="lede">Spall reads California's ADU rulebook in one request: the state law, HCD's handbook, 99 HCD review letters and the ADU rules of 16 cities and counties. Then it shows where a city repeats a rule HCD has already told another city to remove, with every quote checked word for word.</p>
+  <p class="lede">Spall asks Savant about California's ADU rules with the whole rulebook in each prompt: the state law, HCD's handbook, 99 HCD review letters and the ADU rules of 16 cities and counties. Then it shows where a city repeats a rule HCD has already told another city to remove, with every quote checked word for word.</p>
   <div class="actions"><a class="go" href="cities">Check a city</a><a class="quiet" href="results">See every result</a></div>
 </div>
 
@@ -135,7 +135,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
       <p class="src"><b>Alameda County, ADU ordinance</b>, final reading January 2026</p>
       <p class="text">“No Park Dedication impact fees are required for Accessory Dwelling Units measuring <span class="hl">less than 750 square feet</span> in interior livable space …”</p>
     </div>
-    <p class="verdict r4">HCD told San Bernardino that this cutoff breaks state law, because the law also exempts an ADU of exactly 750 square feet. Alameda County's ordinance, written to bring it into line with the state, has the same cutoff. Spall's whole-library sweep flagged the cutoff in all three of its runs. The retrieval version never saw the San Bernardino letter for Alameda County, and caught the cutoff in one of its two runs through a different letter. It is a favourable pick: across all nine city texts with this cutoff, the first retrieval run flagged more than the first whole-library run. All three quotes passed the word-for-word check.</p>
+    <p class="verdict r4">HCD told San Bernardino this cutoff breaks state law, which also exempts an ADU of exactly 750 square feet. Alameda County's ordinance, written to match state law, has the same cutoff. Spall's whole-library sweep flagged it in all three runs; a retrieval version that never showed Alameda the San Bernardino letter caught it in one of two. It is one clear example, not the evidence: the tests below are.</p>
   </div>
   <div class="notes">
     <div class="r2">
@@ -247,10 +247,10 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
       <tr><th></th><th>Whole library</th><th>One call per pair</th><th>Whole library, by topic</th></tr>
       <tr><td>Calls</td><td>16</td><td>1,579</td><td>80</td></tr>
       <tr><td>Estimated cost</td><td>$0.32</td><td>$13.26</td><td>$1.27</td></tr>
-      <tr><td>City provisions flagged</td><td>96</td><td>667</td><td>202</td></tr>
+      <tr><td>City provisions flagged</td><td>96</td><td>666</td><td>202</td></tr>
       <tr><td>Sampled matches that hold up</td><td>22 of 40</td><td>20 of 40</td><td>30 of 40</td></tr>
       <tr><td>Sampled matches that are wrong</td><td>4 of 40</td><td>9 of 40</td><td>0 of 40</td></tr>
-      <tr><td>Provisions that hold up, estimated</td><td>about 53</td><td>about 334</td><td>about 152</td></tr>
+      <tr><td>Provisions that hold up, estimated</td><td>about 53</td><td>about 333</td><td>about 152</td></tr>
     </table>
     <p>Reading every pair reached furthest: about six times as many provisions that hold up as one whole-library question per city, for 41 times the cost. Asking the whole library about one topic at a time closed much of that gap for a tenth of the per-pair cost, and none of its sampled matches was wrong.</p>
   </div>
@@ -271,7 +271,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
       <tr><td>“Allowed”, 30 at random, both reviewers agree</td><td>26 of 30</td><td>27 of 30</td></tr>
       <tr><td>“Not allowed” or “unclear”, both reviewers agree</td><td>18 of 45</td><td>2 of 4</td></tr>
     </table>
-    <p>When builder mode says a city may ask for something, it is almost always right. When it says a city may not, treat it as a question to raise, not an answer.</p>
+    <p>When builder mode says a city may ask for something, it is almost always right. When it says a city may not, treat it as a question to raise, not an answer. <a href="forms">Read every verdict on both forms</a>.</p>
   </div>
   <div class="aside">
     <p>Runs vary. Burbank's list says ADUs of “750 Square Feet and over” may be charged an impact fee, though the law exempts 750 or less. The first run flagged it; the next three did not.</p>
@@ -283,7 +283,7 @@ footer{margin:104px 0 0;padding:28px 0 48px;border-top:1px solid var(--rule);fon
     <h2>Two ways to use it</h2>
     <div class="two">
       <div><h3>City sweep</h3><p>For housing advocates, HCD reviewers and city attorneys. A short list of rules in force in one city that HCD has rejected in another, each with the city's words, HCD's words and the statute.</p></div>
-      <div><h3>Builder mode</h3><p>For builders and homeowners. Paste a city's corrections letter and get each item back as allowed, not allowed or unclear under state law, with the quotes to show the city.</p></div>
+      <div><h3>Builder mode</h3><p>For builders and homeowners. Give it a city's corrections letter or form and get each item back as allowed, not allowed or unclear under state law, with the quotes to show the city.</p></div>
     </div>
   </div>
 </section>

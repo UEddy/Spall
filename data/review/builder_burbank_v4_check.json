@@ -1,0 +1,318 @@
+{
+ "what": "Check of builder mode on the City of Burbank plan check correction list (01/2026), fourth run, with the same prompt as the Los Angeles fourth run. Output in results/builder/burbank-plan-check-corrections-2026-v4.json (237 items). Checked: every item the run marked not_allowed or unclear, plus 30 items marked allowed drawn at random (seed 20261221). Two reviewers checked each one separately, without seeing each other's notes or which items were drawn at random. Not checked by a lawyer.",
+ "checked": "2026-12-18",
+ "rubric": "data/review/builder_rubric_burbank.md",
+ "result_file": "results/builder/burbank-plan-check-corrections-2026-v4.json",
+ "summary": {
+  "flagged": "4 items. Reviewer 1: 2 hold, 1 weak, 1 wrong. Reviewer 2: 2 hold, 2 weak, 0 wrong. Both say holds for 2; both say wrong for 0.",
+  "allowed_sample": "30 items. Reviewer 1: 27 hold, 3 weak, 0 wrong. Reviewer 2: 28 hold, 2 weak, 0 wrong. Both say holds for 27; both say wrong for 0."
+ },
+ "items": [
+  {
+   "item": 1,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Requiring separate permits for other work such as pools, retaining walls or grading is ordinary, and the reason correctly notes that under 66314(e) a detached garage demolition permit must be reviewed and issued with the ADU permit. 66314(f) also bars any notice or placard for that demolition.",
+   "check_2": "holds",
+   "note_2": "Requiring separate permits for other work is ordinary administration; Gov. Code 66314(e) only requires that a detached-garage demolition permit be reviewed and issued together with the ADU permit, which the reason correctly flags."
+  },
+  {
+   "item": 10,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "Expiration and extension of a plan-check application are ordinary administrative steps, so 'allowed' is defensible. But the cited fee statute (66311.5(a)) does not deal with expiration. The reason also misses the 66317(a) timelines: the city must decide a complete ADU application within 60 days or it is deemed approved, and delays the applicant asks for toll that clock.",
+   "check_2": "holds",
+   "note_2": "An extension or reinstatement form for an application nearing expiry is a procedural matter and sets no standard on the ADU. The cited fee section (66311.5(a)) does not really speak to expiration, but the verdict and reason are sound."
+  },
+  {
+   "item": 11,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "The item leaves the fee unnamed. The city may charge for processing (66317(a)(3), 66311.5(a)), but under 66311.5(c)(1) it may not charge an impact fee on an ADU of 750 sq ft or less, so 'unclear' is fair.",
+   "check_2": "holds",
+   "note_2": "The form gives no basis or amount for the Community Development Fee. Processing fees are allowed (66311.5(a), 66317(a)(3)), but impact fees are barred at 750 sq ft or less and must be proportional above that (66311.5(c)), so unclear is fair."
+  },
+  {
+   "item": 20,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Identifying egress windows and doors is a building-code life-safety item that applies to detached dwellings, which 66314(d)(8) allows.",
+   "check_2": "holds",
+   "note_2": "Identifying egress windows and doors on the schedule is a building-code life-safety item that applies to detached dwellings under 66314(d)(8)."
+  },
+  {
+   "item": 39,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A scope-of-work description is a basic submittal item and adds no standard. 66317(a) does not bar it, though the statute is cited more for context than as support.",
+   "check_2": "holds",
+   "note_2": "A scope-of-work description is basic submittal content needed for any ministerial review and imposes no standard on the ADU."
+  },
+  {
+   "item": 40,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A code analysis is building-code submittal information that is required for dwellings generally. Saying whether fire sprinklers are installed is only a disclosure and does not require sprinklers, so it does not conflict with 66314(d)(12).",
+   "check_2": "holds",
+   "note_2": "The code analysis only asks the applicant to state facts that building-code review of any dwelling needs. Asking whether sprinklers are installed is informational and does not require them, so 66314(d)(12) is not offended."
+  },
+  {
+   "item": 44,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "Proportional impact fees above the size limit are allowed, but the note does not quite match the statute. Burbank says '750 Square Feet and over', while 66311.5(c)(1) exempts ADUs of 750 sq ft of interior livable space or less and allows fees only above 750. So an ADU of exactly 750 sq ft would be charged wrongly, and the city's measure is not stated as interior livable space.",
+   "check_2": "weak",
+   "note_2": "The note says ADUs of '750 square feet and over' may be charged a proportional impact fee, but 66311.5(c)(1) bars any impact fee on an ADU of 750 sq ft of interior livable space or less, so an ADU of exactly 750 sq ft is exempt. The reason calls it a match and misses this boundary error. The proportional formula itself is consistent with the statute."
+  },
+  {
+   "item": 58,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Manufacturer specifications and supply details for a tankless water heater are ordinary building and plumbing submittal content that applies to any dwelling (66314(d)(8)).",
+   "check_2": "holds",
+   "note_2": "Manufacturer specifications and the fuel or power supply for a tankless water heater are routine plumbing and mechanical submittal content for any dwelling."
+  },
+  {
+   "item": 60,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The heat-pump-ready note for gas water heaters comes from the state Energy Code, which applies to new dwellings, so it fits 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "The heat-pump-ready note comes from the state Energy Code (150.0(n)), which applies to new dwellings generally, so it is a building-code requirement under 66314(d)(8)."
+  },
+  {
+   "item": 61,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Smoke alarm locations under CRC R314/CBC 907 are building-code life-safety rules that apply to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Smoke alarm locations under CRC R310 and CBC 907 are life-safety building-code requirements that apply to any dwelling."
+  },
+  {
+   "item": 77,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Roof drains and overflow drains are building and plumbing code requirements that apply to dwellings generally.",
+   "check_2": "holds",
+   "note_2": "Roof drain and overflow sizing and locations are building and plumbing code requirements that apply to detached dwellings."
+  },
+  {
+   "item": 81,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The air space between insulation and sheathing in vented roofs is a CRC/CBC requirement that applies to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "The 1-inch ventilation space above insulation (CRC R806.3) is a building-code detail that applies to dwellings generally."
+  },
+  {
+   "item": 82,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Crawl-space ventilation under CRC R408 is a building-code requirement that applies to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Under-floor ventilation (CRC R408) is a building-code requirement that applies to detached dwellings."
+  },
+  {
+   "item": 129,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "weak",
+   "note_1": "'Unclear' is fair, but the reason builds on road improvements, which the item does not mention. Driveway or garage access rules are in effect parking standards, and the reason misses the parking limits in State ADU Law. Under 66322(a) no parking standard may be imposed in many cases, under 66314(d)(10)-(11) parking is capped and replacement parking is barred, and under 66322(b) a nonconforming driveway is not grounds for denial (HCD's Dana Point letters say this). The Anaheim letter quoted does exist.",
+   "check_2": "weak",
+   "note_2": "Unclear is fair because the form does not quote BMC 10-1-628(I). But the reason rests on street improvements, which the item does not mention, and it misses the closer limits: parking caps and no replacement of converted garages (66314(d)(10)-(11)), and HCD's Dana Point letter saying nonconforming driveway conditions cannot be a basis to deny an ADU (66322(b)). The Anaheim letter does exist and says what is quoted."
+  },
+  {
+   "item": 137,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Noncombustible, sloped garage floors are a CRC/CBC rule that applies wherever a garage is built with the project.",
+   "check_2": "holds",
+   "note_2": "A noncombustible garage floor sloped to drain is a building-code requirement (CRC R309.1) that applies wherever a garage is part of the project."
+  },
+  {
+   "item": 138,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Protecting appliances in a garage from vehicle damage is a mechanical and plumbing code rule that applies to dwellings generally.",
+   "check_2": "holds",
+   "note_2": "Protecting appliances in a garage from vehicle impact is a mechanical and plumbing code requirement that applies to dwellings generally."
+  },
+  {
+   "item": 148,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The Wildland-Urban Interface Code roof valley flashing rule applies to all buildings in the zone, detached dwellings included, so 66314(d)(8) covers it.",
+   "check_2": "holds",
+   "note_2": "Roof valley flashing under the Wildland-Urban Interface Code is part of Title 24 and applies to detached dwellings in fire hazard zones."
+  },
+  {
+   "item": 150,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The rule on protecting open eaves is a Wildland-Urban Interface Code construction standard that applies to detached dwellings in the zone.",
+   "check_2": "holds",
+   "note_2": "Open-eave protection under CWUI 504.3.1 is a Title 24 wildfire building standard that applies to dwellings in the zone."
+  },
+  {
+   "item": 156,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The Wildland-Urban Interface Code glazing rules apply to all new buildings in the zone, so the ADU may be held to them under 66314(d)(8).",
+   "check_2": "holds",
+   "note_2": "Exterior glazing standards under CWUI 504.8 are Title 24 building requirements that apply to detached dwellings in fire hazard zones."
+  },
+  {
+   "item": 164,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Specifying structural materials is a building-code submittal requirement that applies to any dwelling.",
+   "check_2": "holds",
+   "note_2": "Specifying lumber, concrete, steel and masonry grades is structural building-code content that is needed for any dwelling."
+  },
+  {
+   "item": 167,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Shear wall and anchor bolt specifications are structural building-code items that apply to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Shear wall, nailing, anchor bolt and hold-down callouts are structural building-code requirements."
+  },
+  {
+   "item": 171,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Drag strut detailing is a structural building-code item that applies equally to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Drag strut detailing is a structural building-code requirement that applies to any dwelling."
+  },
+  {
+   "item": 174,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Slab thickness and vapor retarder requirements under CRC R506 are building-code rules that apply to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Slab thickness and vapor retarder callouts are building-code foundation requirements (CRC R506) for dwellings generally."
+  },
+  {
+   "item": 180,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Specifications for power-driven fasteners are structural building-code items that apply to dwellings generally.",
+   "check_2": "holds",
+   "note_2": "Specifying power-driven pins is a structural building-code detail and imposes no ADU-specific standard."
+  },
+  {
+   "item": 186,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Shear transfer details at roof trusses are structural building-code items that apply equally to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Truss shear transfer details are structural building-code requirements."
+  },
+  {
+   "item": 188,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The ground-clearance rule for treated wood under CRC R304.1 is a building-code requirement that applies to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Treated wood near grade (CRC R317 and similar) is a building-code durability requirement that applies to all dwellings."
+  },
+  {
+   "item": 190,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Showing shear walls and printing manufacturer details are building-code submittal items that apply to any dwelling.",
+   "check_2": "holds",
+   "note_2": "Shear wall documentation under the prescriptive provisions is a building-code requirement."
+  },
+  {
+   "item": 207,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "A pointer to the marked-up plans adds no standard by itself. The markups have to be judged on their own content.",
+   "check_2": "holds",
+   "note_2": "Pointing to the marked-up set is procedural. The markups are part of the correction comments themselves and add no standard."
+  },
+  {
+   "item": 208,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "weak",
+   "note_1": "Calling this only a caveat misses State ADU Law's limits on adding comments later. Under 66317(a)(2)(D), once an applicant cures an incompleteness notice, the agency may not require items that were not on its list, and under 66317(b) a denial must come with a full set of written comments. So the reservation cannot be applied freely to ADUs.",
+   "check_2": "weak",
+   "note_2": "For an ADU, 66317(b) requires a full set of comments, and the HCD handbook says that means all comments from all reviewers. HCD's Dana Point letter calls for a complete and comprehensive list. A reservation that 'additional comments may follow' cuts against that, so this is not merely a harmless caveat, and unclear would be fairer."
+  },
+  {
+   "item": 209,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "wrong",
+   "note_1": "The documents do address this: 66314(f) bars requiring notice or a placard for a garage demolition tied to an ADU, and HCD's West Covina letter found that public notification requirements go beyond 66314 and conflict with 66317(c) and the ministerial process. A public notice sign that must stay up until the building permit is issued serves no purpose in a ministerial ADU review and could delay the permit, so 'not_allowed' is the better verdict.",
+   "check_2": "weak",
+   "note_2": "The reason says the documents do not address public notice, but HCD's West Covina letter says public notification requirements exceed what 66314 authorizes and must be removed. Section 66314(f) also bars posting a placard even for garage demolition, and 66317 requires ministerial review with no hearing. A sign that must stay up until the permit issues therefore leans toward not_allowed for an ADU."
+  },
+  {
+   "item": 216,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The construction security fence (BMC 9-1-2-3302.4) is a local building-code safeguard during construction that applies to all construction, detached dwellings included, so 66314(d)(8) supports it.",
+   "check_2": "holds",
+   "note_2": "The security fence comes from Burbank's amendment to the building code's construction-safeguards chapter (BMC 9-1-2-3302.4). It applies to all construction, so it falls under the local building code requirements allowed by 66314(d)(8)."
+  },
+  {
+   "item": 222,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "The note only restates the CBC/CRC scope rule on using one code or the other for detached dwellings, so it adds no ADU standard.",
+   "check_2": "holds",
+   "note_2": "This only restates the CBC/CRC scope rule on using one code or the other for detached dwellings, and it adds no ADU standard."
+  },
+  {
+   "item": 224,
+   "group": "flagged",
+   "verdict_given": "unclear",
+   "check_1": "holds",
+   "note_1": "'Unclear' fits. The cited Coronado letter exists and says pre- and post-construction surveys go beyond 66314, but it dealt with an ADU-specific rule centred on existing structures. Burbank's rule is a general building-code inspection rule for all new construction, which 66314(d)(8) may allow.",
+   "check_2": "holds",
+   "note_2": "The Coronado letter exists and says pre- and post-construction surveys markedly exceed 66314, though its context was verifying existing structures for no-setback conversions. Burbank's rule is a building-code administrative amendment that applies to all new construction, so unclear is a fair verdict. It is weakest for conversions, where no setback applies under 66314(d)(7)."
+  },
+  {
+   "item": 230,
+   "group": "allowed_sample",
+   "verdict_given": "allowed",
+   "check_1": "holds",
+   "note_1": "Panel location limits under CEC 240-24 are Electrical Code rules that apply to detached dwellings.",
+   "check_2": "holds",
+   "note_2": "Panel location limits under CEC 240.24 are Electrical Code requirements that apply to any dwelling."
+  }
+ ]
+}
